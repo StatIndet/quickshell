@@ -29,11 +29,11 @@ TestCase {
         compare(GridLayout.placementFor(layout, "battery").x, 320);
         compare(GridLayout.placementFor(layout, "battery").y, 0);
         compare(GridLayout.placementFor(layout, "weather").x, 160);
-        compare(GridLayout.placementFor(layout, "weather").y, 1008);
+        compare(GridLayout.placementFor(layout, "weather").y, 960);
         const single = GridLayout.defaultLayout(["wifi"]);
         compare(single[0].x, 0);
         compare(single[0].y, 0);
-        compare(GridLayout.contentHeight(single), 160);
+        compare(GridLayout.contentHeight(single), 152);
         verifyCompacted(layout);
     }
 
@@ -60,9 +60,9 @@ TestCase {
             compare(GridLayout.placementFor(compacted, tile.id).x, tile.x);
         });
         compare(GridLayout.placementFor(compacted, "cpu").y, 0);
-        compare(GridLayout.placementFor(compacted, "gpu").y, 168);
+        compare(GridLayout.placementFor(compacted, "gpu").y, 160);
         compare(GridLayout.placementFor(compacted, "battery").y, 0);
-        compare(GridLayout.placementFor(compacted, "storage").y, 336);
+        compare(GridLayout.placementFor(compacted, "storage").y, 320);
         compare(JSON.stringify(original), before);
         compare(JSON.stringify(GridLayout.compactLayout(compacted, active)), JSON.stringify(compacted));
         const saved = GridLayout.serializeLayout(original, active);
@@ -106,7 +106,7 @@ TestCase {
         layout.forEach(function (tile) {
             const old = Catalog.defaultAnchorFor(tile.id);
             compare(tile.x, old.column * 160);
-            compare(tile.y, old.row * 168);
+            compare(tile.y, old.row * 160);
         });
         compare(GridLayout.serializeLayout(layout).version, 8);
     }
@@ -161,7 +161,7 @@ TestCase {
         compare(GridLayout.placementFor(layout, "wifi").x, 160);
         compare(GridLayout.placementFor(layout, "wifi").y, 0);
         compare(GridLayout.placementFor(layout, "cpu").x, 0);
-        compare(GridLayout.placementFor(layout, "cpu").y, 168);
+        compare(GridLayout.placementFor(layout, "cpu").y, 160);
         const written = GridLayout.serializeLayout(layout, active);
         compare(written.version, 8);
         compare(JSON.stringify(GridLayout.serializeLayout(GridLayout.hydrateSaved(written, active), active)),
@@ -194,8 +194,8 @@ TestCase {
         const moved = GridLayout.moveLayout(GridLayout.defaultLayout(), "storage", 900, 2400);
         verify(GridLayout.validateLayout(moved));
         compare(GridLayout.placementFor(moved, "storage").x, 0);
-        compare(GridLayout.placementFor(moved, "storage").y, 1176);
-        compare(GridLayout.contentHeight(moved), 1336);
+        compare(GridLayout.placementFor(moved, "storage").y, 1120);
+        compare(GridLayout.contentHeight(moved), 1272);
         verifyCompacted(moved);
     }
 
@@ -234,7 +234,7 @@ TestCase {
         compare(GridLayout.placementFor(layout, "weather").x, 0);
         compare(GridLayout.placementFor(layout, "weather").y, 0);
         compare(GridLayout.placementFor(layout, "wifi").x, 0);
-        compare(GridLayout.placementFor(layout, "wifi").y, 672);
+        compare(GridLayout.placementFor(layout, "wifi").y, 640);
         verifyCompacted(layout, active);
     }
 
@@ -260,7 +260,7 @@ TestCase {
                                                  });
         compare(GridLayout.placementFor(restored, "time").x, 8);
         compare(GridLayout.placementFor(restored, "time").y, 0);
-        compare(GridLayout.placementFor(restored, "wifi").y, 336);
+        compare(GridLayout.placementFor(restored, "wifi").y, 320);
         verifyCompacted(restored, ["wifi", "time"]);
     }
 
@@ -268,13 +268,13 @@ TestCase {
         const active = ["cpu", "gpu", "network"];
         const initial = GridLayout.defaultLayout(active);
         const saved = GridLayout.serializeLayout(initial, active);
-        compare(GridLayout.placementFor(initial, "network").y, 336);
+        compare(GridLayout.placementFor(initial, "network").y, 320);
         const remaining = ["cpu", "network"];
         const removed = GridLayout.hydrateSaved(saved, remaining);
         verifyCompacted(removed, remaining);
-        compare(GridLayout.placementFor(removed, "network").y, 168);
+        compare(GridLayout.placementFor(removed, "network").y, 160);
         const written = GridLayout.serializeLayout(removed, remaining);
-        compare(written.tiles[1].y, 168);
+        compare(written.tiles[1].y, 160);
         const restored = GridLayout.hydrateSaved(written, active, {
                                                      gpu: {
                                                          x: 0,
@@ -282,12 +282,12 @@ TestCase {
                                                      }
                                                  });
         verifyCompacted(restored, active);
-        compare(GridLayout.placementFor(restored, "network").y, 168);
-        compare(GridLayout.placementFor(restored, "gpu").y, 336);
+        compare(GridLayout.placementFor(restored, "network").y, 160);
+        compare(GridLayout.placementFor(restored, "gpu").y, 320);
     }
 
     function test_emptySubsetHasMinimalHeight() {
         verify(GridLayout.validateLayout(GridLayout.defaultLayout([]), []));
-        compare(GridLayout.contentHeight([]), 160);
+        compare(GridLayout.contentHeight([]), 152);
     }
 }

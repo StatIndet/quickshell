@@ -6,7 +6,7 @@
 Qt.include("SystemCardCatalog.js");
 
 var baseCellWidth = 152;
-var baseCellHeight = 160;
+var baseCellHeight = baseCellWidth;
 var cellGap = 8;
 
 function widthForSpan(columnSpan) {

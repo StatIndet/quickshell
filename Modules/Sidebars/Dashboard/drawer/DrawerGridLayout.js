@@ -3,7 +3,7 @@
 Qt.include("../../../SystemCards/SystemCardGeometry.js");
 Qt.include("../../../SystemCards/SystemCardGrid.js");
 
-var canvasWidth = 472;
+var canvasWidth = widthForSpan(3);
 var schemaVersion = 8;
 
 function idsFor(activeIds) {
