@@ -16,6 +16,7 @@ Button {
     property var doubleClickAction
     property var altAction
     property var middleClickAction
+    property var wheelAction
     property color containerColor: "transparent"
     property color rippleColor: Appearance.colors.colOnSurface
     property bool stateLayerEnabled: true
@@ -61,7 +62,6 @@ Button {
         const action = root.releaseAction;
         if (action)
             action(null);
-
     }
 
     MouseArea {
@@ -72,42 +72,45 @@ Button {
         hoverEnabled: true
         cursorShape: root.pointingHandCursor ? Qt.PointingHandCursor : Qt.ArrowCursor
         acceptedButtons: Qt.LeftButton | Qt.RightButton | Qt.MiddleButton
-        onPressed: (event) => {
+        onWheel: event => {
+            event.accepted = false;
+            if (root.wheelAction && event.angleDelta.y !== 0) {
+                root.wheelAction(event.angleDelta.y / 120);
+                event.accepted = true;
+            }
+        }
+        onPressed: event => {
             if (event.button === Qt.RightButton) {
                 if (root.altAction)
                     root.altAction(event);
 
-                return ;
+                return;
             }
             if (event.button === Qt.MiddleButton) {
                 if (root.middleClickAction)
                     root.middleClickAction(event);
 
-                return ;
+                return;
             }
             root.pointerPressActive = true;
             root.down = true;
             root.beginRipple(event.x, event.y);
             if (root.downAction)
                 root.downAction(event);
-
         }
-        onReleased: (event) => {
+        onReleased: event => {
             root.down = false;
             root.pointerPressActive = false;
             if (event.button === Qt.LeftButton)
                 root.finishRipple();
-
         }
-        onClicked: (event) => {
+        onClicked: event => {
             if (event.button === Qt.LeftButton)
                 root.clicked();
-
         }
-        onDoubleClicked: (event) => {
+        onDoubleClicked: event => {
             if (event.button === Qt.LeftButton && root.doubleClickAction)
                 root.doubleClickAction(event);
-
         }
         onCanceled: {
             root.down = false;
@@ -159,7 +162,6 @@ Button {
             color: root.rippleColor
             shapeRadius: root.buttonEffectiveRadius
         }
-
     }
 
     contentItem: Text {
@@ -169,5 +171,4 @@ Button {
         font.pixelSize: 13
         verticalAlignment: Text.AlignVCenter
     }
-
 }

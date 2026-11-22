@@ -68,17 +68,7 @@ Item {
         }
         Accessible.name: tooltip.text
 
-        WheelHandler {
-            onWheel: wheel => {
-                const step = 0.05;
-                let newVol = Volume.sinkVolume;
-                if (wheel.angleDelta.y > 0)
-                    newVol += step;
-                else
-                    newVol -= step;
-                Volume.setSinkVolume(newVol);
-            }
-        }
+        wheelAction: steps => Volume.setSinkVolume(Volume.sinkVolume + steps * 0.05)
         onClicked: {
             if (root.screen && root.screen.name)
                 WidgetState.quickSettingsScreenName = root.screen.name;
