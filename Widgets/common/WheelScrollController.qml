@@ -60,26 +60,38 @@ MouseArea {
 
     function handleWheel(event) {
         event.accepted = false;
-        if (!enabled || !flickable.interactive || flickable.dragging)
+        if (!enabled || !flickable.interactive || flickable.dragging || maximum <= minimum)
             return;
+
+        const phased = event.phase !== Qt.NoScrollPhase;
 
         // Pixel deltas are already distances. Small angle deltas are fractional
         // mouse notches, not evidence that the device is a touchpad.
         const pixelInput = event.pixelDelta.x !== 0 || event.pixelDelta.y !== 0;
         const vector = pixelInput ? event.pixelDelta : event.angleDelta;
-        const amount = horizontal ? (vector.x || vector.y) : vector.y;
+        const twoDimensional = pixelInput || phased;
+        if (twoDimensional && (vector.x !== 0 || vector.y !== 0)) {
+            const orthogonal = horizontal ? Math.abs(vector.y) >= Math.abs(vector.x) : Math.abs(vector.x)
+                                            > Math.abs(vector.y);
+            if (orthogonal)
+                return;
+        }
+        const amount = horizontal ? (twoDimensional ? vector.x : (vector.x || vector.y)) : vector.y;
         const delta = -amount * (pixelInput ? pixelMultiplier : mouseStep / 120);
-        if (!isFinite(delta) || delta === 0)
+        if (!isFinite(delta) || delta === 0) {
+            event.accepted = phased;
             return;
+        }
 
         const current = currentPosition();
         // Reverse immediately rather than first finishing the previous direction.
         const base = scrollAnimation.running && delta * (destination - current) > 0 ? destination : current;
         const next = clamp(base + delta);
         if (next === clamp(base)) {
-            // Consume remaining ticks while still approaching the edge. Once
-            // there, leave outward input available to the enclosing view.
-            event.accepted = scrollAnimation.running && current !== next;
+            // Consume remaining ticks while still approaching the edge, and keep
+            // phased touchpad gestures accepted so Flickable never hijacks mid-stream
+            // updates with a stale ScrollBegin origin.
+            event.accepted = phased || (scrollAnimation.running && current !== next);
             return;
         }
 
