@@ -25,7 +25,10 @@ WidgetPanel {
     property real headerButtonSize: 40
     property real headerButtonSpacing: 5
     property real headerButtonPadding: 5
-    readonly property var toggleRows: rowsForToggles(QuickToggleConfig.toggles)
+    readonly property var visibleToggles: QuickToggleConfig.toggles.filter(toggle => {
+        return toggle && (toggle.type !== "cellular" || CellularService.available);
+    })
+    readonly property var toggleRows: rowsForToggles(visibleToggles)
     readonly property var toggleRowKeys: toggleRows.map((row, index) => index)
 
     function openControlCenter() {
@@ -65,8 +68,8 @@ WidgetPanel {
     }
 
     function hasAltActionForType(type) {
-        return type === "network" || type === "bluetooth" || type === "caffeine" || type === "audio" || type
-                === "mic" || type === "night";
+        return type === "network" || type === "cellular" || type === "bluetooth" || type === "caffeine"
+                || type === "audio" || type === "mic" || type === "night";
     }
 
     function titleForType(type) {
@@ -75,6 +78,8 @@ WidgetPanel {
             return qsTr("Night Mode");
         case "network":
             return qsTr("Network");
+        case "cellular":
+            return qsTr("Mobile data");
         case "bluetooth":
             return qsTr("Bluetooth");
         case "caffeine":
@@ -103,6 +108,30 @@ WidgetPanel {
             if (!NetworkService.wifiAvailable)
                 return qsTr("No Wi-Fi device");
             return NetworkService.wifiEnabled ? NetworkService.activeConnection : qsTr("Off");
+        case "cellular":
+            if (!CellularService.hardwareEnabled)
+                return qsTr("Blocked");
+            if (!CellularService.enabled)
+                return qsTr("Off");
+            if (!CellularService.primaryModem)
+                return qsTr("Unavailable");
+            if (CellularService.primaryModem.simMissing)
+                return qsTr("No SIM");
+            if (CellularService.primaryModem.unlockRequired.length > 0)
+                return qsTr("SIM locked");
+            if (CellularService.primaryModem.connecting)
+                return qsTr("Connecting");
+            if (CellularService.primaryModem.connected || CellularService.primaryModem.registered)
+                return [CellularService.primaryModem.operatorName
+                        || CellularService.primaryModem.activeProfileName || (
+                            CellularService.primaryModem.connected ? qsTr("Connected") : qsTr("On")),
+                        CellularService.primaryModem.accessTechnology].filter(Boolean).join(" · ");
+            if (CellularService.primaryModem.searching)
+                return qsTr("Searching");
+            if (CellularService.primaryModem.operatorName)
+                return [CellularService.primaryModem.operatorName,
+                        CellularService.primaryModem.accessTechnology].filter(Boolean).join(" · ");
+            return qsTr("On");
         case "bluetooth":
             if (!BluetoothService.available)
                 return qsTr("Unavailable");
@@ -131,6 +160,13 @@ WidgetPanel {
             return "nightlight";
         case "network":
             return NetworkService.wifiEnabled ? "wifi" : "wifi_off";
+        case "cellular":
+            if (!CellularService.enabled || !CellularService.hardwareEnabled)
+                return "signal_cellular_off";
+            if (CellularService.primaryModem && CellularService.primaryModem.simMissing)
+                return "no_sim";
+            return CellularService.connected ? CellularService.iconForStrength(
+                                                   CellularService.signalStrength) : "signal_cellular_alt";
         case "bluetooth":
             return BluetoothService.connected ? "bluetooth_connected" : BluetoothService.enabled
                                                 ? "bluetooth" : "bluetooth_disabled";
@@ -155,6 +191,8 @@ WidgetPanel {
             return DisplayColor.preferences.nightEnabled;
         case "network":
             return NetworkService.wifiEnabled;
+        case "cellular":
+            return CellularService.enabled && CellularService.hardwareEnabled;
         case "bluetooth":
             return BluetoothService.enabled;
         case "caffeine":
@@ -178,6 +216,8 @@ WidgetPanel {
             return DisplayColor.ready && DisplayColor.available;
         case "network":
             return NetworkService.available && NetworkService.wifiAvailable;
+        case "cellular":
+            return CellularService.available && CellularService.hardwareEnabled;
         case "bluetooth":
             return BluetoothService.available;
         default:
@@ -192,6 +232,9 @@ WidgetPanel {
             break;
         case "network":
             NetworkService.toggleWifi();
+            break;
+        case "cellular":
+            CellularService.toggle();
             break;
         case "bluetooth":
             BluetoothService.toggle();
@@ -216,7 +259,7 @@ WidgetPanel {
 
     function altType(type) {
         let view = "";
-        if (type === "network")
+        if (type === "network" || type === "cellular")
             view = "network";
         else if (type === "bluetooth")
             view = "bluetooth";

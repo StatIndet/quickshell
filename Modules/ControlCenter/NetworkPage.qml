@@ -12,6 +12,8 @@ StyledFlickable {
     property var passwordTarget: null
     property bool initialLoadAttempted: false
     property bool initialLoading: false
+    property string simCodeInput: ""
+    property string simPukInput: ""
     readonly property var nearbyNetworks: NetworkService.nearbyWifiNetworks.filter(network => {
         return !network.active;
     })
@@ -51,6 +53,43 @@ StyledFlickable {
             return qsTr("No internet connection");
 
         return "";
+    }
+
+    function activeCellularDetails(modem) {
+        if (!modem)
+            return "";
+        if (modem.simMissing)
+            return [modem.model, modem.deviceName].filter(Boolean).join(" · ");
+        if (modem.unlockRequired === "sim-pin")
+            return modem.pinRetries >= 0 ? qsTr("PIN required · %n attempt(s) remaining", "",
+                                                modem.pinRetries) : qsTr("PIN required");
+        if (modem.unlockRequired === "sim-puk")
+            return modem.pukRetries >= 0 ? qsTr("PUK required · %n attempt(s) remaining", "",
+                                                modem.pukRetries) : qsTr("PUK required");
+        if (modem.unlockRequired.length > 0)
+            return qsTr("Carrier or facility unlock required");
+        if (modem.connecting)
+            return [modem.activeProfileName || modem.activeApn, qsTr("Connecting")].filter(Boolean).join(
+                        " · ");
+        if (modem.searching)
+            return [modem.model, qsTr("Searching for network")].filter(Boolean).join(" · ");
+
+        const details = [];
+        if (modem.accessTechnology)
+            details.push(modem.accessTechnology);
+        if (modem.connected || modem.registered)
+            details.push(qsTr("Signal %1%").arg(modem.signalStrength));
+        if (modem.roaming)
+            details.push(qsTr("Roaming"));
+        if (modem.connected && root.activeNetwork && root.activeNetwork.type === "cellular"
+                && root.activeNetwork.deviceName === modem.deviceName) {
+            const exception = root.connectivityException();
+            if (exception.length > 0)
+                details.push(exception);
+        }
+        if (details.length > 0)
+            return details.join(" · ");
+        return [modem.model, modem.deviceName].filter(Boolean).join(" · ");
     }
 
     function activeWifiDetails() {
@@ -176,6 +215,17 @@ StyledFlickable {
         target: NetworkService
     }
 
+    Connections {
+        function onSimUnlocked(success, message) {
+            if (success) {
+                root.simCodeInput = "";
+                root.simPukInput = "";
+            }
+        }
+
+        target: CellularService
+    }
+
     Timer {
         id: initialLoadTimer
 
@@ -281,6 +331,256 @@ StyledFlickable {
                     supportingText: unconfiguredWiredRow.modelData.hasLink ? qsTr("No editable connection") :
                                                                              qsTr("Network cable unplugged")
                     highlighted: unconfiguredWiredRow.modelData.connected
+                }
+            }
+        }
+
+        SettingsSection {
+            id: searchSectionCellular
+
+            Layout.fillWidth: true
+            visible: CellularService.available
+            title: searchAnchorCellular.title
+            SettingsSearchAnchor {
+                id: searchAnchorCellular
+
+                target: searchSectionCellular
+                declaration:
+                    '{"id":"general.network.section.mobile-network","route":"general.network","title":"Mobile network","context":"NetworkPage","icon":"signal_cellular_alt","availability":"cellular","aliases":["cellular","mobile data","4g","5g","lte","wwan","apn","sim"]}'
+            }
+            iconName: "signal_cellular_alt"
+
+            InlineStatusBanner {
+                Layout.fillWidth: true
+                radius: Metrics.cornerM
+                visible: CellularService.lastError.length > 0
+                tone: "error"
+                message: CellularService.lastError
+            }
+
+            SettingsRow {
+                Layout.fillWidth: true
+                title: qsTr("Mobile data")
+                supportingText: !CellularService.hardwareEnabled ? qsTr(
+                                                                       "Disabled by a hardware switch or rfkill") :
+                                                                   ""
+
+                trailing: Item {
+                    implicitWidth: mobileDataSwitch.implicitWidth
+                    implicitHeight: mobileDataSwitch.implicitHeight
+
+                    InlineBusyIndicator {
+                        anchors.right: mobileDataSwitch.left
+                        anchors.rightMargin: Metrics.spacingXS
+                        anchors.verticalCenter: parent.verticalCenter
+                        busy: CellularService.busy && CellularService.pendingOperation === "wwan-toggle"
+                    }
+
+                    StyledSwitch {
+                        id: mobileDataSwitch
+
+                        checked: CellularService.enabled
+                        enabled: CellularService.hardwareEnabled && !CellularService.busy
+                        onToggled: CellularService.setEnabled(checked)
+                    }
+                }
+            }
+
+            Item {
+                Layout.fillWidth: true
+                Layout.preferredHeight: CellularService.enabled && CellularService.hardwareEnabled
+                                        ? expandedCellularContent.implicitHeight : 0
+                opacity: CellularService.enabled && CellularService.hardwareEnabled ? 1 : 0
+                clip: true
+
+                ColumnLayout {
+                    id: expandedCellularContent
+
+                    width: parent.width
+                    spacing: Metrics.spacingS
+
+                    Repeater {
+                        model: CellularService.modems
+
+                        ColumnLayout {
+                            id: modemBlock
+
+                            required property var modelData
+                            readonly property var modem: modelData
+                            readonly property bool needsPin: modem && modem.unlockRequired === "sim-pin"
+                            readonly property bool needsPuk: modem && modem.unlockRequired === "sim-puk"
+
+                            Layout.fillWidth: true
+                            spacing: Metrics.spacingXS
+
+                            SettingsRow {
+                                Layout.fillWidth: true
+                                iconName: modemBlock.modem.simMissing ? "no_sim" :
+                                                                        modemBlock.modem.unlockRequired.length
+                                                                        > 0 ? "sim_card" :
+                                                                              modemBlock.modem.connected
+                                                                              ? CellularService.iconForStrength(
+                                                                                    modemBlock.modem.signalStrength) :
+                                                                                "signal_cellular_alt"
+                                title: {
+                                    if (modemBlock.modem.simMissing)
+                                        return qsTr("No SIM card");
+                                    if (modemBlock.modem.unlockRequired.length > 0)
+                                        return qsTr("SIM locked");
+                                    return modemBlock.modem.operatorName || modemBlock.modem.model
+                                            || modemBlock.modem.deviceName || qsTr("Mobile network");
+                                }
+                                supportingText: root.activeCellularDetails(modemBlock.modem)
+                                highlighted: !!modemBlock.modem.connected
+
+                                trailing: Item {
+                                    visible: !modemBlock.modem.simMissing
+                                             && modemBlock.modem.unlockRequired.length === 0
+                                    implicitWidth: cellularActionButton.implicitWidth
+                                    implicitHeight: cellularActionButton.implicitHeight
+
+                                    InlineBusyIndicator {
+                                        anchors.right: cellularActionButton.left
+                                        anchors.rightMargin: Metrics.spacingXS
+                                        anchors.verticalCenter: parent.verticalCenter
+                                        busy: CellularService.busy && (CellularService.pendingOperation
+                                                                       === "connect"
+                                                                       || CellularService.pendingOperation
+                                                                       === "disconnect")
+                                    }
+
+                                    ActionButton {
+                                        id: cellularActionButton
+
+                                        text: modemBlock.modem.connected ? qsTr("Disconnect") : qsTr(
+                                                                               "Connect")
+                                        enabled: !CellularService.busy && !modemBlock.modem.connecting &&
+                                                 !modemBlock.modem.disconnecting
+                                        onClicked: {
+                                            if (modemBlock.modem.connected)
+                                                CellularService.disconnect(modemBlock.modem.path);
+                                            else if (CellularService.profiles.length === 0)
+                                                configWindow.openCellularApn(null, true);
+                                            else
+                                                CellularService.connect(modemBlock.modem.path, "");
+                                        }
+                                    }
+                                }
+                            }
+
+                            ColumnLayout {
+                                Layout.fillWidth: true
+                                visible: modemBlock.needsPin || modemBlock.needsPuk
+                                spacing: Metrics.spacingXS
+
+                                OutlinedTextField {
+                                    Layout.fillWidth: true
+                                    visible: modemBlock.needsPuk
+                                    labelText: qsTr("PUK code")
+                                    text: root.simPukInput
+                                    passwordToggle: true
+                                    inputMethodHints: Qt.ImhDigitsOnly
+                                    onTextChanged: root.simPukInput = text
+                                    errorText: text.trim().length > 0 && !/^\d{8}$/.test(text.trim()) ? qsTr("PUK must be 8 digits") :
+                                                                                                        ""
+                                }
+
+                                OutlinedTextField {
+                                    Layout.fillWidth: true
+                                    labelText: modemBlock.needsPuk ? qsTr("New SIM PIN") : qsTr("SIM PIN")
+                                    text: root.simCodeInput
+                                    passwordToggle: true
+                                    inputMethodHints: Qt.ImhDigitsOnly
+                                    onTextChanged: root.simCodeInput = text
+                                    errorText: text.trim().length > 0 && !/^\d{4,8}$/.test(text.trim()) ? qsTr(
+                                                                                                              "PIN must be 4–8 digits") :
+                                                                                                          ""
+                                }
+
+                                RowLayout {
+                                    Layout.fillWidth: true
+
+                                    Item {
+                                        Layout.fillWidth: true
+                                    }
+
+                                    ActionButton {
+                                        id: simUnlockButton
+
+                                        text: qsTr("Unlock")
+                                        filled: true
+                                        enabled: !CellularService.busy && /^\d{4,8}$/.test(
+                                                     root.simCodeInput.trim()) && (!modemBlock.needsPuk ||
+                                                                                   /^\d{8}$/.test(
+                                                                                       root.simPukInput.trim(
+                                                                                           )))
+                                        onClicked: {
+                                            if (modemBlock.needsPuk)
+                                                CellularService.unlockPuk(modemBlock.modem.path,
+                                                                          root.simPukInput.trim(),
+                                                                          root.simCodeInput.trim());
+                                            else
+                                                CellularService.unlockPin(modemBlock.modem.path,
+                                                                          root.simCodeInput.trim());
+                                        }
+
+                                        InlineBusyIndicator {
+                                            anchors.right: parent.left
+                                            anchors.rightMargin: Metrics.spacingXS
+                                            anchors.verticalCenter: parent.verticalCenter
+                                            busy: CellularService.busy && CellularService.pendingOperation
+                                                  === "unlock-sim"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    Text {
+                        Layout.fillWidth: true
+                        text: qsTr("Access points")
+                        color: Appearance.colors.colOnSurfaceVariant
+                        font.family: Typography.labelLarge.family
+                        font.pixelSize: Typography.labelLarge.pixelSize
+                        font.weight: Typography.labelLarge.weight
+                    }
+
+                    Repeater {
+                        model: CellularService.profiles
+
+                        SettingsRow {
+                            id: apnRow
+
+                            required property var modelData
+
+                            Layout.fillWidth: true
+                            iconName: "cell_tower"
+                            title: apnRow.modelData.name
+                            supportingText: apnRow.modelData.apn
+                            interactive: true
+                            highlighted: !!apnRow.modelData.active
+                            onClicked: configWindow.openCellularApn(apnRow.modelData, false)
+
+                            trailing: MaterialSymbol {
+                                text: "chevron_right"
+                                iconSize: Metrics.iconS
+                                color: Appearance.colors.colOnSurfaceVariant
+                            }
+                        }
+                    }
+
+                    SettingsActionRow {
+                        Layout.fillWidth: true
+                        iconName: "add"
+                        text: qsTr("Add access point")
+                        trailingIconName: "chevron_right"
+                        onClicked: configWindow.openCellularApn(null, false)
+                    }
+                }
+
+                Behavior on opacity {
+                    ElementMoveAnimation {}
                 }
             }
         }
@@ -562,8 +862,11 @@ StyledFlickable {
                 declaration:
                     '{"id":"general.network.section.connection-information","route":"general.network","title":"Connection information","context":"NetworkPage","icon":"wifi","aliases":[]}'
             }
-            iconName: root.activeNetwork ? (root.activeNetwork.type === "wired" ? "link" : "wifi") :
-                                           "link_off"
+            iconName: root.activeNetwork ? (root.activeNetwork.type === "wired" ? "link" :
+                                                                                  root.activeNetwork.type
+                                                                                  === "cellular"
+                                                                                  ? "signal_cellular_alt" :
+                                                                                    "wifi") : "link_off"
 
             InlineStatusBanner {
                 Layout.fillWidth: true
@@ -601,8 +904,23 @@ StyledFlickable {
 
             SettingsRow {
                 Layout.fillWidth: true
+                visible: root.activeNetwork === null || root.activeNetwork.type !== "cellular"
                 title: qsTr("MAC")
                 supportingText: root.activeNetwork ? root.activeNetwork.address || "—" : "—"
+            }
+
+            SettingsRow {
+                Layout.fillWidth: true
+                visible: root.activeNetwork !== null && root.activeNetwork.type === "cellular"
+                title: qsTr("Access technology")
+                supportingText: root.activeNetwork ? root.activeNetwork.accessTechnology || "—" : "—"
+            }
+
+            SettingsRow {
+                Layout.fillWidth: true
+                visible: root.activeNetwork !== null && root.activeNetwork.type === "cellular"
+                title: qsTr("IMEI")
+                supportingText: root.activeNetwork ? root.activeNetwork.imei || "—" : "—"
             }
 
             SettingsRow {

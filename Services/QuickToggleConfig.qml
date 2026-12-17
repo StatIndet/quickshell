@@ -47,6 +47,10 @@ Singleton {
                     {
                         "type": "night",
                         "size": 2
+                    },
+                    {
+                        "type": "cellular",
+                        "size": 2
                     }
                 ];
     }
@@ -73,6 +77,11 @@ Singleton {
         if (!seen.night)
             normalized.push({
                                 "type": "night",
+                                "size": 2
+                            });
+        if (!seen.cellular)
+            normalized.push({
+                                "type": "cellular",
                                 "size": 2
                             });
         return normalized;

@@ -16,6 +16,7 @@ Singleton {
     property bool keystoneAvailable: false
     readonly property bool keyboardLockAvailable: KeyboardLockService.available
     readonly property bool dockPreviewsAvailable: WindowPreviewService.supported
+    readonly property bool cellularAvailable: CellularService.available
 
     readonly property var commands: Commands.entries
     function commandTitle(entry) {
@@ -30,6 +31,7 @@ Singleton {
     signal availabilityChanged
     onKeyboardLockAvailableChanged: availabilityChanged()
     onDockPreviewsAvailableChanged: availabilityChanged()
+    onCellularAvailableChanged: availabilityChanged()
 
     function title(id) {
         const currentLanguage = root.language;
@@ -80,6 +82,8 @@ Singleton {
             return keyboardLockAvailable;
         case "dock-previews":
             return dockPreviewsAvailable;
+        case "cellular":
+            return cellularAvailable;
         default:
             return false;
         }

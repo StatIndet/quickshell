@@ -156,6 +156,12 @@ qt_add_executable(gamma_curve_tests gamma_curve_test.cpp
 target_include_directories(gamma_curve_tests PRIVATE ../plugin/gamma/src)
 target_link_libraries(gamma_curve_tests PRIVATE Qt6::Core Qt6::Test)
 add_test(NAME gamma_curve_tests COMMAND gamma_curve_tests)
+
+qt_add_executable(modem_state_tests modem_state_test.cpp
+    ../plugin/modem/src/modem_state.cpp)
+target_include_directories(modem_state_tests PRIVATE ../plugin/modem/src)
+target_link_libraries(modem_state_tests PRIVATE Qt6::Core Qt6::DBus Qt6::Test)
+add_test(NAME modem_state_tests COMMAND modem_state_tests)
 add_test(NAME display_preview_contracts COMMAND ${Python3_EXECUTABLE} ${CLAVIS_SOURCE_ROOT}/tests/test_display_preview.py)
 qt_add_executable(niri_ipc_async_tests niri_ipc_async_test.cpp)
 target_link_libraries(niri_ipc_async_tests PRIVATE ClavisNiriCore Qt6::Core Qt6::Network Qt6::Test)

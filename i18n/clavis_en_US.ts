@@ -69,225 +69,230 @@
         <translation>Connect</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="167"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="169"/>
         <source>Network unavailable</source>
         <translation>Network unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="169"/>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="177"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="171"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="173"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="181"/>
         <source>Connecting</source>
         <translation>Connecting</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="172"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="176"/>
         <source>Not connected</source>
         <translation>Not connected</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="181"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="185"/>
         <source>Connected, wired</source>
         <translation>Connected, wired</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="182"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="187"/>
+        <source>Connected, cellular</source>
+        <translation>Connected, cellular</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="189"/>
         <source>Connected, secure</source>
         <translation>Connected, secure</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="183"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="190"/>
         <source>Connected, open</source>
         <translation>Connected, open</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2007"/>
         <source>Language</source>
         <translation>Language</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="258"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="265"/>
         <source>Display language</source>
         <translation>Display language</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="269"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="276"/>
         <source>Choose language</source>
         <translation>Choose language</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2008"/>
         <source>Bluetooth devices</source>
         <translation>Bluetooth devices</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="299"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="306"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="299"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="306"/>
         <source>Turn on Bluetooth to connect devices</source>
         <translation>Turn on Bluetooth to connect devices</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="309"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="316"/>
         <source>Bluetooth switch</source>
         <translation>Bluetooth switch</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="363"/>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="398"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="370"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="405"/>
         <source>Unnamed device</source>
         <translation>Unnamed device</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="397"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="404"/>
         <source>More options for %1</source>
         <translation>More options for %1</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="413"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="420"/>
         <source>Forget device</source>
         <translation>Forget device</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="428"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="435"/>
         <source>No paired devices</source>
         <translation>No paired devices</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="437"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="444"/>
         <source>More Bluetooth settings</source>
         <translation>More Bluetooth settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2009"/>
         <source>Keyboard shortcuts</source>
         <translation>Keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="459"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="466"/>
         <source>Configure shortcuts</source>
         <translation>Configure shortcuts</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="465"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="472"/>
         <source>Shortcut map</source>
         <translation>Shortcut map</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2010"/>
         <source>Cloud storage</source>
         <translation>Cloud storage</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="512"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="519"/>
         <source>Refresh cloud storage information</source>
         <translation>Refresh cloud storage information</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="525"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="532"/>
         <source>Storage: Used %1 of %2 (%3%)</source>
         <translation>Storage: Used %1 of %2 (%3%)</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="532"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="539"/>
         <source>Reading capacity…</source>
         <translation>Reading capacity…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="543"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="550"/>
         <source>Cloud storage used capacity</source>
         <translation>Cloud storage used capacity</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="571"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="578"/>
         <source>Backing up</source>
         <translation>Backing up</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="576"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="583"/>
         <source>Stopping backup…</source>
         <translation>Stopping backup…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="580"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="587"/>
         <source>%1: current folder %2%</source>
         <translation>%1: current folder %2%</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="588"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="595"/>
         <source>Checking files…</source>
         <translation>Checking files…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="591"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="598"/>
         <source>%1 items scanned</source>
         <translation>%1 items scanned</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="594"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="601"/>
         <source>Scanning files…</source>
         <translation>Scanning files…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="595"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="602"/>
         <source>Preparing backup</source>
         <translation>Preparing backup</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="610"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="617"/>
         <source>Computer backup</source>
         <translation>Computer backup</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="619"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="626"/>
         <source>Manage cloud storage</source>
         <translation>Manage cloud storage</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2011"/>
         <source>Personalization</source>
         <translation>Personalization</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="668"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="675"/>
         <source>Use wallpaper %1</source>
         <translation>Use wallpaper %1</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="747"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="754"/>
         <source>Color mode</source>
         <translation>Color mode</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="757"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="764"/>
         <source>Light</source>
         <translation>Light</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="760"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="767"/>
         <source>Dark</source>
         <translation>Dark</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="764"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="771"/>
         <source>Choose color mode</source>
         <translation>Choose color mode</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="776"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="783"/>
         <source>Wallpaper</source>
         <translation>Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="784"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="791"/>
         <source>Theme</source>
         <translation>Theme</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="805"/>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebar.qml" line="133"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="812"/>
         <source>Choose avatar</source>
         <translation>Choose avatar</translation>
     </message>
@@ -296,7 +301,6 @@
     <name>AccountProfileHeader</name>
     <message>
         <location filename="../Modules/ControlCenter/ProfileBannerEditor.qml" line="30"/>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebar.qml" line="133"/>
         <location filename="../Widgets/common/AccountProfileHeader.qml" line="156"/>
         <source>Choose banner image</source>
         <translation>Choose banner image</translation>
@@ -402,12 +406,12 @@
         <translation>Enter a valid remote directory</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2012"/>
         <source>Map and weather services</source>
         <translation>Map and weather services</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2013"/>
         <source>Cloud storage</source>
         <translation>Cloud storage</translation>
     </message>
@@ -452,7 +456,7 @@
         <translation>Computer backup location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1990"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2014"/>
         <source>Matugen template generation</source>
         <translation>Matugen template generation</translation>
     </message>
@@ -740,7 +744,7 @@
         <translation>Retry</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1991"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2015"/>
         <source>Add application to autostart</source>
         <translation>Add application to autostart</translation>
     </message>
@@ -756,7 +760,7 @@
         <translation>Select an installed app to add to user-level startup</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1992"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2016"/>
         <source>User autostart applications</source>
         <translation>User autostart applications</translation>
     </message>
@@ -1236,131 +1240,131 @@
 <context>
     <name>Battery</name>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="30"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="29"/>
         <source>Status: Fully charged</source>
         <translation>Status: Fully charged</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="33"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="32"/>
         <source>Status: Charging · Full in </source>
         <translation>Status: Charging · Full in </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="35"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="34"/>
         <source>Status: Charging · Time to full unknown</source>
         <translation>Status: Charging · Time to full unknown</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="38"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="37"/>
         <source>Status: Discharging · </source>
         <translation>Status: Discharging · </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="40"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="39"/>
         <source>Status: Discharging · Remaining time unknown</source>
         <translation>Status: Discharging · Remaining time unknown</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="43"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="42"/>
         <source>Status: Empty</source>
         <translation>Status: Empty</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="46"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="45"/>
         <source>Status: Pending charge</source>
         <translation>Status: Pending charge</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="49"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="48"/>
         <source>Status: Pending discharge</source>
         <translation>Status: Pending discharge</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="51"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="50"/>
         <source>Status: Plugged in, not charging</source>
         <translation>Status: Plugged in, not charging</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="51"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="50"/>
         <source>Status: Unknown</source>
         <translation>Status: Unknown</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="56"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="55"/>
         <source>Live charging power: </source>
         <translation>Live charging power: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="56"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="55"/>
         <source>Live discharging power: </source>
         <translation>Live discharging power: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="58"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="57"/>
         <source>Live power: </source>
         <translation>Live power: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="61"/>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="81"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="60"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="80"/>
         <source>Unknown</source>
         <translation>Unknown</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="66"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="65"/>
         <source>Detecting battery</source>
         <translation>Detecting battery</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="66"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="65"/>
         <source>UPower has not provided battery data yet</source>
         <translation>UPower has not provided battery data yet</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="66"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="65"/>
         <source>Plug status, power, and health are temporarily unavailable</source>
         <translation>Plug status, power, and health are temporarily unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="70"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="69"/>
         <source>No battery detected</source>
         <translation>No battery detected</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="70"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="69"/>
         <source>This device may not have a built-in battery</source>
         <translation>This device may not have a built-in battery</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="70"/>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="74"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="69"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="73"/>
         <source>Plugged in: </source>
         <translation>Plugged in: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="71"/>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="75"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="70"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="74"/>
         <source>Yes</source>
         <translation>Yes</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="71"/>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="76"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="70"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="75"/>
         <source>No</source>
         <translation>No</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="71"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="70"/>
         <source>Charge state, power, and health are unavailable</source>
         <translation>Charge state, power, and health are unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="74"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="73"/>
         <source>Battery level: </source>
         <translation>Battery level: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="77"/>
+        <location filename="../Modules/Bar/QuickSettings/Battery.qml" line="76"/>
         <source>Health: </source>
         <translation>Health: </translation>
     </message>
@@ -1800,7 +1804,7 @@
 <context>
     <name>BluetoothPairingPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1993"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2017"/>
         <source>Nearby devices</source>
         <translation>Nearby devices</translation>
     </message>
@@ -1933,12 +1937,12 @@ Scroll to adjust</translation>
 <context>
     <name>CalendarCard</name>
     <message>
-        <location filename="../Modules/Keystone/DashboardContent/CalendarCard.qml" line="118"/>
+        <location filename="../Modules/Keystone/DashboardContent/CalendarCard.qml" line="148"/>
         <source>Previous month</source>
         <translation>Previous month</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/DashboardContent/CalendarCard.qml" line="165"/>
+        <location filename="../Modules/Keystone/DashboardContent/CalendarCard.qml" line="195"/>
         <source>Next month</source>
         <translation>Next month</translation>
     </message>
@@ -1959,6 +1963,172 @@ Scroll to adjust</translation>
         <location filename="../Modules/Sidebars/Dashboard/infoTools/CalendarWidget.qml" line="83"/>
         <source>Next month</source>
         <translation>Next month</translation>
+    </message>
+</context>
+<context>
+    <name>CellularApnEditor</name>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="94"/>
+        <source>Disconnect</source>
+        <translation>Disconnect</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="102"/>
+        <source>Connect</source>
+        <translation>Connect</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="111"/>
+        <source>Delete</source>
+        <translation>Delete</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="129"/>
+        <source>Access point</source>
+        <translation>Access point</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="137"/>
+        <source>Name</source>
+        <translation>Name</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="138"/>
+        <source>Defaults to the APN when left empty</source>
+        <translation>Defaults to the APN when left empty</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="145"/>
+        <source>APN</source>
+        <translation>APN</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="146"/>
+        <source>Enter a valid APN</source>
+        <translation>Enter a valid APN</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="153"/>
+        <source>Username</source>
+        <translation>Username</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="160"/>
+        <source>Password</source>
+        <translation>Password</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="163"/>
+        <source>Leave blank to keep the saved password</source>
+        <translation>Leave blank to keep the saved password</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="170"/>
+        <source>Clear saved password</source>
+        <translation>Clear saved password</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="179"/>
+        <source>Connect automatically</source>
+        <translation>Connect automatically</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="190"/>
+        <source>Allow data roaming</source>
+        <translation>Allow data roaming</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="218"/>
+        <source>Save and connect</source>
+        <translation>Save and connect</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="218"/>
+        <source>Save</source>
+        <translation>Save</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="219"/>
+        <source>Apply</source>
+        <translation>Apply</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/CellularApnEditor.qml" line="246"/>
+        <source>Unable to save APN</source>
+        <translation>Unable to save APN</translation>
+    </message>
+</context>
+<context>
+    <name>CellularService</name>
+    <message>
+        <location filename="../Services/CellularService.qml" line="54"/>
+        <source>Mobile network</source>
+        <translation>Mobile network</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="79"/>
+        <source>Enter a valid APN</source>
+        <translation>Enter a valid APN</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="81"/>
+        <source>Enter a valid connection name</source>
+        <translation>Enter a valid connection name</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="83"/>
+        <source>PIN must be 4–8 digits</source>
+        <translation>PIN must be 4–8 digits</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="85"/>
+        <source>PUK must be 8 digits</source>
+        <translation>PUK must be 8 digits</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="87"/>
+        <source>Incorrect PIN or PUK</source>
+        <translation>Incorrect PIN or PUK</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="89"/>
+        <source>SIM PIN is required</source>
+        <translation>SIM PIN is required</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="91"/>
+        <source>SIM PUK is required</source>
+        <translation>SIM PUK is required</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="93"/>
+        <source>No SIM card detected</source>
+        <translation>No SIM card detected</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="95"/>
+        <source>Cellular modem is unavailable</source>
+        <translation>Cellular modem is unavailable</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="97"/>
+        <source>Add an APN before connecting</source>
+        <translation>Add an APN before connecting</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="99"/>
+        <source>Permission denied for cellular operation</source>
+        <translation>Permission denied for cellular operation</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="101"/>
+        <source>APN profile not found</source>
+        <translation>APN profile not found</translation>
+    </message>
+    <message>
+        <location filename="../Services/CellularService.qml" line="103"/>
+        <source>Cellular operation failed</source>
+        <translation>Cellular operation failed</translation>
     </message>
 </context>
 <context>
@@ -2551,7 +2721,7 @@ Scroll to adjust</translation>
         <translation>Bluetooth switch</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1994"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2018"/>
         <source>Saved devices</source>
         <translation>Saved devices</translation>
     </message>
@@ -2566,7 +2736,7 @@ Scroll to adjust</translation>
         <translation>Pair new device</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1995"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2019"/>
         <location filename="../Modules/ControlCenter/ConnectedDevicesPage.qml" line="154"/>
         <source>Bluetooth adapter</source>
         <translation>Bluetooth adapter</translation>
@@ -2582,7 +2752,7 @@ Scroll to adjust</translation>
         <translation>Toggle adapter %1</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1996"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2020"/>
         <source>Advanced settings</source>
         <translation>Advanced settings</translation>
     </message>
@@ -2616,32 +2786,32 @@ Scroll to adjust</translation>
 <context>
     <name>ControlCenterWindow</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1961"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
         <source>Account</source>
         <translation>Account</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1962"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1963"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
         <source>Wallpaper</source>
         <translation>Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1964"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
         <source>Theme</source>
         <translation>Theme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1965"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
         <source>Keystone</source>
         <translation>Keystone</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1966"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1990"/>
         <source>Advanced</source>
         <translation>Advanced</translation>
     </message>
@@ -2992,17 +3162,17 @@ Scroll to adjust</translation>
 <context>
     <name>DashboardSidebarContent</name>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="40"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="37"/>
         <source>Information</source>
         <translation>Information</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="45"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="42"/>
         <source>Drawer</source>
         <translation>Drawer</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="50"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="47"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
@@ -3251,7 +3421,7 @@ Scroll to adjust</translation>
         <translation>No available system applications were found</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1997"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2021"/>
         <source>Internet</source>
         <translation>Internet</translation>
     </message>
@@ -3266,7 +3436,7 @@ Scroll to adjust</translation>
         <translation>Email</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1998"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2022"/>
         <source>Utilities</source>
         <translation>Utilities</translation>
     </message>
@@ -3281,7 +3451,7 @@ Scroll to adjust</translation>
         <translation>Terminal</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1999"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2023"/>
         <source>Documents</source>
         <translation>Documents</translation>
     </message>
@@ -3296,7 +3466,7 @@ Scroll to adjust</translation>
         <translation>PDF reader</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2000"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2024"/>
         <source>Multimedia</source>
         <translation>Multimedia</translation>
     </message>
@@ -3348,82 +3518,82 @@ Scroll to adjust</translation>
         <translation>No media</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="78"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="80"/>
         <source>Previous track</source>
         <translation>Previous track</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="84"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="86"/>
         <source>Pause</source>
         <translation>Pause</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="84"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="86"/>
         <source>Play</source>
         <translation>Play</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="90"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="92"/>
         <source>Next track</source>
         <translation>Next track</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="156"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="111"/>
         <source>Weather unavailable</source>
         <translation>Weather unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="174"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="129"/>
         <source>Network unavailable</source>
         <translation>Network unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="175"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="130"/>
         <source>Connected</source>
         <translation>Connected</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="176"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="131"/>
         <source>Disconnected</source>
         <translation>Disconnected</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="182"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="137"/>
         <source>Caps Lock on</source>
         <translation>Caps Lock on</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="182"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="137"/>
         <source>Caps Lock off</source>
         <translation>Caps Lock off</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="188"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="143"/>
         <source>Num Lock on</source>
         <translation>Num Lock on</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="188"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="143"/>
         <source>Num Lock off</source>
         <translation>Num Lock off</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="201"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="156"/>
         <source>Fully charged</source>
         <translation>Fully charged</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="201"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="156"/>
         <source>Charging</source>
         <translation>Charging</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="204"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="159"/>
         <source>Plugged in</source>
         <translation>Plugged in</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="205"/>
+        <location filename="../Modules/Lock/DefaultLockStatus.qml" line="160"/>
         <source>On battery</source>
         <translation>On battery</translation>
     </message>
@@ -3636,7 +3806,7 @@ Scroll to adjust</translation>
         <translation>Display configuration</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2001"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2025"/>
         <source>Layout</source>
         <translation>Layout</translation>
     </message>
@@ -3672,7 +3842,7 @@ Scroll to adjust</translation>
         <translation>This output is read-only. Resolve conflicting or unsupported settings in %1.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2002"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2026"/>
         <source>Output settings</source>
         <translation>Output settings</translation>
     </message>
@@ -3830,12 +4000,12 @@ Scroll to adjust</translation>
 <context>
     <name>DisplaysPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1980"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2004"/>
         <source>Display configuration</source>
         <translation>Display configuration</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1981"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2005"/>
         <source>Gamma Control</source>
         <translation>Gamma Control</translation>
     </message>
@@ -3989,17 +4159,17 @@ Scroll to adjust</translation>
 <context>
     <name>DockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2004"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2028"/>
         <source>Appearance</source>
         <translation>Appearance</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2005"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2029"/>
         <source>Behavior</source>
         <translation>Behavior</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2006"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2030"/>
         <source>Window previews</source>
         <translation>Window previews</translation>
     </message>
@@ -4215,7 +4385,7 @@ Scroll to adjust</translation>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1223"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1226"/>
         <source>Drop apps here</source>
         <translation>Drop apps here</translation>
     </message>
@@ -4225,17 +4395,17 @@ Scroll to adjust</translation>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1068"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1071"/>
         <source>Move to Trash</source>
         <translation>Move to Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1068"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1071"/>
         <source>Open with %1</source>
         <translation>Open with %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1172"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1175"/>
         <source>The file operation could not be started.</source>
         <translation>The file operation could not be started.</translation>
     </message>
@@ -4338,7 +4508,6 @@ Scroll to adjust</translation>
     <name>FilePickerWindow</name>
     <message>
         <location filename="../Modules/FilePicker/FilePickerWindow.qml" line="28"/>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebar.qml" line="135"/>
         <source>Choose an image for your user avatar</source>
         <translation>Choose an image for your user avatar</translation>
     </message>
@@ -4354,7 +4523,6 @@ Scroll to adjust</translation>
     </message>
     <message>
         <location filename="../Modules/FilePicker/FilePickerWindow.qml" line="34"/>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebar.qml" line="136"/>
         <source>Choose an image</source>
         <translation>Choose an image</translation>
     </message>
@@ -4514,72 +4682,72 @@ Scroll to adjust</translation>
         </translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="108"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="110"/>
         <source>No media</source>
         <translation>No media</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="110"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="112"/>
         <source>Network connected</source>
         <translation>Network connected</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="111"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="113"/>
         <source>Network disconnected</source>
         <translation>Network disconnected</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="115"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="117"/>
         <source>Bluetooth unavailable</source>
         <translation>Bluetooth unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="116"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="118"/>
         <source>Bluetooth on</source>
         <translation>Bluetooth on</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="116"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="118"/>
         <source>Bluetooth off</source>
         <translation>Bluetooth off</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="119"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="121"/>
         <source>Detecting battery</source>
         <translation>Detecting battery</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="121"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="123"/>
         <source>No battery detected</source>
         <translation>No battery detected</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="122"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="124"/>
         <source>Fully charged</source>
         <translation>Fully charged</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="122"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="124"/>
         <source>Charging</source>
         <translation>Charging</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="124"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="126"/>
         <source>Discharging</source>
         <translation>Discharging</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="125"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="127"/>
         <source>Plugged in</source>
         <translation>Plugged in</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="126"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="128"/>
         <source>Battery: %1% · %2</source>
         <translation>Battery: %1% · %2</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="128"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="130"/>
         <source>Brightness: %1%
 %2
 Scroll to adjust</source>
@@ -4588,45 +4756,45 @@ Scroll to adjust</source>
 Scroll to adjust</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="132"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="134"/>
         <source>No audio output</source>
         <translation>No audio output</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="132"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="134"/>
         <source>Volume: muted
 %1</source>
         <translation>Volume: muted
 %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="135"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="137"/>
         <source>Volume: %1%
 %2</source>
         <translation>Volume: %1%
 %2</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="141"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="143"/>
         <source>No audio input</source>
         <translation>No audio input</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="141"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="143"/>
         <source>Microphone: muted
 %1</source>
         <translation>Microphone: muted
 %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="144"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="146"/>
         <source>Microphone: %1%
 %2</source>
         <translation>Microphone: %1%
 %2</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="150"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="152"/>
         <source>CPU: %1
 Memory: %2
 Disk: %3
@@ -4645,7 +4813,7 @@ Temperature: %4</translation>
         <translation>The compositor does not provide Gamma control</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2007"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2031"/>
         <source>Color</source>
         <translation>Color</translation>
     </message>
@@ -4676,7 +4844,7 @@ Temperature: %4</translation>
         <translation>Night temperature</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2008"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2032"/>
         <source>Schedule</source>
         <translation>Schedule</translation>
     </message>
@@ -4784,7 +4952,7 @@ Temperature: %4</translation>
         <translation>Use weather location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2009"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2033"/>
         <source>Current status</source>
         <translation>Current status</translation>
     </message>
@@ -4807,12 +4975,12 @@ Temperature: %4</translation>
 <context>
     <name>GeneralBarPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2010"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2034"/>
         <source>Position</source>
         <translation>Position</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2011"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2035"/>
         <source>Size and spacing</source>
         <translation>Size and spacing</translation>
     </message>
@@ -4822,7 +4990,7 @@ Temperature: %4</translation>
         <translation>Screen edge</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2012"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2036"/>
         <source>Components</source>
         <translation>Components</translation>
     </message>
@@ -4884,44 +5052,44 @@ Temperature: %4</translation>
         <translation>Limited by the space required by visible modules.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="157"/>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="160"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="156"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="159"/>
         <source>Show device names</source>
         <translation>Show device names</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="166"/>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="169"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="165"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="168"/>
         <source>Show numeric values</source>
         <translation>Show numeric values</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="173"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="172"/>
         <source>Drag components to reorder them or move them to the other side.</source>
         <translation>Drag components to reorder them or move them to the other side.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="178"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="177"/>
         <source>Left</source>
         <translation>Left</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="178"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="177"/>
         <source>Top</source>
         <translation>Top</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="201"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="200"/>
         <source>Right</source>
         <translation>Right</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="201"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="200"/>
         <source>Bottom</source>
         <translation>Bottom</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="229"/>
+        <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="228"/>
         <source>Quick settings widgets</source>
         <translation>Quick settings widgets</translation>
     </message>
@@ -4939,7 +5107,7 @@ Temperature: %4</translation>
         <translation>Create or connect the Clavis X-Ray rules.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2013"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2037"/>
         <source>Background</source>
         <translation>Background</translation>
     </message>
@@ -4974,12 +5142,12 @@ Temperature: %4</translation>
 <context>
     <name>GeneralOverviewPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2014"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2038"/>
         <source>Interface</source>
         <translation>Interface</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2015"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2039"/>
         <source>System</source>
         <translation>System</translation>
     </message>
@@ -4999,7 +5167,7 @@ Temperature: %4</translation>
         <translation>%1 devices connected</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2016"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2040"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
@@ -5012,67 +5180,67 @@ Temperature: %4</translation>
 <context>
     <name>GeneralPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1967"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1991"/>
         <source>Displays</source>
         <translation>Displays</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1968"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1992"/>
         <source>Bar</source>
         <translation>Bar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1969"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1993"/>
         <source>Dock</source>
         <translation>Dock</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1970"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1994"/>
         <source>Sidebars</source>
         <translation>Sidebars</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1971"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1995"/>
         <source>Spotlight</source>
         <translation>Spotlight</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1972"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1996"/>
         <source>Transparency and blur</source>
         <translation>Transparency and blur</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1973"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1997"/>
         <source>Keyboard shortcuts</source>
         <translation>Keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1974"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1998"/>
         <source>Language &amp; region</source>
         <translation>Language &amp; region</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1975"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1999"/>
         <source>Autostart</source>
         <translation>Autostart</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1976"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2000"/>
         <source>Default applications</source>
         <translation>Default applications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1977"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2001"/>
         <source>Network</source>
         <translation>Network</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1978"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2002"/>
         <source>Connected devices</source>
         <translation>Connected devices</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1979"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2003"/>
         <source>Pair new device</source>
         <translation>Pair new device</translation>
     </message>
@@ -5109,7 +5277,7 @@ Temperature: %4</translation>
         <translation>Follow Disk I/O card</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2017"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2041"/>
         <source>Sidebars</source>
         <translation type="unfinished">Sidebars</translation>
     </message>
@@ -5147,7 +5315,7 @@ Temperature: %4</translation>
         <translation>Opens faster next time, but uses more memory</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2018"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2042"/>
         <source>Desktop card layout</source>
         <translation>Desktop card layout</translation>
     </message>
@@ -5204,7 +5372,7 @@ Temperature: %4</translation>
         <translation>Show desktop grid while dragging</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2019"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2043"/>
         <source>Clock style</source>
         <translation>Clock style</translation>
     </message>
@@ -5355,7 +5523,7 @@ Temperature: %4</translation>
         <translation>Rect</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2020"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2044"/>
         <source>System cards</source>
         <translation>System cards</translation>
     </message>
@@ -5416,7 +5584,7 @@ Temperature: %4</translation>
 <context>
     <name>HorizontalClockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2021"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2045"/>
         <source>Horizontal clock style</source>
         <translation>Horizontal clock style</translation>
     </message>
@@ -5636,7 +5804,7 @@ Temperature: %4</translation>
         <translation>Night light</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2003"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2027"/>
         <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="85"/>
         <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="122"/>
         <source>Hot corners</source>
@@ -5990,7 +6158,7 @@ Temperature: %4</translation>
 <context>
     <name>KeystonePage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2006"/>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="512"/>
         <source>Horizontal clock style</source>
         <translation>Horizontal clock style</translation>
@@ -6001,7 +6169,7 @@ Temperature: %4</translation>
         <translation>Back to Keystone settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2022"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2046"/>
         <source>Keystone style</source>
         <translation>Keystone style</translation>
     </message>
@@ -6021,7 +6189,7 @@ Temperature: %4</translation>
         <translation>Screen edge</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2026"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2050"/>
         <source>Keyboard indicators</source>
         <translation>Keyboard indicators</translation>
     </message>
@@ -6038,22 +6206,22 @@ Temperature: %4</translation>
         <translation>Num Lock changes</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2023"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2047"/>
         <source>Size and spacing</source>
         <translation>Size and spacing</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2025"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2049"/>
         <source>Media controls</source>
         <translation>Media controls</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2027"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2051"/>
         <source>Keyhole</source>
         <translation>Keyhole</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2028"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2052"/>
         <source>Horizontal clock</source>
         <translation>Horizontal clock</translation>
     </message>
@@ -6069,7 +6237,7 @@ Temperature: %4</translation>
         <translation>Font, digit positions, and colors</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2029"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2053"/>
         <source>Recording</source>
         <translation>Recording</translation>
     </message>
@@ -6152,7 +6320,7 @@ Temperature: %4</translation>
         <translation>Choose the current folder or a selected subfolder</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2024"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2048"/>
         <source>Mouse actions</source>
         <translation>Mouse actions</translation>
     </message>
@@ -6288,7 +6456,7 @@ Temperature: %4</translation>
 <context>
     <name>LanguageAndRegionPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2030"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2054"/>
         <source>Language</source>
         <translation>Language</translation>
     </message>
@@ -6303,12 +6471,12 @@ Temperature: %4</translation>
         <translation>Select language</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2031"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2055"/>
         <source>Region &amp; weather location</source>
         <translation>Region &amp; weather location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2032"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2056"/>
         <source>Weather map</source>
         <translation>Weather map</translation>
     </message>
@@ -6333,7 +6501,7 @@ Temperature: %4</translation>
         <translation>OpenWeather is not configured; using RainViewer</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2033"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2057"/>
         <source>Units</source>
         <translation>Units</translation>
     </message>
@@ -6348,7 +6516,7 @@ Temperature: %4</translation>
         <translation>Hardware temperature</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2034"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2058"/>
         <source>Time &amp; date</source>
         <translation>Time &amp; date</translation>
     </message>
@@ -6679,22 +6847,22 @@ Temperature: %4</translation>
         <translation>No media</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/Media/MediaBar.qml" line="42"/>
+        <location filename="../Modules/Bar/Media/MediaBar.qml" line="43"/>
         <source>Previous track</source>
         <translation>Previous track</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/Media/MediaBar.qml" line="49"/>
+        <location filename="../Modules/Bar/Media/MediaBar.qml" line="50"/>
         <source>Pause</source>
         <translation>Pause</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/Media/MediaBar.qml" line="49"/>
+        <location filename="../Modules/Bar/Media/MediaBar.qml" line="50"/>
         <source>Play</source>
         <translation>Play</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/Media/MediaBar.qml" line="57"/>
+        <location filename="../Modules/Bar/Media/MediaBar.qml" line="58"/>
         <source>Next track</source>
         <translation>Next track</translation>
     </message>
@@ -6730,12 +6898,12 @@ Temperature: %4</translation>
         <translation>Unknown artist</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/MediaContent/MediaContent.qml" line="201"/>
+        <location filename="../Modules/Keystone/MediaContent/MediaContent.qml" line="203"/>
         <source>System default playback device: %1</source>
         <translation>System default playback device: %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/MediaContent/MediaContent.qml" line="204"/>
+        <location filename="../Modules/Keystone/MediaContent/MediaContent.qml" line="206"/>
         <source>No default playback device</source>
         <translation>No default playback device</translation>
     </message>
@@ -6851,228 +7019,291 @@ Click to open network settings</translation>
 <context>
     <name>NetworkConfigWindow</name>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="119"/>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="139"/>
         <source>Saved networks</source>
         <translation>Saved networks</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="145"/>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="165"/>
         <source>Connection profile</source>
         <translation>Connection profile</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="176"/>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="196"/>
         <source>Add network</source>
         <translation>Add network</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="222"/>
+        <source>Access point</source>
+        <translation>Access point</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="222"/>
+        <source>Add access point</source>
+        <translation>Add access point</translation>
     </message>
 </context>
 <context>
     <name>NetworkContent</name>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="30"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="33"/>
         <source>NetworkManager is currently unavailable</source>
         <translation>NetworkManager is currently unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="33"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="36"/>
         <source>No Wi-Fi device detected</source>
         <translation>No Wi-Fi device detected</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="36"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="39"/>
         <source>Wi-Fi is blocked by a hardware switch or rfkill</source>
         <translation>Wi-Fi is blocked by a hardware switch or rfkill</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="39"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="42"/>
         <source>Wi-Fi is off</source>
         <translation>Wi-Fi is off</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="88"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="91"/>
         <source>Network sign-in required</source>
         <translation>Network sign-in required</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="91"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="94"/>
         <source>Network connectivity is limited</source>
         <translation>Network connectivity is limited</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="94"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="97"/>
         <source>Internet is available</source>
         <translation>Internet is available</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="97"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="100"/>
         <source>Connected; internet access could not be confirmed</source>
         <translation>Connected; internet access could not be confirmed</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="99"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="102"/>
         <source>No active connection</source>
         <translation>No active connection</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="110"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="113"/>
         <source>Manual IPv4</source>
         <translation>Manual IPv4</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="112"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="115"/>
         <source>DHCP + custom DNS</source>
         <translation>DHCP + custom DNS</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="114"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="117"/>
         <source>Automatic (DHCP)</source>
         <translation>Automatic (DHCP)</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="116"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="119"/>
         <source>Connect automatically</source>
         <translation>Connect automatically</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="133"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="136"/>
         <source>Network</source>
         <translation>Network</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="233"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="244"/>
         <source>Not connected</source>
         <translation>Not connected</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="263"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="279"/>
         <source>Open network portal</source>
         <translation>Open network portal</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="285"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="301"/>
         <source>Wired connections</source>
         <translation>Wired connections</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="300"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="316"/>
         <source>Network cable unplugged</source>
         <translation>Network cable unplugged</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="301"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="317"/>
         <source>%1 Mbps</source>
         <translation>%1 Mbps</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="328"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="344"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="382"/>
+        <source>Mobile network</source>
+        <translation>Mobile network</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="349"/>
+        <source>Mobile data</source>
+        <translation>Mobile data</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="350"/>
+        <source>Disabled by a hardware switch or rfkill</source>
+        <translation>Disabled by a hardware switch or rfkill</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="379"/>
+        <source>No SIM card</source>
+        <translation>No SIM card</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="381"/>
+        <source>SIM locked</source>
+        <translation>SIM locked</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="391"/>
+        <source>Unlock SIM in settings</source>
+        <translation>Unlock SIM in settings</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="393"/>
+        <source>Connecting</source>
+        <translation>Connecting</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="395"/>
+        <source>Searching</source>
+        <translation>Searching</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="398"/>
+        <source>Roaming</source>
+        <translation>Roaming</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="412"/>
+        <source>Unlock</source>
+        <translation>Unlock</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="442"/>
         <source>Connection details</source>
         <translation>Connection details</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="333"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="447"/>
         <source>Signal strength</source>
         <translation>Signal strength</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="334"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="397"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="448"/>
         <source>%1%</source>
         <translation>%1%</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="338"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="452"/>
         <source>Security</source>
         <translation>Security</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="339"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="453"/>
         <source>Protected network</source>
         <translation>Protected network</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="345"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="459"/>
         <source>Network adapter</source>
         <translation>Network adapter</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="361"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="475"/>
         <source>Saved networks</source>
         <translation>Saved networks</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="386"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="500"/>
         <source>Available networks</source>
         <translation>Available networks</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="404"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="409"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="518"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="523"/>
         <source>Searching for available networks</source>
         <translation>Searching for available networks</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="445"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="559"/>
         <source>No available networks found</source>
         <translation>No available networks found</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="465"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="583"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="705"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="579"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="697"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="819"/>
         <source>Forget network</source>
         <translation>Forget network</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="478"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="777"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="592"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="891"/>
         <source>Cancel</source>
         <translation>Cancel</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="486"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="600"/>
         <source>Forget</source>
         <translation>Forget</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="511"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="625"/>
         <source>Refresh network list</source>
         <translation>Refresh network list</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="522"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="636"/>
         <source>Wi-Fi switch</source>
         <translation>Wi-Fi switch</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="572"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="687"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="686"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="801"/>
         <source>Network action</source>
         <translation>Network action</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="639"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="753"/>
         <source>Connected · </source>
         <translation>Connected · </translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="640"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="754"/>
         <source>Saved · </source>
         <translation>Saved · </translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="341"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="643"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="455"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="757"/>
         <source>Open network</source>
         <translation>Open network</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="305"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="349"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="698"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="321"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="414"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="463"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="812"/>
         <source>Disconnect</source>
         <translation>Disconnect</translation>
     </message>
     <message numerus="yes">
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="388"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="502"/>
         <source>%n network(s)</source>
         <translation>
             <numerusform>%n network</numerusform>
@@ -7080,28 +7311,29 @@ Click to open network settings</translation>
         </translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="746"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="860"/>
         <source>Network password</source>
         <translation>Network password</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="759"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="873"/>
         <source>Hide password</source>
         <translation>Hide password</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="759"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="873"/>
         <source>Show password</source>
         <translation>Show password</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="305"/>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="782"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="321"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="415"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="896"/>
         <source>Connect</source>
         <translation>Connect</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="466"/>
+        <location filename="../Modules/Sidebars/QuickSettings/NetworkContent.qml" line="580"/>
         <source>This will delete the saved connection for “%1”.</source>
         <translation>This will delete the saved connection for “%1”.</translation>
     </message>
@@ -7153,178 +7385,303 @@ Click to open network settings</translation>
 <context>
     <name>NetworkPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="45"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="47"/>
         <source>Sign-in required</source>
         <translation>Sign-in required</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="48"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="50"/>
         <source>Limited connection</source>
         <translation>Limited connection</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="51"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="53"/>
         <source>No internet connection</source>
         <translation>No internet connection</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="57"/>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="67"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="81"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="96"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="106"/>
         <source>Signal %1%</source>
         <translation>Signal %1%</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="200"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="250"/>
         <source>Network service unavailable</source>
         <translation>Network service unavailable</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2035"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2059"/>
         <source>Wired connections</source>
         <translation>Wired connections</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="235"/>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="282"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2060"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="431"/>
+        <source>Mobile network</source>
+        <translation>Mobile network</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="285"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="332"/>
         <source>Network cable unplugged</source>
         <translation>Network cable unplugged</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="239"/>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="627"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="289"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="945"/>
         <source>%1 Mbps</source>
         <translation>%1 Mbps</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="252"/>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="280"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="302"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="330"/>
         <source>Wired network</source>
         <translation>Wired network</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="281"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="331"/>
         <source>No editable connection</source>
         <translation>No editable connection</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2036"/>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="302"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2061"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="602"/>
         <source>Wi-Fi</source>
         <translation>Wi-Fi</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="303"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="603"/>
         <source>No wireless adapter detected</source>
         <translation>No wireless adapter detected</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="306"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="364"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="606"/>
         <source>Disabled by a hardware switch or rfkill</source>
         <translation>Disabled by a hardware switch or rfkill</translation>
     </message>
+    <message numerus="yes">
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="64"/>
+        <source>PIN required · %n attempt(s) remaining</source>
+        <translation>
+            <numerusform>PIN required · %n attempt remaining</numerusform>
+            <numerusform>PIN required · %n attempts remaining</numerusform>
+        </translation>
+    </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="351"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="65"/>
+        <source>PIN required</source>
+        <translation>PIN required</translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="67"/>
+        <source>PUK required · %n attempt(s) remaining</source>
+        <translation>
+            <numerusform>PUK required · %n attempt remaining</numerusform>
+            <numerusform>PUK required · %n attempts remaining</numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="68"/>
+        <source>PUK required</source>
+        <translation>PUK required</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="70"/>
+        <source>Carrier or facility unlock required</source>
+        <translation>Carrier or facility unlock required</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="72"/>
+        <source>Connecting</source>
+        <translation>Connecting</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="75"/>
+        <source>Searching for network</source>
+        <translation>Searching for network</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="83"/>
+        <source>Roaming</source>
+        <translation>Roaming</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="363"/>
+        <source>Mobile data</source>
+        <translation>Mobile data</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="427"/>
+        <source>No SIM card</source>
+        <translation>No SIM card</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="429"/>
+        <source>SIM locked</source>
+        <translation>SIM locked</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="455"/>
+        <source>Disconnect</source>
+        <translation>Disconnect</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="479"/>
+        <source>PUK code</source>
+        <translation>PUK code</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="484"/>
+        <source>PUK must be 8 digits</source>
+        <translation>PUK must be 8 digits</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="490"/>
+        <source>New SIM PIN</source>
+        <translation>New SIM PIN</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="490"/>
+        <source>SIM PIN</source>
+        <translation>SIM PIN</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="495"/>
+        <source>PIN must be 4–8 digits</source>
+        <translation>PIN must be 4–8 digits</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="510"/>
+        <source>Unlock</source>
+        <translation>Unlock</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="542"/>
+        <source>Access points</source>
+        <translation>Access points</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="576"/>
+        <source>Add access point</source>
+        <translation>Add access point</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="651"/>
         <source>Nearby networks</source>
         <translation>Nearby networks</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="436"/>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="441"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="736"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="741"/>
         <source>Searching for nearby networks</source>
         <translation>Searching for nearby networks</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="466"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="766"/>
         <source>No nearby networks found</source>
         <translation>No nearby networks found</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="483"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="783"/>
         <source>Password for %1</source>
         <translation>Password for %1</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="484"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="784"/>
         <source>Password</source>
         <translation>Password</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="486"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="786"/>
         <source>Password must be at least 8 characters</source>
         <translation>Password must be at least 8 characters</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="499"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="799"/>
         <source>Cancel</source>
         <translation>Cancel</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="507"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="455"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="807"/>
         <source>Connect</source>
         <translation>Connect</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2037"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2062"/>
         <source>Other settings</source>
         <translation>Other settings</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="541"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="841"/>
         <source>Saved networks</source>
         <translation>Saved networks</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="549"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="849"/>
         <source>Add network</source>
         <translation>Add network</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2038"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2063"/>
         <source>Connection information</source>
         <translation>Connection information</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="578"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="881"/>
         <source>Interface</source>
         <translation>Interface</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="584"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="887"/>
         <source>IP address</source>
         <translation>IP address</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="591"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="894"/>
         <source>Gateway</source>
         <translation>Gateway</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="597"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="900"/>
         <source>DNS</source>
         <translation>DNS</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="604"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="908"/>
         <source>MAC</source>
         <translation>MAC</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="611"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="915"/>
+        <source>Access technology</source>
+        <translation>Access technology</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="922"/>
+        <source>IMEI</source>
+        <translation>IMEI</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="929"/>
         <source>Security type</source>
         <translation>Security type</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="612"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="930"/>
         <source>Unknown</source>
         <translation>Unknown</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="618"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="936"/>
         <source>Frequency</source>
         <translation>Frequency</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="626"/>
+        <location filename="../Modules/ControlCenter/NetworkPage.qml" line="944"/>
         <source>Link speed</source>
         <translation>Link speed</translation>
     </message>
@@ -7455,163 +7812,168 @@ Click to open network settings</translation>
 <context>
     <name>NetworkService</name>
     <message>
-        <location filename="../Services/NetworkService.qml" line="192"/>
+        <location filename="../Services/NetworkService.qml" line="200"/>
         <source>Disconnected</source>
         <translation>Disconnected</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="193"/>
+        <location filename="../Services/NetworkService.qml" line="201"/>
         <source>Wired</source>
         <translation>Wired</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="300"/>
+        <location filename="../Services/NetworkService.qml" line="206"/>
+        <source>Cellular</source>
+        <translation>Cellular</translation>
+    </message>
+    <message>
+        <location filename="../Services/NetworkService.qml" line="316"/>
         <source>Wired network</source>
         <translation>Wired network</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="342"/>
+        <location filename="../Services/NetworkService.qml" line="358"/>
         <source>Another network operation is already in progress</source>
         <translation>Another network operation is already in progress</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="371"/>
+        <location filename="../Services/NetworkService.qml" line="387"/>
         <source>Network operation failed</source>
         <translation>Network operation failed</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="398"/>
-        <location filename="../Services/NetworkService.qml" line="453"/>
+        <location filename="../Services/NetworkService.qml" line="414"/>
+        <location filename="../Services/NetworkService.qml" line="469"/>
         <source>NetworkManager is unavailable</source>
         <translation>NetworkManager is unavailable</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="403"/>
+        <location filename="../Services/NetworkService.qml" line="419"/>
         <source>Wi-Fi is blocked by hardware or rfkill</source>
         <translation>Wi-Fi is blocked by hardware or rfkill</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="458"/>
+        <location filename="../Services/NetworkService.qml" line="474"/>
         <source>No Wi-Fi device detected</source>
         <translation>No Wi-Fi device detected</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="463"/>
+        <location filename="../Services/NetworkService.qml" line="479"/>
         <source>Wi-Fi is off</source>
         <translation>Wi-Fi is off</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="487"/>
+        <location filename="../Services/NetworkService.qml" line="503"/>
         <source>The target network is no longer available</source>
         <translation>The target network is no longer available</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="502"/>
+        <location filename="../Services/NetworkService.qml" line="518"/>
         <source>This authentication type requires the second-phase Secret Agent/Extras backend</source>
         <translation>This authentication type requires the second-phase Secret Agent/Extras backend</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="519"/>
+        <location filename="../Services/NetworkService.qml" line="535"/>
         <source>The current Quickshell API only supports WPA/WPA2-PSK and SAE password connections</source>
         <translation>The current Quickshell API only supports WPA/WPA2-PSK and SAE password connections</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="577"/>
+        <location filename="../Services/NetworkService.qml" line="593"/>
         <source>No active network to disconnect</source>
         <translation>No active network to disconnect</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="594"/>
+        <location filename="../Services/NetworkService.qml" line="610"/>
         <source>No saved network configuration found</source>
         <translation>No saved network configuration found</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="692"/>
+        <location filename="../Services/NetworkService.qml" line="708"/>
         <source>The network profile cannot currently be written</source>
         <translation>The network profile cannot currently be written</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="711"/>
+        <location filename="../Services/NetworkService.qml" line="727"/>
         <source>Invalid IPv4 configuration format</source>
         <translation>Invalid IPv4 configuration format</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="725"/>
+        <location filename="../Services/NetworkService.qml" line="741"/>
         <source>The current IPv4 mode cannot be edited on this page</source>
         <translation>The current IPv4 mode cannot be edited on this page</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="779"/>
+        <location filename="../Services/NetworkService.qml" line="795"/>
         <source>The network profile cannot currently be deleted</source>
         <translation>The network profile cannot currently be deleted</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="854"/>
+        <location filename="../Services/NetworkService.qml" line="870"/>
         <source>Another add operation is already in progress</source>
         <translation>Another add operation is already in progress</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="859"/>
+        <location filename="../Services/NetworkService.qml" line="875"/>
         <source>SSID must be 1–32 UTF-8 bytes</source>
         <translation>SSID must be 1–32 UTF-8 bytes</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="863"/>
+        <location filename="../Services/NetworkService.qml" line="879"/>
         <source>Invalid Wi-Fi password format</source>
         <translation>Invalid Wi-Fi password format</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="870"/>
+        <location filename="../Services/NetworkService.qml" line="886"/>
         <source>Multiple Wi-Fi devices found networks with the same name; select a specific device from the nearby networks list</source>
         <translation>Multiple Wi-Fi devices found networks with the same name; select a specific device from the nearby networks list</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="880"/>
+        <location filename="../Services/NetworkService.qml" line="896"/>
         <source>This network requires a valid Wi-Fi password</source>
         <translation>This network requires a valid Wi-Fi password</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="898"/>
+        <location filename="../Services/NetworkService.qml" line="914"/>
         <source>Unable to create Wi-Fi profile</source>
         <translation>Unable to create Wi-Fi profile</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="906"/>
+        <location filename="../Services/NetworkService.qml" line="922"/>
         <source>This NetworkManager profile cannot currently be connected</source>
         <translation>This NetworkManager profile cannot currently be connected</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="940"/>
+        <location filename="../Services/NetworkService.qml" line="956"/>
         <source>NetworkManager connectivity checking is unavailable or disabled</source>
         <translation>NetworkManager connectivity checking is unavailable or disabled</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="1026"/>
+        <location filename="../Services/NetworkService.qml" line="1042"/>
         <source>Incorrect password or authentication timed out</source>
         <translation>Incorrect password or authentication timed out</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="1026"/>
+        <location filename="../Services/NetworkService.qml" line="1042"/>
         <source>Network password required</source>
         <translation>Network password required</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="1080"/>
+        <location filename="../Services/NetworkService.qml" line="1096"/>
         <source>Connection did not complete</source>
         <translation>Connection did not complete</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="1114"/>
+        <location filename="../Services/NetworkService.qml" line="1130"/>
         <source>NetworkManager did not confirm the profile update</source>
         <translation>NetworkManager did not confirm the profile update</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="1127"/>
+        <location filename="../Services/NetworkService.qml" line="1143"/>
         <source>NetworkManager did not confirm profile deletion</source>
         <translation>NetworkManager did not confirm profile deletion</translation>
     </message>
     <message>
-        <location filename="../Services/NetworkService.qml" line="1147"/>
+        <location filename="../Services/NetworkService.qml" line="1163"/>
         <source>Network operation timed out</source>
         <translation>Network operation timed out</translation>
     </message>
@@ -9466,145 +9828,180 @@ Click to open network settings</translation>
         <translation>Quick Settings</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="75"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="78"/>
         <source>Night Mode</source>
         <translation>Night Mode</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="77"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="80"/>
         <source>Network</source>
         <translation>Network</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="79"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="82"/>
+        <source>Mobile data</source>
+        <translation>Mobile data</translation>
+    </message>
+    <message>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="84"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="81"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="86"/>
         <source>Caffeine</source>
         <translation>Caffeine</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="83"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="88"/>
         <source>Microphone</source>
         <translation>Microphone</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="85"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="90"/>
         <source>Sound</source>
         <translation>Sound</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="87"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="92"/>
         <source>Appearance</source>
         <translation>Appearance</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="89"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="94"/>
         <source>Do not disturb</source>
         <translation>Do not disturb</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="98"/>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="102"/>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="108"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="103"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="107"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="117"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="137"/>
         <source>Unavailable</source>
         <translation>Unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="99"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="104"/>
         <source>%1 K</source>
         <translation>%1 K</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="104"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="109"/>
         <source>No Wi-Fi device</source>
         <translation>No Wi-Fi device</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="105"/>
         <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="110"/>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="122"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="115"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="139"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="151"/>
         <source>Off</source>
         <translation>Off</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="111"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="113"/>
+        <source>Blocked</source>
+        <translation>Blocked</translation>
+    </message>
+    <message>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="119"/>
+        <source>No SIM</source>
+        <translation>No SIM</translation>
+    </message>
+    <message>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="121"/>
+        <source>SIM locked</source>
+        <translation>SIM locked</translation>
+    </message>
+    <message>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="123"/>
+        <source>Connecting</source>
+        <translation>Connecting</translation>
+    </message>
+    <message>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="127"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="140"/>
         <source>Connected</source>
         <translation>Connected</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="111"/>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="116"/>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="122"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="127"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="134"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="140"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="145"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="151"/>
         <source>On</source>
         <translation>On</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="114"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="130"/>
+        <source>Searching</source>
+        <translation>Searching</translation>
+    </message>
+    <message>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="143"/>
         <source>Keep awake</source>
         <translation>Keep awake</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="114"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="143"/>
         <source>Normal sleep</source>
         <translation>Normal sleep</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="116"/>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="118"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="145"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="147"/>
         <source>Muted</source>
         <translation>Muted</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="120"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="149"/>
         <source>Dark</source>
         <translation>Dark</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="120"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="149"/>
         <source>Light</source>
         <translation>Light</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="242"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="285"/>
         <source>
 Right-click to change shape; scroll to reorder</source>
         <translation>
 Right-click to change shape; scroll to reorder</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="244"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="287"/>
         <source>
 Right-click to open the details panel</source>
         <translation>
 Right-click to open the details panel</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="265"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="308"/>
         <source>Edit quick actions
 Right-click to change shape; scroll to reorder</source>
         <translation>Edit quick actions
 Right-click to change shape; scroll to reorder</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="267"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="310"/>
         <source>Edit quick actions</source>
         <translation>Edit quick actions</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="276"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="319"/>
         <source>Restart Quickshell</source>
         <translation>Restart Quickshell</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="285"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="328"/>
         <source>Settings</source>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="294"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="337"/>
         <source>Power menu</source>
         <translation>Power menu</translation>
     </message>
@@ -10261,222 +10658,222 @@ Right click: Control Center</translation>
 <context>
     <name>SpotlightActions</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2054"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2079"/>
         <source>Lock screen</source>
         <translation>Lock screen</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2055"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2080"/>
         <source>Search</source>
         <translation>Search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2056"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2081"/>
         <source>Web search</source>
         <translation>Web search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2057"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2082"/>
         <source>Find files</source>
         <translation>Find files</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2058"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2083"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2059"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2084"/>
         <source>Clipboard history</source>
         <translation>Clipboard history</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2060"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2085"/>
         <source>Wallpaper picker</source>
         <translation>Wallpaper picker</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2061"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2086"/>
         <source>Reset wallpaper</source>
         <translation>Reset wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2062"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2087"/>
         <source>Previous wallpaper</source>
         <translation>Previous wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2063"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2088"/>
         <source>Next wallpaper</source>
         <translation>Next wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2064"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2089"/>
         <source>Random wallpaper</source>
         <translation>Random wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2065"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2090"/>
         <source>Close Keystone panels</source>
         <translation>Close Keystone panels</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2066"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2091"/>
         <source>Keystone dashboard</source>
         <translation>Keystone dashboard</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2067"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2092"/>
         <source>Keystone hub</source>
         <translation>Keystone hub</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2068"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2093"/>
         <source>Lyrics</source>
         <translation>Lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2069"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2094"/>
         <source>Keystone tools</source>
         <translation>Keystone tools</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2070"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2095"/>
         <source>Notifications</source>
         <translation>Notifications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2071"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2096"/>
         <source>Quick settings</source>
         <translation>Quick settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2074"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2099"/>
         <source>Shortcut map</source>
         <translation>Shortcut map</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2075"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2100"/>
         <source>Power menu</source>
         <translation>Power menu</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2082"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2107"/>
         <source>Lock the current session</source>
         <translation>Lock the current session</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2083"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2108"/>
         <source>Open Spotlight Search</source>
         <translation>Open Spotlight Search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2084"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2109"/>
         <source>Enter Spotlight Web search</source>
         <translation>Enter Spotlight Web search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2085"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2110"/>
         <source>Open Spotlight Files</source>
         <translation>Open Spotlight Files</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2086"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2111"/>
         <source>Open the application launcher</source>
         <translation>Open the application launcher</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2087"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2112"/>
         <source>Open clipboard history</source>
         <translation>Open clipboard history</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2088"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2113"/>
         <source>Browse and apply wallpapers</source>
         <translation>Browse and apply wallpapers</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2089"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2114"/>
         <source>Clear the global wallpaper selection</source>
         <translation>Clear the global wallpaper selection</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2090"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2115"/>
         <source>Apply the previous wallpaper</source>
         <translation>Apply the previous wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2091"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2116"/>
         <source>Apply the next wallpaper</source>
         <translation>Apply the next wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2092"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2117"/>
         <source>Apply a random wallpaper</source>
         <translation>Apply a random wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2093"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2118"/>
         <source>Dismiss open Keystone panels</source>
         <translation>Dismiss open Keystone panels</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2094"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2119"/>
         <source>Toggle the Keystone dashboard</source>
         <translation>Toggle the Keystone dashboard</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2095"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2120"/>
         <source>Toggle the Keystone hub</source>
         <translation>Toggle the Keystone hub</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2096"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2121"/>
         <source>Toggle Keystone lyrics</source>
         <translation>Toggle Keystone lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2097"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2122"/>
         <source>Toggle the Keystone tools panel</source>
         <translation>Toggle the Keystone tools panel</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2098"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2123"/>
         <source>Open the notifications sidebar</source>
         <translation>Open the notifications sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2099"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2124"/>
         <source>Open the Quick settings sidebar</source>
         <translation>Open the Quick settings sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2102"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2127"/>
         <source>Show keyboard shortcuts</source>
         <translation>Show keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2103"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2128"/>
         <source>Choose a session or power action</source>
         <translation>Choose a session or power action</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2072"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2097"/>
         <source>Weather sidebar</source>
         <translation>Weather sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2073"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2098"/>
         <source>Sidebar drawer</source>
         <translation>Sidebar drawer</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2100"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2125"/>
         <source>Toggle the weather sidebar</source>
         <translation>Toggle the weather sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2101"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2126"/>
         <source>Toggle the sidebar drawer</source>
         <translation>Toggle the sidebar drawer</translation>
     </message>
@@ -10484,7 +10881,7 @@ Right click: Control Center</translation>
 <context>
     <name>SpotlightCatalog</name>
     <message>
-        <location filename="../Services/SpotlightCatalog.qml" line="93"/>
+        <location filename="../Services/SpotlightCatalog.qml" line="97"/>
         <source>Action unavailable</source>
         <translation>Action unavailable</translation>
     </message>
@@ -10900,7 +11297,7 @@ Right click: Control Center</translation>
 <context>
     <name>SpotlightPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2039"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2064"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
@@ -10952,7 +11349,7 @@ Right click: Control Center</translation>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2040"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2065"/>
         <source>Web search</source>
         <translation>Web search</translation>
     </message>
@@ -10963,7 +11360,7 @@ Right click: Control Center</translation>
         <translation>Search engine</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2041"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2066"/>
         <source>Clipboard</source>
         <translation>Clipboard</translation>
     </message>
@@ -11859,68 +12256,68 @@ detected</translation>
 <context>
     <name>SystemCardContent</name>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="103"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="91"/>
         <source> cores · </source>
         <translation> cores · </translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="103"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="91"/>
         <source> threads</source>
         <translation> threads</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="105"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="93"/>
         <source>Overall utilization</source>
         <translation>Overall utilization</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="118"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="106"/>
         <source>No graphics device detected</source>
         <translation>No graphics device detected</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="226"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="193"/>
         <source>CPU</source>
         <translation>CPU</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="250"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="217"/>
         <source>GPU</source>
         <translation>GPU</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="252"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="219"/>
         <source>Graphics device</source>
         <translation>Graphics device</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="284"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="252"/>
         <source>Memory used </source>
         <translation>Memory used </translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="302"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="270"/>
         <source>Wi-Fi signal strength</source>
         <translation>Wi-Fi signal strength</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="305"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="273"/>
         <source>Wi-Fi signal strength </source>
         <translation>Wi-Fi signal strength </translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="306"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="274"/>
         <source>Wi-Fi is not connected</source>
         <translation>Wi-Fi is not connected</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="367"/>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="374"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="335"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="342"/>
         <source>No disk detected</source>
         <translation>No disk detected</translation>
     </message>
     <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="370"/>
+        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="338"/>
         <source>Disk %1, %2 of %3 used, %4 occupied</source>
         <translation>Disk %1, %2 of %3 used, %4 occupied</translation>
     </message>
@@ -12504,17 +12901,17 @@ detected</translation>
         <translation>Dark</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2042"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2067"/>
         <source>Settings window</source>
         <translation>Settings window</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2043"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2068"/>
         <source>matugen color scheme</source>
         <translation>matugen color scheme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2045"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2070"/>
         <source>Lock screen</source>
         <translation>Lock screen</translation>
     </message>
@@ -12529,12 +12926,12 @@ detected</translation>
         <translation>Create or connect the Clavis cursor configuration.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2044"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2069"/>
         <source>Super key appearance</source>
         <translation>Super key appearance</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2046"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2071"/>
         <source>Cursor theme</source>
         <translation>Cursor theme</translation>
     </message>
@@ -12569,7 +12966,7 @@ detected</translation>
         <translation>milliseconds</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2047"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2072"/>
         <location filename="../Modules/ControlCenter/ThemePage.qml" line="656"/>
         <source>Icon theme</source>
         <translation>Icon theme</translation>
@@ -12580,7 +12977,7 @@ detected</translation>
         <translation>Choose icon theme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2048"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2073"/>
         <source>Fonts</source>
         <translation>Fonts</translation>
     </message>
@@ -12885,17 +13282,17 @@ detected</translation>
 <context>
     <name>Volume</name>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="96"/>
+        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="97"/>
         <source>Volume: muted</source>
         <translation>Volume: muted</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="96"/>
+        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="97"/>
         <source>Volume: </source>
         <translation>Volume: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="97"/>
+        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="98"/>
         <source>
 Scroll to adjust; click to open sound</source>
         <translation>
@@ -13077,7 +13474,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Flip</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2049"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2074"/>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="330"/>
         <source>Desktop wallpaper manager</source>
         <translation>Desktop wallpaper manager</translation>
@@ -13098,7 +13495,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Detecting awww…</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2050"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2075"/>
         <source>Current wallpaper</source>
         <translation>Current wallpaper</translation>
     </message>
@@ -13142,7 +13539,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Desktop wallpaper output</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2051"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2076"/>
         <source>Transition</source>
         <translation>Transition</translation>
     </message>
@@ -13214,7 +13611,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>The current transition does not use an easing curve.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2052"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2077"/>
         <source>Parallax effects</source>
         <translation>Parallax effects</translation>
     </message>
@@ -13265,7 +13662,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Desktop parallax is available only with Quickshell.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2053"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2078"/>
         <source>Overview background</source>
         <translation>Overview background</translation>
     </message>

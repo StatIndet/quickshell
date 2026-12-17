@@ -18,6 +18,8 @@ Item {
             return "wifi_off";
         if (NetworkService.ethernetConnected)
             return "settings_ethernet";
+        if (NetworkService.activeNetwork && NetworkService.activeNetwork.type === "cellular")
+            return CellularService.iconForStrength(NetworkService.signalStrength);
         const strength = Number(NetworkService.signalStrength || 0);
         return strength >= 80 ? "signal_wifi_4_bar" : strength >= 60 ? "network_wifi_3_bar" : strength >= 40
                                                                        ? "network_wifi_2_bar" : strength

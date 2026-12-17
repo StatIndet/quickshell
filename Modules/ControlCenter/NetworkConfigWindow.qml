@@ -12,12 +12,15 @@ FloatingWindow {
     property string currentPage: "saved"
     property string profileParentPage: ""
     property var selectedProfile: null
+    property var selectedCellularProfile: null
+    property bool connectCellularOnCreate: false
 
     function openSavedNetworks() {
         if (!root.parentModal)
             return;
 
         root.selectedProfile = null;
+        root.selectedCellularProfile = null;
         root.profileParentPage = "";
         root.currentPage = "saved";
         root.visible = true;
@@ -28,6 +31,7 @@ FloatingWindow {
             return;
 
         root.selectedProfile = profile;
+        root.selectedCellularProfile = null;
         root.profileParentPage = String(parentPage || "");
         root.currentPage = "profile";
         profileEditor.resetEditor();
@@ -39,14 +43,30 @@ FloatingWindow {
             return;
 
         root.selectedProfile = null;
+        root.selectedCellularProfile = null;
         root.profileParentPage = "";
         root.currentPage = "add";
+        root.visible = true;
+    }
+
+    function openCellularApn(profile, connectOnCreate) {
+        if (!root.parentModal)
+            return;
+
+        root.selectedProfile = null;
+        root.selectedCellularProfile = profile || null;
+        root.connectCellularOnCreate = !!connectOnCreate;
+        root.profileParentPage = "";
+        root.currentPage = "apn";
+        apnEditor.resetEditor();
         root.visible = true;
     }
 
     function dismiss() {
         if (root.currentPage === "add")
             addPage.resetForm();
+        else if (root.currentPage === "apn")
+            apnEditor.clearSensitiveData();
 
         root.visible = false;
     }
@@ -182,6 +202,36 @@ FloatingWindow {
 
                     Layout.fillWidth: true
                     Layout.fillHeight: true
+                    onCompleted: root.dismiss()
+                }
+            }
+        }
+
+        PageTransitionLayer {
+            anchors.fill: parent
+            active: root.currentPage === "apn"
+            transitionsEnabled: root.visible
+
+            ColumnLayout {
+                anchors.fill: parent
+                anchors.margins: Metrics.spacingXL
+                spacing: Metrics.spacingM
+
+                WizardHeader {
+                    Layout.fillWidth: true
+                    title: root.selectedCellularProfile ? qsTr("Access point") : qsTr("Add access point")
+                    subtitle: root.selectedCellularProfile ? String(root.selectedCellularProfile.apn || "") :
+                                                             ""
+                    onCloseRequested: root.dismiss()
+                }
+
+                CellularApnEditor {
+                    id: apnEditor
+
+                    Layout.fillWidth: true
+                    Layout.fillHeight: true
+                    profile: root.selectedCellularProfile
+                    connectOnCreate: root.connectCellularOnCreate
                     onCompleted: root.dismiss()
                 }
             }
