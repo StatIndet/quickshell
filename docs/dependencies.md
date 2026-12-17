@@ -140,6 +140,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `wireplumber` | Audio session manager when none is installed | Yes |
 | `gsettings-desktop-schemas` | Desktop color scheme schema | Yes |
 | `paru` (AUR) | Unused PackageService package counters; not needed by the installer | No |
+| `modemmanager` | Cellular modem management | No |
 
 ## Bundled resources
 

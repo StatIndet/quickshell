@@ -88,10 +88,11 @@ add_subdirectory(plugin/i18n)
 add_subdirectory(plugin/runtime)
 add_subdirectory(plugin/files)
 add_subdirectory(plugin/gamma)
+add_subdirectory(plugin/modem)
 add_subdirectory(plugin/windowpreview)
 
 foreach(module IN ITEMS DesktopCards Weather WeatherMap Niri Cava Media Keyboard
-        Lyrics I18n Runtime Files Gamma WindowPreview)
+        Lyrics I18n Runtime Files Gamma Modem WindowPreview)
     install(TARGETS Clavis${module} Clavis${module}plugin
         LIBRARY DESTINATION "${CLAVIS_QML_INSTALL_DIR}/Clavis/${module}")
 endforeach()

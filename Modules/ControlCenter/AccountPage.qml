@@ -149,12 +149,14 @@ Item {
     }
 
     function networkStatusIcon() {
-        if (NetworkService.wifiConnecting)
+        if (NetworkService.wifiConnecting || NetworkService.cellularConnecting)
             return "wifi_find";
         if (!NetworkService.available || !NetworkService.connected)
             return "wifi_off";
         if (NetworkService.activeNetwork && NetworkService.activeNetwork.type === "wired")
             return "settings_ethernet";
+        if (NetworkService.activeNetwork && NetworkService.activeNetwork.type === "cellular")
+            return CellularService.iconForStrength(NetworkService.signalStrength);
         if (NetworkService.signalStrength >= 70)
             return "signal_wifi_4_bar";
         if (NetworkService.signalStrength >= 35)
@@ -167,18 +169,23 @@ Item {
             return qsTr("Network unavailable");
         if (NetworkService.wifiConnecting)
             return NetworkService.connectTargetSsid || qsTr("Connecting");
+        if (NetworkService.cellularConnecting)
+            return qsTr("Connecting");
         if (NetworkService.connected)
             return NetworkService.activeConnection;
         return qsTr("Not connected");
     }
 
     function networkStatusDetail() {
-        if (NetworkService.wifiConnecting)
+        if (NetworkService.wifiConnecting || NetworkService.cellularConnecting)
             return NetworkService.connectTargetSsid ? qsTr("Connecting") : "";
         if (!NetworkService.connected)
             return "";
         if (NetworkService.activeNetwork && NetworkService.activeNetwork.type === "wired")
             return qsTr("Connected, wired");
+        if (NetworkService.activeNetwork && NetworkService.activeNetwork.type === "cellular")
+            return [qsTr("Connected, cellular"), NetworkService.activeNetwork.accessTechnology].filter(
+                        Boolean).join(" · ");
         return NetworkService.activeWifi && NetworkService.activeWifi.isSecure ? qsTr("Connected, secure") :
                                                                                  qsTr("Connected, open");
     }

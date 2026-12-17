@@ -1711,6 +1711,30 @@ var catalog = {
       "title": "Wired connections"
     },
     {
+      "aliases": [
+        "cellular",
+        "mobile data",
+        "4g",
+        "5g",
+        "lte",
+        "wwan",
+        "apn",
+        "sim"
+      ],
+      "anchor": true,
+      "availability": "cellular",
+      "context": "NetworkPage",
+      "icon": "signal_cellular_alt",
+      "id": "general.network.section.mobile-network",
+      "path": [
+        "general",
+        "network"
+      ],
+      "route": "general.network",
+      "source": "NetworkPage.qml",
+      "title": "Mobile network"
+    },
+    {
       "aliases": [],
       "anchor": true,
       "context": "NetworkPage",
@@ -2033,6 +2057,7 @@ function title(id) {
     case "general.language-region.section.units": return qsTranslate("LanguageAndRegionPage", "Units");
     case "general.language-region.section.time-date": return qsTranslate("LanguageAndRegionPage", "Time & date");
     case "general.network.section.wired-connections": return qsTranslate("NetworkPage", "Wired connections");
+    case "general.network.section.mobile-network": return qsTranslate("NetworkPage", "Mobile network");
     case "general.network.section.wi-fi": return qsTranslate("NetworkPage", "Wi-Fi");
     case "general.network.section.other-settings": return qsTranslate("NetworkPage", "Other settings");
     case "general.network.section.connection-information": return qsTranslate("NetworkPage", "Connection information");

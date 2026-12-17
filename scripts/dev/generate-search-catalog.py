@@ -32,7 +32,7 @@ DISPATCH = {
     ('shortcut-map', 'open'): [[]],
     ('power-menu', 'open'): [[]],
 }
-AVAILABILITY = {'always', 'awww', 'clavis-wallpaper', 'wallpaper-idle', 'keystone', 'keyboard-lock', 'dock-previews'}
+AVAILABILITY = {'always', 'awww', 'clavis-wallpaper', 'wallpaper-idle', 'keystone', 'keyboard-lock', 'dock-previews', 'cellular'}
 
 
 def required(entry, fields):

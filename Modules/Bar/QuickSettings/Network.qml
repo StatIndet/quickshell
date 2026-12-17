@@ -20,6 +20,9 @@ BarLabelButton {
         if (!NetworkService.connected)
             return "wifi_off";
 
+        if (NetworkService.activeNetwork && NetworkService.activeNetwork.type === "cellular")
+            return CellularService.iconForStrength(NetworkService.signalStrength);
+
         const strength = Number(NetworkService.signalStrength || 0);
         if (strength >= 80)
             return "signal_wifi_4_bar";

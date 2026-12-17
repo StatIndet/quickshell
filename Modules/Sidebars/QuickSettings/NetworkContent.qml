@@ -21,22 +21,25 @@ WidgetPanel {
                                           && NetworkService.wifiEnabled
     readonly property var savedWifiProfiles: NetworkService.savedWifiProfiles
     readonly property var availableWifiNetworks: NetworkService.availableWifiNetworks
-    readonly property bool linearLoading: NetworkService.busy && !refreshLoading
+    readonly property bool linearLoading: (NetworkService.busy && !refreshLoading) || CellularService.busy
     readonly property string stateMessage: {
         if (NetworkService.lastError.length > 0)
             return NetworkService.lastError;
+
+        if (CellularService.lastError.length > 0)
+            return CellularService.lastError;
 
         if (!NetworkService.available)
             return qsTr("NetworkManager is currently unavailable");
 
         if (!NetworkService.wifiAvailable)
-            return qsTr("No Wi-Fi device detected");
+            return CellularService.connected ? "" : qsTr("No Wi-Fi device detected");
 
         if (!NetworkService.wifiHardwareEnabled)
-            return qsTr("Wi-Fi is blocked by a hardware switch or rfkill");
+            return CellularService.connected ? "" : qsTr("Wi-Fi is blocked by a hardware switch or rfkill");
 
         if (!NetworkService.wifiEnabled)
-            return qsTr("Wi-Fi is off");
+            return CellularService.connected ? "" : qsTr("Wi-Fi is off");
 
         return "";
     }
@@ -228,8 +231,16 @@ WidgetPanel {
 
                     SettingsRow {
                         Layout.fillWidth: true
-                        iconName: NetworkService.activeNetwork && NetworkService.activeNetwork.type
-                                  === "wired" ? "lan" : NetworkService.wifiConnected ? "wifi" : "wifi_off"
+                        iconName: {
+                            if (!NetworkService.connected)
+                                return "wifi_off";
+                            if (NetworkService.activeNetwork && NetworkService.activeNetwork.type === "wired")
+                                return "lan";
+                            if (NetworkService.activeNetwork && NetworkService.activeNetwork.type
+                                    === "cellular")
+                                return CellularService.iconForStrength(NetworkService.signalStrength);
+                            return "wifi";
+                        }
                         title: NetworkService.activeNetwork ? NetworkService.activeConnection : qsTr(
                                                                   "Not connected")
                         supportingText: root.connectivityText()
@@ -239,8 +250,13 @@ WidgetPanel {
                             spacing: Appearance.spacing.xSmall
 
                             Text {
-                                visible: NetworkService.wifiConnected
-                                text: NetworkService.signalStrength + "%"
+                                visible: NetworkService.wifiConnected || (NetworkService.activeNetwork
+                                                                          && NetworkService.activeNetwork.type
+                                                                          === "cellular")
+                                text: (NetworkService.activeNetwork && NetworkService.activeNetwork.type
+                                       === "cellular" && NetworkService.activeNetwork.accessTechnology
+                                       ? NetworkService.activeNetwork.accessTechnology + " · " : "")
+                                      + NetworkService.signalStrength + "%"
                                 color: Appearance.colors.colOnLayer1
                                 font.family: Fonts.numeric
                                 font.pixelSize: 12
@@ -316,6 +332,104 @@ WidgetPanel {
                     ListPagination {
                         id: wiredPages
                         model: NetworkService.wiredDevices
+                    }
+                }
+
+                SettingsSection {
+                    pullExpansion: sidebarScroll.detailExpansion
+                    Layout.topMargin: sidebarScroll.gapFor(2, 1)
+
+                    Layout.fillWidth: true
+                    visible: CellularService.available
+                    title: qsTr("Mobile network")
+                    iconName: "signal_cellular_alt"
+
+                    SettingsRow {
+                        Layout.fillWidth: true
+                        title: qsTr("Mobile data")
+                        supportingText: !CellularService.hardwareEnabled ? qsTr(
+                                                                               "Disabled by a hardware switch or rfkill") :
+                                                                           ""
+
+                        trailing: StyledSwitch {
+                            checked: CellularService.enabled
+                            enabled: CellularService.hardwareEnabled && !CellularService.busy
+                            onToggled: CellularService.setEnabled(checked)
+                        }
+                    }
+
+                    SettingsRow {
+                        id: cellularStatusRow
+
+                        readonly property var modem: CellularService.primaryModem
+
+                        Layout.fillWidth: true
+                        visible: CellularService.enabled && CellularService.hardwareEnabled && modem !== null
+                        iconName: !modem ? "signal_cellular_alt" : modem.simMissing ? "no_sim" :
+                                                                                      modem.unlockRequired.length
+                                                                                      > 0 ? "sim_card" :
+                                                                                            modem.connected
+                                                                                            ? CellularService.iconForStrength(
+                                                                                                  modem.signalStrength) :
+                                                                                              "signal_cellular_alt"
+                        title: {
+                            if (!modem)
+                                return "";
+                            if (modem.simMissing)
+                                return qsTr("No SIM card");
+                            if (modem.unlockRequired.length > 0)
+                                return qsTr("SIM locked");
+                            return modem.operatorName || modem.activeProfileName || modem.model || qsTr(
+                                        "Mobile network");
+                        }
+                        supportingText: {
+                            if (!modem)
+                                return "";
+                            if (modem.simMissing)
+                                return modem.model || modem.deviceName || "";
+                            if (modem.unlockRequired.length > 0)
+                                return qsTr("Unlock SIM in settings");
+                            if (modem.connecting)
+                                return qsTr("Connecting");
+                            if (modem.searching)
+                                return qsTr("Searching");
+                            if (modem.connected || modem.registered)
+                                return [modem.accessTechnology, qsTr("%1%").arg(modem.signalStrength),
+                                        modem.roaming ? qsTr("Roaming") : ""].filter(Boolean).join(" · ");
+                            return modem.deviceName || "";
+                        }
+                        highlighted: modem ? !!modem.connected : false
+
+                        trailing: ActionButton {
+                            visible: cellularStatusRow.modem !== null && !cellularStatusRow.modem.simMissing
+                            enabled: !CellularService.busy && (!cellularStatusRow.modem || (
+                                                                   !cellularStatusRow.modem.connecting &&
+                                                                   !cellularStatusRow.modem.disconnecting))
+                            text: {
+                                if (!cellularStatusRow.modem)
+                                    return "";
+                                if (cellularStatusRow.modem.unlockRequired.length > 0)
+                                    return qsTr("Unlock");
+                                if (cellularStatusRow.modem.connected)
+                                    return qsTr("Disconnect");
+                                return qsTr("Connect");
+                            }
+                            onClicked: {
+                                const modem = cellularStatusRow.modem;
+                                if (!modem)
+                                    return;
+                                if (modem.unlockRequired.length > 0 || (CellularService.profiles.length === 0
+                                                                        && !modem.connected)) {
+                                    WidgetState.closeAllPopups();
+                                    ControlCenterService.openSearch("general.network.section.mobile-network");
+                                    return;
+                                }
+                                if (modem.connected)
+                                    CellularService.disconnect(modem.path);
+                                else
+                                    CellularService.connect(modem.path, "");
+                            }
+                        }
                     }
                 }
 

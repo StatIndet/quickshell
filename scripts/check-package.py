@@ -61,6 +61,7 @@ def main():
                 "Keyboard",
                 "Niri",
                 "Gamma",
+                "Modem",
                 "Media",
                 "DesktopCards",
             ):

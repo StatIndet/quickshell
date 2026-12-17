@@ -12,7 +12,7 @@ Singleton {
     readonly property bool wifiHardwareEnabled: available && Networking.wifiHardwareEnabled
     readonly property bool connected: root._nativeDevices.some(device => {
         return device && device.connected;
-    })
+    }) || CellularService.connected
     readonly property bool internetAvailable: Networking.connectivity === NetworkConnectivity.Full
     readonly property bool captivePortal: Networking.connectivity === NetworkConnectivity.Portal
     readonly property bool limitedConnectivity: Networking.connectivity === NetworkConnectivity.Limited
@@ -78,6 +78,10 @@ Singleton {
         return device.connected;
     })
     readonly property bool ethernetConnected: wiredConnected
+    readonly property bool cellularAvailable: CellularService.available
+    readonly property bool cellularEnabled: CellularService.enabled
+    readonly property bool cellularConnected: CellularService.connected
+    readonly property bool cellularConnecting: CellularService.connecting
     // Quickshell's NetworkManager backend already groups BSSIDs by SSID and keeps the
     // strongest AP as the WifiNetwork representative. This second pass only merges the
     // same SSID across multiple Wi-Fi adapters.
@@ -182,19 +186,31 @@ Singleton {
         return network.active;
     }) || null
     readonly property var activeNetwork: {
+        if (CellularService.isPrimaryConnection && CellularService.activeNetwork)
+            return CellularService.activeNetwork;
         for (const device of root._nativeWiredDevices) {
             if (device && device.connected && device.network)
                 return root._describeWiredNetwork(device, device.network);
         }
-        return activeWifi;
+        if (activeWifi)
+            return activeWifi;
+        return CellularService.activeNetwork;
     }
     readonly property string activeSsid: activeWifi ? activeWifi.ssid : ""
     readonly property string activeConnection: activeNetwork ? activeNetwork.name : qsTr("Disconnected")
     readonly property string activeConnectionType: activeNetwork ? (activeNetwork.type === "wired" ? qsTr(
                                                                                                          "Wired") :
-                                                                                                     "Wi-Fi") :
+                                                                                                     activeNetwork.type
+                                                                                                     === "cellular"
+                                                                                                     ? (activeNetwork.accessTechnology
+                                                                                                        || qsTr("Cellular")) :
+                                                                                                       "Wi-Fi") :
                                                                    ""
-    readonly property int signalStrength: activeWifi ? activeWifi.strength : 0
+    readonly property int signalStrength: activeWifi ? activeWifi.strength : (activeNetwork
+                                                                              && activeNetwork.type
+                                                                              === "cellular" ? Number(
+                                                                                                   activeNetwork.strength
+                                                                                                   || 0) : 0)
     readonly property var wifiConnectTarget: connectTargetSsid.length > 0 ? accessPoints.find(network => {
         return network.ssid === connectTargetSsid && (connectTargetDeviceName.length === 0
                                                       || network.deviceName === connectTargetDeviceName);

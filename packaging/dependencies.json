@@ -616,6 +616,11 @@
           "purpose": "Unused PackageService package counters; not needed by the installer",
           "defaultInstall": false,
           "aur": "paru"
+        },
+        {
+          "package": "modemmanager",
+          "purpose": "Cellular modem management",
+          "defaultInstall": false
         }
       ]
     }
