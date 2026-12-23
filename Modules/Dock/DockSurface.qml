@@ -605,8 +605,12 @@ PanelWindow {
     WlrLayershell.namespace: "clavis-shell-dock"
     WlrLayershell.layer: WlrLayer.Top
     WlrLayershell.exclusionMode: ExclusionMode.Normal
-    WlrLayershell.keyboardFocus: dragKey || contextMenu || filePopupActive ? WlrKeyboardFocus.Exclusive :
-                                                                             WlrKeyboardFocus.None
+    // Switching to exclusive focus mid-drag makes Hyprland release the pointer.
+    // Let the initial press focus the Dock so Escape can still cancel a drag.
+    WlrLayershell.keyboardFocus: contextMenu || filePopupActive ? WlrKeyboardFocus.Exclusive :
+                                                                  pointerOverDock || dragKey !== ""
+                                                                  ? WlrKeyboardFocus.OnDemand :
+                                                                    WlrKeyboardFocus.None
 
     onInteractingChanged: updateInteraction()
     onFilePopupActiveChanged: updateInteraction()
