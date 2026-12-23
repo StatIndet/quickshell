@@ -5,7 +5,6 @@ import QtQuick.Layouts
 import QtQuick.Window
 import Quickshell
 import Quickshell.Wayland
-import Clavis.Niri
 import qs.Common
 import qs.Services
 import qs.Components
@@ -34,9 +33,6 @@ FloatingWindow {
     }
 
     function minimizeWindow() {
-        const window = Niri.searchWindows(root.title).find(entry => entry.title === root.title);
-        if (window && Niri.supportsMinimize && Niri.minimizeWindow(window.id))
-            return;
         root.minimized = true;
     }
 

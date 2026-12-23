@@ -296,8 +296,8 @@ Singleton {
         root._displayCommandTargetOff = root._desiredDisplaysOff;
         root.lastError = "";
         root.operationStarted(root._displayCommandTargetOff ? "display-off" : "display-on");
-        displayPowerProcess.exec(["niri", "msg", "action", root._displayCommandTargetOff
-                                  ? "power-off-monitors" : "power-on-monitors"]);
+        displayPowerProcess.exec(["hyprctl", "dispatch", root._displayCommandTargetOff
+                                  ? "hl.dsp.dpms({action='off'})" : "hl.dsp.dpms({action='on'})"]);
     }
 
     function _requestSuspend() {
@@ -409,7 +409,7 @@ Singleton {
                 root.displaysOff = root._displayCommandTargetOff;
                 root.operationSucceeded(operation);
             } else {
-                root.lastError = qsTr("niri display power action failed, exit code ") + exitCode;
+                root.lastError = qsTr("Display power action failed with exit code %1").arg(exitCode);
                 root.operationFailed(operation, root.lastError);
             }
 
@@ -441,6 +441,6 @@ Singleton {
     Component.onDestruction: {
         root._setDimmed(false);
         if (root.displaysOff)
-            Quickshell.execDetached(["niri", "msg", "action", "power-on-monitors"]);
+            Quickshell.execDetached(["hyprctl", "dispatch", "hl.dsp.dpms({action='on'})"]);
     }
 }

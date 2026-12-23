@@ -59,7 +59,6 @@ def main():
                 "Runtime",
                 "I18n",
                 "Keyboard",
-                "Niri",
                 "Gamma",
                 "Media",
                 "DesktopCards",

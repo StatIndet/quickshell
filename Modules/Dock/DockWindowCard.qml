@@ -1,7 +1,7 @@
 pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Controls
-import Clavis.WindowPreview
+import Quickshell.Wayland
 import qs.Common
 import qs.Components
 import qs.Services
@@ -14,14 +14,10 @@ Button {
     property string applicationName: ""
     property string applicationIcon: ""
     property bool showThumbnail: false
-    property WindowCaptureProbe capture: null
-    property WindowPreviewFrame previewFrame: null
     property var mediaPlayer: null
     readonly property string title: String(windowData && (windowData.title || windowData.appName
                                                           || windowData.appId) || applicationName)
     readonly property bool minimized: !!windowData && !!windowData.isMinimized
-    readonly property bool hasFrame: !!previewFrame && previewFrame.hasFrame
-    readonly property bool busy: !minimized && !!capture && !hasFrame && capture.error === ""
     // Below this width, shrink the entire card, including its controls. There
     // is deliberately no minimum width that could overflow the preview row.
     readonly property real detailScale: Math.min(1, width / 160)
@@ -99,15 +95,18 @@ Button {
                 color: Appearance.applyAlpha(Appearance.colors.colOnSurface, 0.05)
                 radius: 4
                 clip: true
-                CaptureImage {
+                ScreencopyView {
+                    id: preview
                     anchors.fill: parent
-                    frame: root.previewFrame
-                    visible: root.hasFrame
+                    captureSource: root.showThumbnail ? WindowPreviewService.sourceFor(root.windowData.id) :
+                                                        null
+                    live: true
+                    paintCursor: false
                 }
                 Text {
                     anchors.fill: parent
                     anchors.margins: 4
-                    visible: !root.hasFrame && !root.busy
+                    visible: !preview.hasContent
                     text: root.minimized ? qsTr("Minimized") : qsTr("Preview unavailable")
                     textFormat: Text.PlainText
                     font.family: Fonts.ui
@@ -116,10 +115,6 @@ Button {
                     horizontalAlignment: Text.AlignHCenter
                     verticalAlignment: Text.AlignVCenter
                     elide: Text.ElideRight
-                }
-                InlineBusyIndicator {
-                    anchors.centerIn: parent
-                    busy: root.busy
                 }
                 Rectangle {
                     id: mediaControls

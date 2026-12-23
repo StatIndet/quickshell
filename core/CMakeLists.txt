@@ -79,7 +79,6 @@ endif()
 # Quickshell plugins
 add_subdirectory(plugin/weather)
 add_subdirectory(plugin/weathermap)
-add_subdirectory(plugin/niri)
 add_subdirectory(plugin/cava)
 add_subdirectory(plugin/media)
 add_subdirectory(plugin/keyboard)
@@ -90,7 +89,7 @@ add_subdirectory(plugin/files)
 add_subdirectory(plugin/gamma)
 add_subdirectory(plugin/windowpreview)
 
-foreach(module IN ITEMS DesktopCards Weather WeatherMap Niri Cava Media Keyboard
+foreach(module IN ITEMS DesktopCards Weather WeatherMap Cava Media Keyboard
         Lyrics I18n Runtime Files Gamma WindowPreview)
     install(TARGETS Clavis${module} Clavis${module}plugin
         LIBRARY DESTINATION "${CLAVIS_QML_INSTALL_DIR}/Clavis/${module}")

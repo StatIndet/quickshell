@@ -45,18 +45,6 @@ set_tests_properties(qml_unit_tests PROPERTIES
     ENVIRONMENT "QT_QPA_PLATFORM=offscreen;QT_QPA_PLATFORMTHEME=;QML_IMPORT_PATH=${CLAVIS_QML_BUILD_DIR}"
 )
 
-qt_add_executable(niri_workspace_deriver_tests
-    niri_workspace_deriver_test.cpp
-)
-
-target_link_libraries(niri_workspace_deriver_tests PRIVATE
-    ClavisNiriCore
-    Qt6::Core
-    Qt6::Test
-)
-
-add_test(NAME niri_workspace_deriver_tests COMMAND niri_workspace_deriver_tests)
-
 qt_add_executable(audio_visual_analyzer_tests
     audio_visual_analyzer_test.cpp
 )
@@ -157,13 +145,6 @@ target_include_directories(gamma_curve_tests PRIVATE ../plugin/gamma/src)
 target_link_libraries(gamma_curve_tests PRIVATE Qt6::Core Qt6::Test)
 add_test(NAME gamma_curve_tests COMMAND gamma_curve_tests)
 add_test(NAME display_preview_contracts COMMAND ${Python3_EXECUTABLE} ${CLAVIS_SOURCE_ROOT}/tests/test_display_preview.py)
-qt_add_executable(niri_ipc_async_tests niri_ipc_async_test.cpp)
-target_link_libraries(niri_ipc_async_tests PRIVATE ClavisNiriCore Qt6::Core Qt6::Network Qt6::Test)
-add_test(NAME niri_ipc_async_tests COMMAND niri_ipc_async_tests)
-
-qt_add_executable(niri_minimize_tests niri_minimize_test.cpp)
-target_link_libraries(niri_minimize_tests PRIVATE ClavisNiri ClavisNiriCore Qt6::Core Qt6::Qml Qt6::Network Qt6::Test)
-add_test(NAME niri_minimize_tests COMMAND niri_minimize_tests)
 
 qt_add_executable(window_preview_cache_tests window_preview_cache_test.cpp)
 target_link_libraries(window_preview_cache_tests PRIVATE ClavisWindowPreview Qt6::Gui Qt6::Qml Qt6::Test)
@@ -204,9 +185,6 @@ target_link_libraries(desktop_files_tests PRIVATE ClavisFiles Qt6::Core Qt6::Gui
 add_test(NAME desktop_files_tests COMMAND desktop_files_tests)
 set_tests_properties(desktop_files_tests PROPERTIES ENVIRONMENT "GIO_USE_VFS=local")
 
-qt_add_executable(niri_icon_lookup_tests niri_icon_lookup_test.cpp)
-target_link_libraries(niri_icon_lookup_tests PRIVATE ClavisNiriCore Qt6::Core Qt6::Test)
-add_test(NAME niri_icon_lookup_tests COMMAND niri_icon_lookup_tests)
 
 qt_add_executable(process_quit_tests process_quit_test.cpp)
 target_include_directories(process_quit_tests PRIVATE ${CLAVIS_SOURCE_ROOT}/core/plugin/runtime/src)

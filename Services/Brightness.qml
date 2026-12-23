@@ -3,7 +3,7 @@ pragma Singleton
 import Quickshell
 import Quickshell.Io
 import QtQuick
-import Clavis.Niri
+import qs.Services
 import Clavis.Runtime
 
 Singleton {
@@ -15,7 +15,7 @@ Singleton {
     property var pendingDdcMonitors: []
     property real fallbackBrightnessValue: 0.5
     property var monitors: []
-    readonly property string focusedScreenName: Niri.currentOutput
+    readonly property string focusedScreenName: HyprlandService.currentOutput
     readonly property var activeScreen: root.getScreenByName(root.focusedScreenName) || (
                                             Quickshell.screens.length > 0 ? Quickshell.screens[0] : null)
     readonly property var activeMonitor: root.getMonitorByName(root.focusedScreenName) || (

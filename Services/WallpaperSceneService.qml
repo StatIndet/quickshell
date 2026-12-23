@@ -2,7 +2,6 @@ pragma Singleton
 
 import QtQuick
 import Quickshell
-import Clavis.Niri
 import qs.Common
 import "../Common/SidebarPolicy.js" as SidebarPolicy
 import qs.Services
@@ -14,29 +13,9 @@ Singleton {
     property var scenes: ({})
     property var lastFocusedHorizontalColumnByWorkspace: ({})
 
-    function scheduleFloatingParallax() {
-        Qt.callLater(root.publishFloatingParallax);
-    }
-
-    function publishFloatingParallax() {
-        // A live QML reload can still be using the previous native plugin.
-        if (!Niri.connected || typeof Niri.setFloatingParallaxOffsets !== "function")
-            return;
-        const offsets = {};
-        for (let key in root.scenes) {
-            const scene = root.scenes[key];
-            const workspaceId = scene && scene.activeWorkspace ? scene.activeWorkspace.id : 0;
-            if (workspaceId)
-                offsets[String(workspaceId)] = scene.floatingOffsetX;
-        }
-        // Publish targets, never the per-frame wallpaper transform. Niri owns
-        // the window animation and tracks which windows actually moved.
-        Niri.setFloatingParallaxOffsets(offsets);
-    }
-
     function rememberFocusedWindow() {
         const next = WallpaperMath.rememberFocusedHorizontalColumn(root.lastFocusedHorizontalColumnByWorkspace,
-                                                                   Niri.focusedWindow);
+                                                                   HyprlandService.focusedWindow);
         if (next !== root.lastFocusedHorizontalColumnByWorkspace)
             root.lastFocusedHorizontalColumnByWorkspace = next;
     }
@@ -50,7 +29,7 @@ Singleton {
         const workspaceKey = String(workspaceId);
         let preferred = Number(root.lastFocusedHorizontalColumnByWorkspace[workspaceKey]);
         if (!isFinite(preferred) || preferred <= 0) {
-            const activeWindow = Niri.windowById(workspace.activeWindowId || 0);
+            const activeWindow = HyprlandService.windowById(workspace.activeWindowId || 0);
             if (WallpaperMath.isHorizontalTiledWindow(activeWindow))
                 preferred = Number(activeWindow.layoutColumn);
         }
@@ -69,10 +48,9 @@ Singleton {
     function refreshAllScenes() {
         for (let key in root.scenes) {
             const scene = root.scenes[key];
-            if (scene && typeof scene.refreshNiriState === "function")
-                scene.refreshNiriState();
+            if (scene && typeof scene.refreshWorkspaceState === "function")
+                scene.refreshWorkspaceState();
         }
-        root.scheduleFloatingParallax();
     }
 
     function sceneFor(screenName) {
@@ -89,8 +67,7 @@ Singleton {
             next[name] = root.scenes[name];
         next[key] = scene;
         root.scenes = next;
-        scene.refreshNiriState();
-        root.scheduleFloatingParallax();
+        scene.refreshWorkspaceState();
         return scene;
     }
 
@@ -202,17 +179,6 @@ Singleton {
                                                                                         PersonalizationConfig.parallaxFollowSidebars
                                                                                         && rightEdgeOpen,
                                                                                         sidebarStep)
-            readonly property real floatingOffsetX: PersonalizationConfig.parallaxFloatingWindowsEnabled
-                                                    && screenWidth > 1 && screenHeight > 1 && (
-                                                        manualParallaxActive || panoramaGeometry.active)
-                                                    ? WallpaperMath.floatingParallaxOffset(tiledProgress,
-                                                                                           leftEdgeOpen,
-                                                                                           rightEdgeOpen,
-                                                                                           PersonalizationConfig.parallaxFollowTiledColumns,
-                                                                                           PersonalizationConfig.parallaxFollowSidebars,
-                                                                                           96) : 0
-            onFloatingOffsetXChanged: root.scheduleFloatingParallax()
-            onActiveWorkspaceChanged: root.scheduleFloatingParallax()
             property real panoramaHorizontalProgress: horizontalProgress
             readonly property real verticalProgress: {
                 if (!PersonalizationConfig.parallaxVerticalEnabled ||
@@ -280,23 +246,23 @@ Singleton {
                 };
             }
 
-            function refreshNiriState() {
-                scene.outputWorkspaces = Niri.workspacesForOutput(scene.screenName);
-                scene.activeWorkspace = Niri.activeWorkspaceForOutput(scene.screenName);
+            function refreshWorkspaceState() {
+                scene.outputWorkspaces = HyprlandService.workspacesForOutput(scene.screenName);
+                scene.activeWorkspace = HyprlandService.activeWorkspaceForOutput(scene.screenName);
                 const workspaceId = scene.activeWorkspace && scene.activeWorkspace.id
                       ? scene.activeWorkspace.id : 0;
-                const windows = workspaceId ? Niri.windowsForWorkspace(workspaceId) : [];
+                const windows = workspaceId ? HyprlandService.windowsForWorkspace(workspaceId) : [];
                 scene.horizontalColumns = WallpaperMath.horizontalColumns(windows);
                 scene.focusedHorizontalColumn = root.resolveHorizontalColumn(scene.activeWorkspace,
                                                                              scene.horizontalColumns);
             }
 
-            Component.onCompleted: scene.refreshNiriState()
+            Component.onCompleted: scene.refreshWorkspaceState()
         }
     }
 
     Connections {
-        target: Niri
+        target: HyprlandService
 
         function onConnectedChanged() {
             root.refreshAllScenes();

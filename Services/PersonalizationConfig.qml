@@ -858,11 +858,11 @@ Singleton {
     readonly property string dashboardSidebarSide: sidebarPositions.dashboard
     readonly property string quickSettingsSidebarSide: sidebarPositions.quickSettings
     readonly property var hotCornerIds: ["top-left", "top-right", "bottom-left", "bottom-right"]
-    readonly property var hotCornerActionIds: ["disabled", "overview", "dashboard:info", "dashboard:drawer",
+    readonly property var hotCornerActionIds: ["disabled", "dashboard:info", "dashboard:drawer",
         "dashboard:weather", "quicksettings:settings", "quicksettings:network", "quicksettings:bluetooth",
         "quicksettings:audio", "quicksettings:microphone", "quicksettings:idle", "quicksettings:night"]
     property var hotCornerActions: ({
-                                        "top-left": "overview",
+                                        "top-left": "disabled",
                                         "top-right": "disabled",
                                         "bottom-left": "disabled",
                                         "bottom-right": "disabled"
@@ -1559,8 +1559,7 @@ Singleton {
         const result = {};
         for (const corner of root.hotCornerIds) {
             const action = source[corner];
-            result[corner] = root.hotCornerActionIds.indexOf(action) >= 0 ? action : corner === "top-left"
-                                                                            ? "overview" : "disabled";
+            result[corner] = root.hotCornerActionIds.indexOf(action) >= 0 ? action : "disabled";
         }
         return result;
     }

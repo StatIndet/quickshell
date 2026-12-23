@@ -4,7 +4,6 @@ import QtQuick
 import Quickshell
 import Quickshell.Io
 import Clavis.Files
-import Clavis.Niri
 import qs.Common
 import qs.Services
 import "../Common/functions/DockModel.js" as DockModel
@@ -17,9 +16,8 @@ Singleton {
     readonly property bool supportsThumbnails: WindowPreviewService.supported
     readonly property bool showThumbnails: root._options.showThumbnails
     readonly property int previewSize: root._options.previewSize
-    readonly property bool supportsMinimize: Niri.supportsMinimize
-    readonly property bool supportsMinimizeEffects: Niri.minimizeEffects.indexOf("scale") >= 0
-                                                    && Niri.minimizeEffects.indexOf("genie") >= 0
+    readonly property bool supportsMinimize: false
+    readonly property bool supportsMinimizeEffects: false
     property alias model: entries
     readonly property var pinnedEntries: root._pinned
     readonly property int pinnedAppCount: root._pinned.filter(entry => !DockModel.isFile(entry)).length
@@ -158,7 +156,7 @@ Singleton {
     function rebuild() {
         const applications = ApplicationService.launcherApplications.filter(application =>
         !application.dragOnly);
-        const windows = Niri.connected ? Niri.searchWindows("") : [];
+        const windows = HyprlandService.connected ? HyprlandService.windows : [];
         const focusOrder = Object.create(null);
         for (const window of windows)
             focusOrder[window.id] = root._focusOrder[window.id] || 0;
@@ -290,29 +288,20 @@ Singleton {
     }
 
     function focusWindow(id, outputName) {
-        if (!Niri.connected || WindowPreviewService.suspended)
+        if (!HyprlandService.connected || WindowPreviewService.suspended)
             return false;
-        const window = Niri.windowById(id);
+        const window = HyprlandService.windowById(id);
         if (!window || !window.id)
             return false;
-        return window.isMinimized ? Niri.restoreWindow(id, String(outputName || "")) : Niri.focusWindow(id);
+        return HyprlandService.focusWindow(id);
     }
 
     function minimizeWindow(id) {
-        if (!root.supportsMinimize || WindowPreviewService.suspended)
-            return false;
-        const window = Niri.windowById(id);
-        if (!window || !window.id || window.isMinimized)
-            return false;
-        return WindowPreviewService.snapshot(id, () => {
-            const current = Niri.windowById(id);
-            if (root.supportsMinimize && current && current.id && !current.isMinimized)
-                Niri.minimizeWindow(id);
-        });
+        return false;
     }
 
     function closeWindow(id) {
-        return Niri.connected && Niri.closeWindow(id);
+        return HyprlandService.connected && HyprlandService.closeWindow(id);
     }
 
     function setOption(name, value) {
@@ -515,7 +504,7 @@ Singleton {
     }
 
     Connections {
-        target: Niri
+        target: HyprlandService
         function onWindowsChanged() {
             root.rebuild();
         }

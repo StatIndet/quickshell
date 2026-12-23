@@ -33,7 +33,7 @@ function rows(live, committed, collisions) {
         if (settings.scale===undefined) settings.scale=output.scale || 1;
         if (settings.transform===undefined) settings.transform=transform(output.transform);
         if (settings.position===undefined) settings.position={x:output.enabled?output.logicalX:0,y:output.enabled?output.logicalY:0};
-        if (settings.vrr===undefined) settings.vrr="off";
+        if (settings.vrr===undefined) settings.vrr=output.vrrEnabled?"on":"off";
         return {key:key,identifier:identifier,name:output.name,label:output.model && output.model!=="Unknown" ? output.model+" · "+output.name : output.name,
             connected:true,live:output,identity:{name:output.name,make:output.make,model:output.model,serial:output.serial},
             editable:(!config || (config.managed && config.editable)) && committed.filter(r=>matches(r.identifier,output)).length<=1 && live.filter(o=>matches(identifier,o)).length===1,source:config?config.source:"",settings:settings};

@@ -1,7 +1,6 @@
 import QtQuick
 import Quickshell
 import Quickshell.Wayland
-import Clavis.Niri
 import qs.Common
 import qs.Services
 
@@ -14,7 +13,7 @@ Item {
     // The compositor owns its native corners until the user explicitly sets
     // up the managed integration. Never compete with its overview gesture.
     Variants {
-        model: NiriConfigService.ready("hot-corners") ? Quickshell.screens : []
+        model: Quickshell.screens
 
         Scope {
             id: output
@@ -30,7 +29,7 @@ Item {
                     required property string modelData
                     readonly property string action: PersonalizationConfig.hotCornerActions[modelData]
                                                      || "disabled"
-                    readonly property bool blocked: !Niri.connected || root.locked
+                    readonly property bool blocked: !HyprlandService.connected || root.locked
 
                     screen: output.modelData
                     implicitWidth: Metrics.hotCornerSize

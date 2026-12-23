@@ -3,14 +3,14 @@ pragma Singleton
 import QtQuick
 import Quickshell
 import Quickshell.Io
-import Clavis.Niri
+import qs.Services
 import qs.Common
 import "../Common/functions/DisplayConfiguration.js" as Config
 
 Singleton {
     id: root
 
-    property var live: Niri.outputSnapshot()
+    property var live: []
     property var draft: []
     property var baseline: []
     property string revision: ""
@@ -47,7 +47,7 @@ Singleton {
         completionNotice = "";
     }
     function refresh() {
-        Niri.refreshOutputs();
+        outputQuery.running = true;
         NiriConfigService.refresh();
     }
     function reload(clearError) {
@@ -140,9 +140,27 @@ Singleton {
         }
     }
     Connections {
-        target: Niri
-        function onOutputsChanged() {
-            const next = Niri.outputSnapshot();
+        target: HyprlandService
+        function onMonitorsChanged() {
+            outputQuery.running = true;
+        }
+    }
+    Process {
+        id: outputQuery
+        command: ["python3", Paths.systemScriptsDir + "/hypr_outputs.py"]
+        running: true
+        stdout: StdioCollector {
+            id: outputResult
+        }
+        stderr: StdioCollector {
+            id: outputError
+        }
+        onExited: code => {
+            if (code !== 0) {
+                root.error = outputError.text.trim();
+                return;
+            }
+            const next = JSON.parse(outputResult.text);
             root.recordCollisions(next);
             const combination = Config.combination(next, root.identityCollisions);
             const changed = root.previousCombination !== "" && combination !== root.previousCombination;

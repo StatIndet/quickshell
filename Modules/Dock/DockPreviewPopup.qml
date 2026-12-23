@@ -49,17 +49,7 @@ Item {
                                                                      ? entry.desktopId : "")
     property var mediaPlayer: null
     onMatchingPlayersChanged: mediaPlayer = DockMedia.selectPlayer(matchingPlayers, mediaPlayer)
-    property string previewConsumer: ""
-    readonly property var captureTargets: !visible || contextMenu || !thumbnails ||
-                                          !WindowPreviewService.connected ? [] : windows.map(window => String(
-                                                                                                           window.id))
-    onCaptureTargetsChanged: WindowPreviewService.setTargets(previewConsumer, captureTargets)
-    Component.onCompleted: {
-        mediaPlayer = DockMedia.selectPlayer(matchingPlayers, mediaPlayer);
-        previewConsumer = WindowPreviewService.createConsumer();
-        WindowPreviewService.setTargets(previewConsumer, captureTargets);
-    }
-    Component.onDestruction: WindowPreviewService.release(previewConsumer)
+    Component.onCompleted: mediaPlayer = DockMedia.selectPlayer(matchingPlayers, mediaPlayer)
     readonly property string entryName: entry ? String(entry.name || "") : ""
     readonly property bool canLaunch: !!entry && entry.kind === "app" && entry.available && String(
                                           entry.desktopId || "").length > 0
@@ -162,17 +152,7 @@ Item {
                 applicationIcon: String(root.entry && root.entry.icon || "")
                 mediaPlayer: root.mediaPlayer
                 width: root.rowLayout.cardWidth
-                showThumbnail: root.thumbnails
-                capture: {
-                    const revision = WindowPreviewService.revision;
-                    return root.visible && root.thumbnails ? WindowPreviewService.captureFor(modelData.id) :
-                                                             null;
-                }
-                previewFrame: {
-                    const revision = WindowPreviewService.revision;
-                    return root.visible && root.thumbnails ? WindowPreviewService.frameFor(modelData.id) :
-                                                             null;
-                }
+                showThumbnail: root.visible && root.thumbnails
                 onActivated: {
                     DockService.focusWindow(modelData.id, root.outputName);
                     root.dismissed();
