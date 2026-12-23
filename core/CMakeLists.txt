@@ -148,6 +148,7 @@ install(
 
 install(
     FILES "${CLAVIS_SOURCE_ROOT}/packaging/systemd/user/clavis-shell.service"
+          "${CLAVIS_SOURCE_ROOT}/packaging/systemd/user/clavis-hyprland.target"
     DESTINATION "${CLAVIS_SYSTEMD_USER_INSTALL_DIR}"
 )
 

@@ -25,9 +25,9 @@ CHOICES = ("keyboard_access", "power_access", "enable_shell", "enable_clipboard"
 MESSAGES = {
     "keyboard_access": "Allow active local users to read whole keyboard event devices, including raw keystrokes?",
     "power_access": "Grant the narrow key-cli CPU energy helper CAP_DAC_READ_SEARCH? This bypasses file read permissions inside that helper.",
-    "enable_shell": "Enable Clavis Shell with the Niri user service?",
-    "enable_clipboard": "Enable clipboard history capture with the Niri user service?",
-    "start_now": "Start Clavis Shell and clipboard history capture in the current Niri session now? Active services will not be restarted.",
+    "enable_shell": "Enable Clavis Shell with the Hyprland session hook?",
+    "enable_clipboard": "Show setup guidance for external clipboard capture?",
+    "start_now": "Start Clavis Shell in the current Hyprland session now? Active services will not be restarted.",
 }
 
 
@@ -553,31 +553,24 @@ class Installer:
         if not safe:
             return
         run(["systemctl", "--user", "daemon-reload"])
-        units = ["clavis-shell.service", "clavis-clipboard.service"]
-        for choice, unit in (
-            ("enable_shell", "clavis-shell.service"),
-            ("enable_clipboard", "clavis-clipboard.service"),
-        ):
-            if self.choices[choice]:
-                run(["systemctl", "--user", "enable", unit])
+        unit = "clavis-shell.service"
+        if self.choices["enable_shell"]:
+            run(["systemctl", "--user", "enable", unit])
+            print("Load scripts/hypr/session.lua from hyprland.lua to start Clavis at login.")
+        if self.choices["enable_clipboard"]:
+            print("Clipboard capture is managed separately by key-cli. Check its Hyprland support.")
         if not self.choices["start_now"]:
             return
-        if (
-            run(
-                ["systemctl", "--user", "is-active", "--quiet", "niri.service"], check=False
-            ).returncode
-            != 0
-        ):
-            print(
-                "Immediate start skipped: niri.service is not active. Enablement choices are retained."
-            )
+        if not os.getenv("HYPRLAND_INSTANCE_SIGNATURE") or not os.getenv("WAYLAND_DISPLAY"):
+            print("Immediate start skipped outside a Hyprland session.")
             return
-        for unit in units:
-            if (
-                run(["systemctl", "--user", "is-active", "--quiet", unit], check=False).returncode
-                != 0
-            ):
-                run(["systemctl", "--user", "start", unit])
+        if run(["hyprctl", "version"], check=False).returncode:
+            print("Immediate start skipped because the Hyprland instance is unavailable.")
+            return
+        if run(["systemctl", "--user", "is-active", "--quiet", unit], check=False).returncode:
+            run(["systemctl", "--user", "import-environment", "WAYLAND_DISPLAY",
+                 "HYPRLAND_INSTANCE_SIGNATURE", "XDG_CURRENT_DESKTOP"])
+            run(["systemctl", "--user", "start", unit])
 
     def execute(self):
         if os.geteuid() == 0:

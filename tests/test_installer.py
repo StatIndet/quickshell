@@ -299,7 +299,7 @@ class InstallerContracts(unittest.TestCase):
         )
         self.assertIn("Clavis v" + (ROOT / "VERSION").read_text().strip(), result.stdout)
 
-    def test_services_never_restart_and_require_niri(self):
+    def test_services_never_restart_and_require_hyprland(self):
         operation = installer.Installer(args(), DATA)
         operation.choices = {
             **dict.fromkeys(installer.CHOICES, False),
@@ -321,6 +321,7 @@ class InstallerContracts(unittest.TestCase):
             operation.services(False)
         self.assertEqual(calls, [])
 
+    @patch.dict(os.environ, {"HYPRLAND_INSTANCE_SIGNATURE": "test", "WAYLAND_DISPLAY": "wayland-1"})
     def test_immediate_start_is_independent_of_autostart(self):
         operation = installer.Installer(args(), DATA)
         operation.choices = {**dict.fromkeys(installer.CHOICES, False), "start_now": True}
@@ -328,14 +329,13 @@ class InstallerContracts(unittest.TestCase):
 
         def command(argv, **options):
             calls.append(argv)
-            inactive = "is-active" in argv and argv[-1] != "niri.service"
+            inactive = "is-active" in argv
             return subprocess.CompletedProcess(argv, int(inactive), "", "")
 
         with patch.object(installer, "run", side_effect=command):
             operation.services(True)
         self.assertFalse(any("enable" in call for call in calls))
-        for unit in ("clavis-shell.service", "clavis-clipboard.service"):
-            self.assertIn(["systemctl", "--user", "start", unit], calls)
+        self.assertIn(["systemctl", "--user", "start", "clavis-shell.service"], calls)
         calls.clear()
         with patch.object(
             installer, "run", return_value=subprocess.CompletedProcess([], 1, "", "")

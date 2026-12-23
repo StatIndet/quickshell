@@ -110,7 +110,7 @@
   ],
   "check": [
     {
-      "package": "niri",
+      "package": "hyprland>=0.57",
       "purpose": "Configuration validation and display preview contract tests",
       "defaultInstall": true
     },
@@ -158,7 +158,7 @@
     },
     {
       "package": "quickshell",
-      "purpose": "QML shell runtime; validated baseline 0.3.1",
+      "purpose": "QML runtime with Hyprland Lua and toplevel support",
       "defaultInstall": true
     },
     {
@@ -250,7 +250,7 @@
     },
     {
       "package": "python",
-      "purpose": "Niri configuration tools; vendored kdl parser",
+      "purpose": "Hyprland Lua configuration and display preview",
       "defaultInstall": true
     },
     {
@@ -314,11 +314,11 @@
       "runtime": [
         {
           "package": "quickshell",
-          "purpose": "QML shell runtime; validated baseline 0.3.1",
+          "purpose": "QML runtime with Hyprland Lua and toplevel support",
           "defaultInstall": true
         },
         {
-          "package": "niri",
+          "package": "hyprland>=0.57",
           "purpose": "Wayland compositor and session lifecycle",
           "defaultInstall": true
         },
@@ -416,7 +416,7 @@
         },
         {
           "package": "python",
-          "purpose": "Niri configuration tools; vendored kdl parser",
+          "purpose": "Hyprland Lua configuration and display preview",
           "defaultInstall": true
         },
         {
