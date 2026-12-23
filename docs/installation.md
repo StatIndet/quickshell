@@ -6,7 +6,31 @@ The one-command installer requires complete [GitHub Releases](releasing.md) for 
 projects. First-party packages do not require AUR registration. Third-party dependencies
 such as `libcava` and `qt6-m3shapes-git` still require access to AUR.
 
-## One command
+## Hyprland session
+
+This branch uses Hyprland 0.57 Lua and Quickshell with Lua dispatch and toplevel support.
+For a source checkout, follow [development](development.md) and link both user units from
+`packaging/systemd/user`. For a package built from this branch, enable `clavis-shell.service`
+and load the installed session hook once in `hyprland.lua`:
+
+```lua
+dofile("/etc/xdg/quickshell/clavis/scripts/hypr/session.lua")
+```
+
+For source development, use the hook under the existing Quickshell config entry instead:
+
+```lua
+dofile((os.getenv("XDG_CONFIG_HOME") or os.getenv("HOME") .. "/.config") .. "/quickshell/clavis/scripts/hypr/session.lua")
+```
+
+The hook imports the Wayland and compositor environment before starting the user target.
+It runs on the next login. Avoid a second Shell autostart entry. Clipboard history
+capture needs a Hyprland-compatible service from key-cli.
+
+## Published releases
+
+The following release commands track main. They do not select this development branch.
+
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/StatIndet/quickshell/main/install.sh | bash
@@ -38,7 +62,7 @@ curl -fsSL https://raw.githubusercontent.com/StatIndet/quickshell/main/install.s
 Without Python, dry-run prints the bootstrap requirement and package requests without installing it.
 The installer includes the full optional-feature profile from [dependencies](dependencies.md).
 Existing dependency providers are retained. It does not replace drivers or audio services,
-write Niri configuration, set PATH, remove source installations, or restart running processes.
+write Hyprland configuration, set PATH, remove source installations, or restart running processes.
 AUR `PKGBUILD` files execute code as your user; their checksums protect upstream source integrity.
 
 ## Explicit choices
@@ -50,9 +74,9 @@ All five prompts default to `[Y/n]`:
   keystrokes, to active local users. This is broader than reading lock LEDs.
 - CPU power access: grants `cap_dac_read_search` to the narrow `key-cpu-power` helper only.
   Ordinary CPU usage does not need it; protected RAPL energy sensors may.
-- Enable Clavis Shell with the Niri user service.
-- Enable the separate clipboard-history watcher with the Niri user service.
-- Start both services now, if `niri.service` is active, independently of the autostart choices.
+- Enable Clavis Shell with the Hyprland session hook.
+- Show guidance for external clipboard capture.
+- Start the Shell now, if the current Hyprland instance responds, independently of the autostart choices.
   Active services are not restarted.
 
 For unattended use every choice must be explicit:
@@ -93,8 +117,8 @@ and systemd drop-ins can select an older source installation. The installer repo
 and skips activation rather than removing them. Withdraw development overrides through the
 existing key-cli installation tooling, then select the intended service yourself.
 
-If no Niri user session is active, enabled units take effect in the next such session.
-The installer never starts Niri, NetworkManager, Bluetooth or an audio server. It reports
+If no Hyprland user session is active, the enabled Shell starts with the next configured login.
+The installer never starts Hyprland, NetworkManager, Bluetooth or an audio server. It reports
 session prerequisites and `key doctor --json`; missing hardware/authorization may leave
 specific features unavailable while ordinary metrics continue working.
 

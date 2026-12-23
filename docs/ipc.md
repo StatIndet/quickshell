@@ -19,25 +19,19 @@ key ipc show              → qs -c clavis ipc show
 key ipc call A B ...      → qs -c clavis ipc call A B ...
 ```
 
-Niri 快捷键和脚本不写裸 `quickshell ipc`，也不写用户源码路径。Shell 内部直接使用
-Quickshell API 的地方不需要机械地经过 CLI。
+Hyprland 快捷键调用 Quickshell IPC。手写 Lua 示例
 
-托管快捷键写为独立 argv，不经过 shell 字符串或每次按键的配置 helper：
-
-```kdl
-spawn "qs" "-c" "clavis" "ipc" "call" "keystone" "hub"
+```lua
+hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("qs -c clavis ipc call keystone hub"))
 ```
 
-`key ipc call` 的标准既有绑定可以识别为同一 Clavis 动作，但保留原文本。
-录屏、录音、剪贴板继续使用各自的 `key` 接口。
-动作目录根据实际 IpcHandler 注册维护；需参数的方法保留显式参数模板。
-首次在快捷键页面点击“设置”创建缺失的 binds.kdl 时，写入以下默认键位。
-全部使用 `spawn "qs" "-c" "clavis" "ipc" "call" ...`，并设置 `repeat=false`。
-`Mod` 跟随 Niri 的主修饰键（通常为 Super）。
+控制中心使用结构化动作和参数，按 shell 参数转义后生成 Lua。
+首次显式接入时创建缺失的 `clavis/binds.lua` 并写入以下默认键位，Mod 对应 Super。
 
 | 快捷键 | 功能 | IPC target / method / arguments |
 | --- | --- | --- |
 | Mod+Space | Spotlight 搜索 | spotlight toggle |
+| Mod+BackSpace | 电源菜单 | power-menu toggle |
 | Mod+Slash | 快捷键配置图 | shortcut-map toggle |
 | Mod+Shift+Space | 网页搜索 | spotlight web |
 | Mod+Alt+V | 剪贴板历史 | spotlight openMode clipboard |
@@ -49,18 +43,8 @@ spawn "qs" "-c" "clavis" "ipc" "call" "keystone" "hub"
 | Mod+Shift+T | 工具面板 | keystone tools |
 | Alt+Shift+L | 锁屏 | lock open |
 
-这些键避开 Niri 常用窗口、工作区、截图和媒体控制。首次接入前按有效 include 链
-检查物理键位占用（含 Mod/Super 别名），发现冲突则拒绝写入并列出键名；用户可释放
-这些键，或自行创建自定义 binds.kdl 后接入。任意第三方配置都可能占用默认键，不能
-保证对所有配置天然无冲突。已有文件即使为空也不补写，升级不恢复用户删改的绑定。
-安装只部署程序；不会自动改写用户 Niri 配置。
-
-目录维护依据：[niri 键绑定](https://niri-wm.github.io/niri/Configuration:-Key-Bindings.html)、
-[默认配置](https://github.com/niri-wm/niri/blob/main/resources/default-config.kdl)、
-[可绑定动作定义](https://github.com/niri-wm/niri/blob/main/niri-config/src/binds.rs) 与
-[Quickshell IpcHandler](https://quickshell.org/docs/v0.3.0/types/Quickshell.Io/IpcHandler/)。
-托管片段按 [niri include 顺序](https://niri-wm.github.io/niri/Configuration:-Include.html)
-处理覆盖。目录随程序部署，运行时只在本机验证动作支持，不联网下载。
+首次接入前检查当前会话中的同键绑定。检测到冲突会停止写入并列出键名。
+已有片段即使为空也不补写。详见[托管范围](architecture/config-isolation.md)。
 
 快捷键配置图独立于设置中心加载，使用 `qs -c clavis ipc call shortcut-map toggle`
 打开或关闭；也提供无参数的 `open` 和 `close`。账户页按钮与 IPC 共用同一个弹层。

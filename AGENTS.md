@@ -9,7 +9,7 @@ plugin。
 
 三个仓库是独立项目，测试和构建不得跨仓库依赖：
 
-- Clavis 负责 QML UI、Quickshell 生命周期、Niri IPC、窗口/工作区/输出、天气、
+- Clavis 负责 QML UI、Quickshell 生命周期、Hyprland IPC、窗口/工作区/输出、天气、
   WeatherMapProvider、MediaPalette、快捷键录制、实时 Cava、MPRIS 歌词和
   同步时间轴。
 - `key-cli` 负责 `key shell`、`key ipc`、录屏、音频文件录制、剪贴板、键盘锁状态与
@@ -31,7 +31,7 @@ key-cli 联调使用其 editable `.venv` 与显式用户服务 drop-in；`key sh
 当前入口。key-cli 源码安装及可选键盘授权由其独立安装工具管理，不要求发行版打包；
 Clavis 保留自身 unit 和会话生命周期，详见开发文档。
 新增快捷键直接使用 `qs -c clavis ipc call TARGET METHOD [ARGUMENTS...]`；
-`key ipc` 兼容入口保留。不得将仓库或构建绝对路径写入 Niri 配置。
+`key ipc` 兼容入口保留。不得将仓库或构建绝对路径写入 Hyprland 配置。
 
 ## QML modules
 
@@ -138,7 +138,7 @@ Loader、id、Item child、函数名、文件布局、当前 object hierarchy �
 保留阻断结果并继续可独立执行的必要检查，不伪报全部通过，不顺手迁移工具链。
 
 默认不安装、不重启进程、不提交；这些操作需用户明确要求。检查不得 sudo、修改系统或
-启动持久后台服务。不得手改 build、用户 Niri 配置、系统 Qt import 根或已安装文件来
+启动持久后台服务。不得手改 build、用户 Hyprland 配置、系统 Qt import 根或已安装文件来
 修复源码；正常 CMake 生成构建产物除外。
 
 最终回复说明完成内容、必要验证结果及未验证或阻断事项。QML advisory warning 报告

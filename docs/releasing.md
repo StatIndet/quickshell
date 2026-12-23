@@ -51,7 +51,7 @@ Pacman binaries are validated in CI but are not a supported binary installation 
 
 Builds/test logs are attached to Actions. QML advisory warning counts and retained logs remain
 visible; advisory output is not described as zero warnings. Hardware and graphical-session
-acceptance requires a separate Arch/Niri test session, without using the maintainer's live desktop.
+acceptance requires a separate Arch/Hyprland test session, without using the maintainer's live desktop.
 Validate weather animation/fallback, symbol fonts, map rendering, system metrics, keyboard state,
 recording, clipboard and opt-in service activation before announcing the first release.
 

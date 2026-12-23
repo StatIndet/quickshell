@@ -4,10 +4,9 @@
 Wayland 连接枚举 ext toplevel，并按稳定的 `identifier` 捕获窗口。它不会启动 Clavis
 服务，不更改 Dock 设置。无需替换系统 Quickshell。
 
-Dock 使用同一模块的 `WindowPreviewManager`：按 niri 的十进制 IPC window ID 关联
-ext identifier，只为悬停弹层中可见的卡片创建会话，多输出上的消费者共享窗口捕获。
-弹层关闭、窗口关闭、锁屏或连接断开时释放捕获；设置中心按当前协议能力显示缩略图
-开关与尺寸选项。标题模式仍可使用，单窗口捕获失败时显示图标和标题。
+Hyprland 分支的 Dock 通过 Quickshell 关联的 Wayland 窗口和 ScreencopyView 显示预览。
+无法关联或捕获时保留应用图标和标题，锁屏、断开连接或弹层关闭时清空捕获源。
+此独立工具只用于检查 ext 协议，不参与 Dock 的窗口匹配。
 
 ## 构建
 
@@ -19,11 +18,11 @@ cmake -S . -B build -G Ninja -DCLAVIS_BUILD_WINDOW_PREVIEW_PROBE=ON
 cmake --build build --target clavis-window-preview ClavisWindowPreviewplugin
 ```
 
-构建和单元测试不依赖 niri 源码仓库。以下运行验证才需要支持相应协议的合成器。
+构建和单元测试不依赖合成器源码仓库。以下运行验证才需要支持相应协议的合成器。
 
-## 连接嵌套 niri
+## 连接嵌套 Hyprland
 
-从嵌套 niri 的日志确认 `WAYLAND_DISPLAY`。下面的 `wayland-2` 仅为示例，
+从嵌套 Hyprland 的日志确认 `WAYLAND_DISPLAY`。下面的 `wayland-2` 仅为示例，
 每次重新启动合成器后应重新确认。`--display` 必须显式给出，不会自动连接日用会话。
 
 ```bash

@@ -39,7 +39,7 @@ QML_IMPORT_PATH="$PWD/build/qml${QML_IMPORT_PATH:+:$QML_IMPORT_PATH}" key shell
 `Clavis.Keyboard` 仅保留依赖 Qt 输入事件的快捷键录制。libudev 仍由背光 backend 使用。
 剪贴板 watcher 继续由独立的 systemd 用户服务管理，不随键盘进程退出而停止。
 
-亮度服务直接使用 `Niri.currentOutput`，不再启动 focused-output 查询进程。内置背光由
+亮度服务直接使用 `HyprlandService.currentOutput`，不再启动 focused-output 查询进程。内置背光由
 `BacklightState` 订阅 backlight udev 事件并读取 `actual_brightness` / `max_brightness`，
 设备按名称排序选择，`brightnessctl` 写入显式使用同一设备。启动、设备事件及自身写入结束
 时读回，无周期轮询；驱动若不为外部硬件亮度变化发送事件，该变化不会自动同步，需人工
@@ -65,7 +65,7 @@ python3 -m venv .venv
 ./scripts/install.sh --dev-services enable --clavis-unit ~/Projects/clavis/packaging/systemd/user/clavis-shell.service
 ```
 
-没有安装 Clavis 基础 unit 时，按工具输出用 `systemctl --user link` 链接本仓库现有
+源码开发需同时链接 `clavis-hyprland.target` 和 `clavis-shell.service`，并按[普通会话接入](installation.md)加载钩子。没有安装 Clavis 基础 unit 时，按工具输出用 `systemctl --user link` 链接本仓库现有
 unit；key-cli 只生成开发 ExecStart drop-in，不接管 Shell 服务安装。随后执行
 `systemctl --user daemon-reload`，按需重启选定服务。剪贴板基础 unit 缺失时由
 key-cli 复用自身 unit 补齐；它与 Shell 仍独立运行。

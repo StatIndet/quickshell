@@ -1,8 +1,8 @@
 
 > [!NOTE]
-> This project is under active development.
+> This branch targets Hyprland 0.57 with Lua and Quickshell with Hyprland toplevel support. See [session setup](docs/installation.md). The main branch continues to target Niri.
 
-A desktop shell for [niri](https://github.com/YaLTeR/niri), built with [Quickshell](https://quickshell.org/), QML, Qt 6 and native C++ modules.
+A desktop shell for [Hyprland](https://hypr.land), built with [Quickshell](https://quickshell.org/), QML, Qt 6 and native C++ modules.
 
 <table>
   <tr>

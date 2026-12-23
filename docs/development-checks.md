@@ -9,7 +9,7 @@
 | 所有改动 | `git diff --check HEAD` |
 | 改动 QML | Qt 6 qmlformat 比较、qmllint（必要时准备 native build 与真实 Quickshell VFS） |
 | 改动 first-party C++ | clang-format 检查 |
-| 改动 Shell | bash 语法与 ShellCheck；配置写入、Niri effects、Matugen 相关路径选已有集成测试 |
+| 改动 Shell | bash 语法与 ShellCheck；配置写入、Hyprland Lua、Matugen 相关路径选已有集成测试 |
 | 改动 Python | 内存编译检查，不写 `__pycache__` |
 | core、CMake、QML tests | configure/build、全部现有 CTest |
 
@@ -47,14 +47,14 @@ sudo pacman -S --needed base-devel cmake ninja qt6-base qt6-declarative \
 # libcava 的 AUR 包提供所需共享库与 pkg-config 接口，另行构建安装。
 # Matugen 集成测试需要：
 sudo pacman -S --needed matugen jq
-# Niri 配置与显示预览集成测试需要 niri validate（不会启动 compositor）：
-sudo pacman -S --needed niri
+# Hyprland 配置与显示预览集成测试需要 Hyprland --verify-config（不会启动 compositor）：
+sudo pacman -S --needed hyprland
 ```
 
 Dock 文件区的 `Clavis.Files` 模块使用 Qt Concurrent 和 `gio-unix-2.0`；废纸篓浏览、计数与变更通知需要 GVfs 的 trash backend。图片直接使用 Qt 图像加载，其余文件预览复用有效的 freedesktop 缩略图缓存，未命中时显示系统 MIME 图标。
 
 窗口预览模块需要 `wayland-protocols >= 1.41`；协议代码由构建时的 `wayland-scanner`
-生成。标准 niri 会话未提供单窗口捕获协议时，Dock 自动使用标题模式。
+生成。Dock 使用 Quickshell 的 Wayland 窗口关联，缺失捕获能力时保留图标和标题。
 
 M3Shapes 是另行安装的 QML 运行时依赖，Arch 包名为 `qt6-m3shapes-git`
 （AUR）。`lint-qml.sh` 使用 Qt 的系统 import 根解析它，不要求 `build/qml/M3Shapes`。

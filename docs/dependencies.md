@@ -29,7 +29,7 @@ tests independently of other Clavis repositories. CI installs only build, check 
 
 | Arch package | Purpose | Full install |
 | --- | --- | --- |
-| `niri` | Configuration validation and display preview contract tests | Yes |
+| `hyprland>=0.57` | Configuration validation and display preview contract tests | Yes |
 | `python` | Script contract tests | Yes |
 | `jq` | Matugen tests | Yes |
 | `matugen` | Matugen tests | Yes |
@@ -46,7 +46,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `shellcheck` | Shell quality checks | Yes |
 | `python` | Release tooling | Yes |
 | `git` | Source version and diff checks | Yes |
-| `quickshell` | QML shell runtime; validated baseline 0.3.1 | Yes |
+| `quickshell` | QML runtime with Hyprland Lua and toplevel support | Yes |
 | `qt6-base>=6.8` | Core, GUI, network and DBus | Yes |
 | `qt6-declarative` | Qt Quick and QML | Yes |
 | `qt6-svg` | SVG icons | Yes |
@@ -64,7 +64,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `qt6-m3shapes-git` (AUR) | External M3Shapes QML plugin | Yes |
 | `ttf-material-symbols-variable` | Material Symbols Rounded and Outlined | Yes |
 | `bash` | Runtime shell scripts | Yes |
-| `python` | Niri configuration tools; vendored kdl parser | Yes |
+| `python` | Hyprland Lua configuration and display preview | Yes |
 | `coreutils` | File operations and timeout | Yes |
 | `findutils` | Wallpaper discovery | Yes |
 | `util-linux` | flock for Matugen registry | Yes |
@@ -79,8 +79,8 @@ This phase is used only in CI; these tools are not installer runtime requests.
 
 | Arch package | Purpose | Full install |
 | --- | --- | --- |
-| `quickshell` | QML shell runtime; validated baseline 0.3.1 | Yes |
-| `niri` | Wayland compositor and session lifecycle | Yes |
+| `quickshell` | QML runtime with Hyprland Lua and toplevel support | Yes |
+| `hyprland>=0.57` | Wayland compositor and session lifecycle | Yes |
 | `key-cli>=2026.9.25` (GitHub Release) | Shell lifecycle and JSON/JSONL system metrics protocol v1 | Yes |
 | `qt6-base>=6.8` | Core, GUI, network and DBus | Yes |
 | `qt6-declarative` | Qt Quick and QML | Yes |
@@ -99,7 +99,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `qt6-m3shapes-git` (AUR) | External M3Shapes QML plugin | Yes |
 | `ttf-material-symbols-variable` | Material Symbols Rounded and Outlined | Yes |
 | `bash` | Runtime shell scripts | Yes |
-| `python` | Niri configuration tools; vendored kdl parser | Yes |
+| `python` | Hyprland Lua configuration and display preview | Yes |
 | `coreutils` | File operations and timeout | Yes |
 | `findutils` | Wallpaper discovery | Yes |
 | `util-linux` | flock for Matugen registry | Yes |
@@ -152,7 +152,7 @@ verification during release-source preparation. No npm runtime or first-launch d
 The source archive contains SVG fill/flat/line/monochrome, Lottie fill, and the upstream MIT notice.
 M3Shapes remains an external QML module and is never built or vendored by Clavis.
 
-The Arch baseline is Quickshell 0.3.1 with networking, Bluetooth, PAM, PipeWire and UPower
+The Arch baseline is Quickshell 0.3.2.r11 with networking, Bluetooth, PAM, PipeWire and UPower
 enabled. Clavis native gamma control requires Qt 6.8 or newer. `libcava` must supply the
 shared library and pkg-config interface; installing the `cava` command alone is insufficient.
 

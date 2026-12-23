@@ -1,32 +1,10 @@
 # Shell 背景透明与模糊
 
-控制中心的“通用 → 透明与模糊”只调整 Clavis 窗口的外层背景。
-文字、图标、图片、按钮和内部卡片不会继承额外透明度。背景模糊由
-niri 的 `ext-background-effect` 实现，需要 niri 26.04 或更新版本。
+控制中心的“通用 → 透明与模糊”调整 Clavis 表面背景。文字和图标保持原有透明度。
 
-Clavis 管理 `~/.config/niri/clavis/effects.kdl`。niri 默认对客户端
-请求的效果使用 X-Ray，因此“仅模糊壁纸”开启时片段不生成任何
-`background-effect` override。关闭该选项时，片段只为
-`^clavis-shell-` layer namespace 以及 Clavis 设置/文件选择窗口配置
-`xray false`。片段不会写入 `blur true`，也不会匹配壁纸、overview、
-锁屏、截图选区或输入捕获 surface。
+首次点击“设置”会接入 [Clavis 托管配置](architecture/config-isolation.md)。
+`clavis/effects.lua` 为 `clavis-shell-` 命名空间生成模糊和 X-Ray 规则，
+并设置控制中心及文件选择窗口的模糊限制。全局模糊仍由用户的 Hyprland 配置管理。
+若全局禁用模糊，单独允许某个表面模糊不会强制开启全局效果。
 
-主配置必须包含：
-
-```kdl
-include optional=true "clavis/effects.kdl"
-```
-
-若缺少该 include，设置页面会显示“Niri 集成”。只有点击“配置”后，
-Clavis 才会先创建 `config.kdl.clavis-backup`，验证候选配置，再以原子
-替换方式更新主配置。include 已存在时不会重复追加。
-
-niri 的全局 `blur` 块仍由用户管理。若其中配置了：
-
-```kdl
-blur {
-    off
-}
-```
-
-Clavis 提交的 Region 不会产生可见模糊；Clavis 不会修改或删除该设置。
+可以通过 `hyprctl layers` 核对命名空间，通过 `hyprctl configerrors` 查询加载错误。
