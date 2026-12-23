@@ -28,9 +28,9 @@ Item {
     onEntryKeyChanged: resetQuit()
 
     required property string entryKey
-    required property string outputName
     required property real maximumWidth
     property real maximumHeight: 600
+    property bool resizing: false
     property bool contextMenu: false
     property string edge: "bottom"
     readonly property string popupEdge: edge
@@ -77,6 +77,15 @@ Item {
 
     width: contextMenu ? Math.min(Math.max(0, maximumWidth), 280) : rowLayout.width
     height: bodyHeight + (edge === "bottom" ? tailSize : 0)
+
+    clip: resizing
+    Behavior on width {
+        enabled: root.resizing
+        NumberAnimation {
+            duration: 170
+            easing.type: Easing.OutCubic
+        }
+    }
 
     HoverHandler {
         id: popupHover
@@ -137,28 +146,70 @@ Item {
         }
     }
 
-    Row {
-        id: windowRow
-        visible: !root.contextMenu
+    // Keep the outgoing window cards and their captures until the new row is visible.
+    property var previousRow: null
+    property real blend: 1
+    function blendToNextEntry() {
+        blendAnimation.stop();
+        if (!previousRow || blend >= 0.5) {
+            previousRow = {
+                windows: root.windows,
+                appName: root.entryName,
+                appIcon: String(root.entry && root.entry.icon || ""),
+                player: root.mediaPlayer,
+                cardWidth: root.rowLayout.cardWidth,
+                gap: root.rowLayout.gap
+            };
+        }
+        blend = 0;
+        blendAnimation.start();
+    }
+    function endBlend() {
+        blendAnimation.stop();
+        blend = 1;
+        previousRow = null;
+    }
+    NumberAnimation {
+        id: blendAnimation
+        target: root
+        property: "blend"
+        to: 1
+        duration: 180
+        easing.type: Easing.InOutQuad
+        onFinished: root.previousRow = null
+    }
+
+    DockPreviewRow {
+        visible: !!root.previousRow && !root.contextMenu
+        enabled: false
+        opacity: 1 - root.blend
+        thumbnails: root.thumbnails
         x: root.bodyX + root.contentMargin
         y: root.contentMargin
+        windowList: root.previousRow?.windows ?? []
+        appName: root.previousRow?.appName ?? ""
+        appIcon: root.previousRow?.appIcon ?? ""
+        player: root.previousRow?.player ?? null
+        cardWidth: root.previousRow?.cardWidth ?? 0
+        spacing: root.previousRow?.gap ?? 0
+    }
+    DockPreviewRow {
+        id: windowRow
+        visible: !root.contextMenu
+        enabled: root.blend >= 0.5
+        opacity: root.blend
+        thumbnails: root.thumbnails
+        x: root.bodyX + root.contentMargin
+        y: root.contentMargin
+        windowList: root.contextMenu ? [] : root.windows
+        appName: root.entryName
+        appIcon: String(root.entry && root.entry.icon || "")
+        player: root.mediaPlayer
+        cardWidth: root.rowLayout.cardWidth
         spacing: root.rowLayout.gap
-        Repeater {
-            model: root.contextMenu ? [] : root.windows
-            delegate: DockWindowCard {
-                required property var modelData
-                windowData: modelData
-                applicationName: root.entryName
-                applicationIcon: String(root.entry && root.entry.icon || "")
-                mediaPlayer: root.mediaPlayer
-                width: root.rowLayout.cardWidth
-                showThumbnail: root.visible && root.thumbnails
-                onActivated: {
-                    DockService.focusWindow(modelData.id);
-                    root.dismissed();
-                }
-                onCloseRequested: DockService.closeWindow(modelData.id)
-            }
+        onActivated: windowId => {
+            DockService.focusWindow(windowId);
+            root.dismissed();
         }
     }
 

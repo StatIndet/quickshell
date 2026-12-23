@@ -292,17 +292,23 @@ PanelWindow {
         // can deliver leave/enter again without a different app being hovered.
         // Keep that preview and its capture session alive across re-entry.
         if (popupKey === key) {
+            if (previewViewport.closing)
+                previewViewport.animate(false);
             pendingPopupKey = "";
             hoverTimer.stop();
             return;
         }
         const entry = DockService.entryFor(key);
-        if (entry && entry.kind !== "app") {
+        if (entry && entry.kind !== "app" && !previewViewport.previewKey) {
             root.dismissPopup();
             return;
         }
         if (pendingPopupKey === key && hoverTimer.running)
             return;
+        // Once open, follow running apps promptly. Allow a brief crossing over
+        // a launcher or separator without making the panel dip into the Dock.
+        const followDelay = DockService.windowsFor(key).length ? 55 : 180;
+        hoverTimer.interval = previewViewport.previewKey ? followDelay : 450;
         pendingPopupKey = key;
         hoverTimer.restart();
     }
@@ -320,6 +326,13 @@ PanelWindow {
         if (!entry || (!context && entry.kind !== "app" && !(folderClick && entry.kind === "folder")))
             return;
         hoverTimer.stop();
+        const follow = !!previewViewport.previewKey && !context && entry.kind === "app"
+              && DockService.showThumbnails && DockService.windowsFor(key).length > 0;
+        if (follow)
+            popup.blendToNextEntry();
+        else
+            popup.endBlend();
+        previewViewport.following = follow;
         const slot = slotForKey(key);
         popupIconSize = slot ? slot.size : baseLayout.size;
         popupAxis = slot ? (axisLength - bandLength) / 2 + slot.start + slot.span / 2 - scrollOffset :
@@ -350,23 +363,34 @@ PanelWindow {
                                                                                             start.x);
             break;
         }
-        popupKey = key;
         contextMenu = context;
+        if (follow && previewViewport.closing)
+            previewViewport.animate(false);
+        popupKey = key;
         if (context || folderClick)
             content.forceActiveFocus();
     }
     function dismissPopup() {
         if (DockService.fileDragActive)
             return;
+        popup.endBlend();
         if (filePopup.visible && filePopup.closePopup())
             return;
+        if (previewViewport.previewKey && !WindowPreviewService.suspended) {
+            if (!previewViewport.closing)
+                previewViewport.animate(true);
+            return;
+        }
         finishDismissPopup();
     }
-    function finishDismissPopup() {
+    function finishDismissPopup(preserveHover = false) {
+        popup.endBlend();
         popupKey = "";
         contextMenu = false;
-        pendingPopupKey = "";
-        hoverTimer.stop();
+        if (!preserveHover) {
+            pendingPopupKey = "";
+            hoverTimer.stop();
+        }
         updateInteraction();
     }
     // Hit testing stays in the unchanged model's coordinate system. Animated
@@ -624,8 +648,18 @@ PanelWindow {
         interval: 450
         onTriggered: {
             if (root.pendingPopupKey && root.pendingPopupKey === root.hoverKey && root.pointerOverDock &&
-                    !root.dragKey && !dragGhost.active)
-                root.showPopup(root.pendingPopupKey, false);
+                    !root.dragKey && !dragGhost.active) {
+                const entry = DockService.entryFor(root.pendingPopupKey);
+                if (previewViewport.previewKey && !DockService.windowsFor(root.pendingPopupKey).length) {
+                    root.dismissPopup();
+                    if (entry && entry.kind === "app") {
+                        interval = 450;
+                        restart();
+                    }
+                } else {
+                    root.showPopup(root.pendingPopupKey, false);
+                }
+            }
         }
     }
     Timer {
@@ -1179,34 +1213,126 @@ PanelWindow {
             }
         }
 
-        DockPreviewPopup {
-            id: popup
-            visible: !root.filePopupActive && root.popupKey !== "" && !!entry && (root.contextMenu || (
-                                                                                      DockService.showThumbnails
-                                                                                      && windows.length > 0))
-            entryKey: root.popupKey
-            outputName: root.screen.name
-            maximumWidth: root.horizontal ? Math.max(0, root.width - 32) : Math.max(0, (root.edge === "left"
-                                                                                        ? root.width
-                                                                                          - root.popupCross :
-                                                                                          root.popupCross)
-                                                                                    - 24)
-            contextMenu: root.contextMenu
-            edge: root.edge
-            anchorOffset: root.popupAxis - (root.horizontal ? x : y)
-            readonly property real dockGap: root.contextMenu ? 4 : 8
-            maximumHeight: root.horizontal ? Math.max(0, root.popupCross - dockGap - 16) : Math.max(0, root.height
-                                                                                                    - 32)
-            x: root.horizontal ? Math.max(16, Math.min(root.width - width - 16, root.popupAxis - (
-                                                           root.contextMenu ? 26 : width / 2))) : root.edge
-                                 === "left" ? root.popupCross + dockGap : root.popupCross - width - dockGap
-            y: root.horizontal ? root.popupCross - height - dockGap : Math.max(16, Math.min(root.height
-                                                                                            - height - 16,
-                                                                                            root.popupAxis - (
-                                                                                                root.contextMenu
-                                                                                                ? 26 : height
-                                                                                                  / 2)))
-            onDismissed: root.dismissPopup()
+        // The dock layer stays mapped across hovers. Animate only the preview
+        // here so Hyprland can animate the surface independently on map/unmap.
+        Item {
+            id: previewViewport
+            readonly property string previewKey: popup.visible && !root.contextMenu ? popup.entryKey : ""
+            property bool closing: false
+            property real progress: 1
+            readonly property real radius: 0
+            property bool following: false
+            property real anchorAxis: root.popupAxis
+            property real anchorCross: root.popupCross
+            Behavior on anchorAxis {
+                enabled: previewViewport.following
+                NumberAnimation {
+                    duration: DockMotion.reflowDuration
+                    easing.type: Easing.OutCubic
+                }
+            }
+            Behavior on anchorCross {
+                enabled: previewViewport.following
+                NumberAnimation {
+                    duration: DockMotion.reflowDuration
+                    easing.type: Easing.OutCubic
+                }
+            }
+            readonly property real restingX: root.horizontal ? Math.max(16, Math.min(root.width - popup.width - 16,
+                                                                                     anchorAxis - (
+                                                                                         root.contextMenu
+                                                                                         ? 26 : popup.width
+                                                                                           / 2))) : root.edge
+                                                               === "left" ? anchorCross + popup.dockGap :
+                                                                            anchorCross - popup.width
+                                                                            - popup.dockGap
+            readonly property real restingY: root.horizontal ? anchorCross - popup.height - popup.dockGap :
+                                                               Math.max(16, Math.min(root.height
+                                                                                     - popup.height - 16,
+                                                                                     anchorAxis - (
+                                                                                         root.contextMenu
+                                                                                         ? 26 : popup.height
+                                                                                           / 2)))
+
+            // Keep the resting gap, but reveal the moving card at the glass lip,
+            // behind projecting icons. The icon's magnified bounds are not the lip.
+            readonly property real trayLip: root.horizontal ? band.y + glass.y + glass.border.width :
+                                                              root.edge === "left" ? band.x + glass.x
+                                                                                     + glass.width
+                                                                                     - glass.border.width :
+                                                                                     band.x + glass.x
+                                                                                     + glass.border.width
+            readonly property real travel: Math.max(0, root.horizontal ? trayLip - restingY : root.edge
+                                                                         === "left" ? restingX + popup.width
+                                                                                      - trayLip : trayLip
+                                                                                      - restingX)
+            readonly property real displacement: travel * (1 - progress)
+
+            width: root.horizontal || progress === 1 ? popup.width : Math.min(popup.width, travel * progress)
+            height: root.horizontal && progress < 1 ? Math.min(popup.height, travel * progress) : popup.height
+            x: root.horizontal ? restingX : root.edge === "left" ? restingX - displacement + popup.width
+                                                                   - width : restingX + displacement
+            y: restingY + (root.horizontal ? displacement : 0)
+            z: previewKey ? -1 : 0
+            clip: progress < 1
+
+            function animate(outward) {
+                previewSlide.stop();
+                closing = outward;
+                previewSlide.start();
+            }
+            onPreviewKeyChanged: {
+                if (following && previewKey)
+                    return;
+                following = false;
+                previewSlide.stop();
+                closing = false;
+                progress = previewKey ? 0 : 1;
+                if (previewKey)
+                    previewSlide.start();
+            }
+            NumberAnimation {
+                id: previewSlide
+                target: previewViewport
+                property: "progress"
+                to: previewViewport.closing ? 0 : 1
+                duration: previewViewport.closing ? Animations.durations.small : DockMotion.enterDuration
+                easing.type: Easing.BezierSpline
+                easing.bezierCurve: previewViewport.closing ? [0.4, 0, 0.6, 1, 1, 1] :
+                                                              Animations.curves.emphasizedDecel
+
+                onFinished: {
+                    if (previewViewport.closing)
+                        root.finishDismissPopup(true);
+                }
+            }
+            DockPreviewPopup {
+                id: popup
+                enabled: !previewViewport.closing
+                resizing: previewViewport.following
+                visible: !root.filePopupActive && root.popupKey !== "" && !!entry && (root.contextMenu || (
+                                                                                          DockService.showThumbnails
+                                                                                          && windows.length
+                                                                                          > 0))
+                entryKey: root.popupKey
+                maximumWidth: root.horizontal ? Math.max(0, root.width - 32) : Math.max(0, (root.edge
+                                                                                            === "left"
+                                                                                            ? root.width
+                                                                                              - root.popupCross :
+                                                                                              root.popupCross)
+                                                                                        - 24)
+                contextMenu: root.contextMenu
+                edge: root.edge
+                anchorOffset: previewViewport.anchorAxis - (root.horizontal ? previewViewport.restingX :
+                                                                              previewViewport.restingY)
+                readonly property real dockGap: root.contextMenu ? 4 : 8
+                maximumHeight: root.horizontal ? Math.max(0, root.popupCross - dockGap - 16) : Math.max(0,
+                                                                                                        root.height
+                                                                                                        - 32)
+                x: root.edge === "left" ? previewViewport.width - width : 0
+                y: 0
+                onDismissed: root.dismissPopup()
+            }
         }
 
         DockFilePopup {
@@ -1255,7 +1381,7 @@ PanelWindow {
             item: edgeTrigger
         }
         Region {
-            item: popup.visible ? popup : null
+            item: popup.visible && !previewViewport.closing ? previewViewport : null
         }
         Region {
             id: fileInputRegion
@@ -1264,8 +1390,9 @@ PanelWindow {
     CompositorBlurRegion {
         targetWindow: root
         backgroundItem: glass
-        additionalBackgroundItems: (popup.visible ? popup.blurBackgroundItems : []).concat(
-                                       filePopup.blurBackgroundItems, root.folderButtonItems)
+        additionalBackgroundItems: filePopup.blurBackgroundItems.concat(root.folderButtonItems)
+        postSubtractionBackgroundItems: popup.visible ? popup.blurBackgroundItems : []
+        postSubtractionClipItem: previewViewport
         additionalRegions: filePopup.blurRegions
         blurEnabled: root.shown
         radius: 20
