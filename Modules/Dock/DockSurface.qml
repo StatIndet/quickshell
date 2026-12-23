@@ -142,16 +142,18 @@ PanelWindow {
     property real popupCross: 0
     property point popupSourceCenter: Qt.point(width / 2, height)
     property real popupIconSize: baseLayout.size
-    readonly property var folderButtonItems: {
-        if (!filePopupActive || contextMenu || filePopup.list)
-            return [];
-        for (let i = 0; i < iconItems.count; ++i) {
-            const item = iconItems.itemAt(i);
-            if (item && item.entryKey === popupKey)
-                return [item.folderButtonBackground];
+    readonly property DockItem folderButton: {
+        if (filePopupActive && !contextMenu) {
+            for (let i = 0; i < iconItems.count; ++i) {
+                const item = iconItems.itemAt(i) as DockItem;
+                if (item && item.entryKey === popupKey)
+                    return item;
+            }
         }
-        return [];
+        return null;
     }
+    readonly property var folderButtonItems: folderButton && !filePopup.list
+                                             ? [folderButton.folderButtonBackground] : []
     property string dragKey: ""
     property bool dragCancelled: false
     property point dragPoint: Qt.point(0, 0)
@@ -1341,6 +1343,7 @@ PanelWindow {
 
         DockFilePopup {
             id: filePopup
+            stackModel: root.folderButton?.folderModel ?? null
             visible: root.filePopupActive
             entryKey: root.popupKey
             contextMenu: root.contextMenu

@@ -86,14 +86,23 @@ function regionRows(points) {
 }
 
 function polygonRects(points, top, bottom, merge) {
+    // Visit only the scanlines crossed by each edge. A moving label has
+    // many short curve segments and just two intersections on most rows.
+    const rows = [];
+    for (let i = 0; i < points.length; ++i) {
+        const a = points[i], b = points[(i + 1) % points.length];
+        const start = Math.max(top, Math.ceil(Math.min(a.y, b.y) - 0.5));
+        const end = Math.min(bottom, Math.ceil(Math.max(a.y, b.y) - 0.5));
+        for (let y = start; y < end; ++y) {
+            const row = y - top;
+            if (!rows[row]) rows[row] = [];
+            rows[row].push(a.x + (y + 0.5 - a.y) * (b.x - a.x) / (b.y - a.y));
+        }
+    }
     const rects = [];
     for (let y = top; y < bottom; ++y) {
-        const scanY = y + 0.5, crossings = [];
-        for (let i = 0; i < points.length; ++i) {
-            const a = points[i], b = points[(i + 1) % points.length];
-            if ((a.y <= scanY && b.y > scanY) || (b.y <= scanY && a.y > scanY))
-                crossings.push(a.x + (scanY - a.y) * (b.x - a.x) / (b.y - a.y));
-        }
+        const crossings = rows[y - top];
+        if (!crossings) continue;
         crossings.sort((a, b) => a - b);
         for (let i = 0; i + 1 < crossings.length; i += 2) {
             const x = Math.ceil(crossings[i] - 0.5);

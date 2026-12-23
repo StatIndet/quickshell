@@ -17,16 +17,17 @@ StyledMenu {
     bottomPadding: 8 + (edge === "bottom" ? tailSize : 0)
     property string sort: "name"
     property DockFolderModel sharedModel: null
-    readonly property DockFolderModel contents: sharedModel || directory.item
+    readonly property DockFolderModel contents: sharedModel || (directory.item as DockFolderModel)
     property real maximumHeight: 600
     property var ancestorUrls: []
     property var ownerMenu: null
     property var childrenMenus: []
     signal surfacesChanged
     signal fileActivated(var info)
+    readonly property int rowHeight: 34
     width: 360
-    height: Math.min(480, maximumHeight, 16 + ((root.contents ? Math.max(1, root.contents.count) : 1) + 1) * 34
-                     + 12 + (edge === "bottom" ? tailSize : 0))
+    height: Math.min(480, maximumHeight, 16 + ((root.contents ? Math.max(1, root.contents.count) : 1) + 1)
+                     * root.rowHeight + 12 + (edge === "bottom" ? tailSize : 0))
 
     cascade: true
     background: DockBubbleSurface {
@@ -71,6 +72,7 @@ StyledMenu {
         }
     }
     property var generatedItems: []
+    property bool moreRows: false
     function requestRebuild() {
         if (visible && !closing && !DockService.fileDragActive)
             Qt.callLater(root.rebuild);
@@ -88,9 +90,21 @@ StyledMenu {
                 removeItem(record.item);
             record.item.destroy();
         }
-        const rows = [];
-        const submenus = [];
-        for (let i = 0; i < root.contents.count; ++i) {
+        // Populate the visible rows before entering, then spread native menu
+        // creation over frames. Keep Qt's keyboard navigation and submenus.
+        appendRows(Math.ceil(height / root.rowHeight));
+        changed();
+    }
+    FrameAnimation {
+        running: root.visible && !root.closing && !DockService.fileDragActive && !!root.contents
+                 && root.contents.ready && root.moreRows
+        onTriggered: root.appendRows(0)
+    }
+    function appendRows(minimum) {
+        const rows = generatedItems;
+        const count = root.contents.count;
+        const deadline = Date.now() + 4;
+        for (let i = rows.length; i < count; ++i) {
             const info = root.contents.model.get(i);
             const nested = info.isDirectory && !info.isLink && ancestorUrls.indexOf(info.url) < 0;
             const item = nested ? createSubmenu(info) : fileItem.createObject(root.contentItem, {
@@ -98,17 +112,17 @@ StyledMenu {
                                                                               });
             if (nested) {
                 insertMenu(i, item);
-                submenus.push(item);
+                childrenMenus.push(item);
             } else
                 insertItem(i, item);
             rows.push({
                           item: item,
                           directory: nested
                       });
+            if (rows.length >= minimum && Date.now() >= deadline)
+                break;
         }
-        generatedItems = rows;
-        childrenMenus = submenus;
-        changed();
+        moreRows = rows.length < count;
     }
     Connections {
         target: root.contents
@@ -152,27 +166,34 @@ StyledMenu {
     Component {
         id: fileItem
         StyledMenuItem {
+            id: fileRow
             required property var info
             text: info.name
-            implicitHeight: 34
+            implicitHeight: root.rowHeight
             leftPadding: 38
-            DockFileIcon {
-                id: artwork
-                width: 22
-                height: 22
-                x: 8
-                anchors.verticalCenter: parent.verticalCenter
-                info: parent.info
-            }
             onTriggered: root.fileActivated(info)
-            DockFileDrag {
-                fileUrl: String(parent.info.url)
-                iconItem: artwork
+            // Menu owns every row, including those culled by its ListView.
+            // Load artwork and drag handlers when the view first needs the row.
+            Loader {
+                anchors.fill: parent
+                active: !!fileRow.ListView.view
+                sourceComponent: DockFileDrag {
+                    fileUrl: String(fileRow.info.url)
+                    iconItem: artwork
+                    DockFileIcon {
+                        id: artwork
+                        width: 22
+                        height: 22
+                        x: 8
+                        anchors.verticalCenter: parent.verticalCenter
+                        info: fileRow.info
+                    }
+                }
             }
         }
     }
     delegate: StyledMenuItem {
-        implicitHeight: 34
+        implicitHeight: root.rowHeight
         leftPadding: 38
         DockFileIcon {
             width: 22
@@ -199,12 +220,12 @@ StyledMenu {
         text: root.contents && !root.contents.available ? qsTranslate("DockFilePopup",
                                                                       "Folder is unavailable") : qsTr(
                                                               "Folder is empty")
-        implicitHeight: visible ? 34 : 0
+        implicitHeight: visible ? root.rowHeight : 0
     }
     MenuSeparator {}
     StyledMenuItem {
         text: qsTr("Open in File Manager")
-        implicitHeight: 34
+        implicitHeight: root.rowHeight
         enabled: !!root.contents && root.contents.available
         onTriggered: root.fileActivated({
                                             url: root.folderUrl,

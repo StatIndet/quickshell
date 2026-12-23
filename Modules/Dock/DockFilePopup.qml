@@ -33,8 +33,14 @@ Item {
     readonly property bool hovered: fan ? fanView.hovered : list ? menuSurfaces.some(item => item
                                                                                              && item.menuHovered) :
                                                                    hover.hovered
-    readonly property bool directoryAvailable: !!directory.item && directory.item.available
-    readonly property int count: directory.item ? directory.item.count : 0
+    // The stack already watches and sorts the pinned directory. Only load a
+    // separate model when browsing inside it or using a plain folder icon.
+    property DockFolderModel stackModel: null
+    readonly property DockFolderModel contents: !browsingUrl && stackModel ? stackModel :
+                                                                             directory.item as DockFolderModel
+    readonly property bool directoryReady: !!contents && contents.ready
+    readonly property bool directoryAvailable: !!root.contents && root.contents.available
+    readonly property int count: root.contents ? root.contents.count : 0
     property bool presented: false
     property bool closing: false
     readonly property int fanCount: fanView.geometry.count
@@ -87,8 +93,7 @@ Item {
         Qt.callLater(root.presentContent);
     }
     function presentContent() {
-        if (!root.visible || (root.list || root.contextMenu) || !directory.item || !directory.item.ready
-                || presented)
+        if (!root.visible || (root.list || root.contextMenu) || !root.directoryReady || presented)
             return;
         // Start once after a complete listing; live changes use ListView's
         // normal model updates and do not replay the opening animation.
@@ -129,8 +134,8 @@ Item {
         opening.start();
     }
     function presentList() {
-        if (root.visible && root.list && !root.closing && directory.item && directory.item.ready
-                && nativeList.item && !nativeList.item.visible)
+        if (root.visible && root.list && !root.closing && root.directoryReady && nativeList.item &&
+                !nativeList.item.visible)
             nativeList.item.open();
     }
     NumberAnimation {
@@ -165,19 +170,19 @@ Item {
     }
     Loader {
         id: directory
-        active: root.visible && !root.contextMenu && !!root.entry && root.entry.kind === "folder"
-        onLoaded: Qt.callLater(root.presentContent)
+        active: root.visible && !root.contextMenu && !!root.entry && root.entry.kind === "folder" && (
+                    !root.stackModel || root.browsingUrl !== "")
         sourceComponent: DockFolderModel {
             folder: root.currentUrl
             sort: root.entry.sort
         }
     }
+    onDirectoryReadyChanged: {
+        Qt.callLater(root.presentContent);
+        Qt.callLater(root.presentList);
+    }
     Connections {
-        target: directory.item
-        function onReadyChanged() {
-            Qt.callLater(root.presentContent);
-            Qt.callLater(root.presentList);
-        }
+        target: root.contents
         function onRevisionChanged() {
             Qt.callLater(root.presentContent);
         }
@@ -193,7 +198,7 @@ Item {
             width: root.width
             edge: root.edge
             anchorOffset: root.anchorOffset
-            sharedModel: directory.item
+            sharedModel: root.contents
             folderUrl: root.currentUrl
             sort: root.entry.sort
             maximumHeight: root.maximumHeight
@@ -214,7 +219,7 @@ Item {
         anchors.fill: parent
         visible: root.fan && root.presented
         enabled: !root.closing
-        model: root.presented && directory.item ? directory.item.model : null
+        model: root.presented && root.fan && root.contents ? root.contents.model : null
         count: root.presented ? root.count : 0
         edge: root.edge
         labelsLeft: root.labelsLeft
@@ -226,10 +231,10 @@ Item {
         progress: root.progress
         canOpen: root.directoryAvailable
         canGoBack: root.history.length > 0
-        actionText: root.history.length && directory.item ? directory.item.info.name : !root.directoryAvailable
-                                                            ? qsTr("Folder is unavailable") : root.count
-                                                              ? qsTr("Open in File Manager") : qsTr(
-                                                                    "Folder is empty")
+        actionText: root.history.length && root.contents ? root.contents.info.name : !root.directoryAvailable
+                                                           ? qsTr("Folder is unavailable") : root.count ? qsTr(
+                                                                                                              "Open in File Manager") :
+                                                                                                          qsTr("Folder is empty")
         onActivated: info => root.open(info)
         onOpenRequested: {
             ApplicationService.openUrl(root.currentUrl);
@@ -271,7 +276,7 @@ Item {
                 Text {
                     anchors.centerIn: parent
                     width: parent.width - 72
-                    text: directory.item ? directory.item.info.name || "" : ""
+                    text: root.contents ? root.contents.info.name || "" : ""
                     font.family: Fonts.ui
                     color: Appearance.colors.colOnSurface
                     horizontalAlignment: Text.AlignHCenter
@@ -299,8 +304,8 @@ Item {
                 clip: true
                 cellWidth: width / root.gridColumns
                 cellHeight: 112
-                model: root.visible && !root.contextMenu && !root.fan && !root.list && directory.item ? root.count
-                                                                                                        + 1 : 0
+                model: root.presented && !root.contextMenu && !root.fan && !root.list && root.contents ? root.count
+                                                                                                         + 1 : 0
                 boundsBehavior: Flickable.StopAtBounds
                 ScrollBar.vertical: StyledScrollBar {}
                 delegate: DockFileTile {
@@ -308,7 +313,7 @@ Item {
                     readonly property bool openFolder: index === root.count
                     fileInfo: openFolder ? ({
                                                 name: qsTr("Open in File Manager")
-                                            }) : directory.item ? directory.item.get(index) : ({})
+                                            }) : root.contents ? root.contents.get(index) : ({})
                     actionIcon: openFolder ? "open_in_new" : ""
                     enabled: !openFolder || root.directoryAvailable
                     width: grid.cellWidth
@@ -324,7 +329,7 @@ Item {
                 }
                 InlineBusyIndicator {
                     anchors.centerIn: parent
-                    busy: !!directory.item && directory.item.loading
+                    busy: !!root.contents && root.contents.loading
                 }
                 Text {
                     x: grid.cellWidth
@@ -332,7 +337,7 @@ Item {
                     height: grid.cellHeight
                     horizontalAlignment: Text.AlignHCenter
                     verticalAlignment: Text.AlignVCenter
-                    visible: root.count === 0 && !(directory.item && directory.item.loading)
+                    visible: root.count === 0 && !(root.contents && root.contents.loading)
                     text: root.directoryAvailable ? qsTr("Folder is empty") : qsTr("Folder is unavailable")
                     color: Appearance.colors.colOnSurfaceVariant
                     font.family: Fonts.ui
@@ -452,7 +457,7 @@ Item {
                 font.pixelSize: 12
             }
             Repeater {
-                model: root.choices
+                model: root.visible && root.contextMenu ? root.choices : []
                 delegate: Column {
                     required property var modelData
                     required property int index

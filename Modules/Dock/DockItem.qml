@@ -32,6 +32,7 @@ Item {
     property bool contextActive: false
     property bool folderExpanded: false
     property real folderOpenProgress: folderExpanded ? 1 : 0
+    readonly property alias folderModel: fileArtwork.folderModel
     readonly property alias folderButtonBackground: folderButton
     property bool dropTarget: false
     property string dropHint: ""
@@ -141,6 +142,7 @@ Item {
             color: Appearance.colors.colPrimary
         }
         DockFileArtwork {
+            id: fileArtwork
             anchors.fill: parent
             visible: root.kind === "file" || root.kind === "folder"
             entryKey: root.entryKey
