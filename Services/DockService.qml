@@ -154,7 +154,10 @@ Singleton {
     function rebuild() {
         const applications = ApplicationService.launcherApplications.filter(application =>
         !application.dragOnly);
-        const windows = HyprlandService.connected ? HyprlandService.windows : [];
+        // Hyprland also reports XWayland override-redirect popups. Only expose
+        // windows with a corresponding foreign toplevel to the Dock.
+        const windows = HyprlandService.connected ? HyprlandService.windows.filter(window => window.wayland) :
+                                                    [];
         const focusOrder = Object.create(null);
         for (const window of windows)
             focusOrder[window.id] = root._focusOrder[window.id] || 0;
