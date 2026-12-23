@@ -321,6 +321,15 @@ PanelWindow {
         pendingPopupKey = "";
         hoverTimer.stop();
     }
+    function artworkForKey(key) {
+        for (let i = 0; i < iconItems.count; ++i) {
+            const item = iconItems.itemAt(i);
+            if (item && item.entryKey === key)
+                return item.artworkItem;
+        }
+        return null;
+    }
+
     function showPopup(key, context, folderClick) {
         if (WindowPreviewService.suspended)
             return;
@@ -349,11 +358,8 @@ PanelWindow {
                                                                                                            trayStart.x
                                                                                                            + trayEnd.x)
                                                                                                        / 2, popupAxis);
-        for (let i = 0; i < iconItems.count; ++i) {
-            const item = iconItems.itemAt(i);
-            if (!item || item.entryKey !== key)
-                continue;
-            const artwork = item.artworkItem;
+        const artwork = artworkForKey(key);
+        if (artwork) {
             popupIconSize = Math.max(popupIconSize, artwork.width);
             const start = artwork.mapToItem(content, 0, 0);
             const end = artwork.mapToItem(content, artwork.width, artwork.height);
@@ -363,7 +369,6 @@ PanelWindow {
                                                                                                  end.x) : Math.min(
                                                                                             popupCross,
                                                                                             start.x);
-            break;
         }
         contextMenu = context;
         if (follow && previewViewport.closing)
@@ -579,6 +584,21 @@ PanelWindow {
     }
     Connections {
         target: DockService
+        function onTransitionRequested(request) {
+            if (request.output !== root.screen.name)
+                return;
+            const artwork = root.artworkForKey(request.key);
+            if (!artwork)
+                return;
+            const center = artwork.mapToItem(content, artwork.width / 2, artwork.height / 2);
+            const icon = Qt.point(Math.max(0, Math.min(root.width, center.x)), Math.max(0, Math.min(
+                                                                                            root.height,
+                                                                                            center.y)));
+            // Dock is bottom anchored. A top bar can offset its local origin.
+            const offset = Qt.point(root.edge === "right" ? root.screen.width - root.width : 0, root.screen.height
+                                    - root.height);
+            windowTransition.start(request, icon, artwork.width, offset);
+        }
         function onRevisionChanged() {
             // Drop commits also clear the provisional gap in this event turn.
             // Create delegates only after that final slot layout has settled.
@@ -693,6 +713,10 @@ PanelWindow {
             root.cancelDrag();
             root.dismissPopup();
             event.accepted = true;
+        }
+
+        DockWindowTransition {
+            id: windowTransition
         }
 
         HoverHandler {

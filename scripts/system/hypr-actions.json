@@ -91,6 +91,30 @@
     }
   },
   {
+    "id": "clavis:dock:minimize",
+    "category": "clavis",
+    "name": "Minimize window",
+    "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"dock\" \"minimize\"",
+    "parameters": false,
+    "target": "dock",
+    "method": "minimize",
+    "search": {
+      "policy": "internal"
+    }
+  },
+  {
+    "id": "clavis:dock:restore",
+    "category": "clavis",
+    "name": "Restore last minimized window",
+    "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"dock\" \"restore\"",
+    "parameters": false,
+    "target": "dock",
+    "method": "restore",
+    "search": {
+      "policy": "internal"
+    }
+  },
+  {
     "id": "clavis:spotlight:toggle",
     "category": "clavis",
     "name": "Spotlight: toggle",

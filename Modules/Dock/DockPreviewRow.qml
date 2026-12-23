@@ -11,6 +11,7 @@ Row {
     required property real cardWidth
     required property bool thumbnails
     signal activated(var windowId)
+    signal minimizeRequested(var windowId)
     Repeater {
         model: strip.windowList
         delegate: DockWindowCard {
@@ -23,6 +24,7 @@ Row {
             // Each visible row owns its ScreencopyViews until the fade completes.
             showThumbnail: strip.visible && strip.thumbnails
             onActivated: strip.activated(modelData.id)
+            onMinimizeRequested: strip.minimizeRequested(modelData.id)
             onCloseRequested: DockService.closeWindow(modelData.id)
         }
     }

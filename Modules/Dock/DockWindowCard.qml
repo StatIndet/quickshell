@@ -6,6 +6,7 @@ import qs.Common
 import qs.Components
 import qs.Services
 import qs.Widgets.common
+import "../../Common/HyprlandActionNames.js" as ActionNames
 
 Button {
     id: root
@@ -25,6 +26,7 @@ Button {
 
     signal activated
     signal closeRequested
+    signal minimizeRequested
 
     height: (showThumbnail ? 40 + (logicalWidth - 16) / 1.6 + 8 : 40) * detailScale
     padding: 0
@@ -63,7 +65,7 @@ Button {
                 id: headerTitle
                 x: 30
                 y: 0
-                width: Math.max(0, parent.width - x - 36)
+                width: Math.max(0, parent.width - x - (minimizeButton.visible ? 64 : 36))
                 height: 40
                 text: root.title
                 textFormat: Text.PlainText
@@ -72,6 +74,19 @@ Button {
                 color: Appearance.colors.colOnSurface
                 elide: Text.ElideRight
                 verticalAlignment: Text.AlignVCenter
+            }
+            IconButton {
+                id: minimizeButton
+                visible: !!root.windowData?.canMinimize
+                x: closeButton.x - width
+                y: closeButton.y
+                controlSize: 28
+                iconSize: 16
+                iconName: "remove"
+                buttonRadius: 5
+                buttonRadiusPressed: 5
+                accessibleName: ActionNames.translated("Minimize window")
+                onClicked: root.minimizeRequested()
             }
             IconButton {
                 id: closeButton

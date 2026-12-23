@@ -207,6 +207,10 @@ Item {
         player: root.mediaPlayer
         cardWidth: root.rowLayout.cardWidth
         spacing: root.rowLayout.gap
+        onMinimizeRequested: windowId => {
+            DockService.minimizeWindow(windowId);
+            root.dismissed();
+        }
         onActivated: windowId => {
             DockService.focusWindow(windowId);
             root.dismissed();

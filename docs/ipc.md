@@ -19,6 +19,19 @@ key ipc show              → qs -c clavis ipc show
 key ipc call A B ...      → qs -c clavis ipc call A B ...
 ```
 
+### Dock 最小化与恢复
+
+```bash
+qs -c clavis ipc call dock minimize
+qs -c clavis ipc call dock restore
+```
+
+`minimize` 将聚焦窗口移入保留的 `special:clavis-minimized` 工作区。`restore` 将最近收起的窗口移到当前显示器的活动工作区并聚焦。返回值表示是否受理请求。固定到所有工作区的窗口、Hyprland 窗口组和其他特殊工作区中的窗口不参与收起。
+
+单窗口应用已聚焦时点击 Dock 图标即可收起，再次点击恢复。多窗口应用可使用预览卡片的减号收起单个窗口，点击卡片恢复。截图不可用时直接移动窗口。此功能不改变应用原生标题栏。
+
+### 快捷键
+
 Hyprland 快捷键调用 Quickshell IPC。手写 Lua 示例
 
 ```lua

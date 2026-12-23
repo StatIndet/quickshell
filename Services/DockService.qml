@@ -109,6 +109,18 @@ Singleton {
                                                                                              "/")))
 
     signal activated(string key)
+    signal transitionRequested(var request)
+
+    IpcHandler {
+        target: "dock"
+        function minimize(): bool {
+            return root.minimizeWindow(HyprlandService.focusedWindow.id);
+        }
+        function restore(): bool {
+            const window = HyprlandService.lastMinimized();
+            return !!window && root.focusWindow(window.id);
+        }
+    }
 
     ListModel {
         id: entries
@@ -256,8 +268,10 @@ Singleton {
             return ApplicationService.openUrl(entry.kind === "trash" ? "trash:///" : entry.url);
         }
         const windows = root.windowsFor(key);
-        const choice = DockModel.activation(windows, false);
-        const success = choice.action === "launch" ? root.launch(key) : root.focusWindow(choice.id);
+        const choice = DockModel.activation(windows, windows[0]?.canMinimize);
+        const success = choice.action === "launch" ? root.launch(key) : choice.action === "minimize"
+                                                     ? root.minimizeWindow(choice.id) : root.focusWindow(
+                                                           choice.id, outputName);
         if (success)
             root.activated(key);
         return success;
@@ -286,12 +300,35 @@ Singleton {
         return true;
     }
 
-    function focusWindow(id) {
+    function transition(window, restore, output) {
+        const key = Object.keys(_windowsByKey).find(key => windowsFor(key).some(w => w.id === window.id));
+        const request = {
+            id: window.id,
+            restore,
+            output,
+            key,
+            handled: false
+        };
+        // A matching Dock surface can take ownership. IPC also works with the Dock hidden or disabled.
+        if (key && root.enabled)
+            root.transitionRequested(request);
+        return request.handled || HyprlandService.moveMinimized(window.id, restore, output);
+    }
+
+    function minimizeWindow(id) {
+        const window = HyprlandService.windowById(id);
+        return !!window?.canMinimize && !WindowPreviewService.suspended && transition(window, false,
+                                                                                      window.output);
+    }
+
+    function focusWindow(id, outputName = HyprlandService.currentOutput) {
         if (!HyprlandService.connected || WindowPreviewService.suspended)
             return false;
         const window = HyprlandService.windowById(id);
         if (!window || !window.id)
             return false;
+        if (window.isMinimized)
+            return transition(window, true, outputName);
         return HyprlandService.focusWindow(id);
     }
 
