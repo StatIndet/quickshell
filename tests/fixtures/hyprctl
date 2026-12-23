@@ -1,0 +1,14 @@
+#!/usr/bin/env python3
+"""Forward CLI calls to the temporary compositor in the display contract suite."""
+
+import json
+import os
+import socket
+import sys
+
+with socket.socket(socket.AF_UNIX) as peer:
+    peer.connect(os.environ["CLAVIS_TEST_SOCKET"])
+    peer.sendall(json.dumps(sys.argv[1:]).encode() + b"\n")
+    response = json.loads(peer.makefile().readline())
+    print(response["result"])
+    sys.exit(response["code"])

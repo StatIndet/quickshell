@@ -420,15 +420,15 @@ StyledFlickable {
         y: 28
         spacing: 30
 
-        NiriSetupPrompt {
+        HyprlandSetupPrompt {
             Layout.fillWidth: true
             title: qsTr("Cursor integration")
             description: qsTr("Create or connect the Clavis cursor configuration.")
-            integrationState: NiriConfigService.state("cursor")
-            busy: NiriConfigService.busy && NiriConfigService.activeFeature === "cursor"
-            blocked: NiriConfigService.busy
-            error: NiriConfigService.error
-            onSetupRequested: NiriConfigService.setup("cursor")
+            integrationState: HyprlandConfigService.state("cursor")
+            busy: HyprlandConfigService.busy && HyprlandConfigService.activeFeature === "cursor"
+            blocked: HyprlandConfigService.busy
+            error: HyprlandConfigService.error
+            onSetupRequested: HyprlandConfigService.setup("cursor")
         }
 
         RowLayout {
@@ -597,7 +597,7 @@ StyledFlickable {
             iconName: "mouse"
 
             CursorThemeSelect {
-                enabled: NiriConfigService.ready("cursor")
+                enabled: HyprlandConfigService.ready("cursor")
                 cursorThemes: ThemeService.availableCursorThemes
                 currentCursorTheme: PersonalizationConfig.cursorTheme
                 onAccepted: value => ThemeService.setCursorTheme(value)
@@ -611,7 +611,7 @@ StyledFlickable {
             }
 
             SliderSettingRow {
-                enabled: NiriConfigService.ready("cursor")
+                enabled: HyprlandConfigService.ready("cursor")
                 title: qsTr("Cursor size")
                 from: 12
                 to: 128
@@ -622,14 +622,14 @@ StyledFlickable {
             }
 
             ToggleSettingRow {
-                enabled: NiriConfigService.ready("cursor")
+                enabled: HyprlandConfigService.ready("cursor")
                 title: qsTr("Hide while typing")
                 checked: PersonalizationConfig.cursorHideWhenTyping
                 onToggled: checked => ThemeService.setCursorHideWhenTyping(checked)
             }
 
             SliderSettingRow {
-                enabled: NiriConfigService.ready("cursor")
+                enabled: HyprlandConfigService.ready("cursor")
                 title: qsTr("Hide after timeout")
                 description: qsTr("Hide the cursor after inactivity; 0 disables this")
                 from: 0

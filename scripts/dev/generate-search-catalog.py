@@ -128,7 +128,7 @@ def load(root):
     declarations = []
     for path in sorted(page_dir.glob('*.qml')):
         declarations.extend((path.name, json.loads(value)) for value in DECLARATION.findall(path.read_text()))
-    actions = json.loads((root/'scripts/system/niri-actions.json').read_text())
+    actions = json.loads((root/'scripts/system/hypr-actions.json').read_text())
     return compile_catalog(routes, declarations, actions)
 
 

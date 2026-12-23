@@ -11,7 +11,7 @@ StyledFlickable {
     contentWidth: width
     contentHeight: contentColumn.implicitHeight + Metrics.pageMargin * 2
 
-    Component.onCompleted: NiriConfigService.refresh()
+    Component.onCompleted: HyprlandConfigService.refresh()
 
     ColumnLayout {
         id: contentColumn
@@ -20,15 +20,15 @@ StyledFlickable {
         x: Math.max(Metrics.pageMargin, (root.width - width) / 2)
         y: Metrics.pageMargin
 
-        NiriSetupPrompt {
+        HyprlandSetupPrompt {
             Layout.fillWidth: true
             title: qsTr("Background effects")
             description: qsTr("Create or connect the Clavis X-Ray rules.")
-            integrationState: NiriConfigService.state("effects")
-            busy: NiriConfigService.busy && NiriConfigService.activeFeature === "effects"
-            blocked: NiriConfigService.busy
-            error: NiriConfigService.error
-            onSetupRequested: NiriConfigService.setup("effects")
+            integrationState: HyprlandConfigService.state("effects")
+            busy: HyprlandConfigService.busy && HyprlandConfigService.activeFeature === "effects"
+            blocked: HyprlandConfigService.busy
+            error: HyprlandConfigService.error
+            onSetupRequested: HyprlandConfigService.setup("effects")
         }
 
         SettingsSection {
@@ -69,12 +69,12 @@ StyledFlickable {
             SettingsRow {
                 Layout.fillWidth: true
                 title: qsTr("Blur wallpaper only")
-                supportingText: BlurService.niriIntegrationReady ? qsTr(
-                                                                       "Turning this off also blurs windows and uses more resources") :
-                                                                   qsTr("Configure Niri blur integration first")
+                supportingText: BlurService.hyprlandIntegrationReady ? qsTr(
+                                                                           "Turning this off also blurs windows and uses more resources") :
+                                                                       qsTr("Configure Hyprland blur integration first")
 
                 trailing: StyledSwitch {
-                    enabled: BlurService.available && BlurService.niriIntegrationReady
+                    enabled: BlurService.available && BlurService.hyprlandIntegrationReady
                     checked: PersonalizationConfig.shellBlurXray
                     Accessible.name: qsTr("Blur wallpaper only")
                     onToggled: PersonalizationConfig.setShellBlurXray(checked)

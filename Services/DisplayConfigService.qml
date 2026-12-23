@@ -48,14 +48,14 @@ Singleton {
     }
     function refresh() {
         outputQuery.running = true;
-        NiriConfigService.refresh();
+        HyprlandConfigService.refresh();
     }
     function reload(clearError) {
         if (busy)
             return;
-        baseline = Config.rows(live, NiriConfigService.outputs, identityCollisions);
+        baseline = Config.rows(live, HyprlandConfigService.outputs, identityCollisions);
         draft = Config.clone(baseline);
-        revision = NiriConfigService.revision;
+        revision = HyprlandConfigService.revision;
         if (!draft.some(r => r.key === selection))
             selection = draft.length ? draft[0].key : "";
         if (clearError !== false)
@@ -83,14 +83,14 @@ Singleton {
                                                                                    }) : row);
     }
     function apply() {
-        if (busy || !dirty || validation || !NiriConfigService.ready("outputs"))
+        if (busy || !dirty || validation || !HyprlandConfigService.ready("outputs"))
             return;
         error = "";
         phase = "validating";
         invoke({
                    operation: "start",
                    revision: revision,
-                   main: NiriConfigService.snapshot.main,
+                   main: HyprlandConfigService.snapshot.main,
                    outputs: Config.changes(draft, baseline)
                });
     }
@@ -182,11 +182,11 @@ Singleton {
         }
     }
     Connections {
-        target: NiriConfigService
+        target: HyprlandConfigService
         function onSnapshotChanged() {
             if (!root.busy && !root.dirty)
                 root.reload(false);
-            else if (!root.busy && root.revision !== NiriConfigService.revision)
+            else if (!root.busy && root.revision !== HyprlandConfigService.revision)
                 root.error = qsTr("Configuration changed externally. Reload before applying.");
         }
     }

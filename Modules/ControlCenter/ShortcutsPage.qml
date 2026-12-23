@@ -4,7 +4,7 @@ import QtQuick.Controls
 import Quickshell
 import Quickshell.Wayland
 import qs.Common
-import "../../Common/NiriActionNames.js" as ActionNames
+import "../../Common/HyprlandActionNames.js" as ActionNames
 import Clavis.Keyboard
 import qs.Services
 import qs.Widgets.common
@@ -123,7 +123,7 @@ Item {
             return;
         const result = [];
         const byAction = {};
-        NiriConfigService.actionCatalog.forEach(entry => {
+        HyprlandConfigService.actionCatalog.forEach(entry => {
             const identity = entry.expression + ";";
             const group = {
                 id: entry.id,
@@ -139,7 +139,7 @@ Item {
             result.push(group);
             byAction[identity] = group;
         });
-        NiriConfigService.bindings.forEach(binding => {
+        HyprlandConfigService.bindings.forEach(binding => {
             let group = byAction[binding.group];
             if (!group) {
                 group = {
@@ -176,7 +176,7 @@ Item {
         inlineRecording = false;
         editorOpen = expand;
         draftGroup = group.id;
-        draftRevision = NiriConfigService.revision;
+        draftRevision = HyprlandConfigService.revision;
         patch = {};
         unset = [];
         advanced = false;
@@ -226,7 +226,7 @@ Item {
 
     function cancel(discardError = true) {
         if (discardError)
-            NiriConfigService.clearEditError();
+            HyprlandConfigService.clearEditError();
         const wasOpen = editorOpen;
         recording = false;
         inlineRecording = false;
@@ -260,7 +260,7 @@ Item {
         id: inlineRecorder
         target: root
         enabled: root.inlineRecording && root.recording && inhibitor.active
-        keymap: NiriConfigService.snapshot.keymap || ({})
+        keymap: HyprlandConfigService.snapshot.keymap || ({})
         onCaptured: key => {
             root.recording = false;
             root.draft = Object.assign({}, root.draft, {
@@ -270,15 +270,15 @@ Item {
                 root.inlineRecording = false;
                 root.editorOpen = true;
             } else {
-                NiriConfigService.save({
-                                           operation: "save",
-                                           id: "",
-                                           revision: root.draftRevision,
-                                           key: key,
-                                           action: root.draft.action,
-                                           patch: {},
-                                           unset: []
-                                       });
+                HyprlandConfigService.save({
+                                               operation: "save",
+                                               id: "",
+                                               revision: root.draftRevision,
+                                               key: key,
+                                               action: root.draft.action,
+                                               patch: {},
+                                               unset: []
+                                           });
             }
         }
         onCancelled: root.stopRecording()
@@ -286,7 +286,7 @@ Item {
             root.recording = false;
             root.inlineRecording = false;
             root.editorOpen = true;
-            NiriConfigService.error = reason;
+            HyprlandConfigService.error = reason;
         }
     }
     // Observe complete taps without taking the grab from buttons or the list.
@@ -334,7 +334,7 @@ Item {
     }
 
     function currentBinding(binding) {
-        return NiriConfigService.bindings.find(current => current.id === binding.id) || binding;
+        return HyprlandConfigService.bindings.find(current => current.id === binding.id) || binding;
     }
 
     function bindingWarning(binding) {
@@ -358,7 +358,7 @@ Item {
     Component.onDestruction: recording = false
 
     Connections {
-        target: NiriConfigService
+        target: HyprlandConfigService
         function onSnapshotChanged() {
             root.rebuild();
         }
@@ -366,7 +366,7 @@ Item {
             root.rebuild();
         }
         function onSaved() {
-            if (root.draft && NiriConfigService.activeFeature === "binds")
+            if (root.draft && HyprlandConfigService.activeFeature === "binds")
                 root.cancel();
         }
     }
@@ -387,35 +387,35 @@ Item {
         x: Math.max(Metrics.pageMargin, (root.width - width) / 2)
         spacing: Metrics.spacingM
 
-        NiriSetupPrompt {
+        HyprlandSetupPrompt {
             Layout.fillWidth: true
             title: qsTr("Keyboard shortcuts")
             description: qsTr(
                              "Create or connect the shortcuts file. Your existing bindings stay in their original files.")
-            integrationState: NiriConfigService.state("binds")
-            busy: NiriConfigService.busy && NiriConfigService.activeFeature === "binds"
-            blocked: NiriConfigService.busy
-            error: NiriConfigService.error
-            onSetupRequested: NiriConfigService.setup("binds")
+            integrationState: HyprlandConfigService.state("binds")
+            busy: HyprlandConfigService.busy && HyprlandConfigService.activeFeature === "binds"
+            blocked: HyprlandConfigService.busy
+            error: HyprlandConfigService.error
+            onSetupRequested: HyprlandConfigService.setup("binds")
         }
         InlineStatusBanner {
             Layout.fillWidth: true
-            visible: !!NiriConfigService.diagnostics.conflicts
+            visible: !!HyprlandConfigService.diagnostics.conflicts
             tone: "error"
             message: qsTr("Shortcut conflicts")
         }
         InlineStatusBanner {
             Layout.fillWidth: true
-            visible: NiriConfigService.configurationMessage !== ""
+            visible: HyprlandConfigService.configurationMessage !== ""
             tone: "error"
-            message: NiriConfigService.configurationMessage
+            message: HyprlandConfigService.configurationMessage
         }
         InlineStatusBanner {
             Layout.fillWidth: true
-            visible: NiriConfigService.ready("binds") && NiriConfigService.error !== ""
+            visible: HyprlandConfigService.ready("binds") && HyprlandConfigService.error !== ""
             tone: "error"
-            message: NiriConfigService.errorFeature === "binds" ? NiriConfigService.operationMessage :
-                                                                  NiriConfigService.error
+            message: HyprlandConfigService.errorFeature === "binds" ? HyprlandConfigService.operationMessage :
+                                                                      HyprlandConfigService.error
         }
         RowLayout {
             Layout.fillWidth: true
@@ -427,7 +427,7 @@ Item {
             ActionButton {
                 text: qsTr("Add action")
                 iconName: "add"
-                enabled: NiriConfigService.ready("binds") && !NiriConfigService.busy
+                enabled: HyprlandConfigService.ready("binds") && !HyprlandConfigService.busy
                 onClicked: root.addAction()
             }
         }
@@ -435,7 +435,7 @@ Item {
         StyledButtonGroup {
             Layout.fillWidth: true
             currentValue: root.category
-            enabled: !NiriConfigService.busy
+            enabled: !HyprlandConfigService.busy
             model: [
                 {
                     value: "all",
@@ -535,7 +535,7 @@ Item {
                             focusPolicy: Qt.TabFocus
                             implicitWidth: 128
                             width: Math.min(implicitWidth, chips.width)
-                            enabled: !NiriConfigService.busy
+                            enabled: !HyprlandConfigService.busy
                             MouseArea {
                                 anchors.fill: parent
                                 enabled: root.recording
@@ -557,21 +557,21 @@ Item {
                                 required property var modelData
                                 text: modelData.key
                                 removable: !!modelData.id && modelData.managed
-                                removalEnabled: NiriConfigService.ready("binds") && (!root.draft
-                                                                                     || root.draftRevision
-                                                                                     === NiriConfigService.revision)
+                                removalEnabled: HyprlandConfigService.ready("binds") && (!root.draft
+                                                                                         || root.draftRevision
+                                                                                         === HyprlandConfigService.revision)
                                 removalLabel: modelData.override ? qsTr("Remove override") : qsTr("Delete")
                                 onRemoveRequested: {
                                     root.recording = false;
-                                    NiriConfigService.save({
-                                                               operation: "delete",
-                                                               id: modelData.id,
-                                                               revision: root.draft ? root.draftRevision :
-                                                                                      NiriConfigService.revision
-                                                           });
+                                    HyprlandConfigService.save({
+                                                                   operation: "delete",
+                                                                   id: modelData.id,
+                                                                   revision: root.draft ? root.draftRevision :
+                                                                                          HyprlandConfigService.revision
+                                                               });
                                 }
                                 width: Math.min(implicitWidth, chips.width)
-                                enabled: !NiriConfigService.busy
+                                enabled: !HyprlandConfigService.busy
                                 conflicting: !!root.currentBinding(modelData).collision
                                 onClicked: root.edit(row.modelData, modelData)
                             }
@@ -582,7 +582,7 @@ Item {
                                                                            === row.modelData.id)
                             width: Math.min(implicitWidth, chips.width)
                             text: row.modelData.supported ? qsTr("Not configured") : qsTr(
-                                                                "Unavailable in this niri version")
+                                                                "Unavailable in this Hyprland version")
                             color: Appearance.colors.colSubtext
                             font.pixelSize: Typography.bodyMedium.pixelSize
                             wrapMode: Text.Wrap
@@ -597,20 +597,21 @@ Item {
                         controlSize: Metrics.controlHeightS
                         iconSize: Metrics.iconS
                         visible: !row.modelData.builtin && row.modelData.chips.some(chip => chip.managed)
-                        enabled: !root.draft && NiriConfigService.ready("binds") && !NiriConfigService.busy
+                        enabled: !root.draft && HyprlandConfigService.ready("binds") &&
+                                 !HyprlandConfigService.busy
                         accessibleName: qsTr("Delete action")
-                        onClicked: NiriConfigService.save({
-                                                              operation: "delete-group",
-                                                              group: row.modelData.identity,
-                                                              revision: NiriConfigService.revision
-                                                          })
+                        onClicked: HyprlandConfigService.save({
+                                                                  operation: "delete-group",
+                                                                  group: row.modelData.identity,
+                                                                  revision: HyprlandConfigService.revision
+                                                              })
                     }
                     IconButton {
                         iconName: "add_circle"
                         controlSize: Metrics.controlHeightS
                         iconSize: Metrics.iconS
-                        enabled: row.modelData.supported && NiriConfigService.ready("binds") &&
-                                 !NiriConfigService.busy
+                        enabled: row.modelData.supported && HyprlandConfigService.ready("binds") &&
+                                 !HyprlandConfigService.busy
                         accessibleName: qsTr("Add shortcut")
                         onClicked: root.addShortcut(row.modelData)
                     }
@@ -666,7 +667,7 @@ Item {
             id: editorContent
             readonly property var bindingDraft: parent.bindingDraft
             spacing: Metrics.spacingS
-            enabled: !NiriConfigService.busy
+            enabled: !HyprlandConfigService.busy
             InlineStatusBanner {
                 Layout.fillWidth: true
                 message: root.bindingWarning(editorContent.bindingDraft)
@@ -674,7 +675,7 @@ Item {
             }
             InlineStatusBanner {
                 Layout.fillWidth: true
-                visible: root.draftRevision !== NiriConfigService.revision
+                visible: root.draftRevision !== HyprlandConfigService.revision
                 message: qsTr(
                              "Configuration changed. Cancel and reload before saving; your draft has been kept.")
             }
@@ -691,7 +692,7 @@ Item {
                 ShortcutRecorder {
                     target: keyField
                     enabled: root.recording && !root.inlineRecording && inhibitor.active
-                    keymap: NiriConfigService.snapshot.keymap || ({})
+                    keymap: HyprlandConfigService.snapshot.keymap || ({})
                     onCaptured: key => {
                         keyField.text = key;
                         root.recording = false;
@@ -699,7 +700,7 @@ Item {
                     onCancelled: root.stopRecording()
                     onFailed: reason => {
                         root.recording = false;
-                        NiriConfigService.error = reason;
+                        HyprlandConfigService.error = reason;
                     }
                 }
                 ActionButton {
@@ -804,22 +805,22 @@ Item {
                 ActionButton {
                     text: qsTr("Save")
                     filled: true
-                    enabled: NiriConfigService.ready("binds") && editorContent.bindingDraft.editable
-                             && root.draftRevision === NiriConfigService.revision && keyField.text !== ""
+                    enabled: HyprlandConfigService.ready("binds") && editorContent.bindingDraft.editable
+                             && root.draftRevision === HyprlandConfigService.revision && keyField.text !== ""
                              && actionField.text !== "" && (!editorContent.bindingDraft.parameters
                                                             || actionField.text
                                                             !== editorContent.bindingDraft.action)
                     onClicked: {
                         root.recording = false;
-                        NiriConfigService.save({
-                                                   operation: "save",
-                                                   id: editorContent.bindingDraft.id || "",
-                                                   revision: root.draftRevision,
-                                                   key: keyField.text,
-                                                   action: actionField.text,
-                                                   patch: root.patch,
-                                                   unset: root.unset
-                                               });
+                        HyprlandConfigService.save({
+                                                       operation: "save",
+                                                       id: editorContent.bindingDraft.id || "",
+                                                       revision: root.draftRevision,
+                                                       key: keyField.text,
+                                                       action: actionField.text,
+                                                       patch: root.patch,
+                                                       unset: root.unset
+                                                   });
                     }
                 }
                 ActionButton {
@@ -829,12 +830,12 @@ Item {
                 ActionButton {
                     text: editorContent.bindingDraft.override ? qsTr("Remove override") : qsTr("Delete")
                     visible: !!editorContent.bindingDraft.id && editorContent.bindingDraft.managed
-                    enabled: root.draftRevision === NiriConfigService.revision
-                    onClicked: NiriConfigService.save({
-                                                          operation: "delete",
-                                                          id: editorContent.bindingDraft.id,
-                                                          revision: root.draftRevision
-                                                      })
+                    enabled: root.draftRevision === HyprlandConfigService.revision
+                    onClicked: HyprlandConfigService.save({
+                                                              operation: "delete",
+                                                              id: editorContent.bindingDraft.id,
+                                                              revision: root.draftRevision
+                                                          })
                 }
             }
         }

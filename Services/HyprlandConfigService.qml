@@ -12,8 +12,9 @@ Singleton {
 
     readonly property string sessionDesktop: (Quickshell.env("XDG_CURRENT_DESKTOP") || Quickshell.env(
                                                   "XDG_SESSION_DESKTOP") || "").toLowerCase()
-    readonly property bool supported: sessionDesktop.indexOf("niri") !== -1 || (Quickshell.env("NIRI_SOCKET")
-                                                                                || "") !== ""
+    readonly property bool supported: sessionDesktop.indexOf("hyprland") !== -1 || (Quickshell.env(
+                                                                                        "HYPRLAND_INSTANCE_SIGNATURE")
+                                                                                    || "") !== ""
     property var snapshot: ({
                                 fragments: {},
                                 files: [],
@@ -48,8 +49,6 @@ Singleton {
     readonly property string revision: snapshot.revision || ""
     readonly property var bindings: snapshot.bindings || []
     readonly property var outputs: snapshot.outputs || []
-    readonly property string minimizeEffect: snapshot.minimizeAnimation?.effect || "scale"
-    readonly property bool minimizeAnimationsDisabled: snapshot.minimizeAnimation?.disabled === true
     signal saved
 
     function state(feature) {
@@ -74,17 +73,9 @@ Singleton {
     }
 
     function options(feature) {
-        if (feature === "hot-corners")
-            return {
-                revision: revision
-            };
-        if (feature === "minimize-animation")
-            return {
-                effect: minimizeEffect,
-                revision: revision
-            };
         if (feature === "effects")
             return {
+                enabled: PersonalizationConfig.shellBlurEnabled,
                 xray: PersonalizationConfig.shellBlurXray
             };
         if (feature === "cursor")
@@ -125,23 +116,14 @@ Singleton {
                              }));
     }
 
-    function setMinimizeEffect(effect) {
-        if (!ready("minimize-animation") || busy || ["scale", "genie"].indexOf(effect) < 0)
-            return;
-        invoke({
-                   operation: "update",
-                   feature: "minimize-animation",
-                   effect: effect,
-                   revision: revision
-               });
-    }
-
     function invoke(request) {
         if (!supported || operation.running)
             return;
         activeFeature = request.feature || "";
+        if (request.feature && !request.revision)
+            request.revision = root.revision;
         operation.writing = request.operation !== "status" && request.operation !== "catalog";
-        operation.command = ["python3", Paths.systemScriptsDir + "/niri_config.py", JSON.stringify(request)];
+        operation.command = ["python3", Paths.systemScriptsDir + "/hypr_config.py", JSON.stringify(request)];
         operation.running = true;
     }
 
@@ -173,7 +155,7 @@ Singleton {
                     }
                 }
                 if (response.fragments)
-                    root.readError = response.error || "";
+                    root.readError = response.error || (response.warnings || []).join("\n");
                 if (response.catalog) {
                     root.actionCatalog = response.catalog;
                     root.catalogChecked = true;
@@ -220,7 +202,7 @@ Singleton {
 
     FileView {
         id: actionCatalogFile
-        path: Paths.systemScriptsDir + "/niri-actions.json"
+        path: Paths.systemScriptsDir + "/hypr-actions.json"
         watchChanges: true
         onFileChanged: reload()
         onLoaded: {

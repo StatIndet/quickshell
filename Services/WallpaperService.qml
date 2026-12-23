@@ -27,10 +27,6 @@ Singleton {
     property var overviewReadyScreens: ({})
     property string lastDesktopError: ""
     property string lastOverviewError: ""
-    readonly property bool overviewBackdropRuleDetected: NiriConfigService.snapshot.overviewBackdrop === true
-    readonly property bool niriTransparentBackgroundDetected: NiriConfigService.snapshot.overviewTransparent
-                                                              === true
-    readonly property bool overviewBackdropRuleProbeComplete: NiriConfigService.revision !== ""
 
     readonly property bool busy: scanning || switching || ThemeService.generating || AwwwWallpaperService.busy
     readonly property var imageExtensions: ["jpg", "jpeg", "png", "webp", "bmp", "gif"]
@@ -461,7 +457,7 @@ Singleton {
     }
 
     function refreshOverviewBackdropRule() {
-        NiriConfigService.refresh();
+        HyprlandConfigService.refresh();
     }
 
     Component.onCompleted: {

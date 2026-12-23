@@ -46,7 +46,7 @@ Variants {
             readonly property var scene: WallpaperSceneService.scenes[root.screenKey] || null
 
             // Wallpaper renderer and DesktopCardHost bind to this exact
-            // scene object.  Card coordinates never observe Niri directly.
+            // scene object.  Card coordinates never observe the compositor directly.
             property real sceneWidth: root.width
             property real sceneHeight: root.height
 

@@ -49,15 +49,15 @@ StyledFlickable {
         x: Math.max(Metrics.pageMargin, (root.width - width) / 2)
         y: Metrics.pageMargin
         spacing: Metrics.spacingL
-        NiriSetupPrompt {
+        HyprlandSetupPrompt {
             Layout.fillWidth: true
             title: qsTr("Display configuration")
             description: ""
-            integrationState: NiriConfigService.state("outputs")
-            busy: NiriConfigService.busy && NiriConfigService.activeFeature === "outputs"
-            blocked: NiriConfigService.busy || DisplayConfigService.busy
-            error: NiriConfigService.error
-            onSetupRequested: NiriConfigService.setup("outputs")
+            integrationState: HyprlandConfigService.state("outputs")
+            busy: HyprlandConfigService.busy && HyprlandConfigService.activeFeature === "outputs"
+            blocked: HyprlandConfigService.busy || DisplayConfigService.busy
+            error: HyprlandConfigService.error
+            onSetupRequested: HyprlandConfigService.setup("outputs")
         }
         InlineStatusBanner {
             Layout.fillWidth: true
@@ -331,7 +331,7 @@ StyledFlickable {
                 text: qsTr("Apply")
                 filled: true
                 enabled: DisplayConfigService.dirty && !DisplayConfigService.busy &&
-                         !DisplayConfigService.validation && NiriConfigService.ready("outputs")
+                         !DisplayConfigService.validation && HyprlandConfigService.ready("outputs")
                 onClicked: DisplayConfigService.apply()
             }
         }

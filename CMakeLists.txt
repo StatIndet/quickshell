@@ -23,7 +23,7 @@ add_custom_command(OUTPUT "${SEARCH_CATALOG}"
     COMMAND "${Python3_EXECUTABLE}" "${CMAKE_CURRENT_SOURCE_DIR}/scripts/dev/generate-search-catalog.py"
     DEPENDS ${SEARCH_DECLARATIONS}
         "${CMAKE_CURRENT_SOURCE_DIR}/Common/settings-routes.json"
-        "${CMAKE_CURRENT_SOURCE_DIR}/scripts/system/niri-actions.json"
+        "${CMAKE_CURRENT_SOURCE_DIR}/scripts/system/hypr-actions.json"
         "${CMAKE_CURRENT_SOURCE_DIR}/scripts/dev/generate-search-catalog.py"
     VERBATIM)
 add_custom_target(search_catalog ALL DEPENDS "${SEARCH_CATALOG}")

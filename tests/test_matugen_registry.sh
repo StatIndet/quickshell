@@ -119,8 +119,8 @@ reject remove kitty
 # of the source checkout. This does not install anything on the host.
 installed="$test_root/package/etc/xdg/quickshell/clavis"
 mkdir -p "$installed/scripts"
-cp -r "$repo_root/scripts/lib" "$repo_root/scripts/theme" "$installed/scripts/"
-cp -r "$repo_root/matugen" "$installed/matugen"
+cp -R "$repo_root/scripts/lib" "$repo_root/scripts/theme" "$installed/scripts/"
+cp -R "$repo_root/matugen" "$installed/matugen"
 bash "$installed/scripts/theme/manage_matugen_templates.sh" list | jq -e --arg prefix "$installed/matugen/" 'all(.templates[] | select(.origin == "builtin"); .inputPath | startswith($prefix))' >/dev/null
 bash "$installed/scripts/theme/generate_matugen_colors.sh" --color '#aabbcc' --templates '' --mode light > /dev/null
 assert test -s "$CLAVIS_GENERATED_HOME/clavis/colors.json"

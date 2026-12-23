@@ -67,7 +67,7 @@ class CatalogTests(unittest.TestCase):
         for policy in ['parameters', 'internal', 'alias', 'settings', 'unsafe']:
             excluded = dict(self.action, search={'policy': policy})
             self.assertEqual(self.compile(actions=[excluded])['actions'], [])
-        self.assertEqual(self.compile(actions=[dict(self.action, category='niri')])['actions'], [])
+        self.assertEqual(self.compile(actions=[dict(self.action, category='hyprland')])['actions'], [])
         with self.assertRaises(ValueError): self.compile(actions=[dict(self.action, search={})])
 
     def test_shipped_catalog_is_valid_and_portable(self):

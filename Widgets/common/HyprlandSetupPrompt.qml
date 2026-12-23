@@ -19,7 +19,7 @@ ColumnLayout {
         title: qsTr("First-time setup")
         iconName: "warning"
         color: Appearance.applyAlpha(Appearance.colors.colPrimary, 0.1)
-        supportingText: root.integrationState === "unsupported" ? qsTr("Available in a niri session") :
+        supportingText: root.integrationState === "unsupported" ? qsTr("Available in a Hyprland session") :
                                                                   root.description || root.title
         trailing: ActionButton {
             text: qsTr("Set up")

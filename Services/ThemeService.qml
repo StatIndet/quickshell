@@ -18,9 +18,9 @@ Singleton {
     property bool coreReloaded: false
     property bool generating: false
     property string lastSource: ""
-    readonly property bool cursorIntegrationReady: NiriConfigService.ready("cursor")
-    readonly property string cursorLastError: NiriConfigService.error
-    readonly property bool cursorSyncBusy: NiriConfigService.busy && NiriConfigService.activeFeature
+    readonly property bool cursorIntegrationReady: HyprlandConfigService.ready("cursor")
+    readonly property string cursorLastError: HyprlandConfigService.error
+    readonly property bool cursorSyncBusy: HyprlandConfigService.busy && HyprlandConfigService.activeFeature
                                            === "cursor"
     property var availableIconThemes: [({
                                             "label": qsTr("System default"),
@@ -34,7 +34,7 @@ Singleton {
     readonly property int iconThemeRevision: IconThemeController.revision
     property string systemDefaultCursorTheme: ""
 
-    readonly property bool isNiriSession: NiriConfigService.supported
+    readonly property bool isHyprlandSession: HyprlandConfigService.supported
 
     function applyConfigToAppearance() {
         Appearance.matugenScheme = PersonalizationConfig.matugenScheme;
@@ -182,14 +182,14 @@ Singleton {
     }
 
     function applyCursorSettings() {
-        if (!root.isNiriSession || !PersonalizationConfig.ready)
+        if (!root.isHyprlandSession || !PersonalizationConfig.ready)
             return;
-        root.generateNiriCursorConfig();
+        root.generateHyprlandCursorConfig();
     }
 
-    function generateNiriCursorConfig() {
+    function generateHyprlandCursorConfig() {
         if (PersonalizationConfig.ready)
-            NiriConfigService.update("cursor");
+            HyprlandConfigService.update("cursor");
     }
 
     function generateFromWallpaper(path, templateId) {
@@ -340,7 +340,7 @@ Singleton {
     }
 
     function refreshCursorIntegrationState() {
-        NiriConfigService.refresh();
+        HyprlandConfigService.refresh();
     }
 
     Process {

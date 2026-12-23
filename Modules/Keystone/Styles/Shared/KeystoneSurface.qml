@@ -196,7 +196,7 @@ Variants {
         }
 
         PanelWindow {
-            // Niri focuses newly mapped OnDemand surfaces. Keep that mapping
+            // Keep the keyboard surface mapping
             // separate from the visible island so expansion never drops a frame.
             // After a desktop click, neither window requests focus again.
             visible: root.keyboardInteractionActive && !keystoneWindow.sidebarHasPriority

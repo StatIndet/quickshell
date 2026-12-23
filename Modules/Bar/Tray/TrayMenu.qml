@@ -56,7 +56,7 @@ PopupWindow {
 
     visible: false
     color: "transparent"
-    grabFocus: ThemeService.isNiriSession
+    grabFocus: ThemeService.isHyprlandSession
     implicitWidth: popupBackground.implicitWidth + root.padding * 2
     implicitHeight: popupBackground.implicitHeight + root.padding * 2
     onVisibleChanged: {
@@ -86,7 +86,7 @@ PopupWindow {
     }
 
     PanelWindow {
-        visible: root.visible && ThemeService.isNiriSession
+        visible: root.visible && ThemeService.isHyprlandSession
         screen: root.screen
         color: "transparent"
         exclusiveZone: 0

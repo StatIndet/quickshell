@@ -15,21 +15,6 @@ set_tests_properties(icon_theme_controller_tests PROPERTIES
     ENVIRONMENT "QT_QPA_PLATFORM=offscreen;QT_QPA_PLATFORMTHEME="
 )
 
-# These are black-box checks for the shell-owned configuration writers.  They
-# exercise their generated output and validation behavior; source layout is
-# intentionally not part of the CTest suite.
-add_test(
-    NAME niri_cursor_config_tests
-    COMMAND ${BASH_EXECUTABLE}
-        ${CLAVIS_SOURCE_ROOT}/tests/test_niri_cursor_config.sh
-)
-
-add_test(
-    NAME manage_niri_effects_tests
-    COMMAND ${BASH_EXECUTABLE}
-        ${CLAVIS_SOURCE_ROOT}/tests/test_manage_niri_effects.sh
-)
-
 add_test(
     NAME matugen_registry_tests
     COMMAND ${BASH_EXECUTABLE}
@@ -133,7 +118,7 @@ target_link_libraries(i18n_manager_tests PRIVATE
 add_test(NAME i18n_manager_tests COMMAND i18n_manager_tests)
 
 find_package(Python3 REQUIRED COMPONENTS Interpreter)
-add_test(NAME niri_config_contracts COMMAND ${Python3_EXECUTABLE} ${CLAVIS_SOURCE_ROOT}/tests/test_niri_config.py)
+add_test(NAME hypr_config_contracts COMMAND ${Python3_EXECUTABLE} ${CLAVIS_SOURCE_ROOT}/tests/test_hypr_config.py)
 
 qt_add_executable(device_state_tests device_state_test.cpp)
 target_link_libraries(device_state_tests PRIVATE ClavisRuntimeCore Qt6::Core Qt6::Test)

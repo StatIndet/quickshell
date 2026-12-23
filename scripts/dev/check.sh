@@ -66,7 +66,7 @@ for file in "${files[@]}"; do
         core/*|CMakeLists.txt|VERSION|*.cmake|tests/qml/*|scripts/release.py|scripts/install/*|install.sh|tests/test_release.py|tests/test_installer.py|packaging/*) native=true ;;
     esac
     case ${file} in
-        Common/settings-routes.json|Common/generated/SearchCatalog.js|Modules/ControlCenter/*.qml|scripts/system/niri-actions.json|scripts/dev/generate-search-catalog.py|tests/test_search_catalog.py) catalog=true ;;
+        Common/settings-routes.json|Common/generated/SearchCatalog.js|Modules/ControlCenter/*.qml|scripts/system/hypr-actions.json|scripts/dev/generate-search-catalog.py|tests/test_search_catalog.py) catalog=true ;;
     esac
     [[ -f ${file} ]] || continue
     case ${file} in
@@ -97,25 +97,25 @@ if (( ${#python_files[@]} )); then
     step python-syntax python3 -c 'import pathlib, sys; [compile(pathlib.Path(p).read_bytes(), p, "exec") for p in sys.argv[1:]]' "${python_files[@]}"
 fi
 # Existing black-box script tests need no CMake/native build.
-for test_name in niri_cursor_config manage_niri_effects matugen_registry; do
-    run_test=false
-    [[ ${scope} != all ]] || run_test=true
+if ! ${native}; then
+    matugen_test=false
+    hypr_config_test=false
+    display_test=false
     for file in "${files[@]}"; do
-        case "${test_name}:${file}" in
-            niri_cursor_config:scripts/theme/write_niri_cursor_config.sh|niri_cursor_config:tests/test_niri_cursor_config.sh|\
-            manage_niri_effects:scripts/system/manage-niri-effects.sh|manage_niri_effects:tests/test_manage_niri_effects.sh|\
-            matugen_registry:scripts/theme/*|matugen_registry:scripts/lib/matugen-registry.sh|matugen_registry:tests/test_matugen_registry.sh|\
-            *:scripts/lib/clavis-paths.sh|*:scripts/system/manage-niri-fragment.sh|*:tests/fixtures/*) run_test=true ;;
+        case "${file}" in
+            scripts/theme/*|scripts/lib/matugen-registry.sh|tests/test_matugen_registry.sh|scripts/lib/clavis-paths.sh) matugen_test=true ;;
+            scripts/system/hypr*.py|tests/test_hypr_config.py) hypr_config_test=true; display_test=true ;;
+            scripts/system/display_preview.py|tests/test_display_preview.py|tests/fixtures/hyprctl) display_test=true ;;
         esac
     done
-    if ${run_test} && ! ${native}; then
-        if [[ ${test_name} == matugen_registry ]]; then
-            require matugen matugen
-            require jq jq
-        fi
-        step "${test_name}" bash "tests/test_${test_name}.sh"
+    if ${matugen_test}; then
+        require matugen matugen
+        require jq jq
+        step matugen_registry bash tests/test_matugen_registry.sh
     fi
-done
+    if ${hypr_config_test}; then step hypr_config python3 tests/test_hypr_config.py; fi
+    if ${display_test}; then step display_preview python3 tests/test_display_preview.py; fi
+fi
 if ${catalog} && ! ${native}; then
     step search-catalog python3 "${script_dir}/generate-search-catalog.py"
     step search-catalog-contracts python3 tests/test_search_catalog.py

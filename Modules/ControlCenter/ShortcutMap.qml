@@ -8,7 +8,7 @@ import Quickshell.Wayland
 import qs.Common
 import qs.Services
 import qs.Widgets.common
-import "../../Common/NiriActionNames.js" as ActionNames
+import "../../Common/HyprlandActionNames.js" as ActionNames
 
 PanelWindow {
     id: root
@@ -30,9 +30,9 @@ PanelWindow {
 
     readonly property var entries: {
         const names = {};
-        NiriConfigService.actionCatalog.forEach(action => names[action.expression + ";"]
-                                                          = ActionNames.translated(action.name));
-        return NiriConfigService.bindings.map(binding => ({
+        HyprlandConfigService.actionCatalog.forEach(action => names[action.expression + ";"]
+                                                              = ActionNames.translated(action.name));
+        return HyprlandConfigService.bindings.map(binding => ({
             key: binding.key,
             category: root.category(binding.action),
             name: binding.props["hotkey-overlay-title"] || names[binding.group] || root.actionName(
@@ -80,7 +80,7 @@ PanelWindow {
         if (knownCommand)
         return knownCommand;
         const command = expression.split(/\s/)[0];
-        const entry = NiriConfigService.actionCatalog.find(action => action.category === "niri"
+        const entry = HyprlandConfigService.actionCatalog.find(action => action.category === "Hyprland"
         && action.expression.split(/\s/)[0] === command);
         if (entry) {
         const argumentsText = expression.substring(command.length).replace(/;\s*$/, "").trim();
@@ -109,7 +109,7 @@ PanelWindow {
     };
         return value.split("+").map(key => {
         if (key.toLowerCase() === "mod")
-        return NiriConfigService.snapshot.modKey || "Super";
+        return HyprlandConfigService.snapshot.modKey || "Super";
         return aliases[key.toLowerCase()] || key;
     });
     }
@@ -162,8 +162,8 @@ PanelWindow {
     }
         InlineStatusBanner {
         Layout.fillWidth: true
-        visible: NiriConfigService.error.length > 0
-        message: NiriConfigService.error
+        visible: HyprlandConfigService.error.length > 0
+        message: HyprlandConfigService.error
         tone: "error"
     }
         Text {

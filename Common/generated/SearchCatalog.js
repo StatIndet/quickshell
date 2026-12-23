@@ -1275,11 +1275,7 @@ var catalog = {
         "bounce",
         "recent",
         "indicators",
-        "pin",
-        "minimize",
-        "animation",
-        "genie",
-        "scale"
+        "pin"
       ],
       "anchor": true,
       "context": "DockPage",
@@ -1939,19 +1935,6 @@ var catalog = {
       "route": "wallpaper",
       "source": "WallpaperPage.qml",
       "title": "Parallax effects"
-    },
-    {
-      "aliases": [],
-      "anchor": true,
-      "context": "WallpaperPage",
-      "icon": "wallpaper",
-      "id": "wallpaper.section.overview-background",
-      "path": [
-        "wallpaper"
-      ],
-      "route": "wallpaper",
-      "source": "WallpaperPage.qml",
-      "title": "Overview background"
     }
   ]
 };
@@ -2050,7 +2033,6 @@ function title(id) {
     case "wallpaper.section.current-wallpaper": return qsTranslate("WallpaperPage", "Current wallpaper");
     case "wallpaper.section.transition": return qsTranslate("WallpaperPage", "Transition");
     case "wallpaper.section.parallax-effects": return qsTranslate("WallpaperPage", "Parallax effects");
-    case "wallpaper.section.overview-background": return qsTranslate("WallpaperPage", "Overview background");
     case "clavis:lock:open": return qsTranslate("SpotlightActions", "Lock screen");
     case "clavis:spotlight:search": return qsTranslate("SpotlightActions", "Search");
     case "clavis:spotlight:web": return qsTranslate("SpotlightActions", "Web search");
