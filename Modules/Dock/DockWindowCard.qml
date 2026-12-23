@@ -97,6 +97,7 @@ Button {
                 clip: true
                 ScreencopyView {
                     id: preview
+                    visible: !!captureSource && hasContent
                     anchors.fill: parent
                     captureSource: root.showThumbnail ? WindowPreviewService.sourceFor(root.windowData.id) :
                                                         null
@@ -106,7 +107,7 @@ Button {
                 Text {
                     anchors.fill: parent
                     anchors.margins: 4
-                    visible: !preview.hasContent
+                    visible: !preview.visible
                     text: root.minimized ? qsTr("Minimized") : qsTr("Preview unavailable")
                     textFormat: Text.PlainText
                     font.family: Fonts.ui

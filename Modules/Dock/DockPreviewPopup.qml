@@ -154,7 +154,7 @@ Item {
                 width: root.rowLayout.cardWidth
                 showThumbnail: root.visible && root.thumbnails
                 onActivated: {
-                    DockService.focusWindow(modelData.id, root.outputName);
+                    DockService.focusWindow(modelData.id);
                     root.dismissed();
                 }
                 onCloseRequested: DockService.closeWindow(modelData.id)
@@ -217,7 +217,7 @@ Item {
                             checkable: true
                             checked: !!modelData.isFocused
                             onTriggered: {
-                                DockService.focusWindow(modelData.id, root.outputName);
+                                DockService.focusWindow(modelData.id);
                                 root.dismissed();
                             }
                         }

@@ -319,7 +319,7 @@
     <name>ActiveWindow</name>
     <message>
         <location filename="../Modules/Bar/ActiveWindow/ActiveWindow.qml" line="15"/>
-        <location filename="../Modules/Bar/ActiveWindow/ActiveWindow.qml" line="19"/>
+        <location filename="../Modules/Bar/ActiveWindow/ActiveWindow.qml" line="20"/>
         <source>Desktop</source>
         <translation>桌面</translation>
     </message>
@@ -564,7 +564,7 @@
     <name>ApplicationService</name>
     <message>
         <location filename="../Services/ApplicationService.qml" line="32"/>
-        <location filename="../Services/DockService.qml" line="186"/>
+        <location filename="../Services/DockService.qml" line="184"/>
         <source>Space</source>
         <translation>空白佔位</translation>
     </message>
@@ -576,7 +576,7 @@
     </message>
     <message>
         <location filename="../Services/ApplicationService.qml" line="41"/>
-        <location filename="../Services/DockService.qml" line="185"/>
+        <location filename="../Services/DockService.qml" line="183"/>
         <source>Small Space</source>
         <translation>窄間距</translation>
     </message>
@@ -4120,43 +4120,43 @@ Scroll to adjust</source>
 <context>
     <name>DockService</name>
     <message>
-        <location filename="../Services/DockService.qml" line="464"/>
+        <location filename="../Services/DockService.qml" line="456"/>
         <source>Dock settings cannot be saved because the configuration directory is unavailable.</source>
         <translation>設定目錄無法使用，因此無法儲存 Dock 設定。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="481"/>
+        <location filename="../Services/DockService.qml" line="473"/>
         <source>Dock settings could not be read. The existing file is preserved; changes apply to this session only.</source>
         <translation>無法讀取 Dock 設定。已保留原始檔案，變更僅套用於本次工作階段。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="489"/>
+        <location filename="../Services/DockService.qml" line="481"/>
         <source>Dock settings could not be opened. Changes apply to this session only.</source>
         <translation>無法開啟 Dock 設定。變更僅套用於本次工作階段。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="494"/>
+        <location filename="../Services/DockService.qml" line="486"/>
         <source>Dock settings could not be saved. Changes apply to this session only.</source>
         <translation>無法儲存 Dock 設定。變更僅套用於本次工作階段。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="234"/>
+        <location filename="../Services/DockService.qml" line="232"/>
         <source>Trash</source>
         <translation>垃圾桶</translation>
     </message>
     <message>
         <location filename="../Modules/Dock/DockFilePopup.qml" line="155"/>
-        <location filename="../Services/DockService.qml" line="252"/>
+        <location filename="../Services/DockService.qml" line="250"/>
         <source>This file or folder is unavailable.</source>
         <translation>此檔案或資料夾無法使用。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="452"/>
+        <location filename="../Services/DockService.qml" line="444"/>
         <source>Some files could not be processed.</source>
         <translation>部分檔案無法處理。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="452"/>
+        <location filename="../Services/DockService.qml" line="444"/>
         <source>The file operation failed.</source>
         <translation>檔案操作失敗。</translation>
     </message>
@@ -4197,32 +4197,32 @@ Scroll to adjust</source>
         <translation>關閉視窗</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="110"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
         <source>Preview unavailable</source>
         <translation>預覽無法使用</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="110"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
         <source>Minimized</source>
         <translation>已最小化</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="143"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="144"/>
         <source>Previous track</source>
         <translation>上一首</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="152"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
         <source>Pause</source>
         <translation>暫停</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="152"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
         <source>Play</source>
         <translation>播放</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="161"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="162"/>
         <source>Next track</source>
         <translation>下一首</translation>
     </message>
@@ -6826,23 +6826,23 @@ Temperature: %4</source>
 <context>
     <name>HyprlandConfigService</name>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="31"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="27"/>
         <source>Unable to check configuration</source>
         <translation>無法檢查設定</translation>
     </message>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="32"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="28"/>
         <source>Configuration is invalid</source>
         <translation>設定無效</translation>
     </message>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="35"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="31"/>
         <source>Configuration is not writable</source>
         <translation>設定無法寫入</translation>
     </message>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="29"/>
-        <location filename="../Services/HyprlandConfigService.qml" line="150"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="25"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="146"/>
         <source>Unable to save changes</source>
         <translation>無法儲存變更</translation>
     </message>
@@ -12938,17 +12938,17 @@ Scroll to adjust; click to open sound</source>
 <context>
     <name>WallpaperPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="568"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="550"/>
         <source>%1 FPS</source>
         <translation>%1 FPS</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="617"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="599"/>
         <source>Step %1</source>
         <translation>步長 %1</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="38"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="37"/>
         <source>Global</source>
         <translation>全局</translation>
     </message>
@@ -12973,43 +12973,43 @@ Scroll to adjust; click to open sound</source>
         <translation>清除桌布</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="246"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="228"/>
         <source>Pause</source>
         <translation>暫停</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="246"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="228"/>
         <source>Play</source>
         <translation>播放</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="250"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="232"/>
         <source>Reverse</source>
         <translation>倒放</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="254"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="236"/>
         <source>Flip</source>
         <translation>翻轉</translation>
     </message>
     <message>
         <location filename="../Common/generated/SearchCatalog.js" line="2032"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="311"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="293"/>
         <source>Desktop wallpaper manager</source>
         <translation>桌面壁紙管理器</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="304"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="286"/>
         <source>Select an image wallpaper before switching to awww</source>
         <translation>請先選擇圖片桌布，再切換到 awww</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="307"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="289"/>
         <source>The awww or awww-daemon command is missing</source>
         <translation>缺少 awww 或 awww-daemon 命令</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="308"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="290"/>
         <source>Detecting awww…</source>
         <translation>正在檢測 awww…</translation>
     </message>
@@ -13019,38 +13019,38 @@ Scroll to adjust; click to open sound</source>
         <translation>當前桌布</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="364"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="346"/>
         <source>No wallpaper selected</source>
         <translation>未選擇桌布</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="391"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="373"/>
         <source>Previous</source>
         <translation>上一張</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="394"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="376"/>
         <source>Random</source>
         <translation>隨機</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="397"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="379"/>
         <source>Next</source>
         <translation>下一張</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="428"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="432"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="410"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="414"/>
         <source>Per-monitor wallpapers</source>
         <translation>每個顯示器獨立桌布</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="442"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="424"/>
         <source>Select output</source>
         <translation>選擇輸出</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="443"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="425"/>
         <source>Desktop wallpaper output</source>
         <translation>桌面壁紙輸出</translation>
     </message>
@@ -13060,68 +13060,68 @@ Scroll to adjust; click to open sound</source>
         <translation>過渡效果</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="477"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="459"/>
         <source>Transition type</source>
         <translation>轉場類型</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="560"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="542"/>
         <source>awww FPS</source>
         <translation>awww FPS</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="584"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="566"/>
         <source>awww transition FPS</source>
         <translation>awww 轉場 FPS</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="592"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="574"/>
         <source>The none transition does not use FPS.</source>
         <translation>none 轉場不會使用 FPS。</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="592"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="574"/>
         <source>Independent FPS is available only with awww.</source>
         <translation>獨立 FPS 僅適用於 awww。</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="609"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="591"/>
         <source>Transition step</source>
         <translation>過渡步長</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="633"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="615"/>
         <source>awww transition step</source>
         <translation>awww 過渡步長</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="656"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="638"/>
         <source>Transition duration</source>
         <translation>過渡時間</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="682"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="664"/>
         <source>Wallpaper transition duration</source>
         <translation>桌布過渡時間</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="689"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="671"/>
         <source>The current transition does not use duration.</source>
         <translation>目前轉場不使用持續時間。</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="707"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="689"/>
         <source>Easing curve</source>
         <translation>緩動曲線</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="766"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="771"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="748"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="753"/>
         <source>Edit Bézier curve</source>
         <translation>編輯貝塞爾</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="794"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="776"/>
         <source>The current transition does not use an easing curve.</source>
         <translation>目前轉場不使用緩動曲線。</translation>
     </message>
@@ -13131,36 +13131,36 @@ Scroll to adjust; click to open sound</source>
         <translation>視差效果</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="823"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="828"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="805"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="810"/>
         <source>Vertical parallax</source>
         <translation>垂直視差</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="835"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="852"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="817"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="834"/>
         <source>Follow workspaces</source>
         <translation>隨工作區移動</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="859"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="841"/>
         <source>Enable vertical parallax first.</source>
         <translation>需要先啟用垂直視差。</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="866"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="871"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="848"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="853"/>
         <source>Follow sidebars</source>
         <translation>隨側邊欄移動</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="882"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="896"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="864"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="878"/>
         <source>Wallpaper scale</source>
         <translation>桌布縮放</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="904"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="886"/>
         <source>Desktop parallax is available only with Quickshell.</source>
         <translation>桌面視差僅適用於 Quickshell。</translation>
     </message>
@@ -14169,15 +14169,15 @@ Scroll to adjust; click to open sound</source>
     <name>Workspaces</name>
     <message>
         <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="104"/>
-        <source>Workspace </source>
-        <translation>工作區 </translation>
+        <source>Workspace %1
+Windows: %2</source>
+        <translation>工作區 %1
+視窗數：%2</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="104"/>
-        <source>
-Windows: </source>
-        <translation>
-視窗: </translation>
+        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="106"/>
+        <source>Workspace %1</source>
+        <translation>工作區 %1</translation>
     </message>
 </context>
 <context>

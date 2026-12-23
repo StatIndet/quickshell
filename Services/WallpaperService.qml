@@ -456,14 +456,9 @@ Singleton {
         root.settingsRevision += 1;
     }
 
-    function refreshOverviewBackdropRule() {
-        HyprlandConfigService.refresh();
-    }
-
     Component.onCompleted: {
         root.refreshFromConfig();
         root.scan();
-        root.refreshOverviewBackdropRule();
     }
 
     Connections {

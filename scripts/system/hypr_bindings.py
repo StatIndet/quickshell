@@ -1,6 +1,7 @@
 """Convert structured shortcut actions to Hyprland Lua dispatchers."""
 
 import ctypes
+import hashlib
 import json
 import os
 import shlex
@@ -82,9 +83,16 @@ def key_spec(key):
     key_identity(key)
     parts = key.split("+")
     aliases = {"mod": "SUPER", "win": "SUPER", "control": "CTRL"}
-    return " + ".join(
-        [aliases.get(x.lower(), x.upper()) for x in parts[:-1]] + [parts[-1]]
-    )
+    buttons = {
+        "mouseleft": 272,
+        "mouseright": 273,
+        "mousemiddle": 274,
+        "mouseback": 275,
+        "mouseforward": 276,
+    }
+    button = buttons.get(parts[-1].lower())
+    key = f"mouse:{button}" if button else parts[-1]
+    return " + ".join([aliases.get(x.lower(), x.upper()) for x in parts[:-1]] + [key])
 
 
 def dispatcher(action):
@@ -162,19 +170,28 @@ def runtime(rows):
         if ident in managed:
             managed.remove(ident)
             continue
-        cmd = item.get("arg", "")
+        # Lua dispatchers expose an opaque index as "arg". Never turn it or
+        # a user-provided description into a command. Require a new action.
+        cmd = item.get("arg", "") if item.get("dispatcher") == "exec" else ""
         action = (
-            "spawn-sh " + json.dumps(cmd)
-            if item.get("dispatcher") == "exec" and cmd
-            else item.get("description") or item.get("dispatcher") or key
+            "spawn-sh " + json.dumps(cmd, ensure_ascii=False)
+            if cmd
+            else item.get("dispatcher") or key
         )
+        fingerprint = hashlib.sha256(
+            json.dumps(item, sort_keys=True).encode()
+        ).hexdigest()
         result.append(
             dict(
-                id="external:" + ident,
+                id="external:" + fingerprint,
                 key=key,
                 action=action,
                 managed=False,
-                editable=action.startswith("spawn-sh "),
+                editable=not any(
+                    item.get(flag)
+                    for flag in ("release", "longPress", "non_consuming", "catch_all")
+                ),
+                parameters=not bool(cmd),
                 source="Hyprland",
                 props={
                     "hotkey-overlay-title": item.get("description", ""),
@@ -224,6 +241,8 @@ def edit(rows, request):
     override = bool(old and (old in external or old.get("override")))
     if override and key_identity(old["key"]) != ident:
         raise ValueError("Remove the override before changing the key")
+    if old and old.get("parameters") and request["action"] == old["action"]:
+        raise ValueError("Provide an explicit replacement action for this Lua binding")
     props = dict(old["props"] if old else {})
     props.update(request.get("patch", {}))
     for k in request.get("unset", []):

@@ -100,13 +100,17 @@ def main_path(request):
     path = Path(os.getenv("CLAVIS_HYPR_CONFIG") or home / "hypr/hyprland.lua")
     signature = os.getenv("HYPRLAND_INSTANCE_SIGNATURE")
     if signature:
-        lock = Path(os.environ["XDG_RUNTIME_DIR"]) / "hypr" / signature / "hyprland.lock"
+        lock = (
+            Path(os.environ["XDG_RUNTIME_DIR"]) / "hypr" / signature / "hyprland.lock"
+        )
+        if not lock.exists() and not os.getenv("CLAVIS_HYPR_CONFIG"):
+            raise ValueError("Cannot identify the active Hyprland instance")
         if lock.exists():
             pid = int(read_text(lock).splitlines()[0])
             args = Path(f"/proc/{pid}/cmdline").read_bytes().decode().split("\0")
             for i, arg in enumerate(args):
-                if arg in ("--config", "-c"):
-                    actual = Path(args[i + 1])
+                if arg in ("--config", "-c") or arg.startswith("--config="):
+                    actual = Path(arg.split("=", 1)[1] if "=" in arg else args[i + 1])
                     if not actual.is_absolute():
                         raise ValueError(
                             "Cannot resolve relative compositor configuration"
@@ -374,6 +378,10 @@ def mutate(request):
                     replace_file(path, old)
             reload_config()
             raise
+    # The guardian verifies persisted monitor state. Unrelated shortcut
+    # queries must not turn a successful write into an untracked failure.
+    if feature == "outputs" and not setup:
+        return {"schemaVersion": 1}
     return status(request)
 
 

@@ -96,14 +96,15 @@ TopBarPill {
                     anchors.fill: parent
                     hoverEnabled: true
                     cursorShape: Qt.PointingHandCursor
-                    onClicked: HyprlandService.focusWorkspaceById(modelData.id)
+                    onClicked: HyprlandService.focusWorkspaceById(delegateRoot.modelData.id)
                 }
 
                 PopupToolTip {
                     extraVisibleCondition: mouseArea.containsMouse
-                    text: qsTr("Workspace ") + modelData.id + (delegateRoot.hasWindows ? qsTr("\nWindows: ")
-                                                                                         + modelData.windowCount :
-                                                                                         "")
+                    text: delegateRoot.hasWindows ? qsTr("Workspace %1\nWindows: %2").arg(
+                                                        delegateRoot.modelData.name).arg(
+                                                        delegateRoot.modelData.windowCount) : qsTr(
+                                                        "Workspace %1").arg(delegateRoot.modelData.name)
                 }
             }
         }

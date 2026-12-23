@@ -16,8 +16,6 @@ Singleton {
     readonly property bool supportsThumbnails: WindowPreviewService.supported
     readonly property bool showThumbnails: root._options.showThumbnails
     readonly property int previewSize: root._options.previewSize
-    readonly property bool supportsMinimize: false
-    readonly property bool supportsMinimizeEffects: false
     property alias model: entries
     readonly property var pinnedEntries: root._pinned
     readonly property int pinnedAppCount: root._pinned.filter(entry => !DockModel.isFile(entry)).length
@@ -255,10 +253,8 @@ Singleton {
             return ApplicationService.openUrl(entry.kind === "trash" ? "trash:///" : entry.url);
         }
         const windows = root.windowsFor(key);
-        const choice = DockModel.activation(windows, root.supportsMinimize);
-        const success = choice.action === "launch" ? root.launch(key) : choice.action === "minimize"
-                                                     ? root.minimizeWindow(choice.id) : root.focusWindow(
-                                                           choice.id, outputName);
+        const choice = DockModel.activation(windows, false);
+        const success = choice.action === "launch" ? root.launch(key) : root.focusWindow(choice.id);
         if (success)
             root.activated(key);
         return success;
@@ -287,17 +283,13 @@ Singleton {
         return true;
     }
 
-    function focusWindow(id, outputName) {
+    function focusWindow(id) {
         if (!HyprlandService.connected || WindowPreviewService.suspended)
             return false;
         const window = HyprlandService.windowById(id);
         if (!window || !window.id)
             return false;
         return HyprlandService.focusWindow(id);
-    }
-
-    function minimizeWindow(id) {
-        return false;
     }
 
     function closeWindow(id) {

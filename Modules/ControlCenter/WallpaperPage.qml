@@ -20,7 +20,6 @@ StyledFlickable {
     contentHeight: contentColumn.y + contentColumn.implicitHeight + 20
 
     property string selectedDesktopOutput: ""
-    property string selectedOverviewOutput: ""
     readonly property bool desktopUsesAwww: PersonalizationConfig.desktopWallpaperBackend === "awww"
     readonly property bool awwwStepSupported: AwwwWallpaperService.supportsStep(
                                                   PersonalizationConfig.awwwDesktopTransitionType)
@@ -47,8 +46,6 @@ StyledFlickable {
         return result;
     }
     readonly property string currentWallpaperPath: WallpaperService.wallpaperForScreen(selectedDesktopOutput)
-    readonly property string currentOverviewPath: WallpaperService.overviewWallpaperForScreen(
-                                                      selectedOverviewOutput)
     readonly property bool currentWallpaperIsColor: WallpaperService.isColorSource(currentWallpaperPath)
     readonly property bool currentWallpaperIsImage: WallpaperService.isImagePath(currentWallpaperPath)
     readonly property string currentDesktopFillMode: selectedDesktopOutput !== ""
@@ -67,8 +64,6 @@ StyledFlickable {
     readonly property real pageContentWidth: 600
     property real fillModeGroupRestingWidth: 0
 
-    Component.onCompleted: WallpaperService.refreshOverviewBackdropRule()
-
     function chooseWallpaperFile() {
         const base = root.currentWallpaperIsImage ? WallpaperService.parentFolder(root.currentWallpaperPath) :
                                                     PersonalizationConfig.wallpaperFolder;
@@ -82,20 +77,7 @@ StyledFlickable {
     function closeChildWindows() {
         wallpaperFileBrowser.dismiss();
         wallpaperColorPicker.close();
-        overviewFileBrowser.dismiss();
-        overviewColorPicker.close();
         bezierCurveLayerEditor.dismiss();
-    }
-
-    function chooseOverviewFile() {
-        const source = root.currentOverviewPath;
-        const base = WallpaperService.isImagePath(source) ? WallpaperService.parentFolder(source) :
-                                                            PersonalizationConfig.wallpaperFolder;
-        overviewFileBrowser.openAt(base || PersonalizationConfig.wallpaperFolder);
-    }
-
-    function chooseOverviewColor() {
-        overviewColorPicker.showFor("overview", root.selectedOverviewOutput);
     }
 
     function desktopFillModeOptionEnabled(value, usesAwww) {
@@ -926,18 +908,6 @@ StyledFlickable {
 
     WallpaperColorPicker {
         id: wallpaperColorPicker
-        parentModal: root.parentModal
-    }
-
-    WallpaperFileBrowser {
-        id: overviewFileBrowser
-        parentModal: root.parentModal
-        startPath: PersonalizationConfig.wallpaperFolder
-        onFileSelected: path => WallpaperService.setOverviewWallpaper(path, root.selectedOverviewOutput)
-    }
-
-    WallpaperColorPicker {
-        id: overviewColorPicker
         parentModal: root.parentModal
     }
 

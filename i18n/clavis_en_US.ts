@@ -319,7 +319,7 @@
     <name>ActiveWindow</name>
     <message>
         <location filename="../Modules/Bar/ActiveWindow/ActiveWindow.qml" line="15"/>
-        <location filename="../Modules/Bar/ActiveWindow/ActiveWindow.qml" line="19"/>
+        <location filename="../Modules/Bar/ActiveWindow/ActiveWindow.qml" line="20"/>
         <source>Desktop</source>
         <translation>Desktop</translation>
     </message>
@@ -564,7 +564,7 @@
     <name>ApplicationService</name>
     <message>
         <location filename="../Services/ApplicationService.qml" line="32"/>
-        <location filename="../Services/DockService.qml" line="186"/>
+        <location filename="../Services/DockService.qml" line="184"/>
         <source>Space</source>
         <translation>Space</translation>
     </message>
@@ -576,7 +576,7 @@
     </message>
     <message>
         <location filename="../Services/ApplicationService.qml" line="41"/>
-        <location filename="../Services/DockService.qml" line="185"/>
+        <location filename="../Services/DockService.qml" line="183"/>
         <source>Small Space</source>
         <translation>Small Space</translation>
     </message>
@@ -4121,43 +4121,43 @@ Scroll to adjust</translation>
 <context>
     <name>DockService</name>
     <message>
-        <location filename="../Services/DockService.qml" line="464"/>
+        <location filename="../Services/DockService.qml" line="456"/>
         <source>Dock settings cannot be saved because the configuration directory is unavailable.</source>
         <translation>Dock settings cannot be saved because the configuration directory is unavailable.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="481"/>
+        <location filename="../Services/DockService.qml" line="473"/>
         <source>Dock settings could not be read. The existing file is preserved; changes apply to this session only.</source>
         <translation>Dock settings could not be read. The existing file is preserved; changes apply to this session only.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="489"/>
+        <location filename="../Services/DockService.qml" line="481"/>
         <source>Dock settings could not be opened. Changes apply to this session only.</source>
         <translation>Dock settings could not be opened. Changes apply to this session only.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="494"/>
+        <location filename="../Services/DockService.qml" line="486"/>
         <source>Dock settings could not be saved. Changes apply to this session only.</source>
         <translation>Dock settings could not be saved. Changes apply to this session only.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="234"/>
+        <location filename="../Services/DockService.qml" line="232"/>
         <source>Trash</source>
         <translation>Trash</translation>
     </message>
     <message>
         <location filename="../Modules/Dock/DockFilePopup.qml" line="155"/>
-        <location filename="../Services/DockService.qml" line="252"/>
+        <location filename="../Services/DockService.qml" line="250"/>
         <source>This file or folder is unavailable.</source>
         <translation>This file or folder is unavailable.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="452"/>
+        <location filename="../Services/DockService.qml" line="444"/>
         <source>Some files could not be processed.</source>
         <translation>Some files could not be processed.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="452"/>
+        <location filename="../Services/DockService.qml" line="444"/>
         <source>The file operation failed.</source>
         <translation>The file operation failed.</translation>
     </message>
@@ -4198,32 +4198,32 @@ Scroll to adjust</translation>
         <translation>Close window</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="110"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
         <source>Preview unavailable</source>
         <translation>Preview unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="110"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
         <source>Minimized</source>
         <translation>Minimized</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="143"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="144"/>
         <source>Previous track</source>
         <translation>Previous track</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="152"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
         <source>Pause</source>
         <translation>Pause</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="152"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
         <source>Play</source>
         <translation>Play</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="161"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="162"/>
         <source>Next track</source>
         <translation>Next track</translation>
     </message>
@@ -6828,23 +6828,23 @@ Temperature: %4</translation>
 <context>
     <name>HyprlandConfigService</name>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="31"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="27"/>
         <source>Unable to check configuration</source>
         <translation>Unable to check configuration</translation>
     </message>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="32"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="28"/>
         <source>Configuration is invalid</source>
         <translation>Configuration is invalid</translation>
     </message>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="35"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="31"/>
         <source>Configuration is not writable</source>
         <translation>Configuration is not writable</translation>
     </message>
     <message>
-        <location filename="../Services/HyprlandConfigService.qml" line="29"/>
-        <location filename="../Services/HyprlandConfigService.qml" line="150"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="25"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="146"/>
         <source>Unable to save changes</source>
         <translation>Unable to save changes</translation>
     </message>
@@ -12949,17 +12949,17 @@ Scroll to adjust; click to open sound</translation>
 <context>
     <name>WallpaperPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="568"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="550"/>
         <source>%1 FPS</source>
         <translation>%1 FPS</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="617"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="599"/>
         <source>Step %1</source>
         <translation>Step %1</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="38"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="37"/>
         <source>Global</source>
         <translation>Global</translation>
     </message>
@@ -12984,43 +12984,43 @@ Scroll to adjust; click to open sound</translation>
         <translation>Clear wallpaper</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="246"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="228"/>
         <source>Pause</source>
         <translation>Pause</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="246"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="228"/>
         <source>Play</source>
         <translation>Play</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="250"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="232"/>
         <source>Reverse</source>
         <translation>Reverse</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="254"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="236"/>
         <source>Flip</source>
         <translation>Flip</translation>
     </message>
     <message>
         <location filename="../Common/generated/SearchCatalog.js" line="2032"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="311"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="293"/>
         <source>Desktop wallpaper manager</source>
         <translation>Desktop wallpaper manager</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="304"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="286"/>
         <source>Select an image wallpaper before switching to awww</source>
         <translation>Select an image wallpaper before switching to awww</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="307"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="289"/>
         <source>The awww or awww-daemon command is missing</source>
         <translation>The awww or awww-daemon command is missing</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="308"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="290"/>
         <source>Detecting awww…</source>
         <translation>Detecting awww…</translation>
     </message>
@@ -13030,38 +13030,38 @@ Scroll to adjust; click to open sound</translation>
         <translation>Current wallpaper</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="364"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="346"/>
         <source>No wallpaper selected</source>
         <translation>No wallpaper selected</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="391"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="373"/>
         <source>Previous</source>
         <translation>Previous</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="394"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="376"/>
         <source>Random</source>
         <translation>Random</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="397"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="379"/>
         <source>Next</source>
         <translation>Next</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="428"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="432"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="410"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="414"/>
         <source>Per-monitor wallpapers</source>
         <translation>Per-monitor wallpapers</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="442"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="424"/>
         <source>Select output</source>
         <translation>Select output</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="443"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="425"/>
         <source>Desktop wallpaper output</source>
         <translation>Desktop wallpaper output</translation>
     </message>
@@ -13071,68 +13071,68 @@ Scroll to adjust; click to open sound</translation>
         <translation>Transition</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="477"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="459"/>
         <source>Transition type</source>
         <translation>Transition type</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="560"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="542"/>
         <source>awww FPS</source>
         <translation>awww FPS</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="584"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="566"/>
         <source>awww transition FPS</source>
         <translation>awww transition FPS</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="592"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="574"/>
         <source>The none transition does not use FPS.</source>
         <translation>The none transition does not use FPS.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="592"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="574"/>
         <source>Independent FPS is available only with awww.</source>
         <translation>Independent FPS is available only with awww.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="609"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="591"/>
         <source>Transition step</source>
         <translation>Transition step</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="633"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="615"/>
         <source>awww transition step</source>
         <translation>awww transition step</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="656"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="638"/>
         <source>Transition duration</source>
         <translation>Transition duration</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="682"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="664"/>
         <source>Wallpaper transition duration</source>
         <translation>Wallpaper transition duration</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="689"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="671"/>
         <source>The current transition does not use duration.</source>
         <translation>The current transition does not use duration.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="707"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="689"/>
         <source>Easing curve</source>
         <translation>Easing curve</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="766"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="771"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="748"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="753"/>
         <source>Edit Bézier curve</source>
         <translation>Edit Bézier curve</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="794"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="776"/>
         <source>The current transition does not use an easing curve.</source>
         <translation>The current transition does not use an easing curve.</translation>
     </message>
@@ -13142,36 +13142,36 @@ Scroll to adjust; click to open sound</translation>
         <translation>Parallax effects</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="823"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="828"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="805"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="810"/>
         <source>Vertical parallax</source>
         <translation>Vertical parallax</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="835"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="852"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="817"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="834"/>
         <source>Follow workspaces</source>
         <translation>Follow workspaces</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="859"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="841"/>
         <source>Enable vertical parallax first.</source>
         <translation>Enable vertical parallax first.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="866"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="871"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="848"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="853"/>
         <source>Follow sidebars</source>
         <translation>Follow sidebars</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="882"/>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="896"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="864"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="878"/>
         <source>Wallpaper scale</source>
         <translation>Wallpaper scale</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="904"/>
+        <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="886"/>
         <source>Desktop parallax is available only with Quickshell.</source>
         <translation>Desktop parallax is available only with Quickshell.</translation>
     </message>
@@ -14180,15 +14180,15 @@ Scroll to adjust; click to open sound</translation>
     <name>Workspaces</name>
     <message>
         <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="104"/>
-        <source>Workspace </source>
-        <translation>Workspace </translation>
+        <source>Workspace %1
+Windows: %2</source>
+        <translation>Workspace %1
+Windows: %2</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="104"/>
-        <source>
-Windows: </source>
-        <translation>
-Windows: </translation>
+        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="106"/>
+        <source>Workspace %1</source>
+        <translation>Workspace %1</translation>
     </message>
 </context>
 <context>

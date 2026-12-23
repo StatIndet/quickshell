@@ -10,11 +10,7 @@ import Clavis.Runtime
 Singleton {
     id: root
 
-    readonly property string sessionDesktop: (Quickshell.env("XDG_CURRENT_DESKTOP") || Quickshell.env(
-                                                  "XDG_SESSION_DESKTOP") || "").toLowerCase()
-    readonly property bool supported: sessionDesktop.indexOf("hyprland") !== -1 || (Quickshell.env(
-                                                                                        "HYPRLAND_INSTANCE_SIGNATURE")
-                                                                                    || "") !== ""
+    readonly property bool supported: !!Quickshell.env("HYPRLAND_INSTANCE_SIGNATURE")
     property var snapshot: ({
                                 fragments: {},
                                 files: [],

@@ -135,6 +135,31 @@ class ConfigurationContracts(unittest.TestCase):
             )
         self.assertEqual(self.run_op("status")["bindings"], state["bindings"])
 
+    def test_override_preserves_external_lua_binding(self):
+        self.run_op("setup")
+        item = dict(
+            key="F12", modmask=4, dispatcher="HL.Dispatcher(exec_cmd)", arg="19"
+        )
+        import json
+
+        with (
+            mock.patch.dict(os.environ, HYPRLAND_INSTANCE_SIGNATURE="test"),
+            mock.patch.object(config.binds, "ctl", return_value=json.dumps([item])),
+            mock.patch.object(config, "reload_config"),
+        ):
+            ext = self.run_op("status")["bindings"][-1]
+            self.assertFalse(ext["managed"])
+            with self.assertRaises(ValueError):
+                self.run_op("save", id=ext["id"], key=ext["key"], action=ext["action"])
+            row = self.run_op(
+                "save",
+                id=ext["id"],
+                key=ext["key"],
+                action='spawn "qs" "-c" "clavis" "ipc" "call" "lock" "open"',
+            )["bindings"][-1]
+            self.assertTrue(row["override"])
+            self.assertEqual(self.run_op("delete", id=row["id"])["bindings"][-1], ext)
+
     def test_catalog_actions_round_trip(self):
         self.run_op("setup")
         for entry in self.run_op("catalog")["catalog"]:
