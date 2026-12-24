@@ -704,37 +704,30 @@ Singleton {
                                                         })
     readonly property var horizontalClockDigitDefaults: ({
                                                              "separator": ({
-                                                                               "rotation": 0,
                                                                                "colorRole": "primary",
                                                                                "customColor": ""
                                                                            }),
                                                              "h0": ({
-                                                                        "rotation": -3,
                                                                         "colorRole": "inversePrimary",
                                                                         "customColor": ""
                                                                     }),
                                                              "h1": ({
-                                                                        "rotation": 3,
                                                                         "colorRole": "primary",
                                                                         "customColor": ""
                                                                     }),
                                                              "m0": ({
-                                                                        "rotation": -2,
                                                                         "colorRole": "inversePrimary",
                                                                         "customColor": ""
                                                                     }),
                                                              "m1": ({
-                                                                        "rotation": 2,
                                                                         "colorRole": "primary",
                                                                         "customColor": ""
                                                                     }),
                                                              "ap": ({
-                                                                        "rotation": -2,
                                                                         "colorRole": "inversePrimary",
                                                                         "customColor": ""
                                                                     }),
                                                              "periodM": ({
-                                                                             "rotation": 2,
                                                                              "colorRole": "primary",
                                                                              "customColor": ""
                                                                          })
@@ -1138,7 +1131,6 @@ Singleton {
                 colorRole = fallback.colorRole;
 
             result[id] = {
-                "rotation": root.normalizedBoundedInt(candidate.rotation, fallback.rotation, -12, 12),
                 "colorRole": colorRole,
                 "customColor": hasCustomColor ? candidateColor : ""
             };
@@ -1662,27 +1654,6 @@ Singleton {
         const axes = root.cloneMap(root.horizontalClockAxes);
         axes[name] = next;
         root.horizontalClockAxes = root.normalizedHorizontalClockAxes(axes);
-        if (persist !== false)
-            root.save();
-    }
-
-    function setHorizontalClockDigitRotation(id, value, persist) {
-        const name = String(id || "");
-        const fallback = root.horizontalClockDigitDefaults[name];
-        if (!fallback)
-            return;
-
-        const current = root.horizontalClockDigit(name);
-        const next = root.normalizedBoundedInt(value, fallback.rotation, -12, 12);
-        if (current.rotation === next) {
-            if (persist !== false)
-                root.save();
-
-            return;
-        }
-        const digits = root.normalizedHorizontalClockDigits(root.horizontalClockDigits);
-        digits[name].rotation = next;
-        root.horizontalClockDigits = digits;
         if (persist !== false)
             root.save();
     }

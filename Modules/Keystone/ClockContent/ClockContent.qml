@@ -61,14 +61,6 @@ Item {
         return result;
     }
 
-    function horizontalDigitRotation(id) {
-        const defaults = PersonalizationConfig.horizontalClockDigitDefaults;
-        const configured = PersonalizationConfig.horizontalClockDigits;
-        const fallback = defaults[id] || {};
-        const candidate = configured && configured[id] ? configured[id] : {};
-        return root.boundedNumber(candidate.rotation, fallback.rotation || 0, -12, 12);
-    }
-
     function horizontalDigitColor(id) {
         const defaults = PersonalizationConfig.horizontalClockDigitDefaults;
         const configured = PersonalizationConfig.horizontalClockDigits;
@@ -171,13 +163,11 @@ Item {
                 spacing: -1
 
                 RollingDigit {
-                    digitId: "h0"
                     targetDigit: root.h0
                     digitColor: root.horizontalDigitColor("h0")
                 }
 
                 RollingDigit {
-                    digitId: "h1"
                     targetDigit: root.h1
                     digitColor: root.horizontalDigitColor("h1")
                 }
@@ -193,13 +183,11 @@ Item {
                 spacing: 1
 
                 RollingDigit {
-                    digitId: "m0"
                     targetDigit: root.m0
                     digitColor: root.horizontalDigitColor("m0")
                 }
 
                 RollingDigit {
-                    digitId: "m1"
                     targetDigit: root.m1
                     digitColor: root.horizontalDigitColor("m1")
                 }
@@ -347,7 +335,6 @@ Item {
     component RollingDigit: Item {
         id: digitContainer
 
-        property string digitId: "h0"
         property int targetDigit: 0
         property color digitColor: "white"
         readonly property real lineHeight: Math.max(18, root.horizontalFontSize + 2)
@@ -356,7 +343,6 @@ Item {
         height: lineHeight
         clip: true
         anchors.verticalCenter: parent.verticalCenter
-        rotation: root.horizontalDigitRotation(digitId)
 
         TextMetrics {
             id: digitMetrics
@@ -401,7 +387,6 @@ Item {
         width: letterText.implicitWidth
         height: lineHeight
         anchors.verticalCenter: parent.verticalCenter
-        rotation: root.horizontalDigitRotation(letterId)
 
         Text {
             id: letterText

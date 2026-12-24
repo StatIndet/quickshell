@@ -4959,11 +4959,6 @@ Scroll to adjust</source>
         <source>Custom color</source>
         <translation>自定义颜色</translation>
     </message>
-    <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="292"/>
-        <source>Rotation</source>
-        <translation>旋转</translation>
-    </message>
 </context>
 <context>
     <name>HorizontalLyricsLayout</name>
@@ -6595,8 +6590,8 @@ Scroll to adjust</source>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="483"/>
-        <source>Font, digit rotation, and colors</source>
-        <translation>字体、数字旋转和颜色</translation>
+        <source>Font and colors</source>
+        <translation>字体和颜色</translation>
     </message>
     <message>
         <location filename="../Common/generated/SearchCatalog.js" line="1902"/>

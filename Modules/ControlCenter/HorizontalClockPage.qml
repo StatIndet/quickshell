@@ -287,24 +287,6 @@ StyledFlickable {
                 onEditingFinished: PersonalizationConfig.setHorizontalClockDigitColor(root.selectedDigit,
                                                                                       "custom", text, true)
             }
-
-            ClockSliderSetting {
-                title: qsTr("Rotation")
-                axisTag: "°"
-                from: -12
-                to: 12
-                stepSize: 1
-                value: root.selectedDigitData().rotation
-                suffix: "°"
-                onMoved: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitRotation(root.selectedDigit, value,
-                                                                                 false);
-                }
-                onCommitted: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitRotation(root.selectedDigit, value,
-                                                                                 true);
-                }
-            }
         }
 
         Item {
