@@ -15,11 +15,9 @@ Item {
     required property real targetWidth
     required property real targetHeight
     required property Item childItem
-    required property Item cutoutItem
     required property real compactLength
     property real expandedRadius: 24
     property bool attached: false
-    property bool cutoutVisible: false
     property color surfaceColor: Appearance.colors.colLayer0
     readonly property bool horizontal: edge === "top" || edge === "bottom"
     readonly property real length: mainBar.contentLength
@@ -94,8 +92,6 @@ Item {
     readonly property alias mainItem: mainBar
     readonly property bool clockHovered: mainBar.clockHovered
     readonly property bool mainHovered: mainBar.hovered
-    readonly property alias childBlurItem: childBlur
-    readonly property alias cutoutBlurItem: cutoutBlur
     readonly property var blurItems: [mainBar, attachedCap, childBlur, neckBlur].concat(edgeStrips.instances)
     readonly property alias mainInputRegion: mainRegion
     readonly property vector2d inwardDirection: edge === "top" ? Qt.vector2d(0, 1) : edge === "bottom" ? Qt.vector2d(0,
@@ -279,18 +275,6 @@ Item {
     }
 
     Item {
-        id: cutoutBlur
-        // The fixed card and its hole move together; the growing child surface
-        // reveals both by clipping, without a second, independent hole animation.
-        x: root.childItem.x + root.cutoutItem.x
-        y: root.childItem.y + root.cutoutItem.y
-        width: root.cutoutItem.width
-        height: root.cutoutItem.height
-        property real radius: root.cutoutItem.radius
-        visible: root.cutoutVisible && root.progress > 0 && width > 0 && height > 0
-    }
-
-    Item {
         // Only blur the interior of an actually connected neck. Detached
         // space is neither blurred nor included in the window input mask.
         id: neckBlur
@@ -351,9 +335,6 @@ Item {
         property real satelliteRadius: root.childRadius
         property real blendRadius: root.blendRadius
         property real edgeSoftness: 0.8
-        property vector4d cutoutRect: Qt.vector4d(cutoutBlur.x + 24, cutoutBlur.y + 24, cutoutBlur.visible
-                                                  ? cutoutBlur.width : 0, cutoutBlur.height)
-        property real cutoutRadius: cutoutBlur.radius
         fragmentShader: Paths.fileUrl(Paths.assetsDir + "/shaders/keystone/qsb/full_split.frag.qsb")
     }
 }

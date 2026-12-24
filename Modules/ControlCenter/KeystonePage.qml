@@ -439,26 +439,6 @@ Item {
             }
 
             KeystoneSection {
-                id: extraSearchSection1
-                title: extraSearchAnchor1.title
-                SettingsSearchAnchor {
-                    id: extraSearchAnchor1
-                    target: extraSearchSection1
-                    declaration:
-                        '{"id":"keystone.section.keyhole","route":"keystone","title":"Keyhole","context":"KeystonePage","icon":"settings","aliases":[]}'
-                }
-                iconName: "dashboard"
-
-                SearchSelectSettingRow {
-                    title: qsTr("Card")
-                    closeOnAccept: true
-                    options: PersonalizationConfig.keystoneKeyholeCardOptions
-                    value: PersonalizationConfig.keystoneKeyholeCard
-                    onAccepted: value => PersonalizationConfig.setKeystoneKeyholeCard(value)
-                }
-            }
-
-            KeystoneSection {
                 id: searchSection2
                 title: searchAnchor2.title
                 SettingsSearchAnchor {

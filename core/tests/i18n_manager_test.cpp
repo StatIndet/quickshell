@@ -63,16 +63,14 @@ void I18nManagerTest::switchesCatalogsWithoutChangingRegionalSettings()
     QVERIFY(manager.setLanguage(QStringLiteral("zh_CN")));
     QCOMPARE(translate("AccountPage", "Unknown"), QStringLiteral("未知"));
     QCOMPARE(translate("TimeUtils", "%n minute(s) ago", 2), QStringLiteral("2 分钟以前"));
-    QCOMPARE(translate("DashboardPomodoroCard", "Round %1 / %2").arg(1).arg(4),
-             QStringLiteral("第 1 / 4 轮"));
+    QCOMPARE(translate("BackupTaskPage", "Folder %1 / %2").arg(1).arg(4), QStringLiteral("文件夹 1 / 4"));
     QCOMPARE(QLocale().name(), regionalLocale.name());
 
     QVERIFY(manager.setLanguage(QStringLiteral("zh-Hant")));
     QCOMPARE(manager.language(), QStringLiteral("zh_TW"));
     QCOMPARE(translate("AccountPage", "Unknown"), QStringLiteral("未知"));
     QCOMPARE(translate("TimeUtils", "%n minute(s) ago", 2), QStringLiteral("2 分鐘以前"));
-    QCOMPARE(translate("DashboardPomodoroCard", "Round %1 / %2").arg(1).arg(4),
-             QStringLiteral("第 1 / 4 輪"));
+    QCOMPARE(translate("BackupTaskPage", "Folder %1 / %2").arg(1).arg(4), QStringLiteral("資料夾 1 / 4"));
 
     QVERIFY(manager.setLanguage(QStringLiteral("en-GB")));
     QCOMPARE(manager.language(), QStringLiteral("en_US"));

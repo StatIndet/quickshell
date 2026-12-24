@@ -23,7 +23,6 @@ DISPATCH = {
     ('wallpaper', 'random'): [[]],
     ('keystone', 'cancelRecord'): [[]],
     ('keystone', 'closeAllOthers'): [[]],
-    ('keystone', 'dashboard'): [[]],
     ('keystone', 'hub'): [[]],
     ('keystone', 'lyrics'): [[]],
     ('keystone', 'tools'): [[]],

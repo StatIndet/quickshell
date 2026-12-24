@@ -100,7 +100,7 @@
         <translation>已連線，開放</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1889"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1860"/>
         <source>Language</source>
         <translation>語言</translation>
     </message>
@@ -115,7 +115,7 @@
         <translation>選擇語言</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1890"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1861"/>
         <source>Bluetooth devices</source>
         <translation>藍牙裝置</translation>
     </message>
@@ -161,7 +161,7 @@
         <translation>更多藍牙設定</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1891"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1862"/>
         <source>Keyboard shortcuts</source>
         <translation>快捷鍵</translation>
     </message>
@@ -176,7 +176,7 @@
         <translation>快捷鍵配置圖</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1892"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1863"/>
         <source>Cloud storage</source>
         <translation>雲端儲存</translation>
     </message>
@@ -246,7 +246,7 @@
         <translation>管理雲端儲存</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1893"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1864"/>
         <source>Personalization</source>
         <translation>個性化</translation>
     </message>
@@ -395,12 +395,12 @@
         <translation>請輸入有效的遠端目錄</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1894"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1865"/>
         <source>Map and weather services</source>
         <translation>地圖與天氣服務</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1895"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1866"/>
         <source>Cloud storage</source>
         <translation>雲端儲存</translation>
     </message>
@@ -445,7 +445,7 @@
         <translation>電腦備份位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1896"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1867"/>
         <source>Matugen template generation</source>
         <translation>Matugen 範本產生</translation>
     </message>
@@ -733,7 +733,7 @@
         <translation>重試</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1897"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1868"/>
         <source>Add application to autostart</source>
         <translation>新增應用到開機啟動</translation>
     </message>
@@ -749,7 +749,7 @@
         <translation>選擇一個已安裝應用加入使用者級開機啟動</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1898"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1869"/>
         <source>User autostart applications</source>
         <translation>使用者自啟應用</translation>
     </message>
@@ -1793,7 +1793,7 @@
 <context>
     <name>BluetoothPairingPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1899"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1870"/>
         <source>Nearby devices</source>
         <translation>附近裝置</translation>
     </message>
@@ -1908,19 +1908,6 @@
 Scroll to adjust</source>
         <translation>%
 滾輪調節</translation>
-    </message>
-</context>
-<context>
-    <name>CalendarCard</name>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/CalendarCard.qml" line="148"/>
-        <source>Previous month</source>
-        <translation>上個月</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/CalendarCard.qml" line="195"/>
-        <source>Next month</source>
-        <translation>下個月</translation>
     </message>
 </context>
 <context>
@@ -2531,7 +2518,7 @@ Scroll to adjust</source>
         <translation>Bluetooth 開關</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1900"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1871"/>
         <source>Saved devices</source>
         <translation>已儲存的裝置</translation>
     </message>
@@ -2546,7 +2533,7 @@ Scroll to adjust</source>
         <translation>配對新裝置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1901"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1872"/>
         <location filename="../Modules/ControlCenter/ConnectedDevicesPage.qml" line="154"/>
         <source>Bluetooth adapter</source>
         <translation>藍牙介面卡</translation>
@@ -2562,7 +2549,7 @@ Scroll to adjust</source>
         <translation>切換介面卡 %1</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1902"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1873"/>
         <source>Advanced settings</source>
         <translation>進階設定</translation>
     </message>
@@ -2596,32 +2583,32 @@ Scroll to adjust</source>
 <context>
     <name>ControlCenterWindow</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1867"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1838"/>
         <source>Account</source>
         <translation>賬戶</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1868"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1839"/>
         <source>General</source>
         <translation>通用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1869"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1840"/>
         <source>Wallpaper</source>
         <translation>桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1870"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1841"/>
         <source>Theme</source>
         <translation>主題</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1871"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1842"/>
         <source>Keystone</source>
         <translation>拱心石</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1872"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1843"/>
         <source>Advanced</source>
         <translation>進階</translation>
     </message>
@@ -2907,142 +2894,21 @@ Scroll to adjust</source>
     </message>
 </context>
 <context>
-    <name>DashboardPomodoroCard</name>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="29"/>
-        <source>Long break</source>
-        <translation>長休息</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="31"/>
-        <source>Break</source>
-        <translation>休息</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="32"/>
-        <source>Focus</source>
-        <translation>專注</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="53"/>
-        <source>Pomodoro</source>
-        <translation>番茄鍾</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="61"/>
-        <source>Round %1 / %2</source>
-        <translation>第 %1 / %2 輪</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="158"/>
-        <source>Pause Pomodoro</source>
-        <translation>暫停番茄鍾</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="158"/>
-        <source>Start Pomodoro</source>
-        <translation>開始番茄鍾</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="176"/>
-        <source>Pause</source>
-        <translation>暫停</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="178"/>
-        <source>Start</source>
-        <translation>開始</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="180"/>
-        <source>Resume</source>
-        <translation>繼續</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="200"/>
-        <source>Reset Pomodoro</source>
-        <translation>重置番茄鍾</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardPomodoroCard.qml" line="215"/>
-        <source>Reset</source>
-        <translation>重置</translation>
-    </message>
-</context>
-<context>
     <name>DashboardSidebarContent</name>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="40"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="42"/>
         <source>Information</source>
         <translation>資訊</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="45"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="47"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="50"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="52"/>
         <source>Weather</source>
         <translation>天氣</translation>
-    </message>
-</context>
-<context>
-    <name>DashboardWeatherCard</name>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="52"/>
-        <source>Unknown</source>
-        <translation>未知</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="55"/>
-        <source>Getting weather</source>
-        <translation>正在獲取天氣</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="57"/>
-        <source>Weather is unavailable</source>
-        <translation>天氣暫不可用</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="62"/>
-        <source>Refreshing</source>
-        <translation>正在重新整理</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="65"/>
-        <source>Data is old</source>
-        <translation>資料較舊</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="68"/>
-        <source>Update failed</source>
-        <translation>更新失敗</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="74"/>
-        <source>Update pending</source>
-        <translation>待更新</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="138"/>
-        <source>Weather</source>
-        <translation>天氣</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="209"/>
-        <source>Feels like: </source>
-        <translation>體感溫度: </translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="219"/>
-        <source>High </source>
-        <translation>最高 </translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/DashboardWeatherCard.qml" line="219"/>
-        <source> · Low </source>
-        <translation> · 最低 </translation>
     </message>
 </context>
 <context>
@@ -3231,7 +3097,7 @@ Scroll to adjust</source>
         <translation>沒有找到可用的系統應用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1903"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1874"/>
         <source>Internet</source>
         <translation>網際網路</translation>
     </message>
@@ -3246,7 +3112,7 @@ Scroll to adjust</source>
         <translation>郵件</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1904"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1875"/>
         <source>Utilities</source>
         <translation>實用工具</translation>
     </message>
@@ -3261,7 +3127,7 @@ Scroll to adjust</source>
         <translation>終端</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1905"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1876"/>
         <source>Documents</source>
         <translation>文件</translation>
     </message>
@@ -3276,7 +3142,7 @@ Scroll to adjust</source>
         <translation>PDF 閱讀器</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1906"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1877"/>
         <source>Multimedia</source>
         <translation>多媒體</translation>
     </message>
@@ -3608,7 +3474,7 @@ Scroll to adjust</source>
         <translation>顯示器設定</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1907"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1878"/>
         <source>Layout</source>
         <translation>配置</translation>
     </message>
@@ -3644,7 +3510,7 @@ Scroll to adjust</source>
         <translation>此輸出為唯讀。請在 %1 中解決衝突或不支援的設定。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1908"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1879"/>
         <source>Output settings</source>
         <translation>輸出設定</translation>
     </message>
@@ -3801,12 +3667,12 @@ Scroll to adjust</source>
 <context>
     <name>DisplaysPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1886"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1857"/>
         <source>Display configuration</source>
         <translation>顯示器設定</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1887"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1858"/>
         <source>Gamma Control</source>
         <translation>Gamma 控制</translation>
     </message>
@@ -3960,17 +3826,17 @@ Scroll to adjust</source>
 <context>
     <name>DockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1910"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1881"/>
         <source>Appearance</source>
         <translation>外觀</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1911"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1882"/>
         <source>Behavior</source>
         <translation>行為</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1912"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1883"/>
         <source>Window previews</source>
         <translation>視窗預覽</translation>
     </message>
@@ -4526,7 +4392,7 @@ Scroll to adjust</source>
         <translation>合成器未提供 Gamma 控制</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1913"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1884"/>
         <source>Color</source>
         <translation>色彩</translation>
     </message>
@@ -4557,7 +4423,7 @@ Scroll to adjust</source>
         <translation>夜間色溫</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1914"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1885"/>
         <source>Schedule</source>
         <translation>排程</translation>
     </message>
@@ -4665,7 +4531,7 @@ Scroll to adjust</source>
         <translation>使用天氣位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1915"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1886"/>
         <source>Current status</source>
         <translation>目前狀態</translation>
     </message>
@@ -4688,12 +4554,12 @@ Scroll to adjust</source>
 <context>
     <name>GeneralBarPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1916"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1887"/>
         <source>Position</source>
         <translation>位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1917"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1888"/>
         <source>Size and spacing</source>
         <translation>尺寸與間距</translation>
     </message>
@@ -4703,7 +4569,7 @@ Scroll to adjust</source>
         <translation>螢幕邊緣</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1918"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1889"/>
         <source>Components</source>
         <translation>元件</translation>
     </message>
@@ -4820,7 +4686,7 @@ Scroll to adjust</source>
         <translation>建立或接入 Clavis X-Ray 規則。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1919"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1890"/>
         <source>Background</source>
         <translation>背景</translation>
     </message>
@@ -4855,12 +4721,12 @@ Scroll to adjust</source>
 <context>
     <name>GeneralOverviewPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1920"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1891"/>
         <source>Interface</source>
         <translation>介面</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1921"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1892"/>
         <source>System</source>
         <translation>系統</translation>
     </message>
@@ -4880,7 +4746,7 @@ Scroll to adjust</source>
         <translation>%1 台裝置已連線</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1922"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1893"/>
         <source>Applications</source>
         <translation>應用程式</translation>
     </message>
@@ -4893,67 +4759,67 @@ Scroll to adjust</source>
 <context>
     <name>GeneralPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1873"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1844"/>
         <source>Displays</source>
         <translation>顯示器</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1874"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1845"/>
         <source>Bar</source>
         <translation>條欄</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1875"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1846"/>
         <source>Dock</source>
         <translation>Dock</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1876"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1847"/>
         <source>Sidebar</source>
         <translation>側邊欄</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1877"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1848"/>
         <source>Spotlight</source>
         <translation>Spotlight</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1878"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1849"/>
         <source>Transparency and blur</source>
         <translation>透明與模糊</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1879"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1850"/>
         <source>Keyboard shortcuts</source>
         <translation>快捷鍵</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1880"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1851"/>
         <source>Language &amp; region</source>
         <translation>語言與地區</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1881"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1852"/>
         <source>Autostart</source>
         <translation>開機啟動</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1882"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1853"/>
         <source>Default applications</source>
         <translation>預設應用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1883"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1854"/>
         <source>Network</source>
         <translation>網路</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1884"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1855"/>
         <source>Connected devices</source>
         <translation>已連線的裝置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1885"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1856"/>
         <source>Pair new device</source>
         <translation>配對新裝置</translation>
     </message>
@@ -4992,7 +4858,7 @@ Scroll to adjust</source>
         <translation>再次開啟更快，但會增加記憶體佔用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1923"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1894"/>
         <source>Sidebar</source>
         <translation>側邊欄</translation>
     </message>
@@ -5008,7 +4874,7 @@ Scroll to adjust</source>
 <context>
     <name>HorizontalClockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1924"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1895"/>
         <source>Horizontal clock style</source>
         <translation>橫向時鐘樣式</translation>
     </message>
@@ -5218,7 +5084,7 @@ Scroll to adjust</source>
         <translation>夜間模式</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1909"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1880"/>
         <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="78"/>
         <source>Hot corners</source>
         <translation>觸發角</translation>
@@ -5343,17 +5209,12 @@ Scroll to adjust</source>
 <context>
     <name>HubContent</name>
     <message>
-        <location filename="../Modules/Keystone/Hub/HubContent.qml" line="59"/>
-        <source>Dashboard</source>
-        <translation>儀表板</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/Hub/HubContent.qml" line="65"/>
+        <location filename="../Modules/Keystone/Hub/HubContent.qml" line="52"/>
         <source>Upload</source>
         <translation>上傳</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/Hub/HubContent.qml" line="71"/>
+        <location filename="../Modules/Keystone/Hub/HubContent.qml" line="58"/>
         <source>Weather</source>
         <translation>天氣</translation>
     </message>
@@ -6142,176 +6003,171 @@ Scroll to adjust</source>
     </message>
     <message>
         <location filename="../Common/HyprlandActionNames.js" line="173"/>
-        <source>Keystone: dashboard</source>
-        <translation>Keystone：儀表盤</translation>
-    </message>
-    <message>
-        <location filename="../Common/HyprlandActionNames.js" line="174"/>
         <source>Keystone: hub</source>
         <translation>Keystone：控制面板</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="175"/>
+        <location filename="../Common/HyprlandActionNames.js" line="174"/>
         <source>Keystone: lyrics</source>
         <translation>Keystone：歌詞</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="176"/>
+        <location filename="../Common/HyprlandActionNames.js" line="175"/>
         <source>Keystone: tools</source>
         <translation>Keystone：工具</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="177"/>
+        <location filename="../Common/HyprlandActionNames.js" line="176"/>
         <source>Sidebar: open</source>
         <translation>側邊欄：開啟</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="178"/>
+        <location filename="../Common/HyprlandActionNames.js" line="177"/>
         <source>Sidebar: close</source>
         <translation>側邊欄：關閉</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="179"/>
+        <location filename="../Common/HyprlandActionNames.js" line="178"/>
         <source>Sidebar: toggle</source>
         <translation>側邊欄：切換</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="180"/>
+        <location filename="../Common/HyprlandActionNames.js" line="179"/>
         <source>Run program</source>
         <translation>執行程式</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="181"/>
+        <location filename="../Common/HyprlandActionNames.js" line="180"/>
         <source>Run shell command</source>
         <translation>執行 Shell 命令</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="182"/>
+        <location filename="../Common/HyprlandActionNames.js" line="181"/>
         <source>Spotlight: open applications</source>
         <translation>Spotlight：開啟應用</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="183"/>
+        <location filename="../Common/HyprlandActionNames.js" line="182"/>
         <source>Spotlight: open clipboard</source>
         <translation>Spotlight：開啟剪貼簿</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="184"/>
+        <location filename="../Common/HyprlandActionNames.js" line="183"/>
         <source>Spotlight: open wallpaper picker</source>
         <translation>Spotlight：開啟桌布選擇</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="185"/>
+        <location filename="../Common/HyprlandActionNames.js" line="184"/>
         <source>Control center: open Account</source>
         <translation>設定中心：開啟賬戶頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="186"/>
+        <location filename="../Common/HyprlandActionNames.js" line="185"/>
         <source>Control center: open General</source>
         <translation>設定中心：開啟通用頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="187"/>
+        <location filename="../Common/HyprlandActionNames.js" line="186"/>
         <source>Control center: open Wallpaper</source>
         <translation>設定中心：開啟桌布頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="188"/>
+        <location filename="../Common/HyprlandActionNames.js" line="187"/>
         <source>Control center: open Theme</source>
         <translation>設定中心：開啟主題頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="189"/>
+        <location filename="../Common/HyprlandActionNames.js" line="188"/>
         <source>Control center: open Keystone</source>
         <translation>設定中心：開啟拱心石頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="190"/>
+        <location filename="../Common/HyprlandActionNames.js" line="189"/>
         <source>Control center: open Advanced</source>
         <translation>設定中心：開啟進階頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="191"/>
+        <location filename="../Common/HyprlandActionNames.js" line="190"/>
         <source>Control center: open Language &amp; region</source>
         <translation>設定中心：開啟語言與地區頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="192"/>
+        <location filename="../Common/HyprlandActionNames.js" line="191"/>
         <source>Control center: open current page</source>
         <translation>設定中心：開啟目前頁面</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="193"/>
+        <location filename="../Common/HyprlandActionNames.js" line="192"/>
         <source>Control center: toggle Account</source>
         <translation>設定中心：切換賬戶頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="194"/>
+        <location filename="../Common/HyprlandActionNames.js" line="193"/>
         <source>Control center: toggle General</source>
         <translation>設定中心：切換通用頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="195"/>
+        <location filename="../Common/HyprlandActionNames.js" line="194"/>
         <source>Control center: toggle Wallpaper</source>
         <translation>設定中心：切換桌布頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="196"/>
+        <location filename="../Common/HyprlandActionNames.js" line="195"/>
         <source>Control center: toggle Theme</source>
         <translation>設定中心：切換主題頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="197"/>
+        <location filename="../Common/HyprlandActionNames.js" line="196"/>
         <source>Control center: toggle Keystone</source>
         <translation>設定中心：切換拱心石頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="198"/>
+        <location filename="../Common/HyprlandActionNames.js" line="197"/>
         <source>Control center: toggle Advanced</source>
         <translation>設定中心：切換進階頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="199"/>
+        <location filename="../Common/HyprlandActionNames.js" line="198"/>
         <source>Control center: toggle Language &amp; region</source>
         <translation>設定中心：切換語言與地區頁</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="200"/>
+        <location filename="../Common/HyprlandActionNames.js" line="199"/>
         <source>Control center: toggle current page</source>
         <translation>設定中心：切換目前頁面</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="201"/>
+        <location filename="../Common/HyprlandActionNames.js" line="200"/>
         <source>Notifications: open</source>
         <translation>通知側欄：開啟</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="203"/>
+        <location filename="../Common/HyprlandActionNames.js" line="202"/>
         <source>Notifications: close</source>
         <translation>通知側欄：關閉</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="205"/>
+        <location filename="../Common/HyprlandActionNames.js" line="204"/>
         <source>Notifications: toggle</source>
         <translation>通知側欄：切換</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="210"/>
+        <location filename="../Common/HyprlandActionNames.js" line="209"/>
         <source>Shortcut map: open</source>
         <translation>快捷鍵配置圖：開啟</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="211"/>
+        <location filename="../Common/HyprlandActionNames.js" line="210"/>
         <source>Shortcut map: close</source>
         <translation>快捷鍵配置圖：關閉</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="212"/>
+        <location filename="../Common/HyprlandActionNames.js" line="211"/>
         <source>Shortcut map: toggle</source>
         <translation>快捷鍵配置圖：切換</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="207"/>
+        <location filename="../Common/HyprlandActionNames.js" line="206"/>
         <source>Power menu: open</source>
         <translation>電源選單：開啟</translation>
     </message>
@@ -6326,27 +6182,27 @@ Scroll to adjust</source>
         <translation>Spotlight：尋找檔案</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="202"/>
+        <location filename="../Common/HyprlandActionNames.js" line="201"/>
         <source>Settings: open</source>
         <translation>設定：開啟</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="204"/>
+        <location filename="../Common/HyprlandActionNames.js" line="203"/>
         <source>Settings: close</source>
         <translation>設定：關閉</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="206"/>
+        <location filename="../Common/HyprlandActionNames.js" line="205"/>
         <source>Settings: toggle</source>
         <translation>設定：切換</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="208"/>
+        <location filename="../Common/HyprlandActionNames.js" line="207"/>
         <source>Power menu: close</source>
         <translation>電源選單：關閉</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="209"/>
+        <location filename="../Common/HyprlandActionNames.js" line="208"/>
         <source>Power menu: toggle</source>
         <translation>電源選單：切換</translation>
     </message>
@@ -6404,57 +6260,57 @@ Scroll to adjust</source>
 <context>
     <name>HyprlandCommands</name>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="230"/>
+        <location filename="../Common/HyprlandActionNames.js" line="229"/>
         <source>Toggle screen reader</source>
         <translation>切換螢幕閱讀器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="231"/>
+        <location filename="../Common/HyprlandActionNames.js" line="230"/>
         <source>Increase volume</source>
         <translation>提高音量</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="232"/>
+        <location filename="../Common/HyprlandActionNames.js" line="231"/>
         <source>Decrease volume</source>
         <translation>降低音量</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="233"/>
+        <location filename="../Common/HyprlandActionNames.js" line="232"/>
         <source>Toggle audio mute</source>
         <translation>切換靜音</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="234"/>
+        <location filename="../Common/HyprlandActionNames.js" line="233"/>
         <source>Toggle microphone mute</source>
         <translation>切換麥克風靜音</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="235"/>
+        <location filename="../Common/HyprlandActionNames.js" line="234"/>
         <source>Play/pause media</source>
         <translation>播放／暫停</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="236"/>
+        <location filename="../Common/HyprlandActionNames.js" line="235"/>
         <source>Stop media</source>
         <translation>停止播放</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="237"/>
+        <location filename="../Common/HyprlandActionNames.js" line="236"/>
         <source>Previous track</source>
         <translation>上一首</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="238"/>
+        <location filename="../Common/HyprlandActionNames.js" line="237"/>
         <source>Next track</source>
         <translation>下一首</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="239"/>
+        <location filename="../Common/HyprlandActionNames.js" line="238"/>
         <source>Increase screen brightness</source>
         <translation>提高螢幕亮度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="240"/>
+        <location filename="../Common/HyprlandActionNames.js" line="239"/>
         <source>Decrease screen brightness</source>
         <translation>降低螢幕亮度</translation>
     </message>
@@ -6682,23 +6538,10 @@ Scroll to adjust</source>
     </message>
 </context>
 <context>
-    <name>Keystone</name>
-    <message>
-        <location filename="../Modules/Keystone/Keystone.qml" line="36"/>
-        <source>Choose user avatar</source>
-        <translation>選擇使用者頭像</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/Keystone.qml" line="37"/>
-        <source>The image will be copied to ~/.face and used by the Dashboard and lock screen</source>
-        <translation>圖片將複製到 ~/.face，並同步用於 Dashboard 與鎖屏</translation>
-    </message>
-</context>
-<context>
     <name>KeystonePage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1888"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="502"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1859"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="482"/>
         <source>Horizontal clock style</source>
         <translation>橫向時鐘樣式</translation>
     </message>
@@ -6708,7 +6551,7 @@ Scroll to adjust</source>
         <translation>返回拱心石設定</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1925"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1896"/>
         <source>Keystone style</source>
         <translation>拱心石樣式</translation>
     </message>
@@ -6728,7 +6571,7 @@ Scroll to adjust</source>
         <translation>螢幕邊緣</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1929"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1900"/>
         <source>Keyboard indicators</source>
         <translation>鍵盤狀態提示</translation>
     </message>
@@ -6745,38 +6588,33 @@ Scroll to adjust</source>
         <translation>數字鍵盤鎖定狀態變化</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1926"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1897"/>
         <source>Size and spacing</source>
         <translation>尺寸與間距</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1928"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1899"/>
         <source>Media controls</source>
         <translation>媒體控制</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1930"/>
-        <source>Keyhole</source>
-        <translation>鑰匙孔</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1931"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1901"/>
         <source>Horizontal clock</source>
         <translation>橫向時鐘</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="490"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="494"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="470"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="474"/>
         <source>Hide date</source>
         <translation>隱藏日期</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="503"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="483"/>
         <source>Font, digit positions, and colors</source>
         <translation>字型、數字位置和顏色</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1932"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1902"/>
         <source>Recording</source>
         <translation>錄製</translation>
     </message>
@@ -6811,55 +6649,55 @@ Scroll to adjust</source>
         <translation>下側</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="521"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="501"/>
         <source>Video recording</source>
         <translation>影片錄製</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="527"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="507"/>
         <source>GIF recording</source>
         <translation>GIF 錄製</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="533"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="513"/>
         <source>Microphone recording</source>
         <translation>麥克風錄音</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="539"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="519"/>
         <source>System audio recording</source>
         <translation>系統音訊錄音</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="584"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="631"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="564"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="611"/>
         <source>Save location</source>
         <translation>儲存位置</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="588"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="568"/>
         <source>This folder is empty</source>
         <translation>目前資料夾為空</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="589"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="641"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="642"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="569"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="621"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="622"/>
         <source>Choose folder</source>
         <translation>選擇資料夾</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="590"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="570"/>
         <source>Choose</source>
         <translation>選擇</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="591"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="571"/>
         <source>Choose the current folder or a selected subfolder</source>
         <translation>可選擇目前資料夾或選取的子資料夾</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1927"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1898"/>
         <source>Mouse actions</source>
         <translation>滑鼠操作</translation>
     </message>
@@ -6908,11 +6746,6 @@ Scroll to adjust</source>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="336"/>
         <source>Colors</source>
         <translation>配色</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="453"/>
-        <source>Card</source>
-        <translation>卡片</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="360"/>
@@ -6989,7 +6822,7 @@ Scroll to adjust</source>
 <context>
     <name>LanguageAndRegionPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1933"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1903"/>
         <source>Language</source>
         <translation>語言</translation>
     </message>
@@ -7004,12 +6837,12 @@ Scroll to adjust</source>
         <translation>選擇語言</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1934"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1904"/>
         <source>Region &amp; weather location</source>
         <translation>地區與天氣位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1935"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1905"/>
         <source>Weather map</source>
         <translation>天氣地圖</translation>
     </message>
@@ -7034,7 +6867,7 @@ Scroll to adjust</source>
         <translation>OpenWeather 未設定，目前使用 RainViewer</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1936"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1906"/>
         <source>Units</source>
         <translation>單位</translation>
     </message>
@@ -7044,7 +6877,7 @@ Scroll to adjust</source>
         <translation>天氣溫度</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1937"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1907"/>
         <source>Time &amp; date</source>
         <translation>時間與日期</translation>
     </message>
@@ -7874,7 +7707,7 @@ Click to open network settings</source>
         <translation>網路服務不可用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1938"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1908"/>
         <source>Wired connections</source>
         <translation>有線連線</translation>
     </message>
@@ -7902,7 +7735,7 @@ Click to open network settings</source>
         <translation>沒有可編輯的連線</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1939"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1909"/>
         <location filename="../Modules/ControlCenter/NetworkPage.qml" line="302"/>
         <source>Wi-Fi</source>
         <translation>Wi-Fi</translation>
@@ -7959,7 +7792,7 @@ Click to open network settings</source>
         <translation>連線</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1940"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1910"/>
         <source>Other settings</source>
         <translation>其他設定</translation>
     </message>
@@ -7974,7 +7807,7 @@ Click to open network settings</source>
         <translation>新增網路</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1941"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1911"/>
         <source>Connection information</source>
         <translation>連線資訊</translation>
     </message>
@@ -8708,163 +8541,152 @@ Click to open network settings</source>
         <translation>右側</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="367"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="557"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="661"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="543"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="643"/>
         <source>Weather</source>
         <translation>天氣</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="498"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="484"/>
         <source>Caelestia</source>
         <translation>Caelestia</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="372"/>
-        <source>Pomodoro</source>
-        <translation>番茄鐘</translation>
-    </message>
-    <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="402"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="552"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="388"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="538"/>
         <source>Media</source>
         <translation>媒體</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="406"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="547"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="392"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="533"/>
         <source>Workspaces</source>
         <translation>工作區</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="410"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="396"/>
         <source>Information</source>
         <translation>資訊</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="414"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="400"/>
         <source>Active Window</source>
         <translation>聚焦視窗</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="418"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="404"/>
         <source>Tray</source>
         <translation>系統匣</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="430"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="562"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="416"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="548"/>
         <source>Network</source>
         <translation>網路</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="434"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="567"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="420"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="553"/>
         <source>Bluetooth</source>
         <translation>藍牙</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="438"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="572"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="424"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="558"/>
         <source>Brightness</source>
         <translation>亮度</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="442"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="577"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="428"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="563"/>
         <source>Volume</source>
         <translation>音量</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="446"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="582"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="432"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="568"/>
         <source>Microphone</source>
         <translation>麥克風</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="450"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="587"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="436"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="573"/>
         <source>Battery</source>
         <translation>電池</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="422"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="455"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="408"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="441"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="460"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="446"/>
         <source>Power</source>
         <translation>電源</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="484"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="470"/>
         <source>Sine wave</source>
         <translation>正弦波浪</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="488"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="474"/>
         <source>Material wave</source>
         <translation>Material 波浪</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="494"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="480"/>
         <source>Rounded cover</source>
         <translation>圓角封面</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="502"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="488"/>
         <source>Cover background</source>
         <translation>封面背景</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="508"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="494"/>
         <source>Theme colors</source>
         <translation>主題配色</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="512"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="498"/>
         <source>Cover colors</source>
         <translation>封面配色</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="542"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="528"/>
         <source>System tray</source>
         <translation>系統匣</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="641"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="627"/>
         <source>Do not open</source>
         <translation>不開啟</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="645"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="631"/>
         <source>Media controls</source>
         <translation>媒體控制</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="649"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="635"/>
         <source>Lyrics</source>
         <translation>歌詞</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="653"/>
-        <source>Dashboard</source>
-        <translation>儀表板</translation>
-    </message>
-    <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="657"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="639"/>
         <source>Upload</source>
         <translation>上傳</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="665"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="647"/>
         <source>Tools</source>
         <translation>工具</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="672"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="654"/>
         <source>Peak</source>
         <translation>Peak</translation>
     </message>
@@ -9764,212 +9586,202 @@ Right click: Control Center</source>
 <context>
     <name>SpotlightActions</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1955"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1925"/>
         <source>Lock screen</source>
         <translation>鎖定螢幕</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1956"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1926"/>
         <source>Search</source>
         <translation>搜尋</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1957"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1927"/>
         <source>Web search</source>
         <translation>網頁搜尋</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1958"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1928"/>
         <source>Find files</source>
         <translation>尋找檔案</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1959"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1929"/>
         <source>Applications</source>
         <translation>應用程式</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1960"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1930"/>
         <source>Clipboard history</source>
         <translation>剪貼簿歷史</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1961"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1931"/>
         <source>Wallpaper picker</source>
         <translation>桌布選擇</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1962"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1932"/>
         <source>Reset wallpaper</source>
         <translation>重設桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1963"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1933"/>
         <source>Previous wallpaper</source>
         <translation>上一張桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1964"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1934"/>
         <source>Next wallpaper</source>
         <translation>下一張桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1965"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1935"/>
         <source>Random wallpaper</source>
         <translation>隨機桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1966"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1936"/>
         <source>Close Keystone panels</source>
         <translation>關閉 Keystone 面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1967"/>
-        <source>Keystone dashboard</source>
-        <translation>Keystone 儀表板</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1968"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1937"/>
         <source>Keystone hub</source>
         <translation>Keystone 主面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1969"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1938"/>
         <source>Lyrics</source>
         <translation>歌詞</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1970"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1939"/>
         <source>Keystone tools</source>
         <translation>Keystone 工具</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1971"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1940"/>
         <source>Notifications</source>
         <translation>通知</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1972"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1941"/>
         <source>Settings</source>
         <translation>設定</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1974"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1943"/>
         <source>Shortcut map</source>
         <translation>快捷鍵配置圖</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1975"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1944"/>
         <source>Power menu</source>
         <translation>電源選單</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1951"/>
         <source>Lock the current session</source>
         <translation>鎖定目前工作階段</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1952"/>
         <source>Open Spotlight Search</source>
         <translation>開啟 Spotlight 搜尋</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1953"/>
         <source>Enter Spotlight Web search</source>
         <translation>進入 Spotlight 網頁搜尋</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1954"/>
         <source>Open Spotlight Files</source>
         <translation>開啟 Spotlight 檔案搜尋</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1955"/>
         <source>Open the application launcher</source>
         <translation>開啟應用程式啟動器</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1956"/>
         <source>Open clipboard history</source>
         <translation>開啟剪貼簿歷史</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1957"/>
         <source>Browse and apply wallpapers</source>
         <translation>瀏覽並套用桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1958"/>
         <source>Clear the global wallpaper selection</source>
         <translation>清除全域桌布選擇</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1990"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1959"/>
         <source>Apply the previous wallpaper</source>
         <translation>套用上一張桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1991"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1960"/>
         <source>Apply the next wallpaper</source>
         <translation>套用下一張桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1992"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1961"/>
         <source>Apply a random wallpaper</source>
         <translation>套用隨機桌布</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1993"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1962"/>
         <source>Dismiss open Keystone panels</source>
         <translation>收起已開啟的 Keystone 面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1994"/>
-        <source>Toggle the Keystone dashboard</source>
-        <translation>展開或收起 Keystone 儀表板</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1995"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1963"/>
         <source>Toggle the Keystone hub</source>
         <translation>展開或收起 Keystone 主面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1996"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1964"/>
         <source>Toggle Keystone lyrics</source>
         <translation>展開或收起 Keystone 歌詞</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1997"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1965"/>
         <source>Toggle the Keystone tools panel</source>
         <translation>展開或收起 Keystone 工具面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1998"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1966"/>
         <source>Open the notifications sidebar</source>
         <translation>開啟通知側欄</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1999"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1967"/>
         <source>Open the Settings tab</source>
         <translation>開啟設定分頁</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2001"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1969"/>
         <source>Show keyboard shortcuts</source>
         <translation>顯示鍵盤快捷鍵</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2002"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1970"/>
         <source>Choose a session or power action</source>
         <translation>選擇工作階段或電源操作</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1973"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1942"/>
         <source>Weather sidebar</source>
         <translation>天氣側邊欄</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2000"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1968"/>
         <source>Toggle the weather sidebar</source>
         <translation>切換天氣側邊欄</translation>
     </message>
@@ -10391,7 +10203,7 @@ Right click: Control Center</source>
 <context>
     <name>SpotlightPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1942"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1912"/>
         <source>Applications</source>
         <translation>應用程式</translation>
     </message>
@@ -10443,7 +10255,7 @@ Right click: Control Center</source>
         <translation>名稱</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1943"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1913"/>
         <source>Web search</source>
         <translation>網頁搜尋</translation>
     </message>
@@ -10454,7 +10266,7 @@ Right click: Control Center</source>
         <translation>搜尋引擎</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1944"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1914"/>
         <source>Clipboard</source>
         <translation>剪貼簿</translation>
     </message>
@@ -11058,12 +10870,12 @@ Right click: Control Center</source>
         <translation>深色</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1945"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1915"/>
         <source>matugen color scheme</source>
         <translation>matugen配色方案</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1947"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1917"/>
         <source>Lock screen</source>
         <translation>鎖定螢幕</translation>
     </message>
@@ -11078,12 +10890,12 @@ Right click: Control Center</source>
         <translation>建立或接入 Clavis 游標配置。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1946"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1916"/>
         <source>Super key appearance</source>
         <translation>Super 鍵樣式</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1948"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1918"/>
         <source>Cursor theme</source>
         <translation>游標主題</translation>
     </message>
@@ -11118,7 +10930,7 @@ Right click: Control Center</source>
         <translation>毫秒</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1949"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1919"/>
         <location filename="../Modules/ControlCenter/ThemePage.qml" line="624"/>
         <source>Icon theme</source>
         <translation>圖示主題</translation>
@@ -11129,7 +10941,7 @@ Right click: Control Center</source>
         <translation>選擇圖示主題</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1950"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1920"/>
         <source>Fonts</source>
         <translation>字型</translation>
     </message>
@@ -11601,7 +11413,7 @@ Scroll to adjust; click to open sound</source>
         <translation>翻轉</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1951"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1921"/>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="293"/>
         <source>Desktop wallpaper manager</source>
         <translation>桌面壁紙管理器</translation>
@@ -11622,7 +11434,7 @@ Scroll to adjust; click to open sound</source>
         <translation>正在檢測 awww…</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1952"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1922"/>
         <source>Current wallpaper</source>
         <translation>當前桌布</translation>
     </message>
@@ -11663,7 +11475,7 @@ Scroll to adjust; click to open sound</source>
         <translation>桌面壁紙輸出</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1953"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1923"/>
         <source>Transition</source>
         <translation>過渡效果</translation>
     </message>
@@ -11734,7 +11546,7 @@ Scroll to adjust; click to open sound</source>
         <translation>目前轉場不使用緩動曲線。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1954"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1924"/>
         <source>Parallax effects</source>
         <translation>視差效果</translation>
     </message>

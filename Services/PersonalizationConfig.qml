@@ -360,20 +360,6 @@ Singleton {
     property bool keystoneOverlay: false
     property string keystoneStyle: "pill"
     property bool keystoneFullDisplay: false
-    readonly property var keystoneKeyholeCardIds: ["weather", "pomodoro"]
-    readonly property var keystoneKeyholeCardOptions: [
-        {
-            "value": "weather",
-            "label": qsTr("Weather"),
-            "icon": "partly_cloudy_day"
-        },
-        {
-            "value": "pomodoro",
-            "label": qsTr("Pomodoro"),
-            "icon": "timer"
-        }
-    ]
-    property string keystoneKeyholeCard: "weather"
     property bool barEnabled: true
     property int barEdgeSpacing: 8
     property int barExclusiveZoneOffset: 0
@@ -647,10 +633,6 @@ Singleton {
         {
             value: "lyrics",
             label: qsTr("Lyrics")
-        },
-        {
-            value: "dashboard",
-            label: qsTr("Dashboard")
         },
         {
             value: "upload",
@@ -1687,20 +1669,6 @@ Singleton {
         setValue("keystonePosition", normalizedEdgePosition(value));
     }
 
-    function normalizedKeystoneKeyholeCard(raw) {
-        // Migrate the old ordered selection, skipping the removed quick-settings card.
-        const candidates = Array.isArray(raw) ? raw : [raw];
-        for (const candidate of candidates) {
-            if (root.keystoneKeyholeCardIds.indexOf(candidate) !== -1)
-                return candidate;
-        }
-        return "weather";
-    }
-
-    function setKeystoneKeyholeCard(value) {
-        setValue("keystoneKeyholeCard", root.normalizedKeystoneKeyholeCard(value));
-    }
-
     function setKeystoneCapsLockOsd(value) {
         setValue("keystoneCapsLockOsd", !!value);
     }
@@ -1915,9 +1883,6 @@ Singleton {
                     "coverStyle": root.keystoneMediaCoverStyle,
                     "colorStyle": root.keystoneMediaColorStyle
                 },
-                "keyhole": {
-                    "card": root.keystoneKeyholeCard
-                },
                 "horizontalClock": {
                     "fontSize": root.horizontalClockFontSize,
                     "axes": root.cloneMap(root.horizontalClockAxes),
@@ -1958,7 +1923,6 @@ Singleton {
         const autoCycle = wallpaper.autoCycle || {};
         const fonts = theme.fonts || {};
         const horizontalClock = keystone.horizontalClock || {};
-        const keyhole = keystone.keyhole || {};
         root.bannerSource = String(wallpaper.bannerSource || "");
         root.wallpaperFolder = wallpaper.folder || Paths.dataHome + "/wallpapers";
         root.wallpaperPath = wallpaper.path === Paths.currentWallpaper ? "" : (wallpaper.path || "");
@@ -2070,8 +2034,6 @@ Singleton {
                                                           keystone.middleClickAction === "library" ? "media" :
                                                                                                      keystone.middleClickAction,
                                                           "lyrics");
-        root.keystoneKeyholeCard = root.normalizedKeystoneKeyholeCard(keyhole.card !== undefined
-                                                                      ? keyhole.card : keyhole.cards);
         root.horizontalClockFontSize = root.normalizedBoundedInt(horizontalClock.fontSize, 22, 16, 28);
         root.horizontalClockAxes = root.normalizedHorizontalClockAxes(horizontalClock.axes);
         root.horizontalClockDigits = root.normalizedHorizontalClockDigits(horizontalClock.digits);

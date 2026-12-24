@@ -170,7 +170,6 @@ function translated(name) {
     case "Keystone: cancel record": return qsTranslate("HyprlandActions", "Keystone: cancel record");
     case "Keystone: close all others": return qsTranslate("HyprlandActions", "Keystone: close all others");
     case "Keystone: current style": return qsTranslate("HyprlandActions", "Keystone: current style");
-    case "Keystone: dashboard": return qsTranslate("HyprlandActions", "Keystone: dashboard");
     case "Keystone: hub": return qsTranslate("HyprlandActions", "Keystone: hub");
     case "Keystone: lyrics": return qsTranslate("HyprlandActions", "Keystone: lyrics");
     case "Keystone: tools": return qsTranslate("HyprlandActions", "Keystone: tools");

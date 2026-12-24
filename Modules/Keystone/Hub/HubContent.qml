@@ -4,20 +4,13 @@ import QtQuick.Controls
 import qs.Common
 import qs.Components
 import qs.Modules.Keystone.CloudUploadContent
-import qs.Modules.Keystone.DashboardContent
 import qs.Modules.Keystone.WeatherContent
 
 Item {
     id: root
 
-    property var screen: null
     property int currentIndex: 0
     property bool dragActive: false
-    readonly property var dashboardKeyholeGlassItems: dashboardContent.keyholeGlassItems
-    readonly property real dashboardKeyholeCenterOffset: dashboardContent.keyholeCenterOffset
-
-    signal closeRequested
-    signal avatarEditRequested
 
     function cycleTab(step) {
         const count = tabBar.children.length;
@@ -29,8 +22,8 @@ Item {
         cloudUploadContent.finishDrop(addedCount);
     }
 
-    implicitWidth: currentIndex === 0 ? dashboardContent.implicitWidth : 960
-    implicitHeight: 100 + (currentIndex === 0 ? 520 : currentIndex === 1 ? 480 : weatherContent.height)
+    implicitWidth: 960
+    implicitHeight: 100 + (currentIndex === 0 ? cloudUploadContent.height : weatherContent.height)
 
     Shortcut {
         enabled: root.visible
@@ -55,21 +48,15 @@ Item {
         spacing: 15
 
         TabBtn {
-            icon: "dashboard"
-            title: qsTr("Dashboard")
-            index: 0
-        }
-
-        TabBtn {
             icon: "cloud_upload"
             title: qsTr("Upload")
-            index: 1
+            index: 0
         }
 
         TabBtn {
             icon: "sunny"
             title: qsTr("Weather")
-            index: 2
+            index: 1
         }
     }
 
@@ -154,24 +141,6 @@ Item {
         anchors.bottom: parent.bottom
         anchors.topMargin: 10
 
-        DashboardContent {
-            id: dashboardContent
-
-            anchors.top: parent.top
-            anchors.horizontalCenter: parent.horizontalCenter
-            screen: root.screen
-            visible: root.currentIndex === 0
-            opacity: visible ? 1 : 0
-            onCloseRequested: root.closeRequested()
-            onAvatarEditRequested: root.avatarEditRequested()
-
-            Behavior on opacity {
-                NumberAnimation {
-                    duration: 300
-                }
-            }
-        }
-
         CloudUploadContent {
             id: cloudUploadContent
 
@@ -180,7 +149,7 @@ Item {
             width: parent.width * 0.95
             height: 480
             dragActive: root.dragActive
-            visible: root.currentIndex === 1
+            visible: root.currentIndex === 0
             opacity: visible ? 1 : 0
 
             Behavior on opacity {
@@ -195,8 +164,8 @@ Item {
 
             anchors.top: parent.top
             anchors.horizontalCenter: parent.horizontalCenter
-            active: root.currentIndex === 2 && root.visible
-            visible: root.currentIndex === 2
+            active: root.currentIndex === 1 && root.visible
+            visible: root.currentIndex === 1
             opacity: visible ? 1 : 0
 
             Behavior on opacity {

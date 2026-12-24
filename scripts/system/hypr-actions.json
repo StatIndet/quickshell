@@ -822,28 +822,6 @@
     }
   },
   {
-    "id": "clavis:keystone:dashboard",
-    "category": "clavis",
-    "name": "Keystone: dashboard",
-    "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"keystone\" \"dashboard\"",
-    "parameters": false,
-    "target": "keystone",
-    "method": "dashboard",
-    "search": {
-      "policy": "include",
-      "title": "Keystone dashboard",
-      "description": "Toggle the Keystone dashboard",
-      "context": "SpotlightActions",
-      "icon": "dashboard",
-      "args": [],
-      "aliases": [
-        "island"
-      ],
-      "availability": "keystone",
-      "confirmation": "none"
-    }
-  },
-  {
     "id": "clavis:keystone:hub",
     "category": "clavis",
     "name": "Keystone: hub",

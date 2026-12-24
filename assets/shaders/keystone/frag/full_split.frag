@@ -16,8 +16,6 @@ layout(std140, binding = 0) uniform buf {
     float satelliteRadius;
     float blendRadius;
     float edgeSoftness;
-    vec4 cutoutRect;
-    float cutoutRadius;
     float attached;
     vec2 inwardDirection;
 } ubuf;
@@ -96,16 +94,6 @@ void main()
     float joinRadius = ubuf.blendRadius * mix(0.30, 1.0, contact)
         * smoothstep(0.0, ubuf.mainRadius, inward);
     float distanceToSurface = smoothMinimum(mainDistance, lobeDistance, joinRadius);
-    if (ubuf.cutoutRect.z > 0.0) {
-        float cutoutDistance = roundedBoxDistance(
-            pixel - ubuf.cutoutRect.xy - ubuf.cutoutRect.zw * 0.5,
-            ubuf.cutoutRect.zw * 0.5,
-            ubuf.cutoutRadius
-        );
-        // The keyhole belongs only to the child; it must never punch through
-        // the persistent clock bar while the child is being absorbed.
-        distanceToSurface = min(mainDistance, max(distanceToSurface, -cutoutDistance));
-    }
     float alpha = 1.0 - smoothstep(
         -ubuf.edgeSoftness,
         ubuf.edgeSoftness,

@@ -29,8 +29,6 @@ Variants {
     property int maxPillRadius: 24
     property bool showAttachedEdgeCurves: !detached
 
-    signal avatarEditRequested(var screen)
-
     function targetInstance() {
         if (instances.length === 0)
             return null;
@@ -64,10 +62,6 @@ Variants {
 
     function hub(): string {
         return invoke("hub");
-    }
-
-    function dashboard(): string {
-        return invoke("dashboard");
     }
 
     function lyrics(): string {
@@ -118,17 +112,6 @@ Variants {
             closeAllOthers();
             root.showHub = true;
             return "HUB_OPENED";
-        }
-
-        function dashboard(): string {
-            if (root.showHub && root.hubTabIndex === 0) {
-                root.showHub = false;
-                return "DASHBOARD_CLOSED";
-            }
-            closeAllOthers();
-            root.hubTabIndex = 0;
-            root.showHub = true;
-            return "DASHBOARD_OPENED";
         }
 
         function lyrics(): string {
@@ -368,12 +351,6 @@ Variants {
                                 topRightRadius: rootSurface.topRightRadius
                                 bottomRightRadius: rootSurface.bottomRightRadius
                                 bottomLeftRadius: rootSurface.bottomLeftRadius
-                                cutoutVisible: rootSurface.cutoutVisible
-                                cutoutX: rootSurface.cutoutX
-                                cutoutY: rootSurface.cutoutY
-                                cutoutWidth: rootSurface.cutoutWidth
-                                cutoutHeight: rootSurface.cutoutHeight
-                                cutoutRadius: rootSurface.cutoutRadius
                             }
                         }
 
@@ -477,12 +454,6 @@ Variants {
                         bottomLeftRadius: styleSurface.detached || root.isMediaMode || (
                                               !keystoneWindow.bottomEdge && !keystoneWindow.leftEdge)
                                           ? root.radius : 0
-                        cutoutVisible: root.showDashboardKeyhole
-                        cutoutX: dashboardKeyholeCutout.x
-                        cutoutY: dashboardKeyholeCutout.y
-                        cutoutWidth: dashboardKeyholeCutout.width
-                        cutoutHeight: dashboardKeyholeCutout.height
-                        cutoutRadius: dashboardKeyholeCutout.radius
                     }
                     AttachedEdgeCurve {
                         id: rightTopCurve
@@ -600,8 +571,6 @@ Variants {
                     targetWidth: root.targetW
                     targetHeight: root.targetH
                     childItem: root
-                    cutoutItem: dashboardKeyholeCutout
-                    cutoutVisible: root.showDashboardKeyhole
                     surfaceColor: root.color
                     onClockClicked: button => root.activateMouseAction(button === Qt.MiddleButton
                                                                        ? PersonalizationConfig.keystoneMiddleClickAction :
@@ -663,7 +632,7 @@ Variants {
                     showLyrics = false;
                     showVolume = false;
                     showTools = false;
-                    hubTabIndex = 1;
+                    hubTabIndex = 0;
                     showHub = true;
                 }
 
@@ -682,9 +651,8 @@ Variants {
                             || root.isNotifMode || root.isVolumeMode)
                         return;
                     const tabs = {
-                        dashboard: 0,
-                        upload: 1,
-                        weather: 2
+                        upload: 0,
+                        weather: 1
                     };
                     const isTab = Object.prototype.hasOwnProperty.call(tabs, action);
                     const alreadyOpen = action === "media" ? root.expanded : action === "lyrics"
@@ -788,9 +756,7 @@ Variants {
                     if (keyboardInteractionActive)
                         root.requestKeyboardFocus();
                 }
-                // The hub remains visible while fading out after its mode is dismissed.
-                // Keep its cutout and blur subtraction until the card is hidden too.
-                readonly property bool showDashboardKeyhole: hub.currentIndex === 0 && hub.visible
+
                 property real pillMorphProgress: 0
                 property real recordingInfoProgress: 0
                 property real recordingActionProgress: 0
@@ -1415,20 +1381,6 @@ Variants {
                     }
                 }
 
-                Rectangle {
-                    id: dashboardKeyholeCutout
-
-                    width: 340
-                    height: 456
-                    anchors.left: parent.horizontalCenter
-                    anchors.leftMargin: hub.dashboardKeyholeCenterOffset + contentParallax.x
-                    anchors.top: parent.top
-                    anchors.topMargin: 132 + contentParallax.y
-                    radius: 24
-                    color: "transparent"
-                    visible: root.showDashboardKeyhole
-                }
-
                 Loader {
                     anchors.fill: parent
                     active: mediaWidget.visible && mediaWidget.backgroundCover
@@ -1672,7 +1624,6 @@ Variants {
                         anchors.horizontalCenter: parent.horizontalCenter
                         width: implicitWidth
                         height: implicitHeight
-                        screen: keystoneWindow.screen
                         dragActive: cloudUploadDropArea.containsDrag || fullCloudUploadDropArea.containsDrag
                         onCurrentIndexChanged: {
                             if (root.hubTabIndex !== currentIndex)
@@ -1681,11 +1632,6 @@ Variants {
                         Component.onCompleted: {
                             if (currentIndex !== root.hubTabIndex)
                                 currentIndex = root.hubTabIndex;
-                        }
-                        onCloseRequested: root.showHub = false
-                        onAvatarEditRequested: {
-                            root.showHub = false;
-                            styleSurface.avatarEditRequested(keystoneWindow.screen);
                         }
                         opacity: root.isHubMode ? 1 : 0
                         visible: opacity > 0.01
@@ -1944,15 +1890,6 @@ Variants {
                 backgroundItem: styleSurface.fullDisplay || root.useRecordingBlurRegions ? null : root
                 additionalBackgroundItems: styleSurface.fullDisplay && fullFrame.item
                                            ? fullFrame.item.blurItems : root.recordingBlurBackgroundItems
-                subtractedBackgroundItems: !root.showDashboardKeyhole ? [] : styleSurface.fullDisplay
-                                                                        && fullFrame.item
-                                                                        ? [fullFrame.item.cutoutBlurItem] :
-                                                                          [dashboardKeyholeCutout]
-                postSubtractionBackgroundItems: root.showDashboardKeyhole && root.visible && root.opacity
-                                                > 0.01 && hub.opacity > 0.01 ? hub.dashboardKeyholeGlassItems :
-                                                                               []
-                postSubtractionClipItem: styleSurface.fullDisplay && fullFrame.item
-                                         ? fullFrame.item.childBlurItem : root
                 radius: root.radius
             }
         }
@@ -1982,12 +1919,6 @@ Variants {
         required property real topRightRadius
         required property real bottomRightRadius
         required property real bottomLeftRadius
-        required property bool cutoutVisible
-        required property real cutoutX
-        required property real cutoutY
-        required property real cutoutWidth
-        required property real cutoutHeight
-        required property real cutoutRadius
 
         function addRoundedRect(context, x, y, width, height, topLeft, topRight, bottomRight, bottomLeft) {
             const maxRadius = Math.min(width / 2, height / 2);
@@ -2018,14 +1949,6 @@ Variants {
                            bottomLeftRadius);
             context.fillStyle = surfaceColor;
             context.fill();
-            if (cutoutVisible) {
-                context.globalCompositeOperation = "destination-out";
-                addRoundedRect(context, cutoutX, cutoutY, cutoutWidth, cutoutHeight, cutoutRadius,
-                               cutoutRadius, cutoutRadius, cutoutRadius);
-                context.fillStyle = "white";
-                context.fill();
-                context.globalCompositeOperation = "source-over";
-            }
         }
         onWidthChanged: requestPaint()
         onHeightChanged: requestPaint()
@@ -2034,11 +1957,5 @@ Variants {
         onTopRightRadiusChanged: requestPaint()
         onBottomRightRadiusChanged: requestPaint()
         onBottomLeftRadiusChanged: requestPaint()
-        onCutoutVisibleChanged: requestPaint()
-        onCutoutXChanged: requestPaint()
-        onCutoutYChanged: requestPaint()
-        onCutoutWidthChanged: requestPaint()
-        onCutoutHeightChanged: requestPaint()
-        onCutoutRadiusChanged: requestPaint()
     }
 }

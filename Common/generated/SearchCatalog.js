@@ -212,22 +212,6 @@ var catalog = {
       "availability": "keystone",
       "confirmation": "none",
       "context": "SpotlightActions",
-      "description": "Toggle the Keystone dashboard",
-      "icon": "dashboard",
-      "id": "clavis:keystone:dashboard",
-      "method": "dashboard",
-      "policy": "include",
-      "target": "keystone",
-      "title": "Keystone dashboard"
-    },
-    {
-      "aliases": [
-        "island"
-      ],
-      "args": [],
-      "availability": "keystone",
-      "confirmation": "none",
-      "context": "SpotlightActions",
       "description": "Toggle the Keystone hub",
       "icon": "hub",
       "id": "clavis:keystone:hub",
@@ -1526,19 +1510,6 @@ var catalog = {
       "aliases": [],
       "anchor": true,
       "context": "KeystonePage",
-      "icon": "settings",
-      "id": "keystone.section.keyhole",
-      "path": [
-        "keystone"
-      ],
-      "route": "keystone",
-      "source": "KeystonePage.qml",
-      "title": "Keyhole"
-    },
-    {
-      "aliases": [],
-      "anchor": true,
-      "context": "KeystonePage",
       "icon": "toggle_off",
       "id": "keystone.section.horizontal-clock",
       "path": [
@@ -1927,7 +1898,6 @@ function title(id) {
     case "keystone.section.mouse-actions": return qsTranslate("KeystonePage", "Mouse actions");
     case "keystone.section.media-controls": return qsTranslate("KeystonePage", "Media controls");
     case "keystone.section.keyboard-indicators": return qsTranslate("KeystonePage", "Keyboard indicators");
-    case "keystone.section.keyhole": return qsTranslate("KeystonePage", "Keyhole");
     case "keystone.section.horizontal-clock": return qsTranslate("KeystonePage", "Horizontal clock");
     case "keystone.section.recording": return qsTranslate("KeystonePage", "Recording");
     case "general.language-region.section.language": return qsTranslate("LanguageAndRegionPage", "Language");
@@ -1964,7 +1934,6 @@ function title(id) {
     case "clavis:wallpaper:next": return qsTranslate("SpotlightActions", "Next wallpaper");
     case "clavis:wallpaper:random": return qsTranslate("SpotlightActions", "Random wallpaper");
     case "clavis:keystone:closeAllOthers": return qsTranslate("SpotlightActions", "Close Keystone panels");
-    case "clavis:keystone:dashboard": return qsTranslate("SpotlightActions", "Keystone dashboard");
     case "clavis:keystone:hub": return qsTranslate("SpotlightActions", "Keystone hub");
     case "clavis:keystone:lyrics": return qsTranslate("SpotlightActions", "Lyrics");
     case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Keystone tools");
@@ -1991,7 +1960,6 @@ function description(id) {
     case "clavis:wallpaper:next": return qsTranslate("SpotlightActions", "Apply the next wallpaper");
     case "clavis:wallpaper:random": return qsTranslate("SpotlightActions", "Apply a random wallpaper");
     case "clavis:keystone:closeAllOthers": return qsTranslate("SpotlightActions", "Dismiss open Keystone panels");
-    case "clavis:keystone:dashboard": return qsTranslate("SpotlightActions", "Toggle the Keystone dashboard");
     case "clavis:keystone:hub": return qsTranslate("SpotlightActions", "Toggle the Keystone hub");
     case "clavis:keystone:lyrics": return qsTranslate("SpotlightActions", "Toggle Keystone lyrics");
     case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Toggle the Keystone tools panel");

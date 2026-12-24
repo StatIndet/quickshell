@@ -1,8 +1,6 @@
 import QtQuick
 import Quickshell.Io
-import qs.Common
 import qs.Services
-import qs.Modules.FilePicker
 import qs.Modules.Keystone.Styles.Bangs
 import qs.Modules.Keystone.Styles.Pill
 
@@ -17,25 +15,11 @@ Item {
         return styleLoader.item[methodName]();
     }
 
-    function openAvatarPicker(screen) {
-        avatarFilePicker.targetScreen = screen;
-        Qt.callLater(() => avatarFilePicker.openAt(avatarFilePicker.picturesDir !== ""
-                                                   ? avatarFilePicker.picturesDir : Paths.homeDir));
-    }
-
     Loader {
         id: styleLoader
         active: PersonalizationConfig.keystoneEnabled
 
         sourceComponent: PersonalizationConfig.keystoneStyle === "pill" ? pillStyle : bangsStyle
-    }
-
-    FilePickerWindow {
-        id: avatarFilePicker
-
-        dialogTitle: qsTr("Choose user avatar")
-        description: qsTr("The image will be copied to ~/.face and used by the Dashboard and lock screen")
-        onAccepted: path => AvatarService.setAvatar(path)
     }
 
     IpcHandler {
@@ -49,9 +33,6 @@ Item {
         }
         function currentStyle(): string {
             return PersonalizationConfig.keystoneStyle;
-        }
-        function dashboard(): string {
-            return root.invoke("dashboard");
         }
         function hub(): string {
             return root.invoke("hub");
@@ -67,16 +48,12 @@ Item {
     Component {
         id: bangsStyle
 
-        Bangs {
-            onAvatarEditRequested: screen => root.openAvatarPicker(screen)
-        }
+        Bangs {}
     }
 
     Component {
         id: pillStyle
 
-        Pill {
-            onAvatarEditRequested: screen => root.openAvatarPicker(screen)
-        }
+        Pill {}
     }
 }
