@@ -704,50 +704,36 @@ Singleton {
                                                         })
     readonly property var horizontalClockDigitDefaults: ({
                                                              "separator": ({
-                                                                               "x": 0,
-                                                                               "y": 0,
                                                                                "rotation": 0,
                                                                                "colorRole": "primary",
                                                                                "customColor": ""
                                                                            }),
                                                              "h0": ({
-                                                                        "x": 0,
-                                                                        "y": -2,
                                                                         "rotation": -3,
                                                                         "colorRole": "inversePrimary",
                                                                         "customColor": ""
                                                                     }),
                                                              "h1": ({
-                                                                        "x": 0,
-                                                                        "y": 1,
                                                                         "rotation": 3,
                                                                         "colorRole": "primary",
                                                                         "customColor": ""
                                                                     }),
                                                              "m0": ({
-                                                                        "x": 0,
-                                                                        "y": -1,
                                                                         "rotation": -2,
                                                                         "colorRole": "inversePrimary",
                                                                         "customColor": ""
                                                                     }),
                                                              "m1": ({
-                                                                        "x": 0,
-                                                                        "y": 1,
                                                                         "rotation": 2,
                                                                         "colorRole": "primary",
                                                                         "customColor": ""
                                                                     }),
                                                              "ap": ({
-                                                                        "x": 1,
-                                                                        "y": -2,
                                                                         "rotation": -2,
                                                                         "colorRole": "inversePrimary",
                                                                         "customColor": ""
                                                                     }),
                                                              "periodM": ({
-                                                                             "x": 1,
-                                                                             "y": 1,
                                                                              "rotation": 2,
                                                                              "colorRole": "primary",
                                                                              "customColor": ""
@@ -762,57 +748,7 @@ Singleton {
                                            "ROND": 25,
                                            "slnt": 0
                                        })
-    property var horizontalClockDigits: ({
-                                             "separator": ({
-                                                               "x": 0,
-                                                               "y": 0,
-                                                               "rotation": 0,
-                                                               "colorRole": "primary",
-                                                               "customColor": ""
-                                                           }),
-                                             "h0": ({
-                                                        "x": 0,
-                                                        "y": -2,
-                                                        "rotation": -3,
-                                                        "colorRole": "inversePrimary",
-                                                        "customColor": ""
-                                                    }),
-                                             "h1": ({
-                                                        "x": 0,
-                                                        "y": 1,
-                                                        "rotation": 3,
-                                                        "colorRole": "primary",
-                                                        "customColor": ""
-                                                    }),
-                                             "m0": ({
-                                                        "x": 0,
-                                                        "y": -1,
-                                                        "rotation": -2,
-                                                        "colorRole": "inversePrimary",
-                                                        "customColor": ""
-                                                    }),
-                                             "m1": ({
-                                                        "x": 0,
-                                                        "y": 1,
-                                                        "rotation": 2,
-                                                        "colorRole": "primary",
-                                                        "customColor": ""
-                                                    }),
-                                             "ap": ({
-                                                        "x": 1,
-                                                        "y": -2,
-                                                        "rotation": -2,
-                                                        "colorRole": "inversePrimary",
-                                                        "customColor": ""
-                                                    }),
-                                             "periodM": ({
-                                                             "x": 1,
-                                                             "y": 1,
-                                                             "rotation": 2,
-                                                             "colorRole": "primary",
-                                                             "customColor": ""
-                                                         })
-                                         })
+    property var horizontalClockDigits: root.horizontalClockDigitDefaults
     readonly property string uiFontFamily: Fonts.configuredUi || Fonts.defaultUi
     readonly property string monoFontFamily: Fonts.configuredMono || Fonts.defaultMono
     readonly property string numericFontFamily: Fonts.configuredNumeric || Fonts.defaultNumeric
@@ -1202,8 +1138,6 @@ Singleton {
                 colorRole = fallback.colorRole;
 
             result[id] = {
-                "x": root.normalizedBoundedInt(candidate.x, fallback.x, -8, 8),
-                "y": root.normalizedBoundedInt(candidate.y, fallback.y, -6, 6),
                 "rotation": root.normalizedBoundedInt(candidate.rotation, fallback.rotation, -12, 12),
                 "colorRole": colorRole,
                 "customColor": hasCustomColor ? candidateColor : ""
@@ -1732,24 +1666,22 @@ Singleton {
             root.save();
     }
 
-    function setHorizontalClockDigitValue(id, field, value, persist) {
+    function setHorizontalClockDigitRotation(id, value, persist) {
         const name = String(id || "");
-        const propertyName = String(field || "");
         const fallback = root.horizontalClockDigitDefaults[name];
-        if (!fallback || ["x", "y", "rotation"].indexOf(propertyName) === -1)
+        if (!fallback)
             return;
 
-        const limits = propertyName === "x" ? [-8, 8] : propertyName === "y" ? [-6, 6] : [-12, 12];
         const current = root.horizontalClockDigit(name);
-        const next = root.normalizedBoundedInt(value, fallback[propertyName], limits[0], limits[1]);
-        if (current[propertyName] === next) {
+        const next = root.normalizedBoundedInt(value, fallback.rotation, -12, 12);
+        if (current.rotation === next) {
             if (persist !== false)
                 root.save();
 
             return;
         }
         const digits = root.normalizedHorizontalClockDigits(root.horizontalClockDigits);
-        digits[name][propertyName] = next;
+        digits[name].rotation = next;
         root.horizontalClockDigits = digits;
         if (persist !== false)
             root.save();

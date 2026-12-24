@@ -4960,22 +4960,7 @@ Scroll to adjust</source>
         <translation>自定义颜色</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="293"/>
-        <source>Position: %1</source>
-        <translation>位置：%1</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="301"/>
-        <source>X offset</source>
-        <translation>X 偏移</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="319"/>
-        <source>Y offset</source>
-        <translation>Y 偏移</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="337"/>
+        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="292"/>
         <source>Rotation</source>
         <translation>旋转</translation>
     </message>
@@ -6610,8 +6595,8 @@ Scroll to adjust</source>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="483"/>
-        <source>Font, digit positions, and colors</source>
-        <translation>字体、数字位置和颜色</translation>
+        <source>Font, digit rotation, and colors</source>
+        <translation>字体、数字旋转和颜色</translation>
     </message>
     <message>
         <location filename="../Common/generated/SearchCatalog.js" line="1902"/>

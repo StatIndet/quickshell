@@ -61,13 +61,12 @@ Item {
         return result;
     }
 
-    function horizontalDigitValue(id, field) {
+    function horizontalDigitRotation(id) {
         const defaults = PersonalizationConfig.horizontalClockDigitDefaults;
         const configured = PersonalizationConfig.horizontalClockDigits;
         const fallback = defaults[id] || {};
         const candidate = configured && configured[id] ? configured[id] : {};
-        const limits = field === "x" ? [-8, 8] : field === "y" ? [-6, 6] : [-12, 12];
-        return root.boundedNumber(candidate[field], fallback[field] || 0, limits[0], limits[1]);
+        return root.boundedNumber(candidate.rotation, fallback.rotation || 0, -12, 12);
     }
 
     function horizontalDigitColor(id) {
@@ -351,26 +350,13 @@ Item {
         property string digitId: "h0"
         property int targetDigit: 0
         property color digitColor: "white"
-        readonly property real digitXOffset: root.horizontalDigitValue(digitId, "x")
-        readonly property real digitYOffset: root.horizontalDigitValue(digitId, "y")
-        readonly property real digitRotation: root.horizontalDigitValue(digitId, "rotation")
         readonly property real lineHeight: Math.max(18, root.horizontalFontSize + 2)
 
         width: digitMetrics.advanceWidth
         height: lineHeight
         clip: true
         anchors.verticalCenter: parent.verticalCenter
-        transform: [
-            Translate {
-                x: digitContainer.digitXOffset
-                y: digitContainer.digitYOffset
-            },
-            Rotation {
-                angle: digitContainer.digitRotation
-                origin.x: digitContainer.width / 2
-                origin.y: digitContainer.height / 2
-            }
-        ]
+        rotation: root.horizontalDigitRotation(digitId)
 
         TextMetrics {
             id: digitMetrics
@@ -410,25 +396,12 @@ Item {
 
         required property string letterId
         required property string value
-        readonly property real letterXOffset: root.horizontalDigitValue(letterId, "x")
-        readonly property real letterYOffset: root.horizontalDigitValue(letterId, "y")
-        readonly property real letterRotation: root.horizontalDigitValue(letterId, "rotation")
         readonly property real lineHeight: Math.max(18, root.horizontalFontSize + 2)
 
         width: letterText.implicitWidth
         height: lineHeight
         anchors.verticalCenter: parent.verticalCenter
-        transform: [
-            Translate {
-                x: letterContainer.letterXOffset
-                y: letterContainer.letterYOffset
-            },
-            Rotation {
-                angle: letterContainer.letterRotation
-                origin.x: letterContainer.width / 2
-                origin.y: letterContainer.height / 2
-            }
-        ]
+        rotation: root.horizontalDigitRotation(letterId)
 
         Text {
             id: letterText

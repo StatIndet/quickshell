@@ -288,51 +288,6 @@ StyledFlickable {
                                                                                       "custom", text, true)
             }
 
-            Text {
-                Layout.fillWidth: true
-                text: qsTr("Position: %1").arg(root.selectedDigit.toUpperCase())
-                color: Appearance.colors.colOnSecondaryContainer
-                font.family: Fonts.ui
-                font.pixelSize: 14
-                font.weight: Font.Medium
-            }
-
-            ClockSliderSetting {
-                title: qsTr("X offset")
-                discrete: true
-                axisTag: "x"
-                from: -8
-                to: 8
-                stepSize: 1
-                value: root.selectedDigitData().x
-                onMoved: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitValue(root.selectedDigit, "x", value,
-                                                                              false);
-                }
-                onCommitted: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitValue(root.selectedDigit, "x", value,
-                                                                              true);
-                }
-            }
-
-            ClockSliderSetting {
-                title: qsTr("Y offset")
-                discrete: true
-                axisTag: "y"
-                from: -6
-                to: 6
-                stepSize: 1
-                value: root.selectedDigitData().y
-                onMoved: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitValue(root.selectedDigit, "y", value,
-                                                                              false);
-                }
-                onCommitted: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitValue(root.selectedDigit, "y", value,
-                                                                              true);
-                }
-            }
-
             ClockSliderSetting {
                 title: qsTr("Rotation")
                 axisTag: "°"
@@ -342,12 +297,12 @@ StyledFlickable {
                 value: root.selectedDigitData().rotation
                 suffix: "°"
                 onMoved: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitValue(root.selectedDigit, "rotation",
-                                                                              value, false);
+                    return PersonalizationConfig.setHorizontalClockDigitRotation(root.selectedDigit, value,
+                                                                                 false);
                 }
                 onCommitted: value => {
-                    return PersonalizationConfig.setHorizontalClockDigitValue(root.selectedDigit, "rotation",
-                                                                              value, true);
+                    return PersonalizationConfig.setHorizontalClockDigitRotation(root.selectedDigit, value,
+                                                                                 true);
                 }
             }
         }

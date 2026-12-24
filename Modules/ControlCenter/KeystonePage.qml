@@ -480,7 +480,7 @@ Item {
                     Layout.fillWidth: true
                     iconName: "tune"
                     text: qsTr("Horizontal clock style")
-                    description: qsTr("Font, digit positions, and colors")
+                    description: qsTr("Font, digit rotation, and colors")
                     trailingIconName: "chevron_right"
                     onClicked: root.openSection("horizontal-clock")
                 }

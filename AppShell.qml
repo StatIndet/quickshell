@@ -42,7 +42,6 @@ Item {
         case "keystone":
             switch (action.method) {
             case "closeAllOthers":
-            case "dashboard":
             case "hub":
             case "lyrics":
             case "tools":

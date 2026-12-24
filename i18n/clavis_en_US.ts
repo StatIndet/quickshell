@@ -4962,22 +4962,7 @@ Scroll to adjust</translation>
         <translation>Custom color</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="293"/>
-        <source>Position: %1</source>
-        <translation>Position: %1</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="301"/>
-        <source>X offset</source>
-        <translation>X offset</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="319"/>
-        <source>Y offset</source>
-        <translation>Y offset</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="337"/>
+        <location filename="../Modules/ControlCenter/HorizontalClockPage.qml" line="292"/>
         <source>Rotation</source>
         <translation>Rotation</translation>
     </message>
@@ -6614,8 +6599,8 @@ Scroll to adjust</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="483"/>
-        <source>Font, digit positions, and colors</source>
-        <translation>Font, digit positions, and colors</translation>
+        <source>Font, digit rotation, and colors</source>
+        <translation>Font, digit rotation, and colors</translation>
     </message>
     <message>
         <location filename="../Common/generated/SearchCatalog.js" line="1902"/>
