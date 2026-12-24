@@ -590,14 +590,11 @@ PanelWindow {
             const artwork = root.artworkForKey(request.key);
             if (!artwork)
                 return;
-            const center = artwork.mapToItem(content, artwork.width / 2, artwork.height / 2);
-            const icon = Qt.point(Math.max(0, Math.min(root.width, center.x)), Math.max(0, Math.min(
-                                                                                            root.height,
-                                                                                            center.y)));
+            const icon = artwork.mapToItem(content, 0, 0, artwork.width, artwork.height);
             // Dock is bottom anchored. A top bar can offset its local origin.
             const offset = Qt.point(root.edge === "right" ? root.screen.width - root.width : 0, root.screen.height
                                     - root.height);
-            windowTransition.start(request, icon, artwork.width, offset);
+            windowTransition.start(request, icon, offset);
         }
         function onRevisionChanged() {
             // Drop commits also clear the provisional gap in this event turn.
@@ -717,6 +714,7 @@ PanelWindow {
 
         DockWindowTransition {
             id: windowTransition
+            dockEdge: root.edge
         }
 
         HoverHandler {

@@ -7,8 +7,8 @@ import Quickshell.Wayland
 Singleton {
     id: root
     readonly property string minimizedWorkspace: "special:clavis-minimized"
-    // Insertion order gives IPC restore its stack. Keep geometry only, never pixel data.
-    property var _minimizedBounds: new Map()
+    // Restore in reverse minimize order. Dwindle determines geometry at restore time.
+    property var _minimizedIds: new Set()
     readonly property var outputs: Hyprland.monitors.values
     readonly property bool connected: outputs.length > 0
     readonly property string currentOutput: Hyprland.focusedMonitor?.name ?? ""
@@ -81,7 +81,7 @@ Singleton {
     }
     function lastMinimized() {
         const hidden = windows.filter(w => w.isMinimized);
-        for (const id of Array.from(_minimizedBounds.keys()).reverse()) {
+        for (const id of Array.from(_minimizedIds.keys()).reverse()) {
             const window = hidden.find(w => w.id === id);
             if (window)
                 return window;
@@ -99,10 +99,19 @@ Singleton {
         return Qt.rect(info.at[0] - client.monitor.x, info.at[1] - client.monitor.y, info.size[0],
                        info.size[1]);
     }
-    function transitionBounds(id, restore) {
-        return (restore ? _minimizedBounds.get(id) : null) ?? windowBounds(id);
+    signal restoreLayout(string id, rect bounds)
+
+    function dockDispatch(action, restoreSelector = "nil") {
+        // Standalone configurations may not load scripts/hypr/session.lua.
+        Hyprland.dispatch("function() local action=" + action
+                          + "; if clavis_dock_dispatch then clavis_dock_dispatch(action," + restoreSelector
+                          + ") else hl.dispatch(action) end end");
     }
-    function moveMinimized(id, restore, output) {
+    function finishRestore(id) {
+        Hyprland.dispatch("function() if clavis_finish_restore then clavis_finish_restore(" + JSON.stringify(
+                              "address:0x" + id) + ") end end");
+    }
+    function moveMinimized(id, restore, output, animateRestore = false) {
         const window = windowById(id);
         if (!window || (restore ? !window.isMinimized : !window.canMinimize))
             return false;
@@ -113,12 +122,17 @@ Singleton {
             if (!workspace)
                 return false;
             destination = workspace.id > 0 ? String(workspace.id) : "name:" + workspace.name;
-            _minimizedBounds.delete(id);
+            _minimizedIds.delete(id);
         } else {
-            _minimizedBounds.set(id, windowBounds(id));
+            _minimizedIds.add(id);
         }
-        Hyprland.dispatch("hl.dsp.window.move({window=" + JSON.stringify("address:0x" + id) + ",workspace="
-                          + JSON.stringify(destination) + ",follow=" + restore + "})");
+        const selector = JSON.stringify("address:0x" + id);
+        const action = "hl.dsp.window.move({window=" + selector + ",workspace=" + JSON.stringify(destination)
+              + ",follow=" + restore + "})";
+        if (restore)
+            dockDispatch(action, animateRestore ? selector : "nil");
+        else
+            Hyprland.dispatch(action);
         return true;
     }
     function focusWindow(id) {
@@ -127,10 +141,7 @@ Singleton {
             return false;
         if (client.isMinimized)
             return moveMinimized(id, true, currentOutput);
-        if (client.wayland)
-            client.wayland.activate();
-        else
-            Hyprland.dispatch("hl.dsp.focus({window=" + JSON.stringify("address:" + client.id) + "})");
+        dockDispatch("hl.dsp.focus({window=" + JSON.stringify("address:0x" + client.id) + "})");
         return true;
     }
     function closeWindow(id) {
@@ -150,8 +161,14 @@ Singleton {
     Connections {
         target: Hyprland
         function onRawEvent(event) {
+            if (event.name === "custom" && event.data.startsWith("clavis-restore,0x")) {
+                const fields = event.data.split(",");
+                const rect = fields.slice(2).map(Number);
+                if (rect.length === 4 && rect.every(Number.isFinite) && rect[2] > 0 && rect[3] > 0)
+                    root.restoreLayout(fields[1].slice(2), Qt.rect(rect[0], rect[1], rect[2], rect[3]));
+            }
             if (event.name === "closewindow")
-                root._minimizedBounds.delete(event.data);
+                root._minimizedIds.delete(event.data);
             if (["monitoradded", "monitorremoved", "configreloaded", "activespecial"].includes(event.name)) {
                 Hyprland.refreshMonitors();
                 root.monitorsChanged();
