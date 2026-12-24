@@ -70,7 +70,6 @@ endif()
 
 # Base reusable logic
 add_subdirectory(src)
-add_subdirectory(plugin/desktopcards)
 
 if(BUILD_TESTING)
     add_subdirectory(tests)
@@ -89,20 +88,18 @@ add_subdirectory(plugin/files)
 add_subdirectory(plugin/gamma)
 add_subdirectory(plugin/windowpreview)
 
-foreach(module IN ITEMS DesktopCards Weather WeatherMap Cava Media Keyboard
+foreach(module IN ITEMS Weather WeatherMap Cava Media Keyboard
         Lyrics I18n Runtime Files Gamma WindowPreview)
     install(TARGETS Clavis${module} Clavis${module}plugin
         LIBRARY DESTINATION "${CLAVIS_QML_INSTALL_DIR}/Clavis/${module}")
+    install(
+        DIRECTORY "${CLAVIS_QML_BUILD_DIR}/Clavis/${module}/"
+        DESTINATION "${CLAVIS_QML_INSTALL_DIR}/Clavis/${module}"
+        FILES_MATCHING
+            PATTERN "qmldir"
+            PATTERN "*.qmltypes"
+    )
 endforeach()
-
-install(
-    DIRECTORY "${CLAVIS_QML_BUILD_DIR}/Clavis/"
-    DESTINATION "${CLAVIS_QML_INSTALL_DIR}/Clavis"
-    FILES_MATCHING
-        PATTERN "qmldir"
-        PATTERN "*.qmltypes"
-)
-
 
 install(
     DIRECTORY

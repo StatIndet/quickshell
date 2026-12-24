@@ -2,7 +2,6 @@
 function translated(name) {
     switch (name) {
     case "Weather sidebar: toggle": return qsTranslate("HyprlandActions", "Weather sidebar: toggle");
-    case "Sidebar drawer: toggle": return qsTranslate("HyprlandActions", "Sidebar drawer: toggle");
     case "Spotlight: Commands": return qsTranslate("HyprlandActions", "Spotlight: Commands");
     case "Spotlight: Calculator": return qsTranslate("HyprlandActions", "Spotlight: Calculator");
     case "Spotlight: Currency": return qsTranslate("HyprlandActions", "Spotlight: Currency");
@@ -200,11 +199,11 @@ function translated(name) {
     case "Control center: toggle Language & region": return qsTranslate("HyprlandActions", "Control center: toggle Language & region");
     case "Control center: toggle current page": return qsTranslate("HyprlandActions", "Control center: toggle current page");
     case "Notifications: open": return qsTranslate("HyprlandActions", "Notifications: open");
-    case "Quick settings: open": return qsTranslate("HyprlandActions", "Quick settings: open");
+    case "Settings: open": return qsTranslate("HyprlandActions", "Settings: open");
     case "Notifications: close": return qsTranslate("HyprlandActions", "Notifications: close");
-    case "Quick settings: close": return qsTranslate("HyprlandActions", "Quick settings: close");
+    case "Settings: close": return qsTranslate("HyprlandActions", "Settings: close");
     case "Notifications: toggle": return qsTranslate("HyprlandActions", "Notifications: toggle");
-    case "Quick settings: toggle": return qsTranslate("HyprlandActions", "Quick settings: toggle");
+    case "Settings: toggle": return qsTranslate("HyprlandActions", "Settings: toggle");
     case "Power menu: open": return qsTranslate("HyprlandActions", "Power menu: open");
     case "Power menu: close": return qsTranslate("HyprlandActions", "Power menu: close");
     case "Power menu: toggle": return qsTranslate("HyprlandActions", "Power menu: toggle");

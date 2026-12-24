@@ -19,10 +19,6 @@ Item {
     property bool presentationActive: false
     signal navigateRequested(string pageId)
 
-    onPresentationActiveChanged: SystemIdentityService.setUptimeConsumer("account-page",
-                                                                         root.presentationActive)
-    Component.onDestruction: SystemIdentityService.setUptimeConsumer("account-page", false)
-
     function closeChildWindows() {
         bannerEditor.close();
         avatarPicker.dismiss();
@@ -184,7 +180,6 @@ Item {
     }
 
     Component.onCompleted: {
-        SystemIdentityService.setUptimeConsumer("account-page", root.presentationActive);
         if (WallpaperService.wallpapers.length === 0 && !WallpaperService.scanning)
             WallpaperService.scan();
     }
@@ -213,9 +208,6 @@ Item {
                 avatarUrl: AvatarService.avatarUrl
                 fallbackAvatarUrl: Paths.fileUrl(Paths.defaultAvatar)
                 accountIdentity: SystemIdentityService.accountIdentity
-                distroId: SystemIdentityService.distroId
-                distroName: SystemIdentityService.distroName
-                uptimeText: SystemIdentityService.uptimeText
                 showNetworkStatus: true
                 networkIconName: root.networkStatusIcon()
                 networkStatusText: root.networkStatusText()

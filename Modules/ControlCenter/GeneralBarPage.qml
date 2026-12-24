@@ -225,7 +225,7 @@ StyledFlickable {
 
                 Text {
                     Layout.fillWidth: true
-                    text: qsTr("Quick settings widgets")
+                    text: qsTr("Settings widgets")
                     color: Appearance.colors.colOnSurface
                     font.family: Fonts.ui
                     font.pixelSize: Typography.bodyLarge.pixelSize

@@ -1,12 +1,13 @@
 import QtCore
 import QtQuick
 import Quickshell
+import qs.Components
 import qs.Common
 import qs.Modules.FilePicker
 import qs.Services
 import qs.Widgets.common
 
-FloatingWindow {
+FramelessFloatingWindow {
     id: root
 
     property var parentModal: null

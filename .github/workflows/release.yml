@@ -57,8 +57,6 @@ jobs:
             .packaging/release/*.whl
             .packaging/release/PKGBUILD
             .packaging/release/.SRCINFO
-            .packaging/release/*.install
-            .packaging/release/*.hook
             .packaging/release/install-arch.sh
             .packaging/release/SHA256SUMS
       - name: Keep failed check logs

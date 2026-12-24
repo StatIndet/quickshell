@@ -21,10 +21,9 @@ import urllib.request
 
 # Replaced with release-pinned manifest data in the generated standalone installer.
 DATA = None
-CHOICES = ("keyboard_access", "power_access", "enable_shell", "enable_clipboard", "start_now")
+CHOICES = ("keyboard_access", "enable_shell", "enable_clipboard", "start_now")
 MESSAGES = {
     "keyboard_access": "Allow active local users to read whole keyboard event devices, including raw keystrokes?",
-    "power_access": "Grant the narrow key-cli CPU energy helper CAP_DAC_READ_SEARCH? This bypasses file read permissions inside that helper.",
     "enable_shell": "Enable Clavis Shell with the Hyprland session hook?",
     "enable_clipboard": "Show setup guidance for external clipboard capture?",
     "start_now": "Start Clavis Shell in the current Hyprland session now? Active services will not be restarted.",
@@ -160,20 +159,19 @@ class Installer:
             except OSError:
                 if not self.args.dry_run:
                     raise ValueError(
-                        "No terminal: use --non-interactive and all five explicit choices"
+                        "No terminal: use --non-interactive and all four explicit choices"
                     ) from None
         try:
             for name in CHOICES:
                 explicit = getattr(self.args, name)
                 package = {
                     "keyboard_access": "key-cli-keyboard-access",
-                    "power_access": "key-cli-cpu-power-access",
                 }.get(name)
                 if explicit is not None:
                     self.choices[name] = explicit == "yes"
                 elif self.args.non_interactive:
                     raise ValueError(
-                        "Non-interactive installation requires all five explicit choices"
+                        "Non-interactive installation requires all four explicit choices"
                     )
                 elif package and self.installed(package):
                     self.choices[name] = True
@@ -216,8 +214,6 @@ class Installer:
         result.append("clavis-shell")
         if self.choices["keyboard_access"]:
             result.append("key-cli-keyboard-access")
-        if self.choices["power_access"]:
-            result.append("key-cli-cpu-power-access")
         return list(dict.fromkeys(result))
 
     def release_checkout(self, name):
@@ -261,9 +257,7 @@ class Installer:
             raise ValueError(f"Incomplete release for {repository}: missing build assets")
         path = self.work / base
         path.mkdir()
-        # Fetch only build inputs, including split-package install scripts and hooks.
-        selected = required | {n for n in checksums if n.endswith((".install", ".hook"))}
-        for filename in sorted(selected):
+        for filename in sorted(required):
             digest = hashlib.sha256()
             # GitHub normalizes the hidden .SRCINFO release asset to default.SRCINFO.
             asset_name = "default.SRCINFO" if filename == ".SRCINFO" else filename
@@ -290,9 +284,8 @@ class Installer:
             raise ValueError(f"Invalid date package revision in {repository}")
         if set(fields.get("pkgname", [])) != set(source["packages"]):
             raise ValueError(f"Unexpected split packages in {repository}")
-        for filename in fields.get("install", []):
-            if filename not in selected:
-                raise ValueError(f"Missing checksummed install script: {filename}")
+        if fields.get("install"):
+            raise ValueError(f"Unexpected install script in {repository}")
         expected_source = f"{archive}::{url}{archive}"
         if fields.get("source") != [expected_source] or fields.get("sha256sums") != [
             checksums[archive]
@@ -395,7 +388,7 @@ class Installer:
                 if name not in self.artifacts[base]:
                     raise ValueError(f"Source build did not produce {name}")
                 self.stage = f"package installation {name}"
-                # Never install all outputs of a split build: access packages require opt-in.
+                # Never install all outputs of a split build: keyboard access requires opt-in.
                 run(
                     [
                         "sudo",
@@ -489,10 +482,6 @@ class Installer:
             + ("available" if schema_available else "missing; check gsettings-desktop-schemas")
         )
         probes = [
-            (
-                "CPU metrics",
-                ["/usr/bin/key", "sysmon", "snapshot", "--format", "json", "--modules", "cpu"],
-            ),
             ("Backlight access", ["brightnessctl", "--class", "backlight", "--list"]),
             ("DDC access", ["ddcutil", "detect", "--brief"]),
         ]
@@ -502,29 +491,8 @@ class Installer:
                 print(
                     f"{label}: {(result.stdout or result.stderr).strip() or 'no devices reported'}"
                 )
-                if label == "CPU metrics":
-                    report = json.loads(result.stdout)
-                    if (
-                        result.returncode != 0
-                        or not isinstance(report, dict)
-                        or report.get("schemaVersion") != 1
-                    ):
-                        raise ValueError("Unsupported key sysmon metrics response")
             except (OSError, ValueError, subprocess.TimeoutExpired) as error:
                 print(f"{label}: unavailable ({error})")
-                if label == "CPU metrics":
-                    self.conflicts.append(
-                        "Could not validate key sysmon metrics protocol; run /usr/bin/key sysmon cpu --format json"
-                    )
-        if self.installed("key-cli-cpu-power-access"):
-            result = run(["getcap", "-n", "/usr/lib/key-cli/key-cpu-power"], capture=True, check=False)
-            if (
-                result.returncode != 0
-                or result.stdout.strip() != "/usr/lib/key-cli/key-cpu-power cap_dac_read_search=ep"
-            ):
-                self.conflicts.append(
-                    "CPU power access package is installed but its capabilities need administrator review"
-                )
         print(
             "i2c-dev module: "
             + (
@@ -534,18 +502,7 @@ class Installer:
             )
         )
         print(
-            "NVIDIA NVML library: "
-            + (
-                "present"
-                if Path("/usr/lib/libnvidia-ml.so.1").exists()
-                else "absent; optional NVIDIA metrics unavailable"
-            )
-        )
-        print(
-            "Brightness/DDC/GPU use distribution access policies; no groups or extra device permissions were added."
-        )
-        print(
-            "RAPL requires supported hardware; ordinary CPU usage does not require the access package."
+            "Brightness/DDC use distribution access policies; no groups or extra device permissions were added."
         )
         return not shadows
 
@@ -632,7 +589,6 @@ class Installer:
                         "clavis-shell",
                         "key-cli",
                         "key-cli-keyboard-access",
-                        "key-cli-cpu-power-access",
                     ),
                 )
         self.stage = "post-install diagnostics"
@@ -648,7 +604,7 @@ class Installer:
             temporary = Path(stream.name)
         temporary.replace(self.state_path)
         print(
-            "Packages installed. Removing an access package revokes its persistent policy; reconnect/relogin may be needed for existing keyboard ACLs."
+            "Packages installed. Removing the keyboard access package revokes its persistent policy; reconnect/relogin may be needed for existing keyboard ACLs."
         )
         for conflict in self.conflicts:
             print(conflict, file=sys.stderr)

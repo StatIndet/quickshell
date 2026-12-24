@@ -3,7 +3,6 @@ import Quickshell
 import Quickshell.Io
 import qs.Modules.Bar
 import qs.Modules.ControlCenter
-import qs.Modules.DesktopCards
 import qs.Modules.Dock
 import qs.Modules.HotCorners
 import qs.Modules.Keystone
@@ -90,16 +89,11 @@ Item {
         I18nService.initialize();
         DisplayColor.evaluate();
         LyricsTrackService.initialize();
-        SystemIdentityService.initialize();
     }
 
     DisplayOverlays {}
 
     WallpaperBackground {}
-
-    // Desktop cards are an independent bottom-layer subsystem.  It remains
-    // loaded when the awww backend hides Clavis' wallpaper renderer.
-    DesktopCardHost {}
 
     LazyLoader {
         id: controlCenterLoader

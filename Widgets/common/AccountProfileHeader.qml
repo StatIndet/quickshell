@@ -17,9 +17,6 @@ Rectangle {
     property string avatarUrl: ""
     property string fallbackAvatarUrl: ""
     property string accountIdentity: ""
-    property string distroId: "linux"
-    property string distroName: "Linux"
-    property string uptimeText: ""
     property bool showNetworkStatus: false
     property string networkIconName: "wifi_off"
     property string networkStatusText: ""
@@ -40,25 +37,6 @@ Rectangle {
     property color surfaceColor: Appearance.m3colors.m3surfaceContainerHigh
     readonly property color profileSurfaceColor: surfaceColor
     readonly property string wallpaperUrl: Source.isImage(wallpaperPath) ? Paths.fileUrl(wallpaperPath) : ""
-
-    function distroLogo() {
-        const logos = {
-            "arch": "󰣇",
-            "archlinux": "󰣇",
-            "cachyos": "󰣇",
-            "endeavouros": "",
-            "manjaro": "",
-            "fedora": "",
-            "ubuntu": "",
-            "debian": "",
-            "opensuse": "",
-            "nixos": "",
-            "gentoo": "",
-            "void": "",
-            "alpine": ""
-        };
-        return logos[String(root.distroId || "").toLowerCase()] || "";
-    }
 
     implicitHeight: coverHeight + profileAreaHeight
     radius: Appearance.rounding.extraLarge
@@ -288,43 +266,6 @@ Rectangle {
                 font.pixelSize: Typography.titleLarge.pixelSize
                 font.weight: Font.DemiBold
                 elide: Text.ElideRight
-            }
-
-            RowLayout {
-                Layout.fillWidth: true
-                spacing: Appearance.spacing.small
-
-                Text {
-                    text: root.distroLogo()
-                    color: Appearance.colors.colPrimary
-                    font.family: Fonts.numeric
-                    font.pixelSize: 18
-                }
-
-                Text {
-                    Layout.minimumWidth: 0
-                    Layout.maximumWidth: Math.max(0, profileDetails.width * 0.32)
-                    text: root.distroName
-                    color: Appearance.colors.colOnSurfaceVariant
-                    font.family: Fonts.ui
-                    font.pixelSize: Typography.bodyMedium.pixelSize
-                    elide: Text.ElideRight
-                }
-
-                MaterialSymbol {
-                    text: "schedule"
-                    iconSize: 18
-                    color: Appearance.colors.colOnSurfaceVariant
-                }
-
-                Text {
-                    Layout.fillWidth: true
-                    text: qsTr("Up for %1").arg(root.uptimeText)
-                    color: Appearance.colors.colOnSurfaceVariant
-                    font.family: Fonts.ui
-                    font.pixelSize: Typography.bodyMedium.pixelSize
-                    elide: Text.ElideRight
-                }
             }
         }
 

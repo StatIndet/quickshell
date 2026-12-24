@@ -41,10 +41,9 @@ Item {
                 availableHeight: root.availableHeight
             }
 
-            LockFetchCard {
+            IdentityCard {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
-                detailLevel: root.spacious ? 3 : root.compact ? (root.veryCompact ? 0 : 1) : 2
                 radius: Metrics.lockCardRadiusSmall
             }
 
@@ -558,18 +557,13 @@ Item {
             Layout.fillHeight: true
             spacing: Metrics.lockCardGap
 
-            SystemGrid {
-                Layout.fillWidth: true
-                radius: Metrics.lockCardRadiusSmall
-                topRightRadius: Metrics.lockCardRadius
-            }
-
             NotificationCard {
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 compact: root.compact
                 veryCompact: root.veryCompact
                 radius: Metrics.lockCardRadiusSmall
+                topRightRadius: Metrics.lockCardRadius
                 bottomRightRadius: Metrics.lockCardRadius
             }
         }

@@ -35,16 +35,12 @@ ColumnLayout {
             label: qsTranslate("HotCornersPage", "Information")
         },
         {
-            value: "dashboard:drawer",
-            label: qsTranslate("HotCornersPage", "Drawer")
-        },
-        {
             value: "dashboard:weather",
             label: qsTranslate("HotCornersPage", "Weather")
         },
         {
             value: "quicksettings:settings",
-            label: qsTranslate("HotCornersPage", "Quick settings")
+            label: qsTranslate("HotCornersPage", "Settings")
         },
         {
             value: "quicksettings:network",

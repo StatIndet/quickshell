@@ -39,7 +39,7 @@ Clavis 的设置保存在 `$XDG_CONFIG_HOME/clavis/config.json`。这个分支�
 ## 会话
 
 [登录钩子](../installation.md) 负责同步实例环境并启停 `clavis-hyprland.target`。
-剪贴板采集、录屏、录音和系统指标仍由 key-cli 负责。Shell 不修改外部服务的 unit。
+剪贴板采集、录屏和录音仍由 key-cli 负责。Shell 不修改外部服务的 unit。
 
 ## Matugen 模板注册与启用状态
 

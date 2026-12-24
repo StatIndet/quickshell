@@ -75,18 +75,13 @@ The upstream GPL-3.0 license is preserved in
 [caelestia-shell-GPL-3.0.txt](caelestia-shell-GPL-3.0.txt). The shape is supplied
 by the external M3Shapes runtime; no upstream geometry implementation is copied.
 
-## M3Shapes and Cookie Clock
+## M3Shapes
 
 [M3Shapes](https://github.com/soramanew/m3shapes) is an external QML runtime
 dependency, supplied on Arch by `qt6-m3shapes-git`. Clavis no longer distributes
 or builds its former vendored C++ geometry, morphing, renderer or plugin sources.
 `M3Shapes-Apache-2.0.txt` is retained as an upstream license reference; the installed
 module and its license are provided by the system package.
-
-The retained `Modules/SystemCards/CookieClock/` QML geometry and presentation
-adaptations from end-4/dots-hyprland remain covered by
-`end-4-dots-hyprland-GPL-3.0.txt` and their source notices. They consume the external
-M3Shapes API and are not the removed vendored M3Shapes C++ implementation.
 
 ## Meteocons
 

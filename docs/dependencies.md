@@ -81,7 +81,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | --- | --- | --- |
 | `quickshell` | QML runtime with Hyprland Lua and toplevel support | Yes |
 | `hyprland>=0.57` | Wayland compositor and session lifecycle | Yes |
-| `key-cli>=2026.9.25` (GitHub Release) | Shell lifecycle and JSON/JSONL system metrics protocol v1 | Yes |
+| `key-cli>=2026.9.25` (GitHub Release) | Shell lifecycle, IPC and desktop commands | Yes |
 | `qt6-base>=6.8` | Core, GUI, network and DBus | Yes |
 | `qt6-declarative` | Qt Quick and QML | Yes |
 | `qt6-svg` | SVG icons | Yes |
@@ -179,6 +179,6 @@ Set `CLAVIS_GEOCODING_URL` to a compatible reverse endpoint to change providers
 without updating Clavis. The endpoint receives the saved coordinates; cached results
 are scoped to the endpoint. IP-based automatic location continues to use ipwho.is.
 
-The installer maps first-party package bases and split permission packages through
+The installer maps first-party package bases and the keyboard access package through
 `releaseSources` in the manifest. Generated installers pin Clavis to their release version;
 backend releases are resolved independently and checked against the runtime requirements.

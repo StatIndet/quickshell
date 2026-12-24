@@ -63,10 +63,9 @@ Item {
             if (root.screen && root.screen.name)
                 WidgetState.quickSettingsScreenName = root.screen.name;
             if (WidgetState.quickSettingsOpen && WidgetState.quickSettingsView === "microphone") {
-                WidgetState.quickSettingsOpen = false;
+                WidgetState.dashboardSidebarOpen = false;
             } else {
-                WidgetState.quickSettingsView = "microphone";
-                WidgetState.quickSettingsOpen = true;
+                WidgetState.showSidebar("settings", "microphone");
             }
         }
     }

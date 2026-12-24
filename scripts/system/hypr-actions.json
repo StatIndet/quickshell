@@ -949,15 +949,15 @@
   {
     "id": "clavis:sidebar:open:quicksettings",
     "category": "clavis",
-    "name": "Quick settings: open",
+    "name": "Settings: open",
     "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"sidebar\" \"open\" \"quicksettings\"",
     "parameters": false,
     "target": "sidebar",
     "method": "open",
     "search": {
       "policy": "include",
-      "title": "Quick settings",
-      "description": "Open the Quick settings sidebar",
+      "title": "Settings",
+      "description": "Open the Settings tab",
       "context": "SpotlightActions",
       "icon": "tune",
       "args": [
@@ -996,31 +996,6 @@
     }
   },
   {
-    "id": "clavis:sidebar:toggle:drawer",
-    "category": "clavis",
-    "name": "Sidebar drawer: toggle",
-    "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"sidebar\" \"toggle\" \"drawer\"",
-    "parameters": false,
-    "target": "sidebar",
-    "method": "toggle",
-    "search": {
-      "policy": "include",
-      "title": "Sidebar drawer",
-      "description": "Toggle the sidebar drawer",
-      "context": "SpotlightActions",
-      "icon": "widgets",
-      "args": [
-        "drawer"
-      ],
-      "aliases": [
-        "drawer",
-        "sidebar"
-      ],
-      "availability": "always",
-      "confirmation": "none"
-    }
-  },
-  {
     "id": "clavis:sidebar:close",
     "category": "clavis",
     "name": "Sidebar: close",
@@ -1047,7 +1022,7 @@
   {
     "id": "clavis:sidebar:close:quicksettings",
     "category": "clavis",
-    "name": "Quick settings: close",
+    "name": "Settings: close",
     "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"sidebar\" \"close\" \"quicksettings\"",
     "parameters": false,
     "target": "sidebar",
@@ -1083,7 +1058,7 @@
   {
     "id": "clavis:sidebar:toggle:quicksettings",
     "category": "clavis",
-    "name": "Quick settings: toggle",
+    "name": "Settings: toggle",
     "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"sidebar\" \"toggle\" \"quicksettings\"",
     "parameters": false,
     "target": "sidebar",

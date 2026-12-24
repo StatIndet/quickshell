@@ -297,13 +297,13 @@ var catalog = {
       "availability": "always",
       "confirmation": "none",
       "context": "SpotlightActions",
-      "description": "Open the Quick settings sidebar",
+      "description": "Open the Settings tab",
       "icon": "tune",
       "id": "clavis:sidebar:open:quicksettings",
       "method": "open",
       "policy": "include",
       "target": "sidebar",
-      "title": "Quick settings"
+      "title": "Settings"
     },
     {
       "aliases": [
@@ -323,25 +323,6 @@ var catalog = {
       "policy": "include",
       "target": "sidebar",
       "title": "Weather sidebar"
-    },
-    {
-      "aliases": [
-        "drawer",
-        "sidebar"
-      ],
-      "args": [
-        "drawer"
-      ],
-      "availability": "always",
-      "confirmation": "none",
-      "context": "SpotlightActions",
-      "description": "Toggle the sidebar drawer",
-      "icon": "widgets",
-      "id": "clavis:sidebar:toggle:drawer",
-      "method": "toggle",
-      "policy": "include",
-      "target": "sidebar",
-      "title": "Sidebar drawer"
     },
     {
       "aliases": [
@@ -495,7 +476,7 @@ var catalog = {
         "sidebar"
       ],
       "source": "GeneralSidebarPage.qml",
-      "title": "Sidebars"
+      "title": "Sidebar"
     },
     {
       "aliases": [],
@@ -784,7 +765,7 @@ var catalog = {
       ],
       "route": "general.sidebar",
       "source": "GeneralSidebarPage.qml",
-      "title": "Sidebars"
+      "title": "Sidebar"
     },
     {
       "aliases": [],
@@ -1459,49 +1440,7 @@ var catalog = {
       ],
       "route": "general.sidebar",
       "source": "GeneralSidebarPage.qml",
-      "title": "Sidebars"
-    },
-    {
-      "aliases": [],
-      "anchor": true,
-      "context": "GeneralSidebarPage",
-      "icon": "side_navigation",
-      "id": "general.sidebar.section.desktop-card-layout",
-      "path": [
-        "general",
-        "sidebar"
-      ],
-      "route": "general.sidebar",
-      "source": "GeneralSidebarPage.qml",
-      "title": "Desktop card layout"
-    },
-    {
-      "aliases": [],
-      "anchor": true,
-      "context": "GeneralSidebarPage",
-      "icon": "side_navigation",
-      "id": "general.sidebar.section.clock-style",
-      "path": [
-        "general",
-        "sidebar"
-      ],
-      "route": "general.sidebar",
-      "source": "GeneralSidebarPage.qml",
-      "title": "Clock style"
-    },
-    {
-      "aliases": [],
-      "anchor": true,
-      "context": "GeneralSidebarPage",
-      "icon": "side_navigation",
-      "id": "general.sidebar.section.system-cards",
-      "path": [
-        "general",
-        "sidebar"
-      ],
-      "route": "general.sidebar",
-      "source": "GeneralSidebarPage.qml",
-      "title": "System cards"
+      "title": "Sidebar"
     },
     {
       "aliases": [],
@@ -1791,22 +1730,6 @@ var catalog = {
       "title": "Clipboard"
     },
     {
-      "aliases": [
-        "window controls",
-        "traffic lights"
-      ],
-      "anchor": true,
-      "context": "ThemePage",
-      "icon": "window",
-      "id": "theme.section.settings-window",
-      "path": [
-        "theme"
-      ],
-      "route": "theme",
-      "source": "ThemePage.qml",
-      "title": "Settings window"
-    },
-    {
       "aliases": [],
       "anchor": true,
       "context": "ThemePage",
@@ -1950,7 +1873,7 @@ function title(id) {
     case "general.displays": return qsTranslate("GeneralPage", "Displays");
     case "general.bar": return qsTranslate("GeneralPage", "Bar");
     case "general.dock": return qsTranslate("GeneralPage", "Dock");
-    case "general.sidebar": return qsTranslate("GeneralPage", "Sidebars");
+    case "general.sidebar": return qsTranslate("GeneralPage", "Sidebar");
     case "general.spotlight": return qsTranslate("GeneralPage", "Spotlight");
     case "general.effects": return qsTranslate("GeneralPage", "Transparency and blur");
     case "general.shortcuts": return qsTranslate("GeneralPage", "Keyboard shortcuts");
@@ -1997,10 +1920,7 @@ function title(id) {
     case "general.section.interface": return qsTranslate("GeneralOverviewPage", "Interface");
     case "general.section.system": return qsTranslate("GeneralOverviewPage", "System");
     case "general.section.applications": return qsTranslate("GeneralOverviewPage", "Applications");
-    case "general.sidebar.section.sidebars": return qsTranslate("GeneralSidebarPage", "Sidebars");
-    case "general.sidebar.section.desktop-card-layout": return qsTranslate("GeneralSidebarPage", "Desktop card layout");
-    case "general.sidebar.section.clock-style": return qsTranslate("GeneralSidebarPage", "Clock style");
-    case "general.sidebar.section.system-cards": return qsTranslate("GeneralSidebarPage", "System cards");
+    case "general.sidebar.section.sidebars": return qsTranslate("GeneralSidebarPage", "Sidebar");
     case "keystone.horizontal-clock.section.horizontal-clock-style": return qsTranslate("HorizontalClockPage", "Horizontal clock style");
     case "keystone.section.keystone-style": return qsTranslate("KeystonePage", "Keystone style");
     case "keystone.section.size-spacing": return qsTranslate("KeystonePage", "Size and spacing");
@@ -2022,7 +1942,6 @@ function title(id) {
     case "general.spotlight.section.applications": return qsTranslate("SpotlightPage", "Applications");
     case "general.spotlight.section.web-search": return qsTranslate("SpotlightPage", "Web search");
     case "general.spotlight.section.clipboard": return qsTranslate("SpotlightPage", "Clipboard");
-    case "theme.section.settings-window": return qsTranslate("ThemePage", "Settings window");
     case "theme.section.matugen-color-scheme": return qsTranslate("ThemePage", "matugen color scheme");
     case "theme.section.super-key-appearance": return qsTranslate("ThemePage", "Super key appearance");
     case "theme.section.lock-screen": return qsTranslate("ThemePage", "Lock screen");
@@ -2050,9 +1969,8 @@ function title(id) {
     case "clavis:keystone:lyrics": return qsTranslate("SpotlightActions", "Lyrics");
     case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Keystone tools");
     case "clavis:sidebar:open:dashboard": return qsTranslate("SpotlightActions", "Notifications");
-    case "clavis:sidebar:open:quicksettings": return qsTranslate("SpotlightActions", "Quick settings");
+    case "clavis:sidebar:open:quicksettings": return qsTranslate("SpotlightActions", "Settings");
     case "clavis:sidebar:toggle:weather": return qsTranslate("SpotlightActions", "Weather sidebar");
-    case "clavis:sidebar:toggle:drawer": return qsTranslate("SpotlightActions", "Sidebar drawer");
     case "clavis:shortcut-map:open": return qsTranslate("SpotlightActions", "Shortcut map");
     case "clavis:power-menu:open": return qsTranslate("SpotlightActions", "Power menu");
     default: return "";
@@ -2078,9 +1996,8 @@ function description(id) {
     case "clavis:keystone:lyrics": return qsTranslate("SpotlightActions", "Toggle Keystone lyrics");
     case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Toggle the Keystone tools panel");
     case "clavis:sidebar:open:dashboard": return qsTranslate("SpotlightActions", "Open the notifications sidebar");
-    case "clavis:sidebar:open:quicksettings": return qsTranslate("SpotlightActions", "Open the Quick settings sidebar");
+    case "clavis:sidebar:open:quicksettings": return qsTranslate("SpotlightActions", "Open the Settings tab");
     case "clavis:sidebar:toggle:weather": return qsTranslate("SpotlightActions", "Toggle the weather sidebar");
-    case "clavis:sidebar:toggle:drawer": return qsTranslate("SpotlightActions", "Toggle the sidebar drawer");
     case "clavis:shortcut-map:open": return qsTranslate("SpotlightActions", "Show keyboard shortcuts");
     case "clavis:power-menu:open": return qsTranslate("SpotlightActions", "Choose a session or power action");
     default: return "";

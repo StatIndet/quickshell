@@ -16,8 +16,6 @@ Variants {
         screen: modelData
         color: "transparent"
 
-        // Normal wallpaper belongs below Bottom-layer desktop cards and
-        // above the compositor backdrop only.
         WlrLayershell.layer: WlrLayer.Background
         WlrLayershell.namespace: "clavis-wallpaper"
         WlrLayershell.exclusionMode: ExclusionMode.Ignore
@@ -45,8 +43,6 @@ Variants {
             // outside this binding and only observe the service cache here.
             readonly property var scene: WallpaperSceneService.scenes[root.screenKey] || null
 
-            // Wallpaper renderer and DesktopCardHost bind to this exact
-            // scene object.  Card coordinates never observe the compositor directly.
             property real sceneWidth: root.width
             property real sceneHeight: root.height
 

@@ -21,33 +21,15 @@ Singleton {
     property bool darkMode: false
     property string language: I18nManager.systemLanguage
     property string weatherTemperatureUnit: "celsius"
-    property string systemTemperatureUnit: "celsius"
     property string weatherMapBaseProvider: "openfreemap"
     property string weatherMapOverlayProvider: "rainviewer"
-    property string systemMonitorGpuId: "auto"
-    property string systemMonitorDiskDevice: ""
-    property string systemMonitorNetworkInterface: ""
-    property string storageCapacityDiskDevice: "follow-io"
-    property int systemMonitorIntervalMs: 2000
     property bool useTwelveHourClock: true
-    property string sidebarClockStyle: "digital"
-    property int sidebarCookieSides: 14
-    property bool sidebarCookieConstantlyRotate: false
-    property bool sidebarCookieHourMarks: false
-    property bool sidebarCookieTimeIndicators: true
-    property string sidebarCookieDialStyle: "full"
-    property string sidebarCookieHourHandStyle: "fill"
-    property string sidebarCookieMinuteHandStyle: "medium"
-    property string sidebarCookieSecondHandStyle: "dot"
-    property string sidebarCookieDateStyle: "bubble"
     property bool storeReady: false
     property bool preferencesReady: false
     property bool savePending: false
     property bool systemThemeWriteQueued: false
     property bool requestedDarkMode: false
     property string systemThemeLastError: ""
-    property var drawerGridLayout: ({})
-    property var systemCards: ({})
     property bool cloudBackupFoldersInitialized: false
     property int cloudBackupFoldersVersion: 0
     property var cloudBackupFolders: []
@@ -140,15 +122,6 @@ Singleton {
         root.save();
     }
 
-    function setSystemTemperatureUnit(value) {
-        const normalized = root.normalizedTemperatureUnit(value);
-        if (root.systemTemperatureUnit === normalized)
-            return;
-
-        root.systemTemperatureUnit = normalized;
-        root.save();
-    }
-
     function normalizedWeatherMapBaseProvider(value) {
         return root.allowedValue(value, ["openfreemap", "maptiler"], "openfreemap");
     }
@@ -175,74 +148,6 @@ Singleton {
         root.save();
     }
 
-    function normalizedSystemMonitorGpuId(value) {
-        if (typeof value !== "string")
-            return "auto";
-
-        return value.trim() || "auto";
-    }
-
-    function setSystemMonitorGpuId(value) {
-        const normalized = root.normalizedSystemMonitorGpuId(value);
-        if (root.systemMonitorGpuId === normalized)
-            return;
-
-        root.systemMonitorGpuId = normalized;
-        root.save();
-    }
-
-    function normalizedDiskDevice(value, fallback) {
-        const normalized = String(value || "").trim();
-        return normalized === "" ? String(fallback || "") : normalized;
-    }
-
-    function setSystemMonitorDiskDevice(value) {
-        const normalized = root.normalizedDiskDevice(value, "");
-        if (root.systemMonitorDiskDevice === normalized)
-            return;
-
-        root.systemMonitorDiskDevice = normalized;
-        root.save();
-    }
-
-    function setSystemMonitorNetworkInterface(value) {
-        const normalized = String(value || "").trim();
-        if (root.systemMonitorNetworkInterface === normalized)
-            return;
-
-        root.systemMonitorNetworkInterface = normalized;
-        root.save();
-    }
-
-    function setStorageCapacityDiskDevice(value) {
-        const normalized = root.normalizedDiskDevice(value, "follow-io");
-        if (root.storageCapacityDiskDevice === normalized)
-            return;
-
-        root.storageCapacityDiskDevice = normalized;
-        root.save();
-    }
-
-    function normalizedSystemMonitorIntervalMs(value) {
-        if (value === undefined || value === null || String(value).trim() === "")
-            return -1;
-
-        const numberValue = Number(value);
-        if (!isFinite(numberValue))
-            return -1;
-
-        return Math.max(100, Math.min(60000, Math.round(numberValue)));
-    }
-
-    function setSystemMonitorIntervalMs(value) {
-        const normalized = root.normalizedSystemMonitorIntervalMs(value);
-        if (normalized < 0 || root.systemMonitorIntervalMs === normalized)
-            return;
-
-        root.systemMonitorIntervalMs = normalized;
-        root.save();
-    }
-
     function setUseTwelveHourClock(value) {
         const enabled = !!value;
         if (root.useTwelveHourClock === enabled)
@@ -257,74 +162,6 @@ Singleton {
         return allowed.indexOf(normalized) >= 0 ? normalized : fallback;
     }
 
-    function setSidebarClockStyle(value) {
-        const normalized = root.allowedValue(value, ["digital", "cookie"], "digital");
-        if (root.sidebarClockStyle === normalized)
-            return;
-
-        root.sidebarClockStyle = normalized;
-        root.save();
-    }
-
-    function setSidebarCookieSides(value) {
-        const normalized = Math.max(0, Math.min(40, Math.round(Number(value) || 0)));
-        if (root.sidebarCookieSides === normalized)
-            return;
-
-        root.sidebarCookieSides = normalized;
-        root.save();
-    }
-
-    function setSidebarCookieConstantlyRotate(value) {
-        root.sidebarCookieConstantlyRotate = !!value;
-        root.save();
-    }
-
-    function setSidebarCookieHourMarks(value) {
-        root.sidebarCookieHourMarks = !!value;
-        root.save();
-    }
-
-    function setSidebarCookieTimeIndicators(value) {
-        root.sidebarCookieTimeIndicators = !!value;
-        root.save();
-    }
-
-    function setSidebarCookieDialStyle(value) {
-        root.sidebarCookieDialStyle = root.allowedValue(value, ["none", "dots", "full", "numbers"], "full");
-        if (root.sidebarCookieDialStyle !== "dots" && root.sidebarCookieDialStyle !== "full")
-            root.sidebarCookieHourMarks = false;
-
-        if (root.sidebarCookieDialStyle === "numbers")
-            root.sidebarCookieTimeIndicators = false;
-
-        root.save();
-    }
-
-    function setSidebarCookieHourHandStyle(value) {
-        root.sidebarCookieHourHandStyle = root.allowedValue(value, ["hide", "classic", "hollow", "fill"],
-                                                            "fill");
-        root.save();
-    }
-
-    function setSidebarCookieMinuteHandStyle(value) {
-        root.sidebarCookieMinuteHandStyle = root.allowedValue(value, ["hide", "classic", "thin", "medium",
-                                                                      "bold"], "medium");
-        root.save();
-    }
-
-    function setSidebarCookieSecondHandStyle(value) {
-        root.sidebarCookieSecondHandStyle = root.allowedValue(value, ["hide", "classic", "line", "dot"],
-                                                              "dot");
-        root.save();
-    }
-
-    function setSidebarCookieDateStyle(value) {
-        root.sidebarCookieDateStyle = root.allowedValue(value, ["hide", "bubble", "border", "rect"],
-                                                        "bubble");
-        root.save();
-    }
-
     function convertedTemperature(value, unit) {
         const numberValue = Number(value);
         if (!isFinite(numberValue))
@@ -337,16 +174,8 @@ Singleton {
         return root.convertedTemperature(value, root.weatherTemperatureUnit);
     }
 
-    function systemTemperature(value) {
-        return root.convertedTemperature(value, root.systemTemperatureUnit);
-    }
-
     function weatherTemperatureSymbol() {
         return root.weatherTemperatureUnit === "fahrenheit" ? "°F" : "°C";
-    }
-
-    function systemTemperatureSymbol() {
-        return root.systemTemperatureUnit === "fahrenheit" ? "°F" : "°C";
     }
 
     function shortTime(value) {
@@ -381,25 +210,6 @@ Singleton {
         systemThemeWriter.command = ["bash", Paths.scriptPath("theme", "set_system_color_scheme.sh"),
                                      root.requestedDarkMode ? "dark" : "light"];
         systemThemeWriter.running = true;
-    }
-
-    // Publish both documents before scheduling their single durable write.
-    function setCardLayouts(cards, layout) {
-        const nextCards = JSON.parse(JSON.stringify(cards));
-        const nextLayout = JSON.parse(JSON.stringify(layout));
-        root.systemCards = nextCards;
-        root.drawerGridLayout = nextLayout;
-        root.save();
-    }
-
-    function setSystemCards(cards) {
-        try {
-            root.systemCards = JSON.parse(JSON.stringify(cards || {}));
-        } catch (error) {
-            console.warn("UiPreferences rejected system card state:", error);
-            return;
-        }
-        root.save();
     }
 
     function normalizedLocalPath(value) {
@@ -530,33 +340,13 @@ Singleton {
                                              "dndEnabled": root.dndEnabled,
                                              "language": root.language,
                                              "weatherTemperatureUnit": root.weatherTemperatureUnit,
-                                             "systemTemperatureUnit": root.systemTemperatureUnit,
                                              "spotlightSearchEngine": root.spotlightSearchEngine,
                                              "spotlightAppStyle": root.spotlightAppStyle,
                                              "spotlightAppOrder": root.spotlightAppOrder,
                                              "spotlightClipboardStyle": root.spotlightClipboardStyle,
                                              "weatherMapBaseProvider": root.weatherMapBaseProvider,
                                              "weatherMapOverlayProvider": root.weatherMapOverlayProvider,
-                                             "systemMonitorGpuId": root.systemMonitorGpuId,
-                                             "systemMonitorDiskDevice": root.systemMonitorDiskDevice,
-                                             "systemMonitorNetworkInterface":
-                                             root.systemMonitorNetworkInterface,
-                                             "storageCapacityDiskDevice": root.storageCapacityDiskDevice,
-                                             "systemMonitorIntervalMs": root.systemMonitorIntervalMs,
                                              "useTwelveHourClock": root.useTwelveHourClock,
-                                             "sidebarClockStyle": root.sidebarClockStyle,
-                                             "sidebarCookieSides": root.sidebarCookieSides,
-                                             "sidebarCookieConstantlyRotate":
-                                             root.sidebarCookieConstantlyRotate,
-                                             "sidebarCookieHourMarks": root.sidebarCookieHourMarks,
-                                             "sidebarCookieTimeIndicators": root.sidebarCookieTimeIndicators,
-                                             "sidebarCookieDialStyle": root.sidebarCookieDialStyle,
-                                             "sidebarCookieHourHandStyle": root.sidebarCookieHourHandStyle,
-                                             "sidebarCookieMinuteHandStyle": root.sidebarCookieMinuteHandStyle,
-                                             "sidebarCookieSecondHandStyle": root.sidebarCookieSecondHandStyle,
-                                             "sidebarCookieDateStyle": root.sidebarCookieDateStyle,
-                                             "drawerGridLayout": root.drawerGridLayout,
-                                             "systemCards": root.systemCards,
                                              "cloudBackupFoldersInitialized":
                                              root.cloudBackupFoldersInitialized,
                                              "cloudBackupFoldersVersion": root.cloudBackupFoldersVersion,
@@ -602,7 +392,6 @@ Singleton {
 
                 root.language = root.normalizedLanguage(parsed.language || I18nManager.systemLanguage);
                 root.weatherTemperatureUnit = root.normalizedTemperatureUnit(parsed.weatherTemperatureUnit);
-                root.systemTemperatureUnit = root.normalizedTemperatureUnit(parsed.systemTemperatureUnit);
                 root.spotlightClipboardStyle = root.allowedValue(parsed.spotlightClipboardStyle, ["default",
                                                                                                   "details"],
                                                                  "default");
@@ -614,57 +403,8 @@ Singleton {
                             parsed.weatherMapBaseProvider);
                 root.weatherMapOverlayProvider = root.normalizedWeatherMapOverlayProvider(
                             parsed.weatherMapOverlayProvider);
-                root.systemMonitorGpuId = root.normalizedSystemMonitorGpuId(parsed.systemMonitorGpuId);
-                root.systemMonitorDiskDevice = root.normalizedDiskDevice(parsed.systemMonitorDiskDevice, "");
-                root.systemMonitorNetworkInterface = String(parsed.systemMonitorNetworkInterface || "").trim(
-                            );
-                root.storageCapacityDiskDevice = root.normalizedDiskDevice(parsed.storageCapacityDiskDevice,
-                                                                           "follow-io");
-                const monitorInterval = root.normalizedSystemMonitorIntervalMs(parsed.systemMonitorIntervalMs
-                                                                               === undefined ? 2000 :
-                                                                                               parsed.systemMonitorIntervalMs);
-                root.systemMonitorIntervalMs = monitorInterval < 0 ? 2000 : monitorInterval;
                 root.useTwelveHourClock = typeof parsed.useTwelveHourClock === "boolean"
                         ? parsed.useTwelveHourClock : true;
-                root.sidebarClockStyle = root.allowedValue(parsed.sidebarClockStyle, ["digital", "cookie"],
-                                                           "digital");
-                root.sidebarCookieSides = Math.max(0, Math.min(40, Math.round(Number(
-                                                                                  parsed.sidebarCookieSides
-                                                                                  === undefined ? 14 :
-                                                                                                  parsed.sidebarCookieSides)
-                                                                              || 0)));
-                root.sidebarCookieConstantlyRotate = !!parsed.sidebarCookieConstantlyRotate;
-                root.sidebarCookieHourMarks = !!parsed.sidebarCookieHourMarks;
-                root.sidebarCookieTimeIndicators = parsed.sidebarCookieTimeIndicators === undefined ? true : !
-                                                                                                      !parsed.sidebarCookieTimeIndicators;
-                root.sidebarCookieDialStyle = root.allowedValue(parsed.sidebarCookieDialStyle, ["none", "dots",
-                                                                                                "full", "numbers"],
-                                                                "full");
-                root.sidebarCookieHourHandStyle = root.allowedValue(parsed.sidebarCookieHourHandStyle, ["hide",
-                                                                                                        "classic",
-                                                                                                        "hollow", "fill"],
-                                                                    "fill");
-                root.sidebarCookieMinuteHandStyle = root.allowedValue(parsed.sidebarCookieMinuteHandStyle,
-                                                                      ["hide", "classic", "thin", "medium",
-                                                                       "bold"], "medium");
-                root.sidebarCookieSecondHandStyle = root.allowedValue(parsed.sidebarCookieSecondHandStyle,
-                                                                      ["hide", "classic", "line", "dot"],
-                                                                      "dot");
-                root.sidebarCookieDateStyle = root.allowedValue(parsed.sidebarCookieDateStyle, ["hide",
-                                                                                                "bubble", "border",
-                                                                                                "rect"], "bubble");
-                if (root.sidebarCookieDialStyle !== "dots" && root.sidebarCookieDialStyle !== "full")
-                    root.sidebarCookieHourMarks = false;
-
-                if (root.sidebarCookieDialStyle === "numbers")
-                    root.sidebarCookieTimeIndicators = false;
-
-                if (parsed.drawerGridLayout && typeof parsed.drawerGridLayout === "object")
-                    root.drawerGridLayout = parsed.drawerGridLayout;
-
-                if (parsed.systemCards && typeof parsed.systemCards === "object" && !Array.isArray(
-                            parsed.systemCards))
-                    root.systemCards = parsed.systemCards;
 
                 root.cloudBackupFoldersInitialized = parsed.cloudBackupFoldersInitialized === true;
                 root.cloudBackupFoldersVersion = Math.max(0, Math.round(Number(

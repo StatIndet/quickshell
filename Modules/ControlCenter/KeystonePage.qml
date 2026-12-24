@@ -357,16 +357,6 @@ Item {
 
                 SettingsRow {
                     Layout.fillWidth: true
-                    title: qsTr("Show system monitor values")
-                    trailing: StyledSwitch {
-                        checked: PersonalizationConfig.keystoneFullShowMonitorValues
-                        Accessible.name: qsTr("Show system monitor values")
-                        onToggled: PersonalizationConfig.setKeystoneFullShowMonitorValues(checked)
-                    }
-                }
-
-                SettingsRow {
-                    Layout.fillWidth: true
                     title: qsTr("Show numeric values")
                     trailing: StyledSwitch {
                         checked: PersonalizationConfig.keystoneFullShowValues

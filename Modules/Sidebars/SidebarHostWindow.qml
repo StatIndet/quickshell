@@ -5,93 +5,51 @@ import Quickshell.Wayland
 import qs.Common
 import "../../Common/SidebarPolicy.js" as SidebarPolicy
 import qs.Modules.Sidebars.Dashboard
-import qs.Modules.Sidebars.QuickSettings
 import qs.Services
 import qs.Widgets.common
 
 PanelWindow {
     id: root
 
-    property string lastOpenedSidebar: "dashboard"
-    property string openingScreenName: ""
-    readonly property bool sameEdge: PersonalizationConfig.sidebarPositions.dashboard
-                                     === PersonalizationConfig.sidebarPositions.quickSettings
-
-    function reconcileSidebars() {
-        const positions = PersonalizationConfig.sidebarPositions;
-        const state = SidebarPolicy.resolveOpenState(WidgetState.dashboardSidebarOpen,
-                                                     WidgetState.quickSettingsOpen, lastOpenedSidebar,
-                                                     positions.dashboard, positions.quickSettings);
-        if (WidgetState.dashboardSidebarOpen && !state.dashboard && SystemCardDragSession.active)
-            SystemCardDragSession.requestCancel();
-        WidgetState.dashboardSidebarOpen = state.dashboard;
-        WidgetState.quickSettingsOpen = state.quickSettings;
-    }
-
-    function sidebarOpen(target) {
-        return SidebarPolicy.targetOpen(target, WidgetState.dashboardSidebarOpen,
-                                        WidgetState.quickSettingsOpen, WidgetState.dashboardSidebarView);
-    }
-
     function toggleSidebar(target) {
-        const current = root.sidebarOpen(target);
-        return current === null ? "INVALID_SIDE" : root.setSidebarOpen(target, !current);
+        const current = SidebarPolicy.targetOpen(target, WidgetState.dashboardSidebarOpen,
+                                                 WidgetState.dashboardSidebarView);
+        return current === null ? "INVALID_SIDE" : setSidebarOpen(target, !current);
     }
 
     function setSidebarOpen(target, open) {
-        const role = SidebarPolicy.normalizeTarget(target);
-        if (role === "")
+        const view = SidebarPolicy.targetView(target);
+        if (!view)
             return "INVALID_SIDE";
-        const requestedView = String(target || "").trim().toLowerCase();
-        if (open && (requestedView === "weather" || requestedView === "drawer"))
-            WidgetState.dashboardSidebarView = requestedView;
-        if (role === "dashboard")
-            WidgetState.dashboardSidebarOpen = open;
-        else
-            WidgetState.quickSettingsOpen = open;
-        const legacy = String(target || "").trim().toLowerCase();
-        const label = legacy === "left" || legacy === "right" ? legacy : role;
-        return label.toUpperCase() + (open ? "_OPEN" : "_CLOSED");
-    }
-
-    function opened(role) {
-        lastOpenedSidebar = role;
-        reconcileSidebars();
-        const requested = Brightness.getScreenByName(openingScreenName || (role === "quicksettings"
-                                                                           ? WidgetState.quickSettingsScreenName :
-                                                                             ""));
-        const nextScreen = requested || Brightness.activeScreen;
-        if (nextScreen)
-            retainedScreenName = nextScreen.name;
+        if (open)
+            WidgetState.showSidebar(view);
+        else if (WidgetState.dashboardSidebarView === view)
+            WidgetState.dashboardSidebarOpen = false;
+        const name = String(target).trim().toLowerCase();
+        return (name === "weather" ? "DASHBOARD" : name.toUpperCase()) + (open ? "_OPEN" : "_CLOSED");
     }
 
     function openOnScreen(role, view, screenName) {
-        const views = role === "dashboard" ? ["info", "drawer", "weather"] : role === "quicksettings" ? ["settings",
-                                                                                                         "network",
-                                                                                                         "bluetooth",
-                                                                                                         "audio", "microphone",
-                                                                                                         "idle", "night"] :
-                                                                                                        [];
+        const views = role === "dashboard" ? ["info", "weather"] : role === "quicksettings" ? ["settings", "network",
+                                                                                               "bluetooth",
+                                                                                               "audio", "microphone",
+                                                                                               "idle", "night"] :
+                                                                                              [];
         if (views.indexOf(view) < 0)
             return "INVALID_VIEW";
         const requestedScreen = Brightness.getScreenByName(screenName);
         if (!requestedScreen)
             return "SCREEN_UNAVAILABLE";
 
-        openingScreenName = requestedScreen.name;
+        if (role === "dashboard")
+            WidgetState.showSidebar(view);
+        else
+            WidgetState.showSidebar("settings", view);
         retainedScreenName = requestedScreen.name;
-        if (role === "dashboard") {
-            WidgetState.dashboardSidebarView = view;
-        } else {
-            WidgetState.quickSettingsScreenName = requestedScreen.name;
-            WidgetState.quickSettingsView = view;
-        }
-        const result = setSidebarOpen(role, true);
-        openingScreenName = "";
-        return result;
+        return role.toUpperCase() + "_OPEN";
     }
 
-    readonly property bool anySidebarOpen: WidgetState.dashboardSidebarOpen || WidgetState.quickSettingsOpen
+    readonly property bool anySidebarOpen: WidgetState.dashboardSidebarOpen
     readonly property var fallbackScreen: Brightness.activeScreen || (Quickshell.screens.length > 0
                                                                       ? Quickshell.screens[0] : null)
     // DPMS cycles can replace the Screen instance while preserving its name.
@@ -119,7 +77,7 @@ PanelWindow {
     Binding {
         target: WidgetState
         property: "sidebarPresentationActive"
-        value: root.anySidebarOpen || dashboardSidebar.panelPresented || quickSettingsSidebar.panelPresented
+        value: root.anySidebarOpen || dashboardSidebar.panelPresented
     }
 
     IpcHandler {
@@ -151,7 +109,6 @@ PanelWindow {
         if (root.fallbackScreen)
             root.retainedScreenName = root.fallbackScreen.name;
         WidgetState.sidebarScreenName = root.screen ? root.screen.name : "";
-        root.reconcileSidebars();
     }
 
     Connections {
@@ -164,29 +121,11 @@ PanelWindow {
         }
 
         function onDashboardSidebarOpenChanged() {
-            if (WidgetState.dashboardSidebarOpen)
-                root.opened("dashboard");
-        }
-
-        function onQuickSettingsOpenChanged() {
-            if (WidgetState.quickSettingsOpen)
-                root.opened("quicksettings");
-        }
-    }
-
-    Connections {
-        target: PersonalizationConfig
-        function onSidebarPositionsChanged() {
-            if (SystemCardDragSession.active)
-                SystemCardDragSession.requestCancel();
-            root.reconcileSidebars();
-            // A settings change can move already visible panels onto the same
-            // edge. Retire the losing surface immediately instead of overlapping.
-            if (root.sameEdge) {
-                if (!WidgetState.dashboardSidebarOpen)
-                    dashboardSidebar.finishClosing();
-                if (!WidgetState.quickSettingsOpen)
-                    quickSettingsSidebar.finishClosing();
+            if (WidgetState.dashboardSidebarOpen) {
+                const requested = Brightness.getScreenByName(WidgetState.quickSettingsScreenName)
+                      || Brightness.activeScreen;
+                if (requested)
+                    root.retainedScreenName = requested.name;
             }
         }
     }
@@ -205,23 +144,11 @@ PanelWindow {
         onClicked: mouse => {
             if (WidgetState.dashboardSidebarOpen && !dashboardSidebar.containsPoint(mouse.x, mouse.y))
                 WidgetState.dashboardSidebarOpen = false;
-
-            if (WidgetState.quickSettingsOpen && !quickSettingsSidebar.containsPoint(mouse.x, mouse.y))
-                WidgetState.quickSettingsOpen = false;
         }
     }
 
     DashboardSidebar {
         id: dashboardSidebar
-        presentationAllowed: !root.sameEdge || !quickSettingsSidebar.panelPresented
-
-        anchors.fill: parent
-        panelScreen: root.screen
-    }
-
-    QuickSettingsSidebar {
-        id: quickSettingsSidebar
-        presentationAllowed: !root.sameEdge || !dashboardSidebar.panelPresented
 
         anchors.fill: parent
         panelScreen: root.screen
@@ -230,20 +157,12 @@ PanelWindow {
     CompositorBlurRegion {
         targetWindow: root
         backgroundItem: dashboardSidebar.blurBackgroundItem
-        additionalBackgroundItems: [quickSettingsSidebar.blurBackgroundItem]
     }
 
     Shortcut {
         sequence: "Esc"
         context: Qt.WindowShortcut
         enabled: root.anySidebarOpen
-        onActivated: {
-            if (SystemCardDragSession.active) {
-                SystemCardDragSession.requestCancel();
-                return;
-            }
-
-            WidgetState.closeAllPopups();
-        }
+        onActivated: WidgetState.closeAllPopups()
     }
 }

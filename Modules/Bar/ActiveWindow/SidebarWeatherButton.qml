@@ -25,8 +25,7 @@ Item {
             WidgetState.dashboardSidebarOpen = false;
             return;
         }
-        WidgetState.dashboardSidebarView = "weather";
-        WidgetState.dashboardSidebarOpen = true;
+        WidgetState.showSidebar("weather");
     }
 
     implicitWidth: button.implicitWidth

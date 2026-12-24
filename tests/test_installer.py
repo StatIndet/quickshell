@@ -66,7 +66,7 @@ class InstallerContracts(unittest.TestCase):
             installer.ask("Grant access?", Terminal([]))
 
     def test_noninteractive_requires_every_explicit_choice(self):
-        operation = installer.Installer(args(power_access=None), DATA)
+        operation = installer.Installer(args(keyboard_access=None), DATA)
         with patch.object(installer, "run") as commands, self.assertRaises(ValueError):
             operation.select_choices()
         commands.assert_not_called()
@@ -143,10 +143,6 @@ class InstallerContracts(unittest.TestCase):
         )
         for package in DATA["releaseSources"][base]["packages"]:
             metadata += f"pkgname = {package}\n"
-        if base == "key-cli":
-            metadata += "install = key-cli-cpu-power-access.install\n"
-            files["key-cli-cpu-power-access.install"] = b"# install fixture"
-            files["key-cli-cpu-power-access.hook"] = b"# hook fixture"
         files[".SRCINFO"] = metadata.encode()
         sums = "".join(
             f"{hashlib.sha256(content).hexdigest()}  {name}\n" for name, content in files.items()
@@ -173,14 +169,10 @@ class InstallerContracts(unittest.TestCase):
 
         with patch.object(installer.urllib.request, "urlopen", side_effect=download):
             base, path = operation.checkout("key-cli")
-            self.assertEqual(operation.checkout("key-cli-cpu-power-access"), (base, path))
+            self.assertEqual(operation.checkout("key-cli-keyboard-access"), (base, path))
         self.assertEqual(len(calls), len(set(calls)))
-        self.assertEqual(
-            (path / "key-cli-cpu-power-access.install").read_bytes(), b"# install fixture"
-        )
         self.assertEqual((path / "key-cli-2026.9.12.tar.gz").read_bytes(), b"release source")
         self.assertIn(url + "default.SRCINFO", calls)
-        self.assertIn(url + "key-cli-cpu-power-access.hook", calls)
 
     def test_release_failures_stop_before_build_and_never_fall_back_to_aur(self):
         for failure in (
@@ -368,7 +360,6 @@ class InstallerContracts(unittest.TestCase):
         self.assertEqual(existing.read_text(), "user configuration")
         self.assertTrue(any("overrides preserved" in error for error in operation.conflicts))
         self.assertTrue(any("key doctor" in error for error in operation.conflicts))
-        self.assertTrue(any("key sysmon metrics" in error for error in operation.conflicts))
         self.assertIn("DDC access: unavailable", output.getvalue())
         self.assertIn("Desktop GSettings schema: missing", output.getvalue())
 
@@ -441,7 +432,7 @@ class InstallerContracts(unittest.TestCase):
         )
         os.close(slave)
         process.stdin.close()  # Just like the exhausted stdin of curl | bash.
-        os.write(master, b"\nn\nn\nn\nn\n")
+        os.write(master, b"\nn\nn\nn\n")
         output = b""
         answered_transaction = False
         deadline = time.monotonic() + 15
@@ -467,7 +458,6 @@ class InstallerContracts(unittest.TestCase):
         finally:
             os.close(master)
         self.assertIn(b"keyboard_access: True", output)
-        self.assertIn(b"power_access: False", output)
         self.assertIn(b"Arch dependency preparation", output)
         self.assertIn(b"transaction-answer:n", output)
         self.assertFalse((self.root / "state").exists())

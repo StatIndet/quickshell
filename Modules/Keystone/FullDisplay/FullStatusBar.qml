@@ -7,7 +7,6 @@ import qs.Modules.Keystone.ClockContent
 import qs.Modules.Bar.Workspaces
 import qs.Modules.Bar.Tray
 import qs.Modules.Bar.Media
-import qs.Modules.Bar.SysMonitor
 
 Item {
     id: root
@@ -102,10 +101,7 @@ Item {
                     Layout.preferredWidth: root.vertical ? root.width : implicitWidth
                     sourceComponent: modelData === "tray" ? tray : modelData === "workspaces" ? workspaces : modelData
                                                                                                 === "media"
-                                                                                                ? media : modelData
-                                                                                                  === "systemMonitor"
-                                                                                                  ? systemMonitor :
-                                                                                                    status
+                                                                                                ? media : statusComponent
 
                     Component {
                         id: workspaces
@@ -138,24 +134,11 @@ Item {
                     }
 
                     Component {
-                        id: systemMonitor
-                        SysMonitor {
-                            showValues: PersonalizationConfig.keystoneFullShowMonitorValues
-                            vertical: root.vertical
-                            ownerId: "keystone-long:" + String(root.screen ? root.screen.name : "default") + (
-                                         lane.trailing ? ":trailing" : ":leading")
-                            useBarDimensions: false
-                        }
-                    }
-
-                    Component {
-                        id: status
+                        id: statusComponent
                         FullStatusItem {
                             maximumNameWidth: root.vertical ? 96 : 160
                             itemId: statusLoader.modelData
                             edge: root.edge
-                            ownerId: "keystone-long:" + String(root.screen ? root.screen.name : "default") + (
-                                         lane.trailing ? ":trailing" : ":leading")
                             screen: root.screen
                             onMediaRequested: root.mediaRequested()
                         }

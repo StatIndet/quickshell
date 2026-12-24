@@ -14,7 +14,7 @@ import qs.Components
 import qs.Services
 import qs.Widgets.common
 
-FloatingWindow {
+FramelessFloatingWindow {
     id: root
 
     enum SelectionMode {

@@ -29,7 +29,6 @@ QtObject {
     readonly property real pageMargin: spacingXL
     readonly property real popupMargin: spacingL
     readonly property real dividerWidth: 1
-    readonly property real sidebarWidthCompact: 420
     readonly property real sidebarWidthComfortable: 540
     readonly property real hotCornerSize: 8
     readonly property real barHeight: 44

@@ -4,7 +4,6 @@ import QtQuick.Layouts
 import qs.Modules.Bar.Workspaces
 import qs.Modules.Bar.ActiveWindow
 import qs.Modules.Bar.Tray
-import qs.Modules.Bar.SysMonitor
 import qs.Modules.Bar.Media
 import qs.Modules.Bar.QuickSettings
 
@@ -29,8 +28,6 @@ Loader {
             return mediaComponent;
         case "tray":
             return trayComponent;
-        case "systemMonitor":
-            return systemMonitorComponent;
         case "quickSettings":
             return quickSettingsComponent;
         default:
@@ -82,17 +79,6 @@ Loader {
             edge: root.axis.edge
             vertical: root.vertical
             barVisualItem: root.barVisualItem
-        }
-    }
-
-    Component {
-        id: systemMonitorComponent
-
-        SysMonitor {
-            flatIndicators: PersonalizationConfig.barShowValues
-            showValues: PersonalizationConfig.barShowValues
-            ownerId: "bar-sysmonitor:" + root.screen.name
-            vertical: root.vertical
         }
     }
 

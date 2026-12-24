@@ -324,7 +324,7 @@
         },
         {
           "package": "key-cli>=2026.9.25",
-          "purpose": "Shell lifecycle and JSON/JSONL system metrics protocol v1",
+          "purpose": "Shell lifecycle, IPC and desktop commands",
           "defaultInstall": true
         },
         {
@@ -656,8 +656,7 @@
       "repository": "StatIndet/key-cli",
       "packages": [
         "key-cli",
-        "key-cli-keyboard-access",
-        "key-cli-cpu-power-access"
+        "key-cli-keyboard-access"
       ]
     }
   }

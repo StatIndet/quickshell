@@ -17,7 +17,7 @@ PR and build jobs keep read-only repository access and receive no publishing cre
 
 The workflows publish GitHub Releases and Arch packaging files. They do not upload packages
 to AUR or require this project's packages to be registered there. Package bases remain
-`key-cli` and `clavis-shell`; the optional access packages remain split outputs.
+`key-cli` and `clavis-shell`; only keyboard access is packaged separately.
 Clavis's build still downloads external AUR build dependencies such as `libcava` and
 `qt6-m3shapes-git` anonymously, so availability of those sources can still affect its build.
 
@@ -52,7 +52,7 @@ Pacman binaries are validated in CI but are not a supported binary installation 
 Builds/test logs are attached to Actions. QML advisory warning counts and retained logs remain
 visible; advisory output is not described as zero warnings. Hardware and graphical-session
 acceptance requires a separate Arch/Hyprland test session, without using the maintainer's live desktop.
-Validate weather animation/fallback, symbol fonts, map rendering, system metrics, keyboard state,
+Validate weather animation/fallback, symbol fonts, map rendering, keyboard state,
 recording, clipboard and opt-in service activation before announcing the first release.
 
 ## Failed publishing and package-only changes
@@ -72,7 +72,7 @@ with `--pkgrel 2` (or the next revision), then review it for local builds or lat
 publication. Keep the source version/hash unchanged and do not replace published assets.
 
 The Clavis one-command installer resolves first-party packages from GitHub Releases, including
-both optional permission packages. Publish key-cli first, then Clavis with the updated
+the optional keyboard access package. Publish key-cli first, then Clavis with the updated
 installer. Clavis is pinned to the installer's release; each backend uses its latest formal
 release and must meet the declared minimum version. Missing assets or failed checksum/version
 checks stop installation; first-party resolution does not fall back to AUR. Third-party AUR

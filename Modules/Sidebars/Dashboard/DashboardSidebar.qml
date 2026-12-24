@@ -13,7 +13,6 @@ Item {
     property real sidebarWidth: Math.min(Metrics.sidebarWidthComfortable, Math.max(0, width))
     readonly property alias blurBackgroundItem: revealSurface.blurBackgroundItem
     readonly property bool requestedOpen: WidgetState.dashboardSidebarOpen
-    property bool presentationAllowed: true
     property bool panelPresented: false
     property bool contentRetained: false
     property bool presentationOpen: false
@@ -36,7 +35,7 @@ Item {
     }
 
     function startPresentation() {
-        if (!requestedOpen || !contentReady || !presentationAllowed)
+        if (!requestedOpen || !contentReady)
             return;
         panelPresented = true;
         presentationOpen = true;
@@ -75,11 +74,6 @@ Item {
             preparePresentation();
         else
             beginClosing();
-    }
-
-    onPresentationAllowedChanged: {
-        if (presentationAllowed)
-            startPresentation();
     }
 
     onContentReadyChanged: {
@@ -126,7 +120,7 @@ Item {
 
         DashboardSidebarContent {
             anchors.fill: parent
-            screenName: root.panelScreen ? root.panelScreen.name : ""
+            panelScreen: root.panelScreen
             weatherSourceOverride: root.weatherSourceOverride
             foreground: root.contentOperational
             presentationActive: root.contentOperational

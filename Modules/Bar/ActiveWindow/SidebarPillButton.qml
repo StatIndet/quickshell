@@ -15,8 +15,7 @@ BarCircularButton {
             WidgetState.dashboardSidebarOpen = false;
             return;
         }
-        WidgetState.dashboardSidebarView = root.viewName;
-        WidgetState.dashboardSidebarOpen = true;
+        WidgetState.showSidebar(root.viewName);
     }
 
     selected: root.isActive
@@ -24,6 +23,6 @@ BarCircularButton {
     containerColor: "transparent"
     rippleColor: BarColors.foreground
     iconColor: BarColors.foreground
-    tooltipText: root.viewName === "drawer" ? qsTr("Drawer") : qsTr("Notification center")
+    tooltipText: root.viewName === "settings" ? qsTr("Settings") : qsTr("Notification center")
     onClicked: root.toggleView()
 }

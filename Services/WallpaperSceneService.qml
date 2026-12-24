@@ -142,12 +142,6 @@ Singleton {
                                                          || parallaxCanvas.scaledWidth)
             readonly property real canvasHeight: Math.max(1, canvasGeometry.canvasHeight
                                                           || parallaxCanvas.scaledHeight)
-            readonly property bool analysisGeometryReady: sourceIsColor || (imagePixelWidth > 1
-                                                                            && imagePixelHeight > 1
-                                                                            && isFinite(canvasWidth)
-                                                                            && isFinite(canvasHeight)
-                                                                            && canvasWidth >= 1
-                                                                            && canvasHeight >= 1)
             readonly property real overflowX: Math.max(0, canvasWidth - Math.max(1, screenWidth))
             readonly property real overflowY: Math.max(0, canvasHeight - Math.max(1, screenHeight))
             readonly property real tiledProgress: {
@@ -159,17 +153,10 @@ Singleton {
             readonly property bool dashboardSidebarOnThisScreen: WidgetState.dashboardSidebarOpen
                                                                  && WidgetState.sidebarScreenName
                                                                  === screenName
-            readonly property bool quickSettingsSidebarOnThisScreen: WidgetState.quickSettingsOpen
-                                                                     && WidgetState.sidebarScreenName
-                                                                     === screenName
             readonly property bool leftEdgeOpen: SidebarPolicy.edgeOpen("left", dashboardSidebarOnThisScreen,
-                                                                        quickSettingsSidebarOnThisScreen,
-                                                                        PersonalizationConfig.dashboardSidebarSide,
-                                                                        PersonalizationConfig.quickSettingsSidebarSide)
+                                                                        PersonalizationConfig.dashboardSidebarSide)
             readonly property bool rightEdgeOpen: SidebarPolicy.edgeOpen("right", dashboardSidebarOnThisScreen,
-                                                                         quickSettingsSidebarOnThisScreen,
-                                                                         PersonalizationConfig.dashboardSidebarSide,
-                                                                         PersonalizationConfig.quickSettingsSidebarSide)
+                                                                         PersonalizationConfig.dashboardSidebarSide)
             readonly property real sidebarStep: PersonalizationConfig.parallaxPreferredScale / Math.max(2,
                                                                                                         PersonalizationConfig.parallaxTiledColumnSpan)
                                                 / 2
@@ -190,16 +177,8 @@ Singleton {
                                                                             ? panoramaHorizontalProgress :
                                                                               horizontalProgress)
             readonly property real offsetY: WallpaperMath.wallpaperPosition(overflowY, verticalProgress)
-            // These are the only animated screen transforms.  Wallpaper and
-            // DesktopCardCanvas both consume them, so parallax never gives
-            // the two surfaces separate easing timelines.
             property real animatedOffsetX: offsetX
             property real animatedOffsetY: offsetY
-            readonly property string analysisKey: sourcePath + "|revision=" + serviceRevision + "|"
-                                                  + fillModeName + "|" + Math.round(canvasWidth) + "x"
-                                                  + Math.round(canvasHeight) + "|" + Math.round(
-                                                      imagePixelWidth) + "x" + Math.round(imagePixelHeight)
-                                                  + "|" + (externalBackend ? "external" : "clavis")
 
             Behavior on animatedOffsetX {
                 NumberAnimation {
@@ -213,37 +192,6 @@ Singleton {
                     duration: Appearance.animation.wallpaperParallax.duration
                     easing.type: Appearance.animation.wallpaperParallax.type
                 }
-            }
-
-            function wallpaperToScreen(x, y) {
-                return {
-                    x: Number(x) + scene.animatedOffsetX,
-                    y: Number(y) + scene.animatedOffsetY
-                };
-            }
-
-            function screenToWallpaper(x, y) {
-                return {
-                    x: Number(x) - scene.animatedOffsetX,
-                    y: Number(y) - scene.animatedOffsetY
-                };
-            }
-
-            function normalizedToWallpaper(xNorm, yNorm) {
-                const normalizedX = Number(xNorm);
-                const normalizedY = Number(yNorm);
-                return {
-                    x: Math.max(0, Math.min(1, isFinite(normalizedX) ? normalizedX : 0.5)) * scene.canvasWidth,
-                    y: Math.max(0, Math.min(1, isFinite(normalizedY) ? normalizedY : 0.5))
-                       * scene.canvasHeight
-                };
-            }
-
-            function wallpaperToNormalized(x, y) {
-                return {
-                    xNorm: Math.max(0, Math.min(1, Number(x) / Math.max(1, scene.canvasWidth))),
-                    yNorm: Math.max(0, Math.min(1, Number(y) / Math.max(1, scene.canvasHeight)))
-                };
             }
 
             function refreshWorkspaceState() {

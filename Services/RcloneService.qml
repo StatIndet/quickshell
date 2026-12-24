@@ -595,6 +595,12 @@ Singleton {
         const source = _backupQueue[_backupQueueIndex];
         const sourceName = safePathSegment(basename(source));
         const destinationName = sourceName + "-" + stablePathHash(source);
+        if (!SystemIdentityService.hostName) {
+            backupSource = source;
+            _backupLastError = qsTr("Could not determine the host name");
+            finishError();
+            return;
+        }
         const hostName = safePathSegment(SystemIdentityService.hostName);
         const destinationRoot = _backupRemoteName + ":" + _backupRoot + "/" + hostName + "/current/"
               + destinationName;

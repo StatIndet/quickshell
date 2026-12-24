@@ -6,96 +6,32 @@ TestCase {
     name: "SidebarPolicy"
 
     function test_viewToggleState() {
-        verify(!SidebarPolicy.targetOpen("weather", false, false, "weather"));
-        verify(SidebarPolicy.targetOpen("weather", true, false, "weather"));
-        verify(!SidebarPolicy.targetOpen("drawer", true, false, "weather"));
-        verify(SidebarPolicy.targetOpen("drawer", true, false, "drawer"));
-        verify(!SidebarPolicy.targetOpen("weather", true, false, "drawer"));
-        verify(SidebarPolicy.targetOpen("dashboard", true, false, "drawer"));
-        compare(SidebarPolicy.targetOpen("unknown", true, true, "weather"), null);
-    }
-
-    function test_dashboardViewTargets() {
-        compare(SidebarPolicy.normalizeTarget("weather"), "dashboard");
-        compare(SidebarPolicy.normalizeTarget(" Drawer "), "dashboard");
-        compare(SidebarPolicy.normalizeTarget("quicksettings"), "quicksettings");
-        compare(SidebarPolicy.normalizeTarget("unknown"), "");
-    }
-
-    function test_restorePositions() {
-        compare(SidebarPolicy.restoredPositions(null), {
-                    dashboard: "left",
-                    quickSettings: "right"
-                });
-        compare(SidebarPolicy.restoredPositions({
-                                                    keepLoaded: false
-                                                }), {
-                    dashboard: "left",
-                    quickSettings: "right"
-                });
-        compare(SidebarPolicy.restoredPositions({
-                                                    dashboardSide: "invalid",
-                                                    quickSettingsSide: "left"
-                                                }), {
-                    dashboard: "left",
-                    quickSettings: "left"
-                });
-        ["left", "right"].forEach(function (dashboard) {
-            ["left", "right"].forEach(function (quickSettings) {
-                compare(SidebarPolicy.restoredPositions({
-                                                            dashboardSide: dashboard,
-                                                            quickSettingsSide: quickSettings
-                                                        }), {
-                            dashboard: dashboard,
-                            quickSettings: quickSettings
-                        });
-            });
-        });
-    }
-
-    function test_sameEdgeLastRequestWins() {
-        ["left", "right"].forEach(function (side) {
-            compare(SidebarPolicy.resolveOpenState(true, true, "dashboard", side, side), {
-                        dashboard: true,
-                        quickSettings: false
-                    });
-            compare(SidebarPolicy.resolveOpenState(true, true, "quicksettings", side, side), {
-                        dashboard: false,
-                        quickSettings: true
-                    });
-            compare(SidebarPolicy.resolveOpenState(false, false, "quicksettings", side, side), {
-                        dashboard: false,
-                        quickSettings: false
-                    });
-            compare(SidebarPolicy.resolveOpenState(true, false, "quicksettings", side, side), {
-                        dashboard: true,
-                        quickSettings: false
-                    });
-        });
-        compare(SidebarPolicy.resolveOpenState(true, true, "dashboard", "left", "right"), {
-                    dashboard: true,
-                    quickSettings: true
-                });
-        compare(SidebarPolicy.resolveOpenState(true, true, "quicksettings", "right", "left"), {
-                    dashboard: true,
-                    quickSettings: true
-                });
+        for (const [target, view] of [["dashboard", "info"], ["quicksettings", "settings"], ["weather",
+                                                                                             "weather"]]) {
+            verify(!SidebarPolicy.targetOpen(target, false, view));
+            for (const current of ["info", "settings", "weather"])
+                compare(SidebarPolicy.targetOpen(target, true, current), view === current);
+        }
+        compare(SidebarPolicy.targetOpen("drawer", true, "settings"), null);
+        compare(SidebarPolicy.targetOpen("unknown", true, "weather"), null);
     }
 
     function test_targetAliases() {
-        compare(SidebarPolicy.normalizeTarget("dashboard"), "dashboard");
-        compare(SidebarPolicy.normalizeTarget(" QuickSettings "), "quicksettings");
-        compare(SidebarPolicy.normalizeTarget("left"), "dashboard");
-        compare(SidebarPolicy.normalizeTarget("right"), "quicksettings");
-        compare(SidebarPolicy.normalizeTarget("unknown"), "");
-        compare(SidebarPolicy.normalizeTarget(null), "");
+        compare(SidebarPolicy.targetView("left"), "info");
+        compare(SidebarPolicy.targetView("right"), "settings");
+        compare(SidebarPolicy.targetView(" QuickSettings "), "settings");
+        compare(SidebarPolicy.targetView(null), "");
+    }
+
+    function test_restorePosition() {
+        compare(SidebarPolicy.normalizeSide(undefined, "left"), "left");
+        compare(SidebarPolicy.normalizeSide("invalid", "left"), "left");
+        compare(SidebarPolicy.normalizeSide("right", "left"), "right");
     }
 
     function test_parallaxFollowsPhysicalEdge() {
-        verify(SidebarPolicy.edgeOpen("left", false, true, "right", "left"));
-        verify(!SidebarPolicy.edgeOpen("right", false, true, "right", "left"));
-        verify(SidebarPolicy.edgeOpen("right", true, false, "right", "left"));
-        verify(!SidebarPolicy.edgeOpen("left", true, false, "right", "left"));
-        verify(!SidebarPolicy.edgeOpen("left", false, false, "left", "right"));
+        verify(SidebarPolicy.edgeOpen("right", true, "right"));
+        verify(!SidebarPolicy.edgeOpen("left", true, "right"));
+        verify(!SidebarPolicy.edgeOpen("left", false, "left"));
     }
 }

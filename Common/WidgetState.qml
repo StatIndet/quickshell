@@ -4,13 +4,19 @@ import QtQuick
 QtObject {
     id: root
 
-    property bool quickSettingsOpen: false
+    readonly property bool quickSettingsOpen: dashboardSidebarOpen && dashboardSidebarView === "settings"
     property string quickSettingsView: "settings"
     property string quickSettingsScreenName: ""
     property bool dashboardSidebarOpen: false
     property string dashboardSidebarView: "info"
 
-    // The shared host owns both panels on the same retained output.
+    function showSidebar(view, settingsPage = "settings") {
+        if (view === "settings")
+            quickSettingsView = settingsPage;
+        dashboardSidebarView = view;
+        dashboardSidebarOpen = true;
+    }
+
     property string sidebarScreenName: ""
     property bool sidebarPresentationActive: false
 
@@ -21,13 +27,12 @@ QtObject {
     signal transientSurfacesDismissRequested
 
     function closeAllPopups() {
-        quickSettingsOpen = false;
         dashboardSidebarOpen = false;
         transientSurfacesDismissRequested();
     }
 
-    onQuickSettingsOpenChanged: {
-        if (!quickSettingsOpen)
+    onDashboardSidebarOpenChanged: {
+        if (!dashboardSidebarOpen)
             quickSettingsScreenName = "";
     }
 }

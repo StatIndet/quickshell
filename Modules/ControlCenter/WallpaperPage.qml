@@ -845,12 +845,12 @@ StyledFlickable {
 
                 SettingsRow {
                     Layout.fillWidth: true
-                    title: qsTr("Follow sidebars")
+                    title: qsTr("Follow sidebar")
 
                     trailing: StyledSwitch {
                         enabled: !root.desktopUsesAwww
                         checked: PersonalizationConfig.parallaxFollowSidebars
-                        Accessible.name: qsTr("Follow sidebars")
+                        Accessible.name: qsTr("Follow sidebar")
                         onToggled: PersonalizationConfig.setParallaxFollowSidebars(checked)
                     }
                 }

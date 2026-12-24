@@ -788,9 +788,6 @@ Variants {
                     if (keyboardInteractionActive)
                         root.requestKeyboardFocus();
                 }
-                readonly property bool dashboardTabActive: isHubMode && hubTabIndex === 0
-                readonly property string dashboardUptimeOwner: "keystone-dashboard:" + String(
-                                                                   keystoneWindow.modelData.name || "default")
                 // The hub remains visible while fading out after its mode is dismissed.
                 // Keep its cutout and blur subtraction until the card is hidden too.
                 readonly property bool showDashboardKeyhole: hub.currentIndex === 0 && hub.visible
@@ -935,10 +932,6 @@ Variants {
                     if (root.isToolsMode)
                         root.requestKeyboardFocus();
                 }
-                onDashboardTabActiveChanged: SystemIdentityService.setUptimeConsumer(root.dashboardUptimeOwner,
-                                                                                     root.dashboardTabActive)
-                Component.onDestruction: SystemIdentityService.setUptimeConsumer(root.dashboardUptimeOwner,
-                                                                                 false)
                 focus: root.keyboardInteractionActive
                 Keys.onEscapePressed: event => {
                     WidgetState.closeAllPopups();
@@ -1065,8 +1058,6 @@ Variants {
                 }
                 Component.onCompleted: {
                     root.updateKeyboardLocks();
-                    SystemIdentityService.setUptimeConsumer(root.dashboardUptimeOwner,
-                                                            root.dashboardTabActive);
                     root.componentReady = true;
                     recordingContentIn.stop();
                     recordingPresentationOut.stop();

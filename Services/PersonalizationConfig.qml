@@ -276,7 +276,6 @@ Singleton {
     ]
     property string lockScreenStyle: "default"
     property string themeMode: "dark"
-    property string settingsWindowControlsSide: "left"
     property string superKeyStyle: "text"
     readonly property var superKeyStyles: [
         {
@@ -395,9 +394,9 @@ Singleton {
     property bool barOverlay: false
     property string barPosition: "top"
     readonly property var barComponentIds: ["workspaces", "information", "activeWindow", "media", "tray",
-        "systemMonitor", "quickSettings"]
+        "quickSettings"]
     readonly property var defaultBarLeadingComponents: ["workspaces", "information", "activeWindow"]
-    readonly property var defaultBarTrailingComponents: ["tray", "systemMonitor", "quickSettings"]
+    readonly property var defaultBarTrailingComponents: ["tray", "quickSettings"]
     readonly property var barComponentOptions: [({
                                                      "value": "media",
                                                      "label": qsTr("Media"),
@@ -419,15 +418,10 @@ Singleton {
                                                                          "label": qsTr("Tray"),
                                                                          "icon": "inbox"
                                                                      }), ({
-                                                                              "value": "systemMonitor",
-                                                                              "label": qsTr("System Monitor"),
-                                                                              "icon": "monitoring"
-                                                                          }), ({
-                                                                                   "value": "quickSettings",
-                                                                                   "label": qsTr(
-                                                                                                "Quick Settings"),
-                                                                                   "icon": "tune"
-                                                                               })]
+                                                                              "value": "quickSettings",
+                                                                              "label": qsTr("Settings"),
+                                                                              "icon": "tune"
+                                                                          })]
     readonly property var quickSettingsComponentIds: ["network", "bluetooth", "brightness", "volume",
         "microphone", "battery", "settings", "power"]
     readonly property var defaultQuickSettingsComponents: root.quickSettingsComponentIds.slice()
@@ -475,7 +469,6 @@ Singleton {
     property bool keystoneNumLockOsd: true
     property bool keystoneHideDate: false
     property bool keystoneFullShowNames: true
-    property bool keystoneFullShowMonitorValues: true
     property bool barShowValues: true
     property bool barShowNames: false
     property bool keystoneFullShowValues: true
@@ -536,9 +529,9 @@ Singleton {
 
     property int keystoneHoverOpenDelay: 150
     property int keystoneHoverCloseDelay: 250
-    readonly property var keystoneFullItemIds: ["workspaces", "media", "systemMonitor", "tray", "network",
-        "bluetooth", "brightness", "volume", "microphone", "battery", "weather"]
-    readonly property var defaultKeystoneFullLeading: ["workspaces", "media", "systemMonitor"]
+    readonly property var keystoneFullItemIds: ["workspaces", "media", "tray", "network", "bluetooth",
+        "brightness", "volume", "microphone", "battery", "weather"]
+    readonly property var defaultKeystoneFullLeading: ["workspaces", "media"]
     readonly property var defaultKeystoneFullTrailing: ["network", "bluetooth", "brightness", "volume",
         "microphone", "battery"]
     property var keystoneFullLeading: defaultKeystoneFullLeading.slice()
@@ -558,11 +551,6 @@ Singleton {
             value: "media",
             label: qsTr("Media"),
             icon: "music_note"
-        },
-        {
-            value: "systemMonitor",
-            label: qsTr("System monitor"),
-            icon: "monitor_heart"
         },
         {
             value: "weather",
@@ -851,24 +839,17 @@ Singleton {
     property bool shellBlurEnabled: false
     property bool shellBlurXray: true
     property bool keepSidebarsLoaded: true
-    property var sidebarPositions: ({
-                                        dashboard: "left",
-                                        quickSettings: "right"
-                                    })
-    readonly property string dashboardSidebarSide: sidebarPositions.dashboard
-    readonly property string quickSettingsSidebarSide: sidebarPositions.quickSettings
+    property string dashboardSidebarSide: "left"
     readonly property var hotCornerIds: ["top-left", "top-right", "bottom-left", "bottom-right"]
-    readonly property var hotCornerActionIds: ["disabled", "dashboard:info", "dashboard:drawer",
-        "dashboard:weather", "quicksettings:settings", "quicksettings:network", "quicksettings:bluetooth",
-        "quicksettings:audio", "quicksettings:microphone", "quicksettings:idle", "quicksettings:night"]
+    readonly property var hotCornerActionIds: ["disabled", "dashboard:info", "dashboard:weather",
+        "quicksettings:settings", "quicksettings:network", "quicksettings:bluetooth", "quicksettings:audio",
+        "quicksettings:microphone", "quicksettings:idle", "quicksettings:night"]
     property var hotCornerActions: ({
                                         "top-left": "disabled",
                                         "top-right": "disabled",
                                         "bottom-left": "disabled",
                                         "bottom-right": "disabled"
                                     })
-    property bool desktopCardGridSnapEnabled: true
-    property bool desktopCardGridVisibleWhileDragging: true
 
     signal settingsLoaded
 
@@ -1469,10 +1450,6 @@ Singleton {
         setValue("themeMode", value === "light" ? "light" : "dark");
     }
 
-    function setSettingsWindowControlsSide(value) {
-        setValue("settingsWindowControlsSide", value === "right" ? "right" : "left");
-    }
-
     function setCursorTheme(value) {
         setValue("cursorTheme", root.normalizedCursorTheme(value));
     }
@@ -1535,19 +1512,7 @@ Singleton {
     function setDashboardSidebarSide(value) {
         const side = SidebarPolicy.normalizeSide(value, "left");
         if (side !== root.dashboardSidebarSide)
-            setValue("sidebarPositions", {
-                         dashboard: side,
-                         quickSettings: root.quickSettingsSidebarSide
-                     });
-    }
-
-    function setQuickSettingsSidebarSide(value) {
-        const side = SidebarPolicy.normalizeSide(value, "right");
-        if (side !== root.quickSettingsSidebarSide)
-            setValue("sidebarPositions", {
-                         dashboard: root.dashboardSidebarSide,
-                         quickSettings: side
-                     });
+            setValue("dashboardSidebarSide", side);
     }
 
     function setKeepSidebarsLoaded(value) {
@@ -1570,14 +1535,6 @@ Singleton {
         const next = root.normalizedHotCornerActions(root.hotCornerActions);
         next[corner] = action;
         setValue("hotCornerActions", next);
-    }
-
-    function setDesktopCardGridSnapEnabled(value) {
-        setValue("desktopCardGridSnapEnabled", !!value);
-    }
-
-    function setDesktopCardGridVisibleWhileDragging(value) {
-        setValue("desktopCardGridVisibleWhileDragging", !!value);
     }
 
     function setBarPosition(value) {
@@ -1756,10 +1713,6 @@ Singleton {
         setValue("keystoneFullShowNames", !!value);
     }
 
-    function setKeystoneFullShowMonitorValues(value) {
-        setValue("keystoneFullShowMonitorValues", !!value);
-    }
-
     function setBarShowNames(value) {
         setValue("barShowNames", !!value);
     }
@@ -1919,7 +1872,6 @@ Singleton {
                 "matugenScheme": root.matugenScheme,
                 "matugenTemplates": root.normalizedMatugenTemplates(root.matugenTemplates),
                 "mode": root.themeMode,
-                "settingsWindowControlsSide": root.settingsWindowControlsSide,
                 "superKeyStyle": root.superKeyStyle,
                 "lockScreenStyle": root.lockScreenStyle,
                 "cursorTheme": root.cursorTheme,
@@ -1950,7 +1902,6 @@ Singleton {
                 "numLockOsd": root.keystoneNumLockOsd,
                 "hideDate": root.keystoneHideDate,
                 "longShowNames": root.keystoneFullShowNames,
-                "longShowMonitorValues": root.keystoneFullShowMonitorValues,
                 "longShowValues": root.keystoneFullShowValues,
                 "hoverAction": root.keystoneHoverAction,
                 "hoverOpenDelay": root.keystoneHoverOpenDelay,
@@ -1986,14 +1937,9 @@ Singleton {
             },
             "sidebar": {
                 "keepLoaded": root.keepSidebarsLoaded,
-                "dashboardSide": root.dashboardSidebarSide,
-                "quickSettingsSide": root.quickSettingsSidebarSide
+                "dashboardSide": root.dashboardSidebarSide
             },
-            "hotCorners": root.normalizedHotCornerActions(root.hotCornerActions),
-            "desktopCards": {
-                "gridSnapEnabled": root.desktopCardGridSnapEnabled,
-                "gridVisibleWhileDragging": root.desktopCardGridVisibleWhileDragging
-            }
+            "hotCorners": root.normalizedHotCornerActions(root.hotCornerActions)
         };
     }
 
@@ -2005,7 +1951,6 @@ Singleton {
         const media = keystone.media || {};
         const bar = parsed.bar || {};
         const sidebar = parsed.sidebar || {};
-        const desktopCards = parsed.desktopCards || {};
         const transition = wallpaper.transition || {};
         const awww = wallpaper.awww || {};
         const overview = wallpaper.overview || {};
@@ -2069,7 +2014,6 @@ Singleton {
         root.matugenTemplates = normalizedMatugenTemplates(theme.matugenTemplates);
         root.lockScreenStyle = normalizedOption(root.lockScreenStyles, theme.lockScreenStyle, "default");
         root.themeMode = theme.mode === "light" ? "light" : "dark";
-        root.settingsWindowControlsSide = theme.settingsWindowControlsSide === "right" ? "right" : "left";
         root.superKeyStyle = root.superKeyStyles.some(style => style.value === theme.superKeyStyle)
                 ? theme.superKeyStyle : "text";
         root.cursorTheme = root.normalizedCursorTheme(theme.cursorTheme);
@@ -2107,8 +2051,6 @@ Singleton {
                                                                                      true;
         root.keystoneFullShowNames = typeof keystone.longShowNames === "boolean" ? keystone.longShowNames :
                                                                                    true;
-        root.keystoneFullShowMonitorValues = typeof keystone.longShowMonitorValues === "boolean"
-                ? keystone.longShowMonitorValues : true;
         root.keystoneHideDate = typeof keystone.hideDate === "boolean" ? keystone.hideDate : false;
         root.keystoneHoverAction = normalizedOption(root.keystoneHoverActionOptions, keystone.hoverAction
                                                     === "library" ? "media" : keystone.hoverAction, "peak");
@@ -2133,9 +2075,7 @@ Singleton {
         root.horizontalClockFontSize = root.normalizedBoundedInt(horizontalClock.fontSize, 22, 16, 28);
         root.horizontalClockAxes = root.normalizedHorizontalClockAxes(horizontalClock.axes);
         root.horizontalClockDigits = root.normalizedHorizontalClockDigits(horizontalClock.digits);
-        root.barShowValues = typeof bar.showValues === "boolean" ? bar.showValues :
-                                                                   typeof bar.showMonitorValues === "boolean"
-                                                                   ? bar.showMonitorValues : true;
+        root.barShowValues = typeof bar.showValues === "boolean" ? bar.showValues : true;
         root.barShowNames = typeof bar.showNames === "boolean" ? bar.showNames : false;
         root.restorePanelDimensions("bar", bar.dimensions);
         root.barEnabled = typeof bar.enabled === "boolean" ? bar.enabled : true;
@@ -2149,12 +2089,8 @@ Singleton {
         root.barTrailingComponents = barLayout.trailing;
         root.quickSettingsComponents = root.normalizedQuickSettingsComponents(bar.quickSettingsComponents);
         root.keepSidebarsLoaded = sidebar.keepLoaded === undefined ? true : !!sidebar.keepLoaded;
-        root.sidebarPositions = SidebarPolicy.restoredPositions(sidebar);
+        root.dashboardSidebarSide = SidebarPolicy.normalizeSide(sidebar.dashboardSide, "left");
         root.hotCornerActions = root.normalizedHotCornerActions(parsed.hotCorners);
-        root.desktopCardGridSnapEnabled = desktopCards.gridSnapEnabled === undefined ? true : !
-                                                                                       !desktopCards.gridSnapEnabled;
-        root.desktopCardGridVisibleWhileDragging = desktopCards.gridVisibleWhileDragging === undefined ? true :
-                                                                                                         !!desktopCards.gridVisibleWhileDragging;
     }
 
     function needsScrollingMigration(parsed) {
@@ -2308,8 +2244,7 @@ Singleton {
                         !== JSON.stringify(root.toJson().effects) || JSON.stringify(parsed.theme || {})
                         !== JSON.stringify(root.toJson().theme) || JSON.stringify(parsed.bar || {}) !== JSON.stringify(
                             root.toJson().bar) || JSON.stringify(parsed.keystone || {}) !== JSON.stringify(
-                            root.toJson().keystone) || JSON.stringify(parsed.desktopCards || {})
-                        !== JSON.stringify(root.toJson().desktopCards);
+                            root.toJson().keystone);
             } catch (error) {
                 console.warn("PersonalizationConfig failed to load:", error);
                 shouldRepair = true;

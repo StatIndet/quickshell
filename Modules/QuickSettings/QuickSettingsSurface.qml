@@ -10,7 +10,7 @@ WidgetPanel {
     id: root
 
     property var screen: null
-    title: qsTr("Quick Settings")
+    title: qsTr("Settings")
     icon: "settings"
 
     property bool editMode: false
@@ -231,8 +231,7 @@ WidgetPanel {
 
         if (view.length === 0)
             return;
-        WidgetState.quickSettingsView = view;
-        WidgetState.quickSettingsOpen = true;
+        WidgetState.showSidebar("settings", view);
     }
 
     function tooltipForType(type) {

@@ -3,19 +3,18 @@
 set -euo pipefail
 
 bootstrap_python() {
-    local argument dry_run=false noninteractive=false key=false power=false shell=false clipboard=false start=false
+    local argument dry_run=false noninteractive=false key=false shell=false clipboard=false start=false
     for argument in "$@"; do
         case $argument in
             --dry-run) dry_run=true ;;
             --non-interactive) noninteractive=true ;;
             --keyboard-access=yes|--keyboard-access=no) key=true ;;
-            --power-access=yes|--power-access=no) power=true ;;
             --enable-shell=yes|--enable-shell=no) shell=true ;;
             --enable-clipboard=yes|--enable-clipboard=no) clipboard=true ;;
             --start-now=yes|--start-now=no) start=true ;;
             -h|--help)
                 printf '%s\n' 'Clavis Arch installer: --dry-run, --non-interactive,' \
-                    '--keyboard-access=yes|no --power-access=yes|no --enable-shell=yes|no' \
+                    '--keyboard-access=yes|no --enable-shell=yes|no' \
                     '--enable-clipboard=yes|no --start-now=yes|no'
                 return 2 ;;
             *) printf 'Unknown argument: %s\n' "$argument" >&2; return 1 ;;
@@ -32,11 +31,11 @@ bootstrap_python() {
     }
     [[ -f /etc/arch-release ]] || { printf 'This installer requires an Arch-compatible system.\n' >&2; return 1; }
     if $noninteractive; then
-        if ! $key || ! $power || ! $shell || ! $clipboard || ! $start; then
-            printf 'Non-interactive installation requires all five explicit choices.\n' >&2; return 1;
+        if ! $key || ! $shell || ! $clipboard || ! $start; then
+            printf 'Non-interactive installation requires all four explicit choices.\n' >&2; return 1;
         fi
     elif ! (exec 3<>/dev/tty) 2>/dev/null; then
-        printf 'No terminal: supply --non-interactive and all five explicit choices.\n' >&2
+        printf 'No terminal: supply --non-interactive and all four explicit choices.\n' >&2
         return 1
     fi
     command -v sudo >/dev/null || { printf 'sudo is required.\n' >&2; return 1; }

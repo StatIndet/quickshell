@@ -278,9 +278,6 @@ def render(output, archive, pkgrel=1, root=ROOT):
         raise ValueError("Unresolved PKGBUILD template field")
     output.mkdir(parents=True, exist_ok=True)
     (output / "PKGBUILD").write_text(text)
-    for path in (root / "packaging/arch").iterdir():
-        if path.suffix in (".install", ".hook"):
-            shutil.copyfile(path, output / path.name)
     srcinfo = subprocess.check_output(["makepkg", "--printsrcinfo"], cwd=output)
     (output / ".SRCINFO").write_bytes(srcinfo)
 

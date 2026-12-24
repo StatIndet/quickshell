@@ -26,8 +26,8 @@ TopBarPill {
         }
 
         SidebarPillButton {
-            viewName: "drawer"
-            sidebarIconName: "widgets"
+            viewName: "settings"
+            sidebarIconName: "settings"
         }
 
         SidebarWeatherButton {

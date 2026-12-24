@@ -13,8 +13,7 @@ plugin。
   WeatherMapProvider、MediaPalette、快捷键录制、实时 Cava、MPRIS 歌词和
   同步时间轴。
 - `key-cli` 负责 `key shell`、`key ipc`、录屏、音频文件录制、剪贴板、键盘锁状态与
-  原生系统指标采样 backend，以及对外 JSON/JSONL machine protocol。Clavis 直接消费
-  `key sysmon stream --format jsonl`，不得在 Clavis 重新实现系统指标 parser。
+  对外 JSON/JSONL machine protocol。Clavis 不实现系统指标采样或解析。
 - `keytop` 已结束维护；Clavis 不依赖其命令、构建产物或 TUI。
 
 Clavis 测试必须在单独 clone 后成立，不能依赖 `../keytop`、`../key-cli` 或它们的构建

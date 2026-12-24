@@ -19,7 +19,6 @@ Rectangle {
 
     ColumnLayout {
         anchors.fill: parent
-        anchors.margins: Appearance.spacing.panelPadding
         spacing: 16
 
         RowLayout {
@@ -30,7 +29,7 @@ Rectangle {
                 iconName: "arrow_back"
                 iconSize: 22
                 iconColor: Appearance.colors.colOnLayer2
-                accessibleName: qsTr("Back to Quick Settings")
+                accessibleName: qsTr("Back to Settings")
                 hoverStateLayerColor: Appearance.colors.colLayer2Hover
                 pressedStateLayerColor: Appearance.colors.colLayer2Active
                 onClicked: root.backAction()

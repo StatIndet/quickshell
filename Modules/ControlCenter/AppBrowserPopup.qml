@@ -7,7 +7,7 @@ import qs.Components
 import qs.Services
 import qs.Widgets.common
 
-FloatingWindow {
+FramelessFloatingWindow {
     id: root
 
     property var parentModal: null

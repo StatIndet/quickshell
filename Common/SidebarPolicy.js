@@ -7,37 +7,25 @@ function normalizeSide(value, fallback) {
 function normalizeTarget(value) {
     const target = String(value || "").trim().toLowerCase();
     // Compatibility aliases identify content, regardless of its configured edge.
-    if (target === "dashboard" || target === "left" || target === "weather" || target === "drawer")
+    if (target === "dashboard" || target === "left")
         return "dashboard";
     if (target === "quicksettings" || target === "right")
         return "quicksettings";
-    return "";
+    return target === "weather" ? "weather" : "";
 }
 
-function restoredPositions(config) {
-    const sidebar = config || {};
-    return {
-        dashboard: normalizeSide(sidebar.dashboardSide, "left"),
-        quickSettings: normalizeSide(sidebar.quickSettingsSide, "right")
-    };
-}
-
-function resolveOpenState(dashboard, quickSettings, preferred, dashboardSide, quickSettingsSide) {
-    if (dashboard && quickSettings && dashboardSide === quickSettingsSide) {
-        dashboard = preferred !== "quicksettings";
-        quickSettings = !dashboard;
-    }
-    return { dashboard: dashboard, quickSettings: quickSettings };
-}
-
-function edgeOpen(side, dashboard, quickSettings, dashboardSide, quickSettingsSide) {
-    return (dashboard && dashboardSide === side) || (quickSettings && quickSettingsSide === side);
-}
-
-function targetOpen(target, dashboard, quicksettings, view) {
+function targetView(target) {
     const role = normalizeTarget(target);
-    const requested = String(target || "").trim().toLowerCase();
     if (role === "dashboard")
-        return dashboard && ((requested !== "weather" && requested !== "drawer") || view === requested);
-    return role === "quicksettings" ? quicksettings : null;
+        return "info";
+    return role === "quicksettings" ? "settings" : role;
+}
+
+function targetOpen(target, open, view) {
+    const requested = targetView(target);
+    return requested ? open && requested === view : null;
+}
+
+function edgeOpen(side, open, configuredSide) {
+    return open && side === configuredSide;
 }

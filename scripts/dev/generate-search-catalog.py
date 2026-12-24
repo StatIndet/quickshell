@@ -28,7 +28,7 @@ DISPATCH = {
     ('keystone', 'lyrics'): [[]],
     ('keystone', 'tools'): [[]],
     ('sidebar', 'open'): [['dashboard'], ['quicksettings']],
-    ('sidebar', 'toggle'): [['weather'], ['drawer']],
+    ('sidebar', 'toggle'): [['weather']],
     ('shortcut-map', 'open'): [[]],
     ('power-menu', 'open'): [[]],
 }

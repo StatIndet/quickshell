@@ -24,10 +24,9 @@ BarLabelButton {
             WidgetState.quickSettingsScreenName = root.screen.name;
 
         if (root.active) {
-            WidgetState.quickSettingsOpen = false;
+            WidgetState.dashboardSidebarOpen = false;
         } else {
-            WidgetState.quickSettingsView = "bluetooth";
-            WidgetState.quickSettingsOpen = true;
+            WidgetState.showSidebar("settings", "bluetooth");
         }
     }
 }

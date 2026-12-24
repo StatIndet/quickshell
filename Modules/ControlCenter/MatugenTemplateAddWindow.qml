@@ -9,7 +9,7 @@ import qs.Services
 import qs.Widgets.common
 import qs.Modules.FilePicker
 
-FloatingWindow {
+FramelessFloatingWindow {
     id: root
 
     property var parentModal: null

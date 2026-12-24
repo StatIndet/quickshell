@@ -105,7 +105,7 @@
     },
     {
       "id": "general.sidebar",
-      "title": "Sidebars",
+      "title": "Sidebar",
       "context": "GeneralPage",
       "icon": "side_navigation",
       "source": "GeneralSidebarPage.qml",

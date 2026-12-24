@@ -4,289 +4,289 @@
 <context>
     <name>AccountPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="78"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="74"/>
         <source>Unknown</source>
         <translation>Unknown</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="79"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="75"/>
         <source>B</source>
         <translation>B</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="79"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="75"/>
         <source>KB</source>
         <translation>KB</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="79"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="75"/>
         <source>MB</source>
         <translation>MB</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="79"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="75"/>
         <source>GB</source>
         <translation>GB</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="79"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="75"/>
         <source>TB</source>
         <translation>TB</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="79"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="75"/>
         <source>PB</source>
         <translation>PB</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="92"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="88"/>
         <source>Not connected to cloud storage</source>
         <translation>Not connected to cloud storage</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="115"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="111"/>
         <source>Other cloud storage</source>
         <translation>Other cloud storage</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="134"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="130"/>
         <source>Connected</source>
         <translation>Connected</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="135"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="131"/>
         <source>Paired</source>
         <translation>Paired</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="147"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="143"/>
         <source>Disconnect</source>
         <translation>Disconnect</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="148"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="144"/>
         <source>Connect</source>
         <translation>Connect</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="167"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="163"/>
         <source>Network unavailable</source>
         <translation>Network unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="169"/>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="177"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="165"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="173"/>
         <source>Connecting</source>
         <translation>Connecting</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="172"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="168"/>
         <source>Not connected</source>
         <translation>Not connected</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="181"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="177"/>
         <source>Connected, wired</source>
         <translation>Connected, wired</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="182"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="178"/>
         <source>Connected, secure</source>
         <translation>Connected, secure</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="183"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="179"/>
         <source>Connected, open</source>
         <translation>Connected, open</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1966"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1889"/>
         <source>Language</source>
         <translation>Language</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="258"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="250"/>
         <source>Display language</source>
         <translation>Display language</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="269"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="261"/>
         <source>Choose language</source>
         <translation>Choose language</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1967"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1890"/>
         <source>Bluetooth devices</source>
         <translation>Bluetooth devices</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="299"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="291"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="299"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="291"/>
         <source>Turn on Bluetooth to connect devices</source>
         <translation>Turn on Bluetooth to connect devices</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="309"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="301"/>
         <source>Bluetooth switch</source>
         <translation>Bluetooth switch</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="363"/>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="398"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="355"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="390"/>
         <source>Unnamed device</source>
         <translation>Unnamed device</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="397"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="389"/>
         <source>More options for %1</source>
         <translation>More options for %1</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="413"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="405"/>
         <source>Forget device</source>
         <translation>Forget device</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="428"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="420"/>
         <source>No paired devices</source>
         <translation>No paired devices</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="437"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="429"/>
         <source>More Bluetooth settings</source>
         <translation>More Bluetooth settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1968"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1891"/>
         <source>Keyboard shortcuts</source>
         <translation>Keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="459"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="451"/>
         <source>Configure shortcuts</source>
         <translation>Configure shortcuts</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="465"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="457"/>
         <source>Shortcut map</source>
         <translation>Shortcut map</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1969"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1892"/>
         <source>Cloud storage</source>
         <translation>Cloud storage</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="512"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="504"/>
         <source>Refresh cloud storage information</source>
         <translation>Refresh cloud storage information</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="525"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="517"/>
         <source>Storage: Used %1 of %2 (%3%)</source>
         <translation>Storage: Used %1 of %2 (%3%)</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="532"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="524"/>
         <source>Reading capacity…</source>
         <translation>Reading capacity…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="543"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="535"/>
         <source>Cloud storage used capacity</source>
         <translation>Cloud storage used capacity</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="571"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="563"/>
         <source>Backing up</source>
         <translation>Backing up</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="576"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="568"/>
         <source>Stopping backup…</source>
         <translation>Stopping backup…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="580"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="572"/>
         <source>%1: current folder %2%</source>
         <translation>%1: current folder %2%</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="588"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="580"/>
         <source>Checking files…</source>
         <translation>Checking files…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="591"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="583"/>
         <source>%1 items scanned</source>
         <translation>%1 items scanned</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="594"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="586"/>
         <source>Scanning files…</source>
         <translation>Scanning files…</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="595"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="587"/>
         <source>Preparing backup</source>
         <translation>Preparing backup</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="610"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="602"/>
         <source>Computer backup</source>
         <translation>Computer backup</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="619"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="611"/>
         <source>Manage cloud storage</source>
         <translation>Manage cloud storage</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1970"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1893"/>
         <source>Personalization</source>
         <translation>Personalization</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="668"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="660"/>
         <source>Use wallpaper %1</source>
         <translation>Use wallpaper %1</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="747"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="739"/>
         <source>Color mode</source>
         <translation>Color mode</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="757"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="749"/>
         <source>Light</source>
         <translation>Light</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="760"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="752"/>
         <source>Dark</source>
         <translation>Dark</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="764"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="756"/>
         <source>Choose color mode</source>
         <translation>Choose color mode</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="776"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="768"/>
         <source>Wallpaper</source>
         <translation>Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="784"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="776"/>
         <source>Theme</source>
         <translation>Theme</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/AccountPage.qml" line="805"/>
+        <location filename="../Modules/ControlCenter/AccountPage.qml" line="797"/>
         <source>Choose avatar</source>
         <translation>Choose avatar</translation>
     </message>
@@ -295,24 +295,19 @@
     <name>AccountProfileHeader</name>
     <message>
         <location filename="../Modules/ControlCenter/ProfileBannerEditor.qml" line="30"/>
-        <location filename="../Widgets/common/AccountProfileHeader.qml" line="156"/>
+        <location filename="../Widgets/common/AccountProfileHeader.qml" line="134"/>
         <source>Choose banner image</source>
         <translation>Choose banner image</translation>
     </message>
     <message>
-        <location filename="../Widgets/common/AccountProfileHeader.qml" line="27"/>
+        <location filename="../Widgets/common/AccountProfileHeader.qml" line="24"/>
         <source>Change avatar</source>
         <translation>Change avatar</translation>
     </message>
     <message>
-        <location filename="../Widgets/common/AccountProfileHeader.qml" line="157"/>
+        <location filename="../Widgets/common/AccountProfileHeader.qml" line="135"/>
         <source>Reset to desktop wallpaper</source>
         <translation>Reset to desktop wallpaper</translation>
-    </message>
-    <message>
-        <location filename="../Widgets/common/AccountProfileHeader.qml" line="322"/>
-        <source>Up for %1</source>
-        <translation>Up for %1</translation>
     </message>
 </context>
 <context>
@@ -400,12 +395,12 @@
         <translation>Enter a valid remote directory</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1971"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1894"/>
         <source>Map and weather services</source>
         <translation>Map and weather services</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1972"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1895"/>
         <source>Cloud storage</source>
         <translation>Cloud storage</translation>
     </message>
@@ -450,7 +445,7 @@
         <translation>Computer backup location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1973"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1896"/>
         <source>Matugen template generation</source>
         <translation>Matugen template generation</translation>
     </message>
@@ -738,7 +733,7 @@
         <translation>Retry</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1974"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1897"/>
         <source>Add application to autostart</source>
         <translation>Add application to autostart</translation>
     </message>
@@ -754,7 +749,7 @@
         <translation>Select an installed app to add to user-level startup</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1975"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1898"/>
         <source>User autostart applications</source>
         <translation>User autostart applications</translation>
     </message>
@@ -1798,7 +1793,7 @@
 <context>
     <name>BluetoothPairingPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1976"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1899"/>
         <source>Nearby devices</source>
         <translation>Nearby devices</translation>
     </message>
@@ -2438,62 +2433,62 @@ Scroll to adjust</translation>
 <context>
     <name>ComputerBackupWindow</name>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="37"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="38"/>
         <source>Desktop</source>
         <translation>Desktop</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="44"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="45"/>
         <source>Documents</source>
         <translation>Documents</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="51"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="52"/>
         <source>Downloads</source>
         <translation>Downloads</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="58"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="59"/>
         <source>Music</source>
         <translation>Music</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="65"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="66"/>
         <source>Pictures</source>
         <translation>Pictures</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="72"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="73"/>
         <source>Videos</source>
         <translation>Videos</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="366"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="367"/>
         <source>Add backup folder</source>
         <translation>Add backup folder</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="367"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="368"/>
         <source>Choose a folder to include in the computer backup</source>
         <translation>Choose a folder to include in the computer backup</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="371"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="372"/>
         <source>This folder is empty</source>
         <translation>This folder is empty</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="372"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="373"/>
         <source>Choose folder</source>
         <translation>Choose folder</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="373"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="374"/>
         <source>Add folder</source>
         <translation>Add folder</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="374"/>
+        <location filename="../Modules/ControlCenter/ComputerBackupWindow.qml" line="375"/>
         <source>Add the current folder or a selected subfolder</source>
         <translation>Add the current folder or a selected subfolder</translation>
     </message>
@@ -2536,7 +2531,7 @@ Scroll to adjust</translation>
         <translation>Bluetooth switch</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1977"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1900"/>
         <source>Saved devices</source>
         <translation>Saved devices</translation>
     </message>
@@ -2551,7 +2546,7 @@ Scroll to adjust</translation>
         <translation>Pair new device</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1978"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1901"/>
         <location filename="../Modules/ControlCenter/ConnectedDevicesPage.qml" line="154"/>
         <source>Bluetooth adapter</source>
         <translation>Bluetooth adapter</translation>
@@ -2567,7 +2562,7 @@ Scroll to adjust</translation>
         <translation>Toggle adapter %1</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1979"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1902"/>
         <source>Advanced settings</source>
         <translation>Advanced settings</translation>
     </message>
@@ -2601,32 +2596,32 @@ Scroll to adjust</translation>
 <context>
     <name>ControlCenterWindow</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1944"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1867"/>
         <source>Account</source>
         <translation>Account</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1945"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1868"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1946"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1869"/>
         <source>Wallpaper</source>
         <translation>Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1947"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1870"/>
         <source>Theme</source>
         <translation>Theme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1948"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1871"/>
         <source>Keystone</source>
         <translation>Keystone</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1949"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1872"/>
         <source>Advanced</source>
         <translation>Advanced</translation>
     </message>
@@ -2637,12 +2632,12 @@ Scroll to adjust</translation>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ControlCenterWindow.qml" line="297"/>
+        <location filename="../Modules/ControlCenter/ControlCenterWindow.qml" line="255"/>
         <source>Path copied</source>
         <translation>Path copied</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ControlCenterWindow.qml" line="297"/>
+        <location filename="../Modules/ControlCenter/ControlCenterWindow.qml" line="255"/>
         <source>config file</source>
         <translation>config file</translation>
     </message>
@@ -2977,17 +2972,17 @@ Scroll to adjust</translation>
 <context>
     <name>DashboardSidebarContent</name>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="37"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="40"/>
         <source>Information</source>
         <translation>Information</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="42"/>
-        <source>Drawer</source>
-        <translation>Drawer</translation>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="45"/>
+        <source>Settings</source>
+        <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="47"/>
+        <location filename="../Modules/Sidebars/Dashboard/DashboardSidebarContent.qml" line="50"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
@@ -3236,7 +3231,7 @@ Scroll to adjust</translation>
         <translation>No available system applications were found</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1980"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1903"/>
         <source>Internet</source>
         <translation>Internet</translation>
     </message>
@@ -3251,7 +3246,7 @@ Scroll to adjust</translation>
         <translation>Email</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1981"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1904"/>
         <source>Utilities</source>
         <translation>Utilities</translation>
     </message>
@@ -3266,7 +3261,7 @@ Scroll to adjust</translation>
         <translation>Terminal</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1905"/>
         <source>Documents</source>
         <translation>Documents</translation>
     </message>
@@ -3281,7 +3276,7 @@ Scroll to adjust</translation>
         <translation>PDF reader</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1906"/>
         <source>Multimedia</source>
         <translation>Multimedia</translation>
     </message>
@@ -3411,14 +3406,6 @@ Scroll to adjust</translation>
         <location filename="../Modules/Lock/DefaultLockStatus.qml" line="158"/>
         <source>On battery</source>
         <translation>On battery</translation>
-    </message>
-</context>
-<context>
-    <name>DesktopCard</name>
-    <message>
-        <location filename="../Modules/DesktopCards/DesktopCard.qml" line="156"/>
-        <source>Return to sidebar</source>
-        <translation>Return to sidebar</translation>
     </message>
 </context>
 <context>
@@ -3616,164 +3603,164 @@ Scroll to adjust</translation>
 <context>
     <name>DisplayConfigurationPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="54"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="55"/>
         <source>Display configuration</source>
         <translation>Display configuration</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1907"/>
         <source>Layout</source>
         <translation>Layout</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="90"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="91"/>
         <source>Identify displays</source>
         <translation>Identify displays</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="320"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="321"/>
         <source>Discard</source>
         <translation>Discard</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="331"/>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="427"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="332"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="428"/>
         <source>Apply</source>
         <translation>Apply</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="121"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="122"/>
         <source>Display</source>
         <translation>Display</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="125"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="126"/>
         <source>%1 (disconnected)</source>
         <translation>%1 (disconnected)</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="103"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="104"/>
         <source>This output is read-only. Resolve conflicting or unsupported settings in %1.</source>
         <translation>This output is read-only. Resolve conflicting or unsupported settings in %1.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1908"/>
         <source>Output settings</source>
         <translation>Output settings</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="136"/>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="142"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="137"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="143"/>
         <source>Enabled</source>
         <translation>Enabled</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="149"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="150"/>
         <source>Resolution and refresh rate</source>
         <translation>Resolution and refresh rate</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="154"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="155"/>
         <source>%1 × %2 · %3 Hz</source>
         <translation>%1 × %2 · %3 Hz</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="161"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="162"/>
         <source>Scale</source>
         <translation>Scale</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="178"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="179"/>
         <source>Custom</source>
         <translation>Custom</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="394"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="395"/>
         <source>Custom scale</source>
         <translation>Custom scale</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="199"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="200"/>
         <source>Logical X</source>
         <translation>Logical X</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="173"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="174"/>
         <source>%1% (Custom)</source>
         <translation>%1% (Custom)</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="203"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="204"/>
         <source>Logical Y</source>
         <translation>Logical Y</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="222"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="223"/>
         <source>Rotation and reflection</source>
         <translation>Rotation and reflection</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="226"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="227"/>
         <source>Normal</source>
         <translation>Normal</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="242"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="243"/>
         <source>Flipped</source>
         <translation>Flipped</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="246"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="247"/>
         <source>Flipped · 90°</source>
         <translation>Flipped · 90°</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="250"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="251"/>
         <source>Flipped · 180°</source>
         <translation>Flipped · 180°</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="254"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="255"/>
         <source>Flipped · 270°</source>
         <translation>Flipped · 270°</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="262"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="263"/>
         <source>Variable refresh rate</source>
         <translation>Variable refresh rate</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="268"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="269"/>
         <source>Off</source>
         <translation>Off</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="272"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="273"/>
         <source>On</source>
         <translation>On</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="276"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="277"/>
         <source>On-Demand</source>
         <translation>On-Demand</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="284"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="285"/>
         <source>Advanced settings</source>
         <translation>Advanced settings</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="307"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="308"/>
         <source>Delete saved display</source>
         <translation>Delete saved display</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="404"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="405"/>
         <source>Scale (%)</source>
         <translation>Scale (%)</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="423"/>
+        <location filename="../Modules/ControlCenter/DisplayConfigurationPage.qml" line="424"/>
         <source>Cancel</source>
         <translation>Cancel</translation>
     </message>
@@ -3781,7 +3768,7 @@ Scroll to adjust</translation>
 <context>
     <name>DisplayHotCornerSettings</name>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="83"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="79"/>
         <source>Actions apply to all displays.</source>
         <translation>Actions apply to all displays.</translation>
     </message>
@@ -3815,12 +3802,12 @@ Scroll to adjust</translation>
 <context>
     <name>DisplaysPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1963"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1886"/>
         <source>Display configuration</source>
         <translation>Display configuration</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1964"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1887"/>
         <source>Gamma Control</source>
         <translation>Gamma Control</translation>
     </message>
@@ -3974,17 +3961,17 @@ Scroll to adjust</translation>
 <context>
     <name>DockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1910"/>
         <source>Appearance</source>
         <translation>Appearance</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1911"/>
         <source>Behavior</source>
         <translation>Behavior</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1912"/>
         <source>Window previews</source>
         <translation>Window previews</translation>
     </message>
@@ -4180,7 +4167,7 @@ Scroll to adjust</translation>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1239"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1237"/>
         <source>Drop apps here</source>
         <translation>Drop apps here</translation>
     </message>
@@ -4190,17 +4177,17 @@ Scroll to adjust</translation>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1084"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1082"/>
         <source>Move to Trash</source>
         <translation>Move to Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1084"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1082"/>
         <source>Open with %1</source>
         <translation>Open with %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1188"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1186"/>
         <source>The file operation could not be started.</source>
         <translation>The file operation could not be started.</translation>
     </message>
@@ -4241,62 +4228,6 @@ Scroll to adjust</translation>
         <location filename="../Modules/Dock/DockWindowCard.qml" line="177"/>
         <source>Next track</source>
         <translation>Next track</translation>
-    </message>
-</context>
-<context>
-    <name>DrawerView</name>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/DrawerView.qml" line="388"/>
-        <source>Connecting to system monitor</source>
-        <translation>Connecting to system monitor</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/DrawerView.qml" line="394"/>
-        <source>Reconnecting</source>
-        <translation>Reconnecting</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/DrawerView.qml" line="394"/>
-        <source>System monitoring is temporarily unavailable</source>
-        <translation>System monitoring is temporarily unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/DrawerView.qml" line="396"/>
-        <source>Data is temporarily unavailable; the page will retry in the background with backoff.</source>
-        <translation>Data is temporarily unavailable; the page will retry in the background with backoff.</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/DrawerView.qml" line="398"/>
-        <source>The connection recovers automatically; existing data is never presented as current.</source>
-        <translation>The connection recovers automatically; existing data is never presented as current.</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/DrawerView.qml" line="434"/>
-        <source>Drawer grid; scrollable with draggable cards</source>
-        <translation>Drawer grid; scrollable with draggable cards</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/DrawerView.qml" line="436"/>
-        <source>Drawer grid with draggable cards</source>
-        <translation>Drawer grid with draggable cards</translation>
-    </message>
-</context>
-<context>
-    <name>ExpressiveMetricTile</name>
-    <message>
-        <location filename="../Modules/SystemCards/ExpressiveMetricTile.qml" line="85"/>
-        <source> icon</source>
-        <translation> icon</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/ExpressiveMetricTile.qml" line="181"/>
-        <source> trend over the last minute</source>
-        <translation> trend over the last minute</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/ExpressiveMetricTile.qml" line="182"/>
-        <source>Current value </source>
-        <translation>Current value </translation>
     </message>
 </context>
 <context>
@@ -4469,7 +4400,7 @@ Scroll to adjust</translation>
 <context>
     <name>FullStatusItem</name>
     <message numerus="yes">
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="36"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="35"/>
         <source>%n device(s)</source>
         <translation>
             <numerusform>%n device</numerusform>
@@ -4477,72 +4408,72 @@ Scroll to adjust</translation>
         </translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="108"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="107"/>
         <source>No media</source>
         <translation>No media</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="110"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="109"/>
         <source>Network connected</source>
         <translation>Network connected</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="111"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="110"/>
         <source>Network disconnected</source>
         <translation>Network disconnected</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="115"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="114"/>
         <source>Bluetooth unavailable</source>
         <translation>Bluetooth unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="116"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="115"/>
         <source>Bluetooth on</source>
         <translation>Bluetooth on</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="116"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="115"/>
         <source>Bluetooth off</source>
         <translation>Bluetooth off</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="119"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="118"/>
         <source>Detecting battery</source>
         <translation>Detecting battery</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="121"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="120"/>
         <source>No battery detected</source>
         <translation>No battery detected</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="122"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="121"/>
         <source>Fully charged</source>
         <translation>Fully charged</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="122"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="121"/>
         <source>Charging</source>
         <translation>Charging</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="124"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="123"/>
         <source>Discharging</source>
         <translation>Discharging</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="125"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="124"/>
         <source>Plugged in</source>
         <translation>Plugged in</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="126"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="125"/>
         <source>Battery: %1% · %2</source>
         <translation>Battery: %1% · %2</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="128"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="127"/>
         <source>Brightness: %1%
 %2
 Scroll to adjust</source>
@@ -4551,53 +4482,42 @@ Scroll to adjust</source>
 Scroll to adjust</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="132"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="131"/>
         <source>No audio output</source>
         <translation>No audio output</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="132"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="131"/>
         <source>Volume: muted
 %1</source>
         <translation>Volume: muted
 %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="135"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="134"/>
         <source>Volume: %1%
 %2</source>
         <translation>Volume: %1%
 %2</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="141"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="140"/>
         <source>No audio input</source>
         <translation>No audio input</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="141"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="140"/>
         <source>Microphone: muted
 %1</source>
         <translation>Microphone: muted
 %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="144"/>
+        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="143"/>
         <source>Microphone: %1%
 %2</source>
         <translation>Microphone: %1%
 %2</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/FullDisplay/FullStatusItem.qml" line="150"/>
-        <source>CPU: %1
-Memory: %2
-Disk: %3
-Temperature: %4</source>
-        <translation>CPU: %1
-Memory: %2
-Disk: %3
-Temperature: %4</translation>
     </message>
 </context>
 <context>
@@ -4608,7 +4528,7 @@ Temperature: %4</translation>
         <translation>The compositor does not provide Gamma control</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1990"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1913"/>
         <source>Color</source>
         <translation>Color</translation>
     </message>
@@ -4639,7 +4559,7 @@ Temperature: %4</translation>
         <translation>Night temperature</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1991"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1914"/>
         <source>Schedule</source>
         <translation>Schedule</translation>
     </message>
@@ -4747,7 +4667,7 @@ Temperature: %4</translation>
         <translation>Use weather location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1992"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1915"/>
         <source>Current status</source>
         <translation>Current status</translation>
     </message>
@@ -4770,12 +4690,12 @@ Temperature: %4</translation>
 <context>
     <name>GeneralBarPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1993"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1916"/>
         <source>Position</source>
         <translation>Position</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1994"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1917"/>
         <source>Size and spacing</source>
         <translation>Size and spacing</translation>
     </message>
@@ -4785,7 +4705,7 @@ Temperature: %4</translation>
         <translation>Screen edge</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1995"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1918"/>
         <source>Components</source>
         <translation>Components</translation>
     </message>
@@ -4885,8 +4805,8 @@ Temperature: %4</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/GeneralBarPage.qml" line="228"/>
-        <source>Quick settings widgets</source>
-        <translation>Quick settings widgets</translation>
+        <source>Settings widgets</source>
+        <translation>Settings widgets</translation>
     </message>
 </context>
 <context>
@@ -4902,7 +4822,7 @@ Temperature: %4</translation>
         <translation>Create or connect the Clavis X-Ray rules.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1996"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1919"/>
         <source>Background</source>
         <translation>Background</translation>
     </message>
@@ -4937,12 +4857,12 @@ Temperature: %4</translation>
 <context>
     <name>GeneralOverviewPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1997"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1920"/>
         <source>Interface</source>
         <translation>Interface</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1998"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1921"/>
         <source>System</source>
         <translation>System</translation>
     </message>
@@ -4962,7 +4882,7 @@ Temperature: %4</translation>
         <translation>%1 devices connected</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1999"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1922"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
@@ -4975,67 +4895,67 @@ Temperature: %4</translation>
 <context>
     <name>GeneralPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1950"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1873"/>
         <source>Displays</source>
         <translation>Displays</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1951"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1874"/>
         <source>Bar</source>
         <translation>Bar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1952"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1875"/>
         <source>Dock</source>
         <translation>Dock</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1953"/>
-        <source>Sidebars</source>
-        <translation>Sidebars</translation>
+        <location filename="../Common/generated/SearchCatalog.js" line="1876"/>
+        <source>Sidebar</source>
+        <translation>Sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1954"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1877"/>
         <source>Spotlight</source>
         <translation>Spotlight</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1955"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1878"/>
         <source>Transparency and blur</source>
         <translation>Transparency and blur</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1956"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1879"/>
         <source>Keyboard shortcuts</source>
         <translation>Keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1957"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1880"/>
         <source>Language &amp; region</source>
         <translation>Language &amp; region</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1958"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1881"/>
         <source>Autostart</source>
         <translation>Autostart</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1959"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1882"/>
         <source>Default applications</source>
         <translation>Default applications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1960"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1883"/>
         <source>Network</source>
         <translation>Network</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1961"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1884"/>
         <source>Connected devices</source>
         <translation>Connected devices</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1962"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1885"/>
         <source>Pair new device</source>
         <translation>Pair new device</translation>
     </message>
@@ -5048,324 +4968,35 @@ Temperature: %4</translation>
 <context>
     <name>GeneralSidebarPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="29"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="649"/>
-        <source>Auto</source>
-        <translation>Auto</translation>
+        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="38"/>
+        <source>Sidebar position</source>
+        <translation>Sidebar position</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="34"/>
         <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="43"/>
-        <source>Graphics device</source>
-        <translation>Graphics device</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="61"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="95"/>
-        <source>Currently unavailable</source>
-        <translation>Currently unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="72"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="703"/>
-        <source>Follow Disk I/O card</source>
-        <translation>Follow Disk I/O card</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2000"/>
-        <source>Sidebars</source>
-        <translation>Sidebars</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="135"/>
-        <source>Dashboard sidebar position</source>
-        <translation>Dashboard sidebar position</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="140"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="159"/>
         <source>Left</source>
         <translation>Left</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="144"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="163"/>
+        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="47"/>
         <source>Right</source>
         <translation>Right</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="154"/>
-        <source>Quick settings sidebar position</source>
-        <translation>Quick settings sidebar position</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="173"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="178"/>
+        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="57"/>
+        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="62"/>
         <source>Keep sidebar loaded</source>
         <translation>Keep sidebar loaded</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="174"/>
+        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="58"/>
         <source>Opens faster next time, but uses more memory</source>
         <translation>Opens faster next time, but uses more memory</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2001"/>
-        <source>Desktop card layout</source>
-        <translation>Desktop card layout</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="202"/>
-        <source>Free drag</source>
-        <translation>Free drag</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="206"/>
-        <source>Least busy</source>
-        <translation>Least busy</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="210"/>
-        <source>Most busy</source>
-        <translation>Most busy</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="224"/>
-        <source>Top left</source>
-        <translation>Top left</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="228"/>
-        <source>Top right</source>
-        <translation>Top right</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="232"/>
-        <source>Bottom left</source>
-        <translation>Bottom left</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="236"/>
-        <source>Bottom right</source>
-        <translation>Bottom right</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="240"/>
-        <source>Center</source>
-        <translation>Center</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="252"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="256"/>
-        <source>Snap desktop cards to grid</source>
-        <translation>Snap desktop cards to grid</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="263"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="267"/>
-        <source>Show desktop grid while dragging</source>
-        <translation>Show desktop grid while dragging</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2002"/>
-        <source>Clock style</source>
-        <translation>Clock style</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="291"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="405"/>
-        <source>Digital</source>
-        <translation>Digital</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="296"/>
-        <source>Cookie</source>
-        <translation>Cookie</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="319"/>
-        <source>Sides</source>
-        <translation>Sides</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="320"/>
-        <source>0 or 1 produces a circle; up to 40 sides</source>
-        <translation>0 or 1 produces a circle; up to 40 sides</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="337"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="342"/>
-        <source>Constantly rotate</source>
-        <translation>Constantly rotate</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="351"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="356"/>
-        <source>Hour marks</source>
-        <translation>Hour marks</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="352"/>
-        <source>Available with Dots or Full dials</source>
-        <translation>Available with Dots or Full dials</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="364"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="369"/>
-        <source>Digits in the middle</source>
-        <translation>Digits in the middle</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="365"/>
-        <source>Unavailable with the Numbers dial</source>
-        <translation>Unavailable with the Numbers dial</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="377"/>
-        <source>Dial style</source>
-        <translation>Dial style</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="390"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="432"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="474"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="522"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="564"/>
-        <source>None</source>
-        <translation>None</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="395"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="537"/>
-        <source>Dots</source>
-        <translation>Dots</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="400"/>
-        <source>Full</source>
-        <translation>Full</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="419"/>
-        <source>Hour hand</source>
-        <translation>Hour hand</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="437"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="479"/>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="527"/>
-        <source>Classic</source>
-        <translation>Classic</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="442"/>
-        <source>Hollow</source>
-        <translation>Hollow</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="447"/>
-        <source>Fill</source>
-        <translation>Fill</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="461"/>
-        <source>Minute hand</source>
-        <translation>Minute hand</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="484"/>
-        <source>Thin</source>
-        <translation>Thin</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="489"/>
-        <source>Medium</source>
-        <translation>Medium</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="494"/>
-        <source>Bold</source>
-        <translation>Bold</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="509"/>
-        <source>Second hand</source>
-        <translation>Second hand</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="532"/>
-        <source>Line</source>
-        <translation>Line</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="551"/>
-        <source>Date style</source>
-        <translation>Date style</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="569"/>
-        <source>Bubble</source>
-        <translation>Bubble</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="574"/>
-        <source>Border</source>
-        <translation>Border</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="579"/>
-        <source>Rect</source>
-        <translation>Rect</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2003"/>
-        <source>System cards</source>
-        <translation>System cards</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="624"/>
-        <source>Desktop</source>
-        <translation>Desktop</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="624"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1923"/>
         <source>Sidebar</source>
         <translation>Sidebar</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="642"/>
-        <source>GPU</source>
-        <translation>GPU</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="643"/>
-        <source>Select the graphics device shown by the GPU card</source>
-        <translation>Select the graphics device shown by the GPU card</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="659"/>
-        <source>System monitor snapshot interval</source>
-        <translation>System monitor snapshot interval</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="665"/>
-        <source>Interval</source>
-        <translation>Interval</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="683"/>
-        <source>ms</source>
-        <translation>ms</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="696"/>
-        <source>Disk capacity</source>
-        <translation>Disk capacity</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralSidebarPage.qml" line="697"/>
-        <source>Select the physical disk shown by the capacity card</source>
-        <translation>Select the physical disk shown by the capacity card</translation>
     </message>
 </context>
 <context>
@@ -5379,7 +5010,7 @@ Temperature: %4</translation>
 <context>
     <name>HorizontalClockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2004"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1924"/>
         <source>Horizontal clock style</source>
         <translation>Horizontal clock style</translation>
     </message>
@@ -5549,53 +5180,48 @@ Temperature: %4</translation>
         <translation>Information</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="39"/>
-        <source>Drawer</source>
-        <translation>Drawer</translation>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="43"/>
+        <source>Settings</source>
+        <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="43"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="39"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="47"/>
-        <source>Quick settings</source>
-        <translation>Quick settings</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="51"/>
         <source>Network</source>
         <translation>Network</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="55"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="51"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="59"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="55"/>
         <source>Audio output</source>
         <translation>Audio output</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="63"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="59"/>
         <source>Microphone</source>
         <translation>Microphone</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="67"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="63"/>
         <source>Idle management</source>
         <translation>Idle management</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="71"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="67"/>
         <source>Night light</source>
         <translation>Night light</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
-        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="82"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1909"/>
+        <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="78"/>
         <source>Hot corners</source>
         <translation>Hot corners</translation>
     </message>
@@ -5737,1037 +5363,1037 @@ Temperature: %4</translation>
 <context>
     <name>HyprlandActions</name>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="18"/>
+        <location filename="../Common/HyprlandActionNames.js" line="17"/>
         <source>Quit</source>
         <translation>Quit</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="19"/>
+        <location filename="../Common/HyprlandActionNames.js" line="18"/>
         <source>Suspend</source>
         <translation>Suspend</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="20"/>
+        <location filename="../Common/HyprlandActionNames.js" line="19"/>
         <source>Power off monitors</source>
         <translation>Power off monitors</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="21"/>
+        <location filename="../Common/HyprlandActionNames.js" line="20"/>
         <source>Power on monitors</source>
         <translation>Power on monitors</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="22"/>
+        <location filename="../Common/HyprlandActionNames.js" line="21"/>
         <source>Toggle debug tint</source>
         <translation>Toggle debug tint</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="23"/>
+        <location filename="../Common/HyprlandActionNames.js" line="22"/>
         <source>Debug toggle opaque regions</source>
         <translation>Debug toggle opaque regions</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="24"/>
+        <location filename="../Common/HyprlandActionNames.js" line="23"/>
         <source>Debug toggle damage</source>
         <translation>Debug toggle damage</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="25"/>
+        <location filename="../Common/HyprlandActionNames.js" line="24"/>
         <source>Do screen transition</source>
         <translation>Do screen transition</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="26"/>
+        <location filename="../Common/HyprlandActionNames.js" line="25"/>
         <source>Screenshot</source>
         <translation>Screenshot</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="27"/>
+        <location filename="../Common/HyprlandActionNames.js" line="26"/>
         <source>Screenshot screen</source>
         <translation>Screenshot screen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="28"/>
+        <location filename="../Common/HyprlandActionNames.js" line="27"/>
         <source>Screenshot window</source>
         <translation>Screenshot window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="29"/>
+        <location filename="../Common/HyprlandActionNames.js" line="28"/>
         <source>Toggle keyboard shortcuts inhibit</source>
         <translation>Toggle keyboard shortcuts inhibit</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="30"/>
+        <location filename="../Common/HyprlandActionNames.js" line="29"/>
         <source>Close window</source>
         <translation>Close window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="31"/>
+        <location filename="../Common/HyprlandActionNames.js" line="30"/>
         <source>Minimize window</source>
         <translation>Minimize window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="32"/>
+        <location filename="../Common/HyprlandActionNames.js" line="31"/>
         <source>Restore last minimized window</source>
         <translation>Restore last minimized window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="33"/>
+        <location filename="../Common/HyprlandActionNames.js" line="32"/>
         <source>Fullscreen window</source>
         <translation>Fullscreen window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="34"/>
+        <location filename="../Common/HyprlandActionNames.js" line="33"/>
         <source>Toggle windowed fullscreen</source>
         <translation>Toggle windowed fullscreen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="35"/>
+        <location filename="../Common/HyprlandActionNames.js" line="34"/>
         <source>Focus window in column</source>
         <translation>Focus window in column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="36"/>
+        <location filename="../Common/HyprlandActionNames.js" line="35"/>
         <source>Focus window previous</source>
         <translation>Focus window previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="37"/>
+        <location filename="../Common/HyprlandActionNames.js" line="36"/>
         <source>Focus column left</source>
         <translation>Focus column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="38"/>
+        <location filename="../Common/HyprlandActionNames.js" line="37"/>
         <source>Focus column right</source>
         <translation>Focus column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="39"/>
+        <location filename="../Common/HyprlandActionNames.js" line="38"/>
         <source>Focus column first</source>
         <translation>Focus column first</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="40"/>
+        <location filename="../Common/HyprlandActionNames.js" line="39"/>
         <source>Focus column last</source>
         <translation>Focus column last</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="41"/>
+        <location filename="../Common/HyprlandActionNames.js" line="40"/>
         <source>Focus column right or first</source>
         <translation>Focus column right or first</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="42"/>
+        <location filename="../Common/HyprlandActionNames.js" line="41"/>
         <source>Focus column left or last</source>
         <translation>Focus column left or last</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="43"/>
+        <location filename="../Common/HyprlandActionNames.js" line="42"/>
         <source>Focus column</source>
         <translation>Focus column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="44"/>
+        <location filename="../Common/HyprlandActionNames.js" line="43"/>
         <source>Focus window or monitor up</source>
         <translation>Focus window or monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="45"/>
+        <location filename="../Common/HyprlandActionNames.js" line="44"/>
         <source>Focus window or monitor down</source>
         <translation>Focus window or monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="46"/>
+        <location filename="../Common/HyprlandActionNames.js" line="45"/>
         <source>Focus column or monitor left</source>
         <translation>Focus column or monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="47"/>
+        <location filename="../Common/HyprlandActionNames.js" line="46"/>
         <source>Focus column or monitor right</source>
         <translation>Focus column or monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="48"/>
+        <location filename="../Common/HyprlandActionNames.js" line="47"/>
         <source>Focus window down</source>
         <translation>Focus window down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="49"/>
+        <location filename="../Common/HyprlandActionNames.js" line="48"/>
         <source>Focus window up</source>
         <translation>Focus window up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="50"/>
+        <location filename="../Common/HyprlandActionNames.js" line="49"/>
         <source>Focus window down or column left</source>
         <translation>Focus window down or column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="51"/>
+        <location filename="../Common/HyprlandActionNames.js" line="50"/>
         <source>Focus window down or column right</source>
         <translation>Focus window down or column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="52"/>
+        <location filename="../Common/HyprlandActionNames.js" line="51"/>
         <source>Focus window up or column left</source>
         <translation>Focus window up or column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="53"/>
+        <location filename="../Common/HyprlandActionNames.js" line="52"/>
         <source>Focus window up or column right</source>
         <translation>Focus window up or column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="54"/>
+        <location filename="../Common/HyprlandActionNames.js" line="53"/>
         <source>Focus window or workspace down</source>
         <translation>Focus window or workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="55"/>
+        <location filename="../Common/HyprlandActionNames.js" line="54"/>
         <source>Focus window or workspace up</source>
         <translation>Focus window or workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="56"/>
+        <location filename="../Common/HyprlandActionNames.js" line="55"/>
         <source>Focus window top</source>
         <translation>Focus window top</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="57"/>
+        <location filename="../Common/HyprlandActionNames.js" line="56"/>
         <source>Focus window bottom</source>
         <translation>Focus window bottom</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="58"/>
+        <location filename="../Common/HyprlandActionNames.js" line="57"/>
         <source>Focus window down or top</source>
         <translation>Focus window down or top</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="59"/>
+        <location filename="../Common/HyprlandActionNames.js" line="58"/>
         <source>Focus window up or bottom</source>
         <translation>Focus window up or bottom</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="60"/>
+        <location filename="../Common/HyprlandActionNames.js" line="59"/>
         <source>Move column left</source>
         <translation>Move column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="61"/>
+        <location filename="../Common/HyprlandActionNames.js" line="60"/>
         <source>Move column right</source>
         <translation>Move column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="62"/>
+        <location filename="../Common/HyprlandActionNames.js" line="61"/>
         <source>Move column to first</source>
         <translation>Move column to first</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="63"/>
+        <location filename="../Common/HyprlandActionNames.js" line="62"/>
         <source>Move column to last</source>
         <translation>Move column to last</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="64"/>
+        <location filename="../Common/HyprlandActionNames.js" line="63"/>
         <source>Move column left or to monitor left</source>
         <translation>Move column left or to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="65"/>
+        <location filename="../Common/HyprlandActionNames.js" line="64"/>
         <source>Move column right or to monitor right</source>
         <translation>Move column right or to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="66"/>
+        <location filename="../Common/HyprlandActionNames.js" line="65"/>
         <source>Move column to index</source>
         <translation>Move column to index</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="67"/>
+        <location filename="../Common/HyprlandActionNames.js" line="66"/>
         <source>Move window down</source>
         <translation>Move window down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="68"/>
+        <location filename="../Common/HyprlandActionNames.js" line="67"/>
         <source>Move window up</source>
         <translation>Move window up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="69"/>
+        <location filename="../Common/HyprlandActionNames.js" line="68"/>
         <source>Move window down or to workspace down</source>
         <translation>Move window down or to workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="70"/>
+        <location filename="../Common/HyprlandActionNames.js" line="69"/>
         <source>Move window up or to workspace up</source>
         <translation>Move window up or to workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="71"/>
+        <location filename="../Common/HyprlandActionNames.js" line="70"/>
         <source>Consume or expel window left</source>
         <translation>Consume or expel window left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="72"/>
+        <location filename="../Common/HyprlandActionNames.js" line="71"/>
         <source>Consume or expel window right</source>
         <translation>Consume or expel window right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="73"/>
+        <location filename="../Common/HyprlandActionNames.js" line="72"/>
         <source>Consume window into column</source>
         <translation>Consume window into column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="74"/>
+        <location filename="../Common/HyprlandActionNames.js" line="73"/>
         <source>Expel window from column</source>
         <translation>Expel window from column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="75"/>
+        <location filename="../Common/HyprlandActionNames.js" line="74"/>
         <source>Swap window left</source>
         <translation>Swap window left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="76"/>
+        <location filename="../Common/HyprlandActionNames.js" line="75"/>
         <source>Swap window right</source>
         <translation>Swap window right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="77"/>
+        <location filename="../Common/HyprlandActionNames.js" line="76"/>
         <source>Toggle column tabbed display</source>
         <translation>Toggle column tabbed display</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="78"/>
+        <location filename="../Common/HyprlandActionNames.js" line="77"/>
         <source>Set column display</source>
         <translation>Set column display</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="79"/>
+        <location filename="../Common/HyprlandActionNames.js" line="78"/>
         <source>Center column</source>
         <translation>Center column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="80"/>
+        <location filename="../Common/HyprlandActionNames.js" line="79"/>
         <source>Center window</source>
         <translation>Center window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="81"/>
+        <location filename="../Common/HyprlandActionNames.js" line="80"/>
         <source>Center visible columns</source>
         <translation>Center visible columns</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="82"/>
+        <location filename="../Common/HyprlandActionNames.js" line="81"/>
         <source>Focus workspace down</source>
         <translation>Focus workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="83"/>
+        <location filename="../Common/HyprlandActionNames.js" line="82"/>
         <source>Focus workspace up</source>
         <translation>Focus workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="84"/>
+        <location filename="../Common/HyprlandActionNames.js" line="83"/>
         <source>Focus workspace</source>
         <translation>Focus workspace</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="85"/>
+        <location filename="../Common/HyprlandActionNames.js" line="84"/>
         <source>Focus workspace previous</source>
         <translation>Focus workspace previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="86"/>
+        <location filename="../Common/HyprlandActionNames.js" line="85"/>
         <source>Move window to workspace down</source>
         <translation>Move window to workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="87"/>
+        <location filename="../Common/HyprlandActionNames.js" line="86"/>
         <source>Move window to workspace up</source>
         <translation>Move window to workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="88"/>
+        <location filename="../Common/HyprlandActionNames.js" line="87"/>
         <source>Move window to workspace</source>
         <translation>Move window to workspace</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="89"/>
+        <location filename="../Common/HyprlandActionNames.js" line="88"/>
         <source>Move column to workspace down</source>
         <translation>Move column to workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="90"/>
+        <location filename="../Common/HyprlandActionNames.js" line="89"/>
         <source>Move column to workspace up</source>
         <translation>Move column to workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="91"/>
+        <location filename="../Common/HyprlandActionNames.js" line="90"/>
         <source>Move column to workspace</source>
         <translation>Move column to workspace</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="92"/>
+        <location filename="../Common/HyprlandActionNames.js" line="91"/>
         <source>Move workspace down</source>
         <translation>Move workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="93"/>
+        <location filename="../Common/HyprlandActionNames.js" line="92"/>
         <source>Move workspace up</source>
         <translation>Move workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="94"/>
+        <location filename="../Common/HyprlandActionNames.js" line="93"/>
         <source>Move workspace to index</source>
         <translation>Move workspace to index</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="95"/>
+        <location filename="../Common/HyprlandActionNames.js" line="94"/>
         <source>Move workspace to monitor</source>
         <translation>Move workspace to monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="96"/>
+        <location filename="../Common/HyprlandActionNames.js" line="95"/>
         <source>Set workspace name</source>
         <translation>Set workspace name</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="97"/>
+        <location filename="../Common/HyprlandActionNames.js" line="96"/>
         <source>Unset workspace name</source>
         <translation>Unset workspace name</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="98"/>
+        <location filename="../Common/HyprlandActionNames.js" line="97"/>
         <source>Focus monitor left</source>
         <translation>Focus monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="99"/>
+        <location filename="../Common/HyprlandActionNames.js" line="98"/>
         <source>Focus monitor right</source>
         <translation>Focus monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="100"/>
+        <location filename="../Common/HyprlandActionNames.js" line="99"/>
         <source>Focus monitor down</source>
         <translation>Focus monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="101"/>
+        <location filename="../Common/HyprlandActionNames.js" line="100"/>
         <source>Focus monitor up</source>
         <translation>Focus monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="102"/>
+        <location filename="../Common/HyprlandActionNames.js" line="101"/>
         <source>Focus monitor previous</source>
         <translation>Focus monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="103"/>
+        <location filename="../Common/HyprlandActionNames.js" line="102"/>
         <source>Focus monitor next</source>
         <translation>Focus monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="104"/>
+        <location filename="../Common/HyprlandActionNames.js" line="103"/>
         <source>Focus monitor</source>
         <translation>Focus monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="105"/>
+        <location filename="../Common/HyprlandActionNames.js" line="104"/>
         <source>Move window to monitor left</source>
         <translation>Move window to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="106"/>
+        <location filename="../Common/HyprlandActionNames.js" line="105"/>
         <source>Move window to monitor right</source>
         <translation>Move window to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="107"/>
+        <location filename="../Common/HyprlandActionNames.js" line="106"/>
         <source>Move window to monitor down</source>
         <translation>Move window to monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="108"/>
+        <location filename="../Common/HyprlandActionNames.js" line="107"/>
         <source>Move window to monitor up</source>
         <translation>Move window to monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="109"/>
+        <location filename="../Common/HyprlandActionNames.js" line="108"/>
         <source>Move window to monitor previous</source>
         <translation>Move window to monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="110"/>
+        <location filename="../Common/HyprlandActionNames.js" line="109"/>
         <source>Move window to monitor next</source>
         <translation>Move window to monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="111"/>
+        <location filename="../Common/HyprlandActionNames.js" line="110"/>
         <source>Move window to monitor</source>
         <translation>Move window to monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="112"/>
+        <location filename="../Common/HyprlandActionNames.js" line="111"/>
         <source>Move column to monitor left</source>
         <translation>Move column to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="113"/>
+        <location filename="../Common/HyprlandActionNames.js" line="112"/>
         <source>Move column to monitor right</source>
         <translation>Move column to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="114"/>
+        <location filename="../Common/HyprlandActionNames.js" line="113"/>
         <source>Move column to monitor down</source>
         <translation>Move column to monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="115"/>
+        <location filename="../Common/HyprlandActionNames.js" line="114"/>
         <source>Move column to monitor up</source>
         <translation>Move column to monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="116"/>
+        <location filename="../Common/HyprlandActionNames.js" line="115"/>
         <source>Move column to monitor previous</source>
         <translation>Move column to monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="117"/>
+        <location filename="../Common/HyprlandActionNames.js" line="116"/>
         <source>Move column to monitor next</source>
         <translation>Move column to monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="118"/>
+        <location filename="../Common/HyprlandActionNames.js" line="117"/>
         <source>Move column to monitor</source>
         <translation>Move column to monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="119"/>
+        <location filename="../Common/HyprlandActionNames.js" line="118"/>
         <source>Set window width</source>
         <translation>Set window width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="120"/>
+        <location filename="../Common/HyprlandActionNames.js" line="119"/>
         <source>Set window height</source>
         <translation>Set window height</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="121"/>
+        <location filename="../Common/HyprlandActionNames.js" line="120"/>
         <source>Reset window height</source>
         <translation>Reset window height</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="122"/>
+        <location filename="../Common/HyprlandActionNames.js" line="121"/>
         <source>Switch preset column width</source>
         <translation>Switch preset column width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="123"/>
+        <location filename="../Common/HyprlandActionNames.js" line="122"/>
         <source>Switch preset column width back</source>
         <translation>Switch preset column width back</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="124"/>
+        <location filename="../Common/HyprlandActionNames.js" line="123"/>
         <source>Switch preset window width</source>
         <translation>Switch preset window width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="125"/>
+        <location filename="../Common/HyprlandActionNames.js" line="124"/>
         <source>Switch preset window width back</source>
         <translation>Switch preset window width back</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="126"/>
+        <location filename="../Common/HyprlandActionNames.js" line="125"/>
         <source>Switch preset window height</source>
         <translation>Switch preset window height</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="127"/>
+        <location filename="../Common/HyprlandActionNames.js" line="126"/>
         <source>Switch preset window height back</source>
         <translation>Switch preset window height back</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="128"/>
+        <location filename="../Common/HyprlandActionNames.js" line="127"/>
         <source>Maximize column</source>
         <translation>Maximize column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="129"/>
+        <location filename="../Common/HyprlandActionNames.js" line="128"/>
         <source>Maximize window to edges</source>
         <translation>Maximize window to edges</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="130"/>
+        <location filename="../Common/HyprlandActionNames.js" line="129"/>
         <source>Set column width</source>
         <translation>Set column width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="131"/>
+        <location filename="../Common/HyprlandActionNames.js" line="130"/>
         <source>Expand column to available width</source>
         <translation>Expand column to available width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="132"/>
+        <location filename="../Common/HyprlandActionNames.js" line="131"/>
         <source>Switch layout</source>
         <translation>Switch layout</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="133"/>
+        <location filename="../Common/HyprlandActionNames.js" line="132"/>
         <source>Show hotkey overlay</source>
         <translation>Show hotkey overlay</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="134"/>
+        <location filename="../Common/HyprlandActionNames.js" line="133"/>
         <source>Move workspace to monitor left</source>
         <translation>Move workspace to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="135"/>
+        <location filename="../Common/HyprlandActionNames.js" line="134"/>
         <source>Move workspace to monitor right</source>
         <translation>Move workspace to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="136"/>
+        <location filename="../Common/HyprlandActionNames.js" line="135"/>
         <source>Move workspace to monitor down</source>
         <translation>Move workspace to monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="137"/>
+        <location filename="../Common/HyprlandActionNames.js" line="136"/>
         <source>Move workspace to monitor up</source>
         <translation>Move workspace to monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="138"/>
+        <location filename="../Common/HyprlandActionNames.js" line="137"/>
         <source>Move workspace to monitor previous</source>
         <translation>Move workspace to monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="139"/>
+        <location filename="../Common/HyprlandActionNames.js" line="138"/>
         <source>Move workspace to monitor next</source>
         <translation>Move workspace to monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="140"/>
+        <location filename="../Common/HyprlandActionNames.js" line="139"/>
         <source>Toggle window floating</source>
         <translation>Toggle window floating</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="141"/>
+        <location filename="../Common/HyprlandActionNames.js" line="140"/>
         <source>Move window to floating</source>
         <translation>Move window to floating</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="142"/>
+        <location filename="../Common/HyprlandActionNames.js" line="141"/>
         <source>Move window to tiling</source>
         <translation>Move window to tiling</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="143"/>
+        <location filename="../Common/HyprlandActionNames.js" line="142"/>
         <source>Focus floating</source>
         <translation>Focus floating</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="144"/>
+        <location filename="../Common/HyprlandActionNames.js" line="143"/>
         <source>Focus tiling</source>
         <translation>Focus tiling</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="145"/>
+        <location filename="../Common/HyprlandActionNames.js" line="144"/>
         <source>Switch focus between floating and tiling</source>
         <translation>Switch focus between floating and tiling</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="146"/>
+        <location filename="../Common/HyprlandActionNames.js" line="145"/>
         <source>Toggle window rule opacity</source>
         <translation>Toggle window rule opacity</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="147"/>
+        <location filename="../Common/HyprlandActionNames.js" line="146"/>
         <source>Set dynamic cast window</source>
         <translation>Set dynamic cast window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="148"/>
+        <location filename="../Common/HyprlandActionNames.js" line="147"/>
         <source>Set dynamic cast monitor</source>
         <translation>Set dynamic cast monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="149"/>
+        <location filename="../Common/HyprlandActionNames.js" line="148"/>
         <source>Clear dynamic cast target</source>
         <translation>Clear dynamic cast target</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="150"/>
+        <location filename="../Common/HyprlandActionNames.js" line="149"/>
         <source>Toggle overview</source>
         <translation>Toggle overview</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="151"/>
+        <location filename="../Common/HyprlandActionNames.js" line="150"/>
         <source>Open overview</source>
         <translation>Open overview</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="152"/>
+        <location filename="../Common/HyprlandActionNames.js" line="151"/>
         <source>Close overview</source>
         <translation>Close overview</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="153"/>
+        <location filename="../Common/HyprlandActionNames.js" line="152"/>
         <source>Lock: open</source>
         <translation>Lock: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="154"/>
+        <location filename="../Common/HyprlandActionNames.js" line="153"/>
         <source>Lock: is locked</source>
         <translation>Lock: is locked</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="155"/>
+        <location filename="../Common/HyprlandActionNames.js" line="154"/>
         <source>Spotlight: toggle</source>
         <translation>Spotlight: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="156"/>
+        <location filename="../Common/HyprlandActionNames.js" line="155"/>
         <source>Spotlight: open</source>
         <translation>Spotlight: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="157"/>
+        <location filename="../Common/HyprlandActionNames.js" line="156"/>
         <source>Spotlight: close</source>
         <translation>Spotlight: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="158"/>
+        <location filename="../Common/HyprlandActionNames.js" line="157"/>
         <source>Spotlight: web</source>
         <translation>Spotlight: web</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="159"/>
+        <location filename="../Common/HyprlandActionNames.js" line="158"/>
         <source>Spotlight: open mode</source>
         <translation>Spotlight: open mode</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="160"/>
+        <location filename="../Common/HyprlandActionNames.js" line="159"/>
         <source>Wallpaper: set</source>
         <translation>Wallpaper: set</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="161"/>
+        <location filename="../Common/HyprlandActionNames.js" line="160"/>
         <source>Wallpaper: set for screen</source>
         <translation>Wallpaper: set for screen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="162"/>
+        <location filename="../Common/HyprlandActionNames.js" line="161"/>
         <source>Wallpaper: clear</source>
         <translation>Wallpaper: clear</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="163"/>
+        <location filename="../Common/HyprlandActionNames.js" line="162"/>
         <source>Wallpaper: clear for screen</source>
         <translation>Wallpaper: clear for screen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="164"/>
+        <location filename="../Common/HyprlandActionNames.js" line="163"/>
         <source>Wallpaper: previous</source>
         <translation>Wallpaper: previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="165"/>
+        <location filename="../Common/HyprlandActionNames.js" line="164"/>
         <source>Wallpaper: next</source>
         <translation>Wallpaper: next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="166"/>
+        <location filename="../Common/HyprlandActionNames.js" line="165"/>
         <source>Wallpaper: random</source>
         <translation>Wallpaper: random</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="167"/>
+        <location filename="../Common/HyprlandActionNames.js" line="166"/>
         <source>Wallpaper: set folder</source>
         <translation>Wallpaper: set folder</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="168"/>
+        <location filename="../Common/HyprlandActionNames.js" line="167"/>
         <source>Control center: open</source>
         <translation>Control center: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="169"/>
+        <location filename="../Common/HyprlandActionNames.js" line="168"/>
         <source>Control center: close</source>
         <translation>Control center: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="170"/>
+        <location filename="../Common/HyprlandActionNames.js" line="169"/>
         <source>Control center: toggle</source>
         <translation>Control center: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="171"/>
+        <location filename="../Common/HyprlandActionNames.js" line="170"/>
         <source>Keystone: cancel record</source>
         <translation>Keystone: cancel record</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="172"/>
+        <location filename="../Common/HyprlandActionNames.js" line="171"/>
         <source>Keystone: close all others</source>
         <translation>Keystone: close all others</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="173"/>
+        <location filename="../Common/HyprlandActionNames.js" line="172"/>
         <source>Keystone: current style</source>
         <translation>Keystone: current style</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="174"/>
+        <location filename="../Common/HyprlandActionNames.js" line="173"/>
         <source>Keystone: dashboard</source>
         <translation>Keystone: dashboard</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="175"/>
+        <location filename="../Common/HyprlandActionNames.js" line="174"/>
         <source>Keystone: hub</source>
         <translation>Keystone: hub</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="176"/>
+        <location filename="../Common/HyprlandActionNames.js" line="175"/>
         <source>Keystone: lyrics</source>
         <translation>Keystone: lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="177"/>
+        <location filename="../Common/HyprlandActionNames.js" line="176"/>
         <source>Keystone: tools</source>
         <translation>Keystone: tools</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="178"/>
+        <location filename="../Common/HyprlandActionNames.js" line="177"/>
         <source>Sidebar: open</source>
         <translation>Sidebar: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="179"/>
+        <location filename="../Common/HyprlandActionNames.js" line="178"/>
         <source>Sidebar: close</source>
         <translation>Sidebar: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="180"/>
+        <location filename="../Common/HyprlandActionNames.js" line="179"/>
         <source>Sidebar: toggle</source>
         <translation>Sidebar: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="181"/>
+        <location filename="../Common/HyprlandActionNames.js" line="180"/>
         <source>Run program</source>
         <translation>Run program</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="182"/>
+        <location filename="../Common/HyprlandActionNames.js" line="181"/>
         <source>Run shell command</source>
         <translation>Run shell command</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="183"/>
+        <location filename="../Common/HyprlandActionNames.js" line="182"/>
         <source>Spotlight: open applications</source>
         <translation>Spotlight: open applications</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="184"/>
+        <location filename="../Common/HyprlandActionNames.js" line="183"/>
         <source>Spotlight: open clipboard</source>
         <translation>Spotlight: open clipboard</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="185"/>
+        <location filename="../Common/HyprlandActionNames.js" line="184"/>
         <source>Spotlight: open wallpaper picker</source>
         <translation>Spotlight: open wallpaper picker</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="186"/>
+        <location filename="../Common/HyprlandActionNames.js" line="185"/>
         <source>Control center: open Account</source>
         <translation>Control center: open Account</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="187"/>
+        <location filename="../Common/HyprlandActionNames.js" line="186"/>
         <source>Control center: open General</source>
         <translation>Control center: open General</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="188"/>
+        <location filename="../Common/HyprlandActionNames.js" line="187"/>
         <source>Control center: open Wallpaper</source>
         <translation>Control center: open Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="189"/>
+        <location filename="../Common/HyprlandActionNames.js" line="188"/>
         <source>Control center: open Theme</source>
         <translation>Control center: open Theme</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="190"/>
+        <location filename="../Common/HyprlandActionNames.js" line="189"/>
         <source>Control center: open Keystone</source>
         <translation>Control center: open Keystone</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="191"/>
+        <location filename="../Common/HyprlandActionNames.js" line="190"/>
         <source>Control center: open Advanced</source>
         <translation>Control center: open Advanced</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="192"/>
+        <location filename="../Common/HyprlandActionNames.js" line="191"/>
         <source>Control center: open Language &amp; region</source>
         <translation>Control center: open Language &amp; region</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="193"/>
+        <location filename="../Common/HyprlandActionNames.js" line="192"/>
         <source>Control center: open current page</source>
         <translation>Control center: open current page</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="194"/>
+        <location filename="../Common/HyprlandActionNames.js" line="193"/>
         <source>Control center: toggle Account</source>
         <translation>Control center: toggle Account</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="195"/>
+        <location filename="../Common/HyprlandActionNames.js" line="194"/>
         <source>Control center: toggle General</source>
         <translation>Control center: toggle General</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="196"/>
+        <location filename="../Common/HyprlandActionNames.js" line="195"/>
         <source>Control center: toggle Wallpaper</source>
         <translation>Control center: toggle Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="197"/>
+        <location filename="../Common/HyprlandActionNames.js" line="196"/>
         <source>Control center: toggle Theme</source>
         <translation>Control center: toggle Theme</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="198"/>
+        <location filename="../Common/HyprlandActionNames.js" line="197"/>
         <source>Control center: toggle Keystone</source>
         <translation>Control center: toggle Keystone</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="199"/>
+        <location filename="../Common/HyprlandActionNames.js" line="198"/>
         <source>Control center: toggle Advanced</source>
         <translation>Control center: toggle Advanced</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="200"/>
+        <location filename="../Common/HyprlandActionNames.js" line="199"/>
         <source>Control center: toggle Language &amp; region</source>
         <translation>Control center: toggle Language &amp; region</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="201"/>
+        <location filename="../Common/HyprlandActionNames.js" line="200"/>
         <source>Control center: toggle current page</source>
         <translation>Control center: toggle current page</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="202"/>
+        <location filename="../Common/HyprlandActionNames.js" line="201"/>
         <source>Notifications: open</source>
         <translation>Notifications: open</translation>
     </message>
     <message>
         <location filename="../Common/HyprlandActionNames.js" line="203"/>
-        <source>Quick settings: open</source>
-        <translation>Quick settings: open</translation>
-    </message>
-    <message>
-        <location filename="../Common/HyprlandActionNames.js" line="204"/>
         <source>Notifications: close</source>
         <translation>Notifications: close</translation>
     </message>
     <message>
         <location filename="../Common/HyprlandActionNames.js" line="205"/>
-        <source>Quick settings: close</source>
-        <translation>Quick settings: close</translation>
-    </message>
-    <message>
-        <location filename="../Common/HyprlandActionNames.js" line="206"/>
         <source>Notifications: toggle</source>
         <translation>Notifications: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="207"/>
-        <source>Quick settings: toggle</source>
-        <translation>Quick settings: toggle</translation>
-    </message>
-    <message>
-        <location filename="../Common/HyprlandActionNames.js" line="211"/>
+        <location filename="../Common/HyprlandActionNames.js" line="210"/>
         <source>Shortcut map: open</source>
         <translation>Shortcut map: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="212"/>
+        <location filename="../Common/HyprlandActionNames.js" line="211"/>
         <source>Shortcut map: close</source>
         <translation>Shortcut map: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="213"/>
+        <location filename="../Common/HyprlandActionNames.js" line="212"/>
         <source>Shortcut map: toggle</source>
         <translation>Shortcut map: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="208"/>
+        <location filename="../Common/HyprlandActionNames.js" line="207"/>
         <source>Power menu: open</source>
         <translation>Power menu: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="16"/>
+        <location filename="../Common/HyprlandActionNames.js" line="15"/>
         <source>Spotlight: Search</source>
         <translation>Spotlight: Search</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="17"/>
+        <location filename="../Common/HyprlandActionNames.js" line="16"/>
         <source>Spotlight: Find files</source>
         <translation>Spotlight: Find files</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="209"/>
+        <location filename="../Common/HyprlandActionNames.js" line="202"/>
+        <source>Settings: open</source>
+        <translation>Settings: open</translation>
+    </message>
+    <message>
+        <location filename="../Common/HyprlandActionNames.js" line="204"/>
+        <source>Settings: close</source>
+        <translation>Settings: close</translation>
+    </message>
+    <message>
+        <location filename="../Common/HyprlandActionNames.js" line="206"/>
+        <source>Settings: toggle</source>
+        <translation>Settings: toggle</translation>
+    </message>
+    <message>
+        <location filename="../Common/HyprlandActionNames.js" line="208"/>
         <source>Power menu: close</source>
         <translation>Power menu: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="210"/>
+        <location filename="../Common/HyprlandActionNames.js" line="209"/>
         <source>Power menu: toggle</source>
         <translation>Power menu: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="6"/>
+        <location filename="../Common/HyprlandActionNames.js" line="5"/>
         <source>Spotlight: Commands</source>
         <translation>Spotlight: Commands</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="7"/>
+        <location filename="../Common/HyprlandActionNames.js" line="6"/>
         <source>Spotlight: Calculator</source>
         <translation>Spotlight: Calculator</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="8"/>
+        <location filename="../Common/HyprlandActionNames.js" line="7"/>
         <source>Spotlight: Currency</source>
         <translation>Spotlight: Currency</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="9"/>
+        <location filename="../Common/HyprlandActionNames.js" line="8"/>
         <source>Spotlight: Time zone</source>
         <translation>Spotlight: Time zone</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="10"/>
+        <location filename="../Common/HyprlandActionNames.js" line="9"/>
         <source>Spotlight: Light theme</source>
         <translation>Spotlight: Light theme</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="11"/>
+        <location filename="../Common/HyprlandActionNames.js" line="10"/>
         <source>Spotlight: Dark theme</source>
         <translation>Spotlight: Dark theme</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="12"/>
+        <location filename="../Common/HyprlandActionNames.js" line="11"/>
         <source>Spotlight: Search settings</source>
         <translation>Spotlight: Search settings</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="13"/>
+        <location filename="../Common/HyprlandActionNames.js" line="12"/>
         <source>Spotlight: Search IPC actions</source>
         <translation>Spotlight: Search IPC actions</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="14"/>
+        <location filename="../Common/HyprlandActionNames.js" line="13"/>
         <source>Spotlight: Location picker</source>
         <translation>Spotlight: Location picker</translation>
     </message>
@@ -6776,66 +6402,61 @@ Temperature: %4</translation>
         <source>Weather sidebar: toggle</source>
         <translation>Weather sidebar: toggle</translation>
     </message>
-    <message>
-        <location filename="../Common/HyprlandActionNames.js" line="5"/>
-        <source>Sidebar drawer: toggle</source>
-        <translation>Sidebar drawer: toggle</translation>
-    </message>
 </context>
 <context>
     <name>HyprlandCommands</name>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="231"/>
+        <location filename="../Common/HyprlandActionNames.js" line="230"/>
         <source>Toggle screen reader</source>
         <translation>Toggle screen reader</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="232"/>
+        <location filename="../Common/HyprlandActionNames.js" line="231"/>
         <source>Increase volume</source>
         <translation>Increase volume</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="233"/>
+        <location filename="../Common/HyprlandActionNames.js" line="232"/>
         <source>Decrease volume</source>
         <translation>Decrease volume</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="234"/>
+        <location filename="../Common/HyprlandActionNames.js" line="233"/>
         <source>Toggle audio mute</source>
         <translation>Toggle audio mute</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="235"/>
+        <location filename="../Common/HyprlandActionNames.js" line="234"/>
         <source>Toggle microphone mute</source>
         <translation>Toggle microphone mute</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="236"/>
+        <location filename="../Common/HyprlandActionNames.js" line="235"/>
         <source>Play/pause media</source>
         <translation>Play/pause media</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="237"/>
+        <location filename="../Common/HyprlandActionNames.js" line="236"/>
         <source>Stop media</source>
         <translation>Stop media</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="238"/>
+        <location filename="../Common/HyprlandActionNames.js" line="237"/>
         <source>Previous track</source>
         <translation>Previous track</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="239"/>
+        <location filename="../Common/HyprlandActionNames.js" line="238"/>
         <source>Next track</source>
         <translation>Next track</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="240"/>
+        <location filename="../Common/HyprlandActionNames.js" line="239"/>
         <source>Increase screen brightness</source>
         <translation>Increase screen brightness</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="241"/>
+        <location filename="../Common/HyprlandActionNames.js" line="240"/>
         <source>Decrease screen brightness</source>
         <translation>Decrease screen brightness</translation>
     </message>
@@ -7080,8 +6701,8 @@ Temperature: %4</translation>
 <context>
     <name>KeystonePage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1965"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="512"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1888"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="502"/>
         <source>Horizontal clock style</source>
         <translation>Horizontal clock style</translation>
     </message>
@@ -7091,7 +6712,7 @@ Temperature: %4</translation>
         <translation>Back to Keystone settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2005"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1925"/>
         <source>Keystone style</source>
         <translation>Keystone style</translation>
     </message>
@@ -7111,55 +6732,55 @@ Temperature: %4</translation>
         <translation>Screen edge</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2009"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1929"/>
         <source>Keyboard indicators</source>
         <translation>Keyboard indicators</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="432"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="435"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="422"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="425"/>
         <source>Caps Lock changes</source>
         <translation>Caps Lock changes</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="442"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="445"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="432"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="435"/>
         <source>Num Lock changes</source>
         <translation>Num Lock changes</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2006"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1926"/>
         <source>Size and spacing</source>
         <translation>Size and spacing</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2008"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1928"/>
         <source>Media controls</source>
         <translation>Media controls</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2010"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1930"/>
         <source>Keyhole</source>
         <translation>Keyhole</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2011"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1931"/>
         <source>Horizontal clock</source>
         <translation>Horizontal clock</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="500"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="504"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="490"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="494"/>
         <source>Hide date</source>
         <translation>Hide date</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="513"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="503"/>
         <source>Font, digit positions, and colors</source>
         <translation>Font, digit positions, and colors</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2012"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1932"/>
         <source>Recording</source>
         <translation>Recording</translation>
     </message>
@@ -7174,75 +6795,75 @@ Temperature: %4</translation>
         <translation>Status items</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="382"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="372"/>
         <source>Left</source>
         <translation>Left</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="382"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="372"/>
         <source>Top</source>
         <translation>Top</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="401"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="391"/>
         <source>Right</source>
         <translation>Right</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="401"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="391"/>
         <source>Bottom</source>
         <translation>Bottom</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="531"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="521"/>
         <source>Video recording</source>
         <translation>Video recording</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="537"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="527"/>
         <source>GIF recording</source>
         <translation>GIF recording</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="543"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="533"/>
         <source>Microphone recording</source>
         <translation>Microphone recording</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="549"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="539"/>
         <source>System audio recording</source>
         <translation>System audio recording</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="594"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="641"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="584"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="631"/>
         <source>Save location</source>
         <translation>Save location</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="598"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="588"/>
         <source>This folder is empty</source>
         <translation>This folder is empty</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="599"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="651"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="652"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="589"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="641"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="642"/>
         <source>Choose folder</source>
         <translation>Choose folder</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="600"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="590"/>
         <source>Choose</source>
         <translation>Choose</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="601"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="591"/>
         <source>Choose the current folder or a selected subfolder</source>
         <translation>Choose the current folder or a selected subfolder</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2007"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1927"/>
         <source>Mouse actions</source>
         <translation>Mouse actions</translation>
     </message>
@@ -7293,13 +6914,13 @@ Temperature: %4</translation>
         <translation>Colors</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="463"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="453"/>
         <source>Card</source>
         <translation>Card</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="370"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="373"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="360"/>
+        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="363"/>
         <source>Show numeric values</source>
         <translation>Show numeric values</translation>
     </message>
@@ -7368,17 +6989,11 @@ Temperature: %4</translation>
         <source>Show device names</source>
         <translation>Show device names</translation>
     </message>
-    <message>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="360"/>
-        <location filename="../Modules/ControlCenter/KeystonePage.qml" line="363"/>
-        <source>Show system monitor values</source>
-        <translation>Show system monitor values</translation>
-    </message>
 </context>
 <context>
     <name>LanguageAndRegionPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2013"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1933"/>
         <source>Language</source>
         <translation>Language</translation>
     </message>
@@ -7393,12 +7008,12 @@ Temperature: %4</translation>
         <translation>Select language</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2014"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1934"/>
         <source>Region &amp; weather location</source>
         <translation>Region &amp; weather location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2015"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1935"/>
         <source>Weather map</source>
         <translation>Weather map</translation>
     </message>
@@ -7423,7 +7038,7 @@ Temperature: %4</translation>
         <translation>OpenWeather is not configured; using RainViewer</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2016"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1936"/>
         <source>Units</source>
         <translation>Units</translation>
     </message>
@@ -7433,27 +7048,22 @@ Temperature: %4</translation>
         <translation>Weather temperature</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/LanguageAndRegionPage.qml" line="201"/>
-        <source>Hardware temperature</source>
-        <translation>Hardware temperature</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2017"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1937"/>
         <source>Time &amp; date</source>
         <translation>Time &amp; date</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/LanguageAndRegionPage.qml" line="235"/>
+        <location filename="../Modules/ControlCenter/LanguageAndRegionPage.qml" line="215"/>
         <source>Clock format</source>
         <translation>Clock format</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/LanguageAndRegionPage.qml" line="240"/>
+        <location filename="../Modules/ControlCenter/LanguageAndRegionPage.qml" line="220"/>
         <source>24-hour</source>
         <translation>24-hour</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/LanguageAndRegionPage.qml" line="243"/>
+        <location filename="../Modules/ControlCenter/LanguageAndRegionPage.qml" line="223"/>
         <source>12-hour</source>
         <translation>12-hour</translation>
     </message>
@@ -7529,7 +7139,7 @@ Temperature: %4</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/LocationPicker.qml" line="222"/>
-        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="131"/>
+        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="132"/>
         <source>Use automatic location</source>
         <translation>Use automatic location</translation>
     </message>
@@ -7542,22 +7152,22 @@ Temperature: %4</translation>
 <context>
     <name>LocationPickerWindow</name>
     <message>
-        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="96"/>
+        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="97"/>
         <source>Center current marker</source>
         <translation>Center current marker</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="114"/>
+        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="115"/>
         <source>Close</source>
         <translation>Close</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="142"/>
+        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="143"/>
         <source>Save location</source>
         <translation>Save location</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="105"/>
+        <location filename="../Modules/ControlCenter/LocationPickerWindow.qml" line="106"/>
         <source>Return to saved location and initial view</source>
         <translation>Return to saved location and initial view</translation>
     </message>
@@ -7565,22 +7175,22 @@ Temperature: %4</translation>
 <context>
     <name>LockContent</name>
     <message>
-        <location filename="../Modules/Lock/LockContent.qml" line="198"/>
+        <location filename="../Modules/Lock/LockContent.qml" line="197"/>
         <source>Incorrect password. Try again.</source>
         <translation>Incorrect password. Try again.</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/LockContent.qml" line="384"/>
+        <location filename="../Modules/Lock/LockContent.qml" line="383"/>
         <source>Caps Lock and Num Lock are on.</source>
         <translation>Caps Lock and Num Lock are on.</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/LockContent.qml" line="387"/>
+        <location filename="../Modules/Lock/LockContent.qml" line="386"/>
         <source>Caps Lock is on.</source>
         <translation>Caps Lock is on.</translation>
     </message>
     <message>
-        <location filename="../Modules/Lock/LockContent.qml" line="390"/>
+        <location filename="../Modules/Lock/LockContent.qml" line="389"/>
         <source>Num Lock is on.</source>
         <translation>Num Lock is on.</translation>
     </message>
@@ -7846,17 +7456,17 @@ Temperature: %4</translation>
 <context>
     <name>Microphone</name>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Microphone.qml" line="77"/>
+        <location filename="../Modules/Bar/QuickSettings/Microphone.qml" line="76"/>
         <source>Microphone: muted</source>
         <translation>Microphone: muted</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Microphone.qml" line="77"/>
+        <location filename="../Modules/Bar/QuickSettings/Microphone.qml" line="76"/>
         <source>Microphone: </source>
         <translation>Microphone: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Microphone.qml" line="78"/>
+        <location filename="../Modules/Bar/QuickSettings/Microphone.qml" line="77"/>
         <source>
 Scroll to adjust; click to open microphone controls</source>
         <translation>
@@ -7941,17 +7551,17 @@ Click to open network settings</translation>
 <context>
     <name>NetworkConfigWindow</name>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="119"/>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="120"/>
         <source>Saved networks</source>
         <translation>Saved networks</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="145"/>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="146"/>
         <source>Connection profile</source>
         <translation>Connection profile</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="176"/>
+        <location filename="../Modules/ControlCenter/NetworkConfigWindow.qml" line="177"/>
         <source>Add network</source>
         <translation>Add network</translation>
     </message>
@@ -8269,7 +7879,7 @@ Click to open network settings</translation>
         <translation>Network service unavailable</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2018"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1938"/>
         <source>Wired connections</source>
         <translation>Wired connections</translation>
     </message>
@@ -8297,7 +7907,7 @@ Click to open network settings</translation>
         <translation>No editable connection</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2019"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1939"/>
         <location filename="../Modules/ControlCenter/NetworkPage.qml" line="302"/>
         <source>Wi-Fi</source>
         <translation>Wi-Fi</translation>
@@ -8354,7 +7964,7 @@ Click to open network settings</translation>
         <translation>Connect</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2020"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1940"/>
         <source>Other settings</source>
         <translation>Other settings</translation>
     </message>
@@ -8369,7 +7979,7 @@ Click to open network settings</translation>
         <translation>Add network</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2021"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1941"/>
         <source>Connection information</source>
         <translation>Connection information</translation>
     </message>
@@ -9103,177 +8713,163 @@ Click to open network settings</translation>
         <translation>Right</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="368"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="569"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="673"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="367"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="557"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="661"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="427"/>
-        <source>Quick Settings</source>
-        <translation>Quick Settings</translation>
-    </message>
-    <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="505"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="498"/>
         <source>Caelestia</source>
         <translation>Caelestia</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="373"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="372"/>
         <source>Pomodoro</source>
         <translation>Pomodoro</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="403"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="559"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="402"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="552"/>
         <source>Media</source>
         <translation>Media</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="407"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="554"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="406"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="547"/>
         <source>Workspaces</source>
         <translation>Workspaces</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="411"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="410"/>
         <source>Information</source>
         <translation>Information</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="415"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="414"/>
         <source>Active Window</source>
         <translation>Active Window</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="419"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="418"/>
         <source>Tray</source>
         <translation>Tray</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="423"/>
-        <source>System Monitor</source>
-        <translation>System Monitor</translation>
-    </message>
-    <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="436"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="574"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="430"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="562"/>
         <source>Network</source>
         <translation>Network</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="440"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="579"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="434"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="567"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="444"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="584"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="438"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="572"/>
         <source>Brightness</source>
         <translation>Brightness</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="448"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="589"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="442"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="577"/>
         <source>Volume</source>
         <translation>Volume</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="452"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="594"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="446"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="582"/>
         <source>Microphone</source>
         <translation>Microphone</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="456"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="599"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="450"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="587"/>
         <source>Battery</source>
         <translation>Battery</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="461"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="422"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="455"/>
         <source>Settings</source>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="466"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="460"/>
         <source>Power</source>
         <translation>Power</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="491"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="484"/>
         <source>Sine wave</source>
         <translation>Sine wave</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="495"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="488"/>
         <source>Material wave</source>
         <translation>Material wave</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="501"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="494"/>
         <source>Rounded cover</source>
         <translation>Rounded cover</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="509"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="502"/>
         <source>Cover background</source>
         <translation>Cover background</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="515"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="508"/>
         <source>Theme colors</source>
         <translation>Theme colors</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="519"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="512"/>
         <source>Cover colors</source>
         <translation>Cover colors</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="549"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="542"/>
         <source>System tray</source>
         <translation>System tray</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="564"/>
-        <source>System monitor</source>
-        <translation>System monitor</translation>
-    </message>
-    <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="653"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="641"/>
         <source>Do not open</source>
         <translation>Do not open</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="657"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="645"/>
         <source>Media controls</source>
         <translation>Media controls</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="661"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="649"/>
         <source>Lyrics</source>
         <translation>Lyrics</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="665"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="653"/>
         <source>Dashboard</source>
         <translation>Dashboard</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="669"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="657"/>
         <source>Upload</source>
         <translation>Upload</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="677"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="665"/>
         <source>Tools</source>
         <translation>Tools</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="684"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="672"/>
         <source>Peak</source>
         <translation>Peak</translation>
     </message>
@@ -9403,11 +8999,6 @@ Click to open network settings</translation>
 <context>
     <name>QuickSettingsSurface</name>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="13"/>
-        <source>Quick Settings</source>
-        <translation>Quick Settings</translation>
-    </message>
-    <message>
         <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="75"/>
         <source>Night Mode</source>
         <translation>Night Mode</translation>
@@ -9510,43 +9101,44 @@ Click to open network settings</translation>
         <translation>Light</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="242"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="241"/>
         <source>
 Right-click to change shape; scroll to reorder</source>
         <translation>
 Right-click to change shape; scroll to reorder</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="244"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="243"/>
         <source>
 Right-click to open the details panel</source>
         <translation>
 Right-click to open the details panel</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="265"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="264"/>
         <source>Edit quick actions
 Right-click to change shape; scroll to reorder</source>
         <translation>Edit quick actions
 Right-click to change shape; scroll to reorder</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="267"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="266"/>
         <source>Edit quick actions</source>
         <translation>Edit quick actions</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="276"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="275"/>
         <source>Restart Quickshell</source>
         <translation>Restart Quickshell</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="285"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="13"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="284"/>
         <source>Settings</source>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="294"/>
+        <location filename="../Modules/QuickSettings/QuickSettingsSurface.qml" line="293"/>
         <source>Power menu</source>
         <translation>Power menu</translation>
     </message>
@@ -9656,67 +9248,72 @@ Right-click to change shape; scroll to reorder</translation>
         <translation>Backup complete. %1 folders backed up</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="610"/>
+        <location filename="../Services/RcloneService.qml" line="600"/>
+        <source>Could not determine the host name</source>
+        <translation>Could not determine the host name</translation>
+    </message>
+    <message>
+        <location filename="../Services/RcloneService.qml" line="616"/>
         <source>Preparing %1 (%2/%3)</source>
         <translation>Preparing %1 (%2/%3)</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="656"/>
+        <location filename="../Services/RcloneService.qml" line="662"/>
         <source>Backing up %1 (%2/%3)</source>
         <translation>Backing up %1 (%2/%3)</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="657"/>
+        <location filename="../Services/RcloneService.qml" line="663"/>
         <source>Checking %1 (%2/%3)</source>
         <translation>Checking %1 (%2/%3)</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="711"/>
+        <location filename="../Services/RcloneService.qml" line="717"/>
         <source>Could not read the rclone configuration</source>
         <translation>Could not read the rclone configuration</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="731"/>
+        <location filename="../Services/RcloneService.qml" line="737"/>
         <source>rclone returned an invalid remote list</source>
         <translation>rclone returned an invalid remote list</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="745"/>
+        <location filename="../Services/RcloneService.qml" line="751"/>
         <source>No cloud storage configured</source>
         <translation>No cloud storage configured</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="766"/>
+        <location filename="../Services/RcloneService.qml" line="772"/>
         <source>Could not load the rclone service list</source>
         <translation>Could not load the rclone service list</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="779"/>
+        <location filename="../Services/RcloneService.qml" line="785"/>
         <source>rclone returned an invalid service list</source>
         <translation>rclone returned an invalid service list</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="814"/>
+        <location filename="../Services/RcloneService.qml" line="820"/>
         <source>Could not remove the cloud storage configuration</source>
         <translation>Could not remove the cloud storage configuration</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="825"/>
+        <location filename="../Services/RcloneService.qml" line="831"/>
         <source>The rclone configuration command failed</source>
         <translation>The rclone configuration command failed</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="859"/>
+        <location filename="../Services/RcloneService.qml" line="865"/>
         <source>This cloud storage does not currently provide capacity information</source>
         <translation>This cloud storage does not currently provide capacity information</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="876"/>
+        <location filename="../Services/RcloneService.qml" line="882"/>
         <source>This cloud storage did not report a total capacity</source>
         <translation>This cloud storage did not report a total capacity</translation>
     </message>
     <message>
-        <location filename="../Services/RcloneService.qml" line="880"/>
+        <location filename="../Services/RcloneService.qml" line="886"/>
         <source>Could not parse cloud storage capacity</source>
         <translation>Could not parse cloud storage capacity</translation>
     </message>
@@ -9830,9 +9427,9 @@ Right-click to change shape; scroll to reorder</translation>
     <name>SettingsButton</name>
     <message>
         <location filename="../Modules/Bar/QuickSettings/SettingsButton.qml" line="18"/>
-        <source>Left click: Quick Settings
+        <source>Left click: Settings
 Right click: Control Center</source>
-        <translation>Left click: Quick Settings
+        <translation>Left click: Settings
 Right click: Control Center</translation>
     </message>
 </context>
@@ -9869,29 +9466,6 @@ Right click: Control Center</translation>
         <location filename="../Modules/ControlCenter/SettingsSearch.qml" line="342"/>
         <source>No settings found</source>
         <translation>No settings found</translation>
-    </message>
-</context>
-<context>
-    <name>SettingsWindowControls</name>
-    <message>
-        <location filename="../Modules/ControlCenter/SettingsWindowControls.qml" line="85"/>
-        <source>Close</source>
-        <translation>Close</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/SettingsWindowControls.qml" line="94"/>
-        <source>Minimize</source>
-        <translation>Minimize</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/SettingsWindowControls.qml" line="103"/>
-        <source>Restore</source>
-        <translation>Restore</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/SettingsWindowControls.qml" line="103"/>
-        <source>Maximize</source>
-        <translation>Maximize</translation>
     </message>
 </context>
 <context>
@@ -10151,14 +9725,6 @@ Right click: Control Center</translation>
     </message>
 </context>
 <context>
-    <name>SidebarCookieClock</name>
-    <message>
-        <location filename="../Modules/SystemCards/SidebarCookieClock.qml" line="29"/>
-        <source>Cookie clock </source>
-        <translation>Cookie clock </translation>
-    </message>
-</context>
-<context>
     <name>SidebarFlickable</name>
     <message>
         <location filename="../Widgets/common/SidebarFlickable.qml" line="99"/>
@@ -10169,20 +9735,20 @@ Right click: Control Center</translation>
 <context>
     <name>SidebarPillButton</name>
     <message>
-        <location filename="../Modules/Bar/ActiveWindow/SidebarPillButton.qml" line="27"/>
-        <source>Drawer</source>
-        <translation>Drawer</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Bar/ActiveWindow/SidebarPillButton.qml" line="27"/>
+        <location filename="../Modules/Bar/ActiveWindow/SidebarPillButton.qml" line="26"/>
         <source>Notification center</source>
         <translation>Notification center</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Bar/ActiveWindow/SidebarPillButton.qml" line="26"/>
+        <source>Settings</source>
+        <translation>Settings</translation>
     </message>
 </context>
 <context>
     <name>SidebarWeatherButton</name>
     <message>
-        <location filename="../Modules/Bar/ActiveWindow/SidebarWeatherButton.qml" line="86"/>
+        <location filename="../Modules/Bar/ActiveWindow/SidebarWeatherButton.qml" line="85"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
@@ -10203,224 +9769,214 @@ Right click: Control Center</translation>
 <context>
     <name>SpotlightActions</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2036"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1955"/>
         <source>Lock screen</source>
         <translation>Lock screen</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2037"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1956"/>
         <source>Search</source>
         <translation>Search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2038"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1957"/>
         <source>Web search</source>
         <translation>Web search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2039"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1958"/>
         <source>Find files</source>
         <translation>Find files</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2040"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1959"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2041"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1960"/>
         <source>Clipboard history</source>
         <translation>Clipboard history</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2042"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1961"/>
         <source>Wallpaper picker</source>
         <translation>Wallpaper picker</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2043"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1962"/>
         <source>Reset wallpaper</source>
         <translation>Reset wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2044"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1963"/>
         <source>Previous wallpaper</source>
         <translation>Previous wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2045"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1964"/>
         <source>Next wallpaper</source>
         <translation>Next wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2046"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1965"/>
         <source>Random wallpaper</source>
         <translation>Random wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2047"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1966"/>
         <source>Close Keystone panels</source>
         <translation>Close Keystone panels</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2048"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1967"/>
         <source>Keystone dashboard</source>
         <translation>Keystone dashboard</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2049"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1968"/>
         <source>Keystone hub</source>
         <translation>Keystone hub</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2050"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1969"/>
         <source>Lyrics</source>
         <translation>Lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2051"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1970"/>
         <source>Keystone tools</source>
         <translation>Keystone tools</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2052"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1971"/>
         <source>Notifications</source>
         <translation>Notifications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2053"/>
-        <source>Quick settings</source>
-        <translation>Quick settings</translation>
+        <location filename="../Common/generated/SearchCatalog.js" line="1972"/>
+        <source>Settings</source>
+        <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2056"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1974"/>
         <source>Shortcut map</source>
         <translation>Shortcut map</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2057"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1975"/>
         <source>Power menu</source>
         <translation>Power menu</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2064"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
         <source>Lock the current session</source>
         <translation>Lock the current session</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2065"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
         <source>Open Spotlight Search</source>
         <translation>Open Spotlight Search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2066"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
         <source>Enter Spotlight Web search</source>
         <translation>Enter Spotlight Web search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2067"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
         <source>Open Spotlight Files</source>
         <translation>Open Spotlight Files</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2068"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
         <source>Open the application launcher</source>
         <translation>Open the application launcher</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2069"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
         <source>Open clipboard history</source>
         <translation>Open clipboard history</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2070"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
         <source>Browse and apply wallpapers</source>
         <translation>Browse and apply wallpapers</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2071"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
         <source>Clear the global wallpaper selection</source>
         <translation>Clear the global wallpaper selection</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2072"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1990"/>
         <source>Apply the previous wallpaper</source>
         <translation>Apply the previous wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2073"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1991"/>
         <source>Apply the next wallpaper</source>
         <translation>Apply the next wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2074"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1992"/>
         <source>Apply a random wallpaper</source>
         <translation>Apply a random wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2075"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1993"/>
         <source>Dismiss open Keystone panels</source>
         <translation>Dismiss open Keystone panels</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2076"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1994"/>
         <source>Toggle the Keystone dashboard</source>
         <translation>Toggle the Keystone dashboard</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2077"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1995"/>
         <source>Toggle the Keystone hub</source>
         <translation>Toggle the Keystone hub</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2078"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1996"/>
         <source>Toggle Keystone lyrics</source>
         <translation>Toggle Keystone lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2079"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1997"/>
         <source>Toggle the Keystone tools panel</source>
         <translation>Toggle the Keystone tools panel</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2080"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1998"/>
         <source>Open the notifications sidebar</source>
         <translation>Open the notifications sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2081"/>
-        <source>Open the Quick settings sidebar</source>
-        <translation>Open the Quick settings sidebar</translation>
+        <location filename="../Common/generated/SearchCatalog.js" line="1999"/>
+        <source>Open the Settings tab</source>
+        <translation>Open the Settings tab</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2084"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2001"/>
         <source>Show keyboard shortcuts</source>
         <translation>Show keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2085"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2002"/>
         <source>Choose a session or power action</source>
         <translation>Choose a session or power action</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2054"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1973"/>
         <source>Weather sidebar</source>
         <translation>Weather sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2055"/>
-        <source>Sidebar drawer</source>
-        <translation>Sidebar drawer</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2082"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2000"/>
         <source>Toggle the weather sidebar</source>
         <translation>Toggle the weather sidebar</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2083"/>
-        <source>Toggle the sidebar drawer</source>
-        <translation>Toggle the sidebar drawer</translation>
     </message>
 </context>
 <context>
@@ -10842,7 +10398,7 @@ Right click: Control Center</translation>
 <context>
     <name>SpotlightPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2022"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1942"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
@@ -10894,7 +10450,7 @@ Right click: Control Center</translation>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2023"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1943"/>
         <source>Web search</source>
         <translation>Web search</translation>
     </message>
@@ -10905,7 +10461,7 @@ Right click: Control Center</translation>
         <translation>Search engine</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2024"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1944"/>
         <source>Clipboard</source>
         <translation>Clipboard</translation>
     </message>
@@ -11447,573 +11003,19 @@ Right click: Control Center</translation>
     </message>
 </context>
 <context>
-    <name>SysMonitor</name>
-    <message>
-        <location filename="../Modules/Bar/SysMonitor/SysMonitor.qml" line="42"/>
-        <source>Memory</source>
-        <translation>Memory</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Bar/SysMonitor/SysMonitor.qml" line="42"/>
-        <source>Disk</source>
-        <translation>Disk</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Bar/SysMonitor/SysMonitor.qml" line="43"/>
-        <source>Temperature</source>
-        <translation>Temperature</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Bar/SysMonitor/SysMonitor.qml" line="46"/>
-        <source>CPU</source>
-        <translation>CPU</translation>
-    </message>
-</context>
-<context>
-    <name>SystemBatteryTank</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="87"/>
-        <source>Fully charged in </source>
-        <translation>Fully charged in </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="88"/>
-        <source>Time to full is unknown</source>
-        <translation>Time to full is unknown</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="92"/>
-        <source>Time remaining </source>
-        <translation>Time remaining </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="93"/>
-        <source>Remaining time is unknown</source>
-        <translation>Remaining time is unknown</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="96"/>
-        <source>Plugged in, not charging</source>
-        <translation>Plugged in, not charging</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="101"/>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="394"/>
-        <source>Unavailable</source>
-        <translation>Unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="104"/>
-        <source>Fully charged</source>
-        <translation>Fully charged</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="107"/>
-        <source>Charging</source>
-        <translation>Charging</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="110"/>
-        <source>Discharging</source>
-        <translation>Discharging</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="112"/>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="117"/>
-        <source>Plugged in</source>
-        <translation>Plugged in</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="112"/>
-        <source>Status unknown</source>
-        <translation>Status unknown</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="115"/>
-        <source>Battery,</source>
-        <translation>Battery,</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="118"/>
-        <source>On battery</source>
-        <translation>On battery</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="119"/>
-        <source>No battery detected</source>
-        <translation>No battery detected</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="277"/>
-        <source>Battery</source>
-        <translation>Battery</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="333"/>
-        <source>Charging </source>
-        <translation>Charging </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="335"/>
-        <source>Power </source>
-        <translation>Power </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="336"/>
-        <source>Discharging </source>
-        <translation>Discharging </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="339"/>
-        <source>Power unknown</source>
-        <translation>Power unknown</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="361"/>
-        <source>Health </source>
-        <translation>Health </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemBatteryTank.qml" line="374"/>
-        <source>No battery
-detected</source>
-        <translation>No battery
-detected</translation>
-    </message>
-</context>
-<context>
-    <name>SystemCalendarCard</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="10"/>
-        <source>January</source>
-        <translation>January</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="10"/>
-        <source>February</source>
-        <translation>February</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="10"/>
-        <source>March</source>
-        <translation>March</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="10"/>
-        <source>April</source>
-        <translation>April</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="10"/>
-        <source>May</source>
-        <translation>May</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="11"/>
-        <source>June</source>
-        <translation>June</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="11"/>
-        <source>July</source>
-        <translation>July</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="11"/>
-        <source>August</source>
-        <translation>August</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="11"/>
-        <source>September</source>
-        <translation>September</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="11"/>
-        <source>October</source>
-        <translation>October</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="11"/>
-        <source>November</source>
-        <translation>November</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="12"/>
-        <source>December</source>
-        <translation>December</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="13"/>
-        <source>Sun</source>
-        <translation>Sun</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="13"/>
-        <source>Mon</source>
-        <translation>Mon</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="13"/>
-        <source>Tue</source>
-        <translation>Tue</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="13"/>
-        <source>Wed</source>
-        <translation>Wed</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="13"/>
-        <source>Thu</source>
-        <translation>Thu</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="13"/>
-        <source>Fri</source>
-        <translation>Fri</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="14"/>
-        <source>Sat</source>
-        <translation>Sat</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="15"/>
-        <source>Sunday</source>
-        <translation>Sunday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="15"/>
-        <source>Monday</source>
-        <translation>Monday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="15"/>
-        <source>Tuesday</source>
-        <translation>Tuesday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="15"/>
-        <source>Wednesday</source>
-        <translation>Wednesday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="16"/>
-        <source>Thursday</source>
-        <translation>Thursday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="16"/>
-        <source>Friday</source>
-        <translation>Friday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="16"/>
-        <source>Saturday</source>
-        <translation>Saturday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="27"/>
-        <source> </source>
-        <translation> </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="27"/>
-        <source>/</source>
-        <translation>/</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCalendarCard.qml" line="28"/>
-        <source>, </source>
-        <translation>, </translation>
-    </message>
-</context>
-<context>
-    <name>SystemCardCatalog</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="10"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="165"/>
-        <source>Clock</source>
-        <translation>Clock</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="21"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="167"/>
-        <source>Battery</source>
-        <translation>Battery</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="31"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="169"/>
-        <source>CPU</source>
-        <translation>CPU</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="41"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="171"/>
-        <source>GPU</source>
-        <translation>GPU</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="51"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="173"/>
-        <source>Memory</source>
-        <translation>Memory</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="62"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="175"/>
-        <source>Wi-Fi</source>
-        <translation>Wi-Fi</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="73"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="177"/>
-        <source>Network</source>
-        <translation>Network</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="82"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="179"/>
-        <source>Disk I/O</source>
-        <translation>Disk I/O</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="91"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="181"/>
-        <source>Disk capacity</source>
-        <translation>Disk capacity</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="102"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="183"/>
-        <source>Calendar</source>
-        <translation>Calendar</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="111"/>
-        <location filename="../Modules/SystemCards/SystemCardCatalog.js" line="185"/>
-        <source>Weather</source>
-        <translation>Weather</translation>
-    </message>
-</context>
-<context>
-    <name>SystemCardContent</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="91"/>
-        <source> cores · </source>
-        <translation> cores · </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="91"/>
-        <source> threads</source>
-        <translation> threads</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="93"/>
-        <source>Overall utilization</source>
-        <translation>Overall utilization</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="106"/>
-        <source>No graphics device detected</source>
-        <translation>No graphics device detected</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="193"/>
-        <source>CPU</source>
-        <translation>CPU</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="217"/>
-        <source>GPU</source>
-        <translation>GPU</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="219"/>
-        <source>Graphics device</source>
-        <translation>Graphics device</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="252"/>
-        <source>Memory used </source>
-        <translation>Memory used </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="270"/>
-        <source>Wi-Fi signal strength</source>
-        <translation>Wi-Fi signal strength</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="273"/>
-        <source>Wi-Fi signal strength </source>
-        <translation>Wi-Fi signal strength </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="274"/>
-        <source>Wi-Fi is not connected</source>
-        <translation>Wi-Fi is not connected</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="335"/>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="342"/>
-        <source>No disk detected</source>
-        <translation>No disk detected</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemCardContent.qml" line="338"/>
-        <source>Disk %1, %2 of %3 used, %4 occupied</source>
-        <translation>Disk %1, %2 of %3 used, %4 occupied</translation>
-    </message>
-</context>
-<context>
-    <name>SystemClockCard</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="23"/>
-        <source>Sunday</source>
-        <translation>Sunday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="23"/>
-        <source>Monday</source>
-        <translation>Monday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="23"/>
-        <source>Tuesday</source>
-        <translation>Tuesday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="23"/>
-        <source>Wednesday</source>
-        <translation>Wednesday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="23"/>
-        <source>Thursday</source>
-        <translation>Thursday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="24"/>
-        <source>Friday</source>
-        <translation>Friday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="24"/>
-        <source>Saturday</source>
-        <translation>Saturday</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="25"/>
-        <source>January</source>
-        <translation>January</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="25"/>
-        <source>February</source>
-        <translation>February</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="25"/>
-        <source>March</source>
-        <translation>March</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="25"/>
-        <source>April</source>
-        <translation>April</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="25"/>
-        <source>May</source>
-        <translation>May</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="26"/>
-        <source>June</source>
-        <translation>June</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="26"/>
-        <source>July</source>
-        <translation>July</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="26"/>
-        <source>August</source>
-        <translation>August</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="26"/>
-        <source>September</source>
-        <translation>September</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="26"/>
-        <source>October</source>
-        <translation>October</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="26"/>
-        <source>November</source>
-        <translation>November</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemClockCard.qml" line="27"/>
-        <source>December</source>
-        <translation>December</translation>
-    </message>
-</context>
-<context>
     <name>SystemFormat</name>
     <message>
-        <location filename="../Common/functions/SystemFormat.js" line="105"/>
-        <source>Charging</source>
-        <translation>Charging</translation>
-    </message>
-    <message>
-        <location filename="../Common/functions/SystemFormat.js" line="107"/>
-        <source>On battery</source>
-        <translation>On battery</translation>
-    </message>
-    <message>
-        <location filename="../Common/functions/SystemFormat.js" line="109"/>
-        <source>Fully charged</source>
-        <translation>Fully charged</translation>
-    </message>
-    <message>
-        <location filename="../Common/functions/SystemFormat.js" line="111"/>
-        <source>Not charging</source>
-        <translation>Not charging</translation>
-    </message>
-    <message>
-        <location filename="../Common/functions/SystemFormat.js" line="113"/>
-        <source>Status unknown</source>
-        <translation>Status unknown</translation>
-    </message>
-    <message>
-        <location filename="../Common/functions/SystemFormat.js" line="122"/>
-        <source>Yes</source>
-        <translation>Yes</translation>
-    </message>
-    <message>
-        <location filename="../Common/functions/SystemFormat.js" line="122"/>
-        <source>No</source>
-        <translation>No</translation>
-    </message>
-    <message>
-        <location filename="../Common/functions/SystemFormat.js" line="94"/>
+        <location filename="../Common/functions/SystemFormat.js" line="58"/>
         <source>%1 d %2 h</source>
         <translation>%1 d %2 h</translation>
     </message>
     <message>
-        <location filename="../Common/functions/SystemFormat.js" line="96"/>
+        <location filename="../Common/functions/SystemFormat.js" line="60"/>
         <source>%1 h %2 min</source>
         <translation>%1 h %2 min</translation>
     </message>
     <message numerus="yes">
-        <location filename="../Common/functions/SystemFormat.js" line="98"/>
+        <location filename="../Common/functions/SystemFormat.js" line="62"/>
         <source>%n minute(s)</source>
         <translation>
             <numerusform>%n minute</numerusform>
@@ -12021,393 +11023,12 @@ detected</translation>
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../Common/functions/SystemFormat.js" line="99"/>
+        <location filename="../Common/functions/SystemFormat.js" line="63"/>
         <source>%n second(s)</source>
         <translation>
             <numerusform>%n second</numerusform>
             <numerusform>%n seconds</numerusform>
         </translation>
-    </message>
-</context>
-<context>
-    <name>SystemIdentityService</name>
-    <message>
-        <location filename="../Services/SystemIdentityService.qml" line="30"/>
-        <source>Computer</source>
-        <translation>Computer</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemIdentityService.qml" line="92"/>
-        <location filename="../Services/SystemIdentityService.qml" line="160"/>
-        <source>Unable to read system identity</source>
-        <translation>Unable to read system identity</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemIdentityService.qml" line="112"/>
-        <source>%1 days %2 hours</source>
-        <translation>%1 days %2 hours</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemIdentityService.qml" line="115"/>
-        <source>%1 hours %2 minutes</source>
-        <translation>%1 hours %2 minutes</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemIdentityService.qml" line="117"/>
-        <source>%1 minutes</source>
-        <translation>%1 minutes</translation>
-    </message>
-</context>
-<context>
-    <name>SystemLoadingState</name>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/drawer/SystemLoadingState.qml" line="11"/>
-        <source>Connecting to the system monitor service</source>
-        <translation>Connecting to the system monitor service</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/drawer/SystemLoadingState.qml" line="35"/>
-        <source>Live metrics appear after the first valid snapshot arrives</source>
-        <translation>Live metrics appear after the first valid snapshot arrives</translation>
-    </message>
-</context>
-<context>
-    <name>SystemMonitorService</name>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="89"/>
-        <source>Connecting</source>
-        <translation>Connecting</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="91"/>
-        <source>Some sensors cannot be read</source>
-        <translation>Some sensors cannot be read</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="91"/>
-        <source>Live</source>
-        <translation>Live</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="93"/>
-        <source>Data is stale</source>
-        <translation>Data is stale</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="95"/>
-        <source>Reconnecting</source>
-        <translation>Reconnecting</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="97"/>
-        <source>Service unavailable</source>
-        <translation>Service unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="99"/>
-        <source>Paused</source>
-        <translation>Paused</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="300"/>
-        <source>System monitor service unavailable</source>
-        <translation>System monitor service unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="301"/>
-        <source>The automatic reconnect limit was reached. Check the system monitor backend and try again.</source>
-        <translation>The automatic reconnect limit was reached. Check the system monitor backend and try again.</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="310"/>
-        <source>Could not start the system monitoring service</source>
-        <translation>Could not start the system monitoring service</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="343"/>
-        <source>The system monitor backend could not be started</source>
-        <translation>The system monitor backend could not be started</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="344"/>
-        <source>Install key-cli with its native system monitor and try again.</source>
-        <translation>Install key-cli with its native system monitor and try again.</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="351"/>
-        <source>The system monitor started but did not produce JSONL data in time.</source>
-        <translation>The system monitor started but did not produce JSONL data in time.</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="353"/>
-        <location filename="../Services/SystemMonitorService.qml" line="586"/>
-        <source>The system monitor keeps producing invalid JSONL</source>
-        <translation>The system monitor keeps producing invalid JSONL</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="357"/>
-        <source>System monitor exit code: %1</source>
-        <translation>System monitor exit code: %1</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="357"/>
-        <source>The system monitor did not report an exit code</source>
-        <translation>The system monitor did not report an exit code</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="570"/>
-        <location filename="../Services/SystemMonitorService.qml" line="636"/>
-        <source>The backend does not support the current system monitoring interface</source>
-        <translation>The backend does not support the current system monitoring interface</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="584"/>
-        <source>Could not parse system monitor data</source>
-        <translation>Could not parse system monitor data</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="597"/>
-        <source>Rebuild key-cli (schema v%1).</source>
-        <translation>Rebuild key-cli (schema v%1).</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="605"/>
-        <source>System monitor data returned by the backend is incomplete</source>
-        <translation>System monitor data returned by the backend is incomplete</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="683"/>
-        <source>Restarting the system monitor data stream.</source>
-        <translation>Restarting the system monitor data stream.</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="697"/>
-        <source>Reconnecting to the system monitor data stream.</source>
-        <translation>Reconnecting to the system monitor data stream.</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="312"/>
-        <source>The system monitor data stream was interrupted</source>
-        <translation>The system monitor data stream was interrupted</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="346"/>
-        <location filename="../Services/SystemMonitorService.qml" line="696"/>
-        <source>System monitor data has not updated for a long time</source>
-        <translation>System monitor data has not updated for a long time</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="347"/>
-        <source>The data stream is not producing new snapshots at the expected interval.</source>
-        <translation>The data stream is not producing new snapshots at the expected interval.</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="350"/>
-        <location filename="../Services/SystemMonitorService.qml" line="682"/>
-        <source>The system monitor service did not return its first snapshot</source>
-        <translation>The system monitor service did not return its first snapshot</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="354"/>
-        <source>Several consecutive lines failed JSON v1 validation.</source>
-        <translation>Several consecutive lines failed JSON v1 validation.</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="356"/>
-        <source>The system monitor data stream exited unexpectedly</source>
-        <translation>The system monitor data stream exited unexpectedly</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="375"/>
-        <source>The top-level JSON value must be an object</source>
-        <translation>The top-level JSON value must be an object</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="380"/>
-        <source>The timestamp, sequence number, or sampling interval is invalid</source>
-        <translation>The timestamp, sequence number, or sampling interval is invalid</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="382"/>
-        <source>Missing or invalid CPU data fields</source>
-        <translation>Missing or invalid CPU data fields</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="384"/>
-        <source>Missing or invalid memory data fields</source>
-        <translation>Missing or invalid memory data fields</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="386"/>
-        <source>Missing or invalid network data fields</source>
-        <translation>Missing or invalid network data fields</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="388"/>
-        <source>Missing or invalid GPU data fields</source>
-        <translation>Missing or invalid GPU data fields</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="390"/>
-        <source>Missing or invalid disk data fields</source>
-        <translation>Missing or invalid disk data fields</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="392"/>
-        <source>The devices and errors fields must be arrays</source>
-        <translation>The devices and errors fields must be arrays</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="582"/>
-        <source>Received a corrupt JSONL line</source>
-        <translation>Received a corrupt JSONL line</translation>
-    </message>
-    <message>
-        <location filename="../Services/SystemMonitorService.qml" line="596"/>
-        <source>System monitoring data schema is incompatible</source>
-        <translation>System monitoring data schema is incompatible</translation>
-    </message>
-</context>
-<context>
-    <name>SystemNetworkCard</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="49"/>
-        <source>Default · %1</source>
-        <translation>Default · %1</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="50"/>
-        <source>Default</source>
-        <translation>Default</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="54"/>
-        <source>Total</source>
-        <translation>Total</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="106"/>
-        <source>Network, download </source>
-        <translation>Network, download </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="107"/>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="171"/>
-        <source>, upload </source>
-        <translation>, upload </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="117"/>
-        <source>Network</source>
-        <translation>Network</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="169"/>
-        <source>Recent network activity</source>
-        <translation>Recent network activity</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="170"/>
-        <source>Download </source>
-        <translation>Download </translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemNetworkCard.qml" line="231"/>
-        <source>Select network interface</source>
-        <translation>Select network interface</translation>
-    </message>
-</context>
-<context>
-    <name>SystemSparkline</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemSparkline.qml" line="22"/>
-        <source>trend over the last minute</source>
-        <translation>trend over the last minute</translation>
-    </message>
-</context>
-<context>
-    <name>SystemStorageCard</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="76"/>
-        <source>Disk %1, read %2, write %3</source>
-        <translation>Disk %1, read %2, write %3</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="78"/>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="210"/>
-        <source>No disk detected</source>
-        <translation>No disk detected</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="88"/>
-        <source>Disk I/O</source>
-        <translation>Disk I/O</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="138"/>
-        <source>Recent disk throughput trend</source>
-        <translation>Recent disk throughput trend</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="139"/>
-        <source>Read %1, write %2</source>
-        <translation>Read %1, write %2</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="200"/>
-        <source>Select disk</source>
-        <translation>Select disk</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="223"/>
-        <source>Read</source>
-        <translation>Read</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemStorageCard.qml" line="232"/>
-        <source>Write</source>
-        <translation>Write</translation>
-    </message>
-</context>
-<context>
-    <name>SystemUnavailableState</name>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/drawer/SystemUnavailableState.qml" line="12"/>
-        <source>System monitor service unavailable</source>
-        <translation>System monitor service unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/drawer/SystemUnavailableState.qml" line="13"/>
-        <source>Confirm that key is built and can run in the current environment.</source>
-        <translation>Confirm that key is built and can run in the current environment.</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/drawer/SystemUnavailableState.qml" line="65"/>
-        <source>Reconnecting to the system monitor service</source>
-        <translation>Reconnecting to the system monitor service</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/drawer/SystemUnavailableState.qml" line="72"/>
-        <source>Retry</source>
-        <translation>Retry</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Sidebars/Dashboard/drawer/SystemUnavailableState.qml" line="75"/>
-        <source>Retry the system monitor connection</source>
-        <translation>Retry the system monitor connection</translation>
-    </message>
-</context>
-<context>
-    <name>SystemWeatherCard</name>
-    <message>
-        <location filename="../Modules/SystemCards/SystemWeatherCard.qml" line="22"/>
-        <source>Weather,</source>
-        <translation>Weather,</translation>
-    </message>
-    <message>
-        <location filename="../Modules/SystemCards/SystemWeatherCard.qml" line="23"/>
-        <source>Weather unavailable</source>
-        <translation>Weather unavailable</translation>
     </message>
 </context>
 <context>
@@ -12446,17 +11067,12 @@ detected</translation>
         <translation>Dark</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2025"/>
-        <source>Settings window</source>
-        <translation>Settings window</translation>
-    </message>
-    <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2026"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1945"/>
         <source>matugen color scheme</source>
         <translation>matugen color scheme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2028"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1947"/>
         <source>Lock screen</source>
         <translation>Lock screen</translation>
     </message>
@@ -12471,133 +11087,118 @@ detected</translation>
         <translation>Create or connect the Clavis cursor configuration.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2027"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1946"/>
         <source>Super key appearance</source>
         <translation>Super key appearance</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2029"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1948"/>
         <source>Cursor theme</source>
         <translation>Cursor theme</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="615"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="583"/>
         <source>Cursor size</source>
         <translation>Cursor size</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="619"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="587"/>
         <source>pixels</source>
         <translation>pixels</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="626"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="594"/>
         <source>Hide while typing</source>
         <translation>Hide while typing</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="633"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="601"/>
         <source>Hide after timeout</source>
         <translation>Hide after timeout</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="634"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="602"/>
         <source>Hide the cursor after inactivity; 0 disables this</source>
         <translation>Hide the cursor after inactivity; 0 disables this</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="638"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="606"/>
         <source>milliseconds</source>
         <translation>milliseconds</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2030"/>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="656"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1949"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="624"/>
         <source>Icon theme</source>
         <translation>Icon theme</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="659"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="627"/>
         <source>Choose icon theme</source>
         <translation>Choose icon theme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2031"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1950"/>
         <source>Fonts</source>
         <translation>Fonts</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="467"/>
-        <source>Window controls</source>
-        <translation>Window controls</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="472"/>
-        <source>Left</source>
-        <translation>Left</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="476"/>
-        <source>Right</source>
-        <translation>Right</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="676"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="644"/>
         <source>UI font</source>
         <translation>UI font</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="677"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="645"/>
         <source>Regular headings, body text, and controls</source>
         <translation>Regular headings, body text, and controls</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="680"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="648"/>
         <source>Select UI font</source>
         <translation>Select UI font</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="686"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="654"/>
         <source>Monospace font</source>
         <translation>Monospace font</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="687"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="655"/>
         <source>Commands, paths, and technical information</source>
         <translation>Commands, paths, and technical information</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="690"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="658"/>
         <source>Select monospace font</source>
         <translation>Select monospace font</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="696"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="664"/>
         <source>Numeric font</source>
         <translation>Numeric font</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="697"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="665"/>
         <source>Time, percentages, and system values</source>
         <translation>Time, percentages, and system values</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="700"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="668"/>
         <source>Select numeric font</source>
         <translation>Select numeric font</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="706"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="674"/>
         <source>Expressive font</source>
         <translation>Expressive font</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="707"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="675"/>
         <source>Expressive visual components such as weather</source>
         <translation>Expressive visual components such as weather</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/ThemePage.qml" line="710"/>
+        <location filename="../Modules/ControlCenter/ThemePage.qml" line="678"/>
         <source>Select expressive font</source>
         <translation>Select expressive font</translation>
     </message>
@@ -12780,17 +11381,9 @@ detected</translation>
 <context>
     <name>UiPreferences</name>
     <message>
-        <location filename="../Services/UiPreferences.qml" line="725"/>
+        <location filename="../Services/UiPreferences.qml" line="465"/>
         <source>Unable to sync the system color scheme</source>
         <translation>Unable to sync the system color scheme</translation>
-    </message>
-</context>
-<context>
-    <name>UserCard</name>
-    <message>
-        <location filename="../Modules/Keystone/DashboardContent/UserCard.qml" line="316"/>
-        <source>Up for </source>
-        <translation>Up for </translation>
     </message>
 </context>
 <context>
@@ -12827,17 +11420,17 @@ detected</translation>
 <context>
     <name>Volume</name>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="87"/>
+        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="86"/>
         <source>Volume: muted</source>
         <translation>Volume: muted</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="87"/>
+        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="86"/>
         <source>Volume: </source>
         <translation>Volume: </translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="88"/>
+        <location filename="../Modules/Bar/QuickSettings/Volume.qml" line="87"/>
         <source>
 Scroll to adjust; click to open sound</source>
         <translation>
@@ -12918,17 +11511,17 @@ Scroll to adjust; click to open sound</translation>
 <context>
     <name>WallpaperColorPicker</name>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperColorPicker.qml" line="80"/>
+        <location filename="../Modules/ControlCenter/WallpaperColorPicker.qml" line="81"/>
         <source>Wallpaper palette</source>
         <translation>Wallpaper palette</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperColorPicker.qml" line="87"/>
+        <location filename="../Modules/ControlCenter/WallpaperColorPicker.qml" line="88"/>
         <source>Close</source>
         <translation>Close</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/WallpaperColorPicker.qml" line="167"/>
+        <location filename="../Modules/ControlCenter/WallpaperColorPicker.qml" line="168"/>
         <source>Save</source>
         <translation>Save</translation>
     </message>
@@ -13019,7 +11612,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Flip</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2032"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1951"/>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="293"/>
         <source>Desktop wallpaper manager</source>
         <translation>Desktop wallpaper manager</translation>
@@ -13040,7 +11633,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Detecting awww…</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2033"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1952"/>
         <source>Current wallpaper</source>
         <translation>Current wallpaper</translation>
     </message>
@@ -13081,7 +11674,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Desktop wallpaper output</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2034"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1953"/>
         <source>Transition</source>
         <translation>Transition</translation>
     </message>
@@ -13152,7 +11745,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>The current transition does not use an easing curve.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="2035"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1954"/>
         <source>Parallax effects</source>
         <translation>Parallax effects</translation>
     </message>
@@ -13176,8 +11769,8 @@ Scroll to adjust; click to open sound</translation>
     <message>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="848"/>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="853"/>
-        <source>Follow sidebars</source>
-        <translation>Follow sidebars</translation>
+        <source>Follow sidebar</source>
+        <translation>Follow sidebar</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="864"/>
@@ -14173,9 +12766,9 @@ Scroll to adjust; click to open sound</translation>
 <context>
     <name>WidgetPanel</name>
     <message>
-        <location filename="../Widgets/common/WidgetPanel.qml" line="33"/>
-        <source>Back to Quick Settings</source>
-        <translation>Back to Quick Settings</translation>
+        <location filename="../Widgets/common/WidgetPanel.qml" line="32"/>
+        <source>Back to Settings</source>
+        <translation>Back to Settings</translation>
     </message>
 </context>
 <context>

@@ -1,11 +1,12 @@
 import QtQuick
 import QtQuick.Layouts
 import Quickshell
+import qs.Components
 import qs.Common
 import qs.Services
 import qs.Widgets.common
 
-FloatingWindow {
+FramelessFloatingWindow {
     id: root
 
     property var parentModal: null

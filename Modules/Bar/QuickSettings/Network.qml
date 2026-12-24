@@ -41,10 +41,9 @@ BarLabelButton {
             WidgetState.quickSettingsScreenName = root.screen.name;
 
         if (root.active) {
-            WidgetState.quickSettingsOpen = false;
+            WidgetState.dashboardSidebarOpen = false;
         } else {
-            WidgetState.quickSettingsView = "network";
-            WidgetState.quickSettingsOpen = true;
+            WidgetState.showSidebar("settings", "network");
         }
     }
 

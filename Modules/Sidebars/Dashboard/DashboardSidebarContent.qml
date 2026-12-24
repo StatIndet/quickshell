@@ -1,45 +1,50 @@
 import QtQuick
 import QtQuick.Layouts
 import qs.Common
-import qs.Components
-import qs.Services
-import qs.Widgets.common
+import qs.Modules.Sidebars.QuickSettings
 
 Item {
     id: root
 
-    property string screenName: ""
+    property var panelScreen: null
     property bool foreground: false
     property bool presentationActive: false
     property var weatherSourceOverride: null
     readonly property string activeView: WidgetState.dashboardSidebarView
-    readonly property var activeViewLoader: activeView === "info" ? infoLoader : activeView === "drawer"
-                                                                    ? drawerLoader : weatherLoader
+    readonly property var activeViewLoader: activeView === "info" ? infoLoader : activeView === "settings"
+                                                                    ? settingsLoader : weatherLoader
     readonly property bool readyForPresentation: activeViewLoader.active && activeViewLoader.status
-                                                 === Loader.Ready && activeViewLoader.item !== null
+                                                 === Loader.Ready && activeViewLoader.item !== null && (
+                                                     activeView !== "settings"
+                                                     || activeViewLoader.item.readyForPresentation)
     readonly property int instantiatedViewCount: {
-        return (infoLoader.item ? 1 : 0) + (drawerLoader.item ? 1 : 0) + (weatherLoader.item ? 1 : 0);
+        return (infoLoader.item ? 1 : 0) + (settingsLoader.item ? 1 : 0) + (weatherLoader.item ? 1 : 0);
     }
     readonly property var weatherView: weatherLoader.item
 
     ColumnLayout {
         anchors.fill: parent
         anchors.margins: Appearance.spacing.panelPadding
+        anchors.topMargin: 18
         spacing: Appearance.spacing.panelPadding
 
-        Item {
+        LiquidNavigation {
             id: tabToolbar
 
-            readonly property var tabs: [
+            Layout.alignment: Qt.AlignHCenter | Qt.AlignTop
+            Layout.maximumWidth: implicitWidth
+            Layout.preferredWidth: implicitWidth
+            Layout.preferredHeight: implicitHeight
+            tabs: [
                 {
                     id: "info",
                     icon: "info",
                     label: qsTr("Information")
                 },
                 {
-                    id: "drawer",
-                    icon: "widgets",
-                    label: qsTr("Drawer")
+                    id: "settings",
+                    icon: "settings",
+                    label: qsTr("Settings")
                 },
                 {
                     id: "weather",
@@ -47,135 +52,34 @@ Item {
                     label: qsTr("Weather")
                 }
             ]
-            readonly property int currentIndex: Math.max(0, tabs.findIndex(tab => tab.id
-                                                                                  === WidgetState.dashboardSidebarView))
-            readonly property real buttonWidth: 112
-            readonly property real targetLeft: Appearance.spacing.small + currentIndex * buttonWidth
-            readonly property real targetRight: targetLeft + buttonWidth
-            property real leftFast: targetLeft
-            property real leftSlow: targetLeft
-            property real rightFast: targetRight
-            property real rightSlow: targetRight
-
-            Layout.alignment: Qt.AlignHCenter | Qt.AlignTop
-            Layout.preferredWidth: buttonWidth * tabs.length + Appearance.spacing.small * 2
-            Layout.preferredHeight: 56
-
-            Behavior on leftFast {
-                NumberAnimation {
-                    duration: 50
-                    easing.type: Easing.OutSine
-                }
-            }
-            Behavior on rightFast {
-                NumberAnimation {
-                    duration: 50
-                    easing.type: Easing.OutSine
-                }
-            }
-            Behavior on leftSlow {
-                NumberAnimation {
-                    duration: 220
-                    easing.type: Easing.OutSine
-                }
-            }
-            Behavior on rightSlow {
-                NumberAnimation {
-                    duration: 220
-                    easing.type: Easing.OutSine
-                }
-            }
-
-            Rectangle {
-                anchors.fill: parent
-                radius: height / 2
-                color: BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainer)
-            }
-
-            Rectangle {
-                id: activeIndicator
-
-                z: 1
-                x: Math.min(tabToolbar.leftFast, tabToolbar.leftSlow)
-                y: Appearance.spacing.small
-                width: Math.max(tabToolbar.rightFast, tabToolbar.rightSlow) - x
-                height: parent.height - Appearance.spacing.small * 2
-                radius: height / 2
-                color: Appearance.colors.colSecondaryContainer
-            }
-
-            Row {
-                z: 2
-                x: Appearance.spacing.small
-                y: Appearance.spacing.small
-                height: parent.height - Appearance.spacing.small * 2
-
-                Repeater {
-                    model: tabToolbar.tabs
-
-                    delegate: Item {
-                        id: tabButton
-
-                        required property var modelData
-                        readonly property bool active: WidgetState.dashboardSidebarView === modelData.id
-
-                        width: tabToolbar.buttonWidth
-                        height: parent.height
-                        Accessible.role: Accessible.PageTab
-                        Accessible.name: modelData.label
-
-                        Rectangle {
-                            anchors.fill: parent
-                            radius: height / 2
-                            color: tabHover.containsMouse && !tabButton.active ? Appearance.applyAlpha(
-                                                                                     Appearance.colors.colOnSurface,
-                                                                                     0.05) : "transparent"
-                        }
-
-                        Row {
-                            anchors.centerIn: parent
-                            spacing: Appearance.spacing.small
-
-                            MaterialSymbol {
-                                anchors.verticalCenter: parent.verticalCenter
-                                text: tabButton.modelData.icon
-                                iconSize: 22
-                                fill: tabButton.active ? 1 : 0
-                                color: tabButton.active ? Appearance.colors.colOnSecondaryContainer :
-                                                          Appearance.colors.colOnSurfaceVariant
-                            }
-
-                            Text {
-                                anchors.verticalCenter: parent.verticalCenter
-                                text: tabButton.modelData.label
-                                color: tabButton.active ? Appearance.colors.colOnSecondaryContainer :
-                                                          Appearance.colors.colOnSurfaceVariant
-                                font.family: Fonts.ui
-                                font.pixelSize: Typography.bodyMedium.pixelSize
-                                font.weight: tabButton.active ? Font.DemiBold : Font.Medium
-                            }
-                        }
-
-                        MouseArea {
-                            id: tabHover
-
-                            anchors.fill: parent
-                            hoverEnabled: true
-                            cursorShape: Qt.PointingHandCursor
-                            onClicked: WidgetState.dashboardSidebarView = tabButton.modelData.id
-                        }
-                    }
-                }
-            }
+            currentIndex: Math.max(0, tabs.findIndex(tab => tab.id === WidgetState.dashboardSidebarView))
+            onSelected: index => WidgetState.showSidebar(tabs[index].id)
 
             WheelHandler {
                 acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad
                 onWheel: event => {
-                    const delta = event.angleDelta.y < 0 ? 1 : -1;
-                    const next = (tabToolbar.currentIndex + delta + tabToolbar.tabs.length)
-                          % tabToolbar.tabs.length;
-                    WidgetState.dashboardSidebarView = tabToolbar.tabs[next].id;
+                    if (!event.angleDelta.y)
+                        return;
+                    const step = event.angleDelta.y < 0 ? 1 : -1;
+                    const count = tabToolbar.tabs.length;
+                    tabToolbar.selected((tabToolbar.currentIndex + step + count) % count);
                 }
+            }
+
+            Shortcut {
+                sequence: "Ctrl+1"
+                enabled: root.foreground && WidgetState.dashboardSidebarOpen
+                onActivated: tabToolbar.selected(0)
+            }
+            Shortcut {
+                sequence: "Ctrl+2"
+                enabled: root.foreground && WidgetState.dashboardSidebarOpen
+                onActivated: tabToolbar.selected(1)
+            }
+            Shortcut {
+                sequence: "Ctrl+3"
+                enabled: root.foreground && WidgetState.dashboardSidebarOpen
+                onActivated: tabToolbar.selected(2)
             }
         }
 
@@ -199,15 +103,15 @@ Item {
             }
 
             Loader {
-                id: drawerLoader
+                id: settingsLoader
 
                 property bool loadedOnce: false
 
                 anchors.fill: parent
-                active: root.activeView === "drawer" || loadedOnce
-                visible: active && root.activeView === "drawer"
+                active: root.activeView === "settings" || loadedOnce
+                visible: active && root.activeView === "settings"
                 asynchronous: true
-                sourceComponent: drawerComponent
+                sourceComponent: settingsComponent
                 onLoaded: loadedOnce = true
             }
 
@@ -233,11 +137,11 @@ Item {
             }
 
             Component {
-                id: drawerComponent
+                id: settingsComponent
 
-                DrawerView {
-                    screenName: root.screenName
-                    foreground: root.foreground && root.activeView === "drawer"
+                QuickSettings {
+                    screen: root.panelScreen
+                    foreground: root.foreground && root.activeView === "settings"
                 }
             }
 

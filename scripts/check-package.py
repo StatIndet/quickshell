@@ -61,7 +61,6 @@ def main():
                 "Keyboard",
                 "Gamma",
                 "Media",
-                "DesktopCards",
             ):
                 required.add("usr/lib/qt6/qml/Clavis/" + module + "/qmldir")
             for style in ("fill", "flat", "line", "monochrome"):
@@ -83,8 +82,6 @@ def main():
         elif name == "key-cli":
             required = {
                 "usr/bin/key",
-                "usr/bin/key-sysmon",
-                "usr/lib/key-cli/key-cpu-power",
                 "usr/lib/systemd/user/clavis-clipboard.service",
                 "usr/share/fish/vendor_completions.d/key.fish",
             }
@@ -98,16 +95,10 @@ def main():
             if "usr/bin/key" in files:
                 raise ValueError("Access package must not contain the CLI")
         else:
-            required = {
-                "usr/lib/key-cli/cpu-power-access",
-                "usr/share/libalpm/hooks/key-cli-cpu-power-access.hook",
-                ".INSTALL",
-            }
-            if "usr/lib/key-cli/key-cpu-power" in files:
-                raise ValueError("Access package must not contain the helper binary")
+            raise ValueError(f"Unexpected package: {name}")
         if not required <= files:
             raise ValueError(f"Missing package resources: {sorted(required - files)}")
-        if name != "key-cli-cpu-power-access" and ".INSTALL" in files:
+        if ".INSTALL" in files:
             raise ValueError(f"Unexpected post-install actions in {name}")
         print(f"Package verified: {name} {info['pkgver'][0]}")
     if seen != set(manifest["packages"]):

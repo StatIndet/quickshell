@@ -72,24 +72,6 @@ target_link_libraries(clavis_paths_tests PRIVATE
 
 add_test(NAME clavis_paths_tests COMMAND clavis_paths_tests)
 
-qt_add_executable(wallpaper_analyzer_tests
-    wallpaper_analyzer_test.cpp
-)
-
-target_link_libraries(wallpaper_analyzer_tests PRIVATE
-    ClavisDesktopCardsCore
-    Qt6::Core
-    Qt6::Gui
-    Qt6::Qml
-    Qt6::Test
-)
-
-target_include_directories(wallpaper_analyzer_tests PRIVATE
-    ${CLAVIS_SOURCE_ROOT}/core/plugin/desktopcards/src
-)
-
-add_test(NAME wallpaper_analyzer_tests COMMAND wallpaper_analyzer_tests)
-
 qt_add_executable(weather_climate_normals_tests
     weather_climate_normals_test.cpp
 )

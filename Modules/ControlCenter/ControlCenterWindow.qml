@@ -4,7 +4,6 @@ import QtQuick.Controls.Material
 import QtQuick.Layouts
 import QtQuick.Window
 import Quickshell
-import Quickshell.Wayland
 import qs.Common
 import qs.Services
 import qs.Components
@@ -28,14 +27,6 @@ FloatingWindow {
     property int searchRequestSerial: -1
     property var searchLeaf: null
     readonly property var searchPageAnchor: pageSearchAnchor
-    function toggleMaximize() {
-        root.maximized = !root.maximized;
-    }
-
-    function minimizeWindow() {
-        root.minimized = true;
-    }
-
     function prepareSearchTarget(entry, serial) {
         searchRequestSerial = serial;
         root.openPage(entry.path[0]);
@@ -76,8 +67,6 @@ FloatingWindow {
 
     function hideWindow() {
         if (root.visible) {
-            settingsSearch.close();
-            root.closeChildWindows();
             root.visible = false;
         }
     }
@@ -158,6 +147,7 @@ FloatingWindow {
     Material.accent: Appearance.colors.colPrimary
     onVisibleChanged: {
         if (!root.visible && root._wasShown) {
+            settingsSearch.close();
             ControlCenterService.cancelSearch();
             root.closeChildWindows();
             root._wasShown = false;
@@ -225,42 +215,10 @@ FloatingWindow {
             spacing: root.contentPadding
 
             Item {
-                id: titlebar
-
-                Layout.fillWidth: true
-                Layout.preferredHeight: 40
-
-                SettingsWindowControls {
-                    id: windowControls
-
-                    x: PersonalizationConfig.settingsWindowControlsSide === "right" ? parent.width - width : 0
-                    anchors.top: parent.top
-                    maximized: root.maximized
-                    onCloseRequested: root.hideWindow()
-                    onMinimizeRequested: root.minimizeWindow()
-                    onMaximizeRequested: root.toggleMaximize()
-                }
-
-                Item {
-                    id: searchBarSlot
-                    anchors.centerIn: parent
-                    width: Math.min(360, parent.width - windowControls.width * 2 - Metrics.spacingL * 2)
-                    height: 36
-                }
-
-                DragHandler {
-                    target: null
-                    acceptedButtons: Qt.LeftButton
-                    onActiveChanged: {
-                        if (active)
-                            root.startSystemMove();
-                    }
-                }
-
-                TapHandler {
-                    acceptedButtons: Qt.LeftButton
-                    onDoubleTapped: root.toggleMaximize()
-                }
+                id: searchBarSlot
+                Layout.alignment: Qt.AlignHCenter
+                Layout.preferredWidth: 360
+                Layout.preferredHeight: 36
             }
 
             RowLayout {
@@ -400,7 +358,7 @@ FloatingWindow {
             anchors.fill: parent
             z: 500
             barSlot: searchBarSlot
-            sideMargin: root.contentPadding + windowControls.width + Metrics.spacingXL
+            sideMargin: root.contentPadding + Metrics.spacingXL
             onCollapsed: focusBoundary.forceActiveFocus(Qt.OtherFocusReason)
         }
     }

@@ -15,16 +15,15 @@ BarCircularButton {
     containerColor: "transparent"
     rippleColor: BarColors.foreground
     iconColor: BarColors.foreground
-    tooltipText: qsTr("Left click: Quick Settings\nRight click: Control Center")
+    tooltipText: qsTr("Left click: Settings\nRight click: Control Center")
     onClicked: {
         if (root.screen && root.screen.name)
             WidgetState.quickSettingsScreenName = root.screen.name;
 
         if (root.active) {
-            WidgetState.quickSettingsOpen = false;
+            WidgetState.dashboardSidebarOpen = false;
         } else {
-            WidgetState.quickSettingsView = "settings";
-            WidgetState.quickSettingsOpen = true;
+            WidgetState.showSidebar("settings");
         }
     }
     onAltClicked: ControlCenterService.openOrFocus()

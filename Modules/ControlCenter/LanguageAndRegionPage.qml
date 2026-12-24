@@ -195,26 +195,6 @@ StyledFlickable {
                     }
                 }
             }
-
-            SettingsRow {
-                Layout.fillWidth: true
-                title: qsTr("Hardware temperature")
-
-                trailing: StyledButtonGroup {
-                    model: [({
-                                 "value": "celsius",
-                                 "label": "°C"
-                             }), ({
-                                      "value": "fahrenheit",
-                                      "label": "°F"
-                                  })]
-                    currentValue: UiPreferences.systemTemperatureUnit
-                    buttonMinWidth: 56
-                    onValueSelected: value => {
-                        return UiPreferences.setSystemTemperatureUnit(value);
-                    }
-                }
-            }
         }
 
         SettingsSection {

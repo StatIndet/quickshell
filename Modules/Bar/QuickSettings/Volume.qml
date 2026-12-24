@@ -73,10 +73,9 @@ Item {
             if (root.screen && root.screen.name)
                 WidgetState.quickSettingsScreenName = root.screen.name;
             if (WidgetState.quickSettingsOpen && WidgetState.quickSettingsView === "audio") {
-                WidgetState.quickSettingsOpen = false;
+                WidgetState.dashboardSidebarOpen = false;
             } else {
-                WidgetState.quickSettingsView = "audio";
-                WidgetState.quickSettingsOpen = true;
+                WidgetState.showSidebar("settings", "audio");
             }
         }
     }

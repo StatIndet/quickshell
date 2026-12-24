@@ -2,12 +2,13 @@ import QtQuick
 import QtQuick.Controls.Material
 import QtQuick.Layouts
 import Quickshell
+import qs.Components
 import Qt5Compat.GraphicalEffects
 import qs.Common
 import qs.Modules.Map
 import qs.Widgets.common
 
-FloatingWindow {
+FramelessFloatingWindow {
     id: root
 
     property var parentModal: null

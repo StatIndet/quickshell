@@ -20,7 +20,6 @@ Item {
     readonly property var player: MediaManager.active
     readonly property var monitor: Brightness.getMonitorForScreen(screen)
     readonly property real brightness: monitor ? monitor.brightness : Brightness.brightnessValue
-    required property string ownerId
     readonly property bool batteryAvailable: PowerService.ready && PowerService.present && Format.isNumber(
                                                  PowerService.percentage)
     readonly property string displayText: {
@@ -94,7 +93,7 @@ Item {
         case "brightness":
             return "brightness_medium";
         default:
-            return "monitor_heart";
+            return "";
         }
     }
     readonly property string tooltipText: {
@@ -147,18 +146,7 @@ Item {
                                                                                                    * 100)).arg(
                                                                                                Volume.sourceName));
         default:
-            return [SystemMonitorService.statusText, qsTr(
-                        "CPU: %1\nMemory: %2\nDisk: %3\nTemperature: %4").arg(Format.percent(
-                                                                                  SystemMonitorService.cpu.usagePercent)).arg(
-                        Format.percent(SystemMonitorService.memory.usagePercent)).arg(Format.percent(
-                                                                                          Format.rootDisk(
-                                                                                              SystemMonitorService.disks).usagePercent)).arg(
-                        Format.temperature(Format.isNumber(
-                                               SystemMonitorService.cpu.packageTemperatureCelsius)
-                                           ? SystemMonitorService.cpu.packageTemperatureCelsius :
-                                             SystemMonitorService.cpu.temperatureCelsius,
-                                           UiPreferences.systemTemperatureUnit === "fahrenheit")),
-                    SystemMonitorService.errorMessage].filter(value => !!value).join("\n");
+            return "";
         }
     }
 
@@ -180,21 +168,15 @@ Item {
             Volume.toggleSourceMute();
             return;
         }
-        if (itemId === "systemMonitor") {
-            WidgetState.dashboardSidebarView = "info";
-            WidgetState.dashboardSidebarOpen = true;
-            return;
-        }
         const view = itemId === "volume" ? "audio" : itemId;
         if (["network", "bluetooth", "audio", "microphone"].indexOf(view) < 0)
             return;
         if (screen)
             WidgetState.quickSettingsScreenName = screen.name;
         if (WidgetState.quickSettingsOpen && WidgetState.quickSettingsView === view)
-            WidgetState.quickSettingsOpen = false;
+            WidgetState.dashboardSidebarOpen = false;
         else {
-            WidgetState.quickSettingsView = view;
-            WidgetState.quickSettingsOpen = true;
+            WidgetState.showSidebar("settings", view);
         }
     }
 
@@ -206,14 +188,6 @@ Item {
     Accessible.name: label
     Accessible.description: tooltipText
     Accessible.onPressAction: activate(Qt.LeftButton)
-    Component.onCompleted: {
-        if (itemId === "systemMonitor")
-            SystemMonitorService.setConsumerModules(ownerId, ["cpu", "memory", "disk"]);
-    }
-    Component.onDestruction: {
-        if (itemId === "systemMonitor")
-            SystemMonitorService.clearConsumer(ownerId);
-    }
 
     GridLayout {
         id: contentLayout

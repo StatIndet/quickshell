@@ -4,6 +4,7 @@ import QtQuick
 import QtQuick.Effects
 import QtQuick.Layouts
 import Quickshell
+import qs.Components
 import qs.Common
 import qs.Modules.Wallpaper
 import qs.Services
@@ -42,7 +43,7 @@ Item {
                 root.close();
         }
     }
-    FloatingWindow {
+    FramelessFloatingWindow {
         id: window
         parentWindow: root.parentModal
         title: "clavis-control-center-color-picker"

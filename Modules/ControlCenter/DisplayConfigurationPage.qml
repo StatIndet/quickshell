@@ -1,6 +1,7 @@
 import QtQuick
 import QtQuick.Layouts
 import Quickshell
+import qs.Components
 import qs.Common
 import qs.Services
 import qs.Widgets.common
@@ -336,7 +337,7 @@ StyledFlickable {
             }
         }
     }
-    FloatingWindow {
+    FramelessFloatingWindow {
         id: scaleDialog
         property string inputText: ""
         readonly property bool acceptable: percentInput.fieldItem.acceptableInput
