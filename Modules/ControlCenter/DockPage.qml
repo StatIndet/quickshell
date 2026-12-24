@@ -154,6 +154,26 @@ StyledFlickable {
 
             SettingsRow {
                 Layout.fillWidth: true
+                title: qsTr("Minimize animation")
+
+                trailing: StyledButtonGroup {
+                    model: [
+                        {
+                            "value": "scale",
+                            "label": qsTr("Scale")
+                        },
+                        {
+                            "value": "genie",
+                            "label": qsTr("Genie")
+                        }
+                    ]
+                    currentValue: DockService.minimizeAnimation
+                    onValueSelected: value => DockService.setOption("minimizeAnimation", value)
+                }
+            }
+
+            SettingsRow {
+                Layout.fillWidth: true
                 title: qsTr("Bounce when launching")
 
                 trailing: StyledSwitch {

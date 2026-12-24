@@ -564,7 +564,7 @@
     <name>ApplicationService</name>
     <message>
         <location filename="../Services/ApplicationService.qml" line="32"/>
-        <location filename="../Services/DockService.qml" line="184"/>
+        <location filename="../Services/DockService.qml" line="200"/>
         <source>Space</source>
         <translation>空白占位</translation>
     </message>
@@ -576,7 +576,7 @@
     </message>
     <message>
         <location filename="../Services/ApplicationService.qml" line="41"/>
-        <location filename="../Services/DockService.qml" line="183"/>
+        <location filename="../Services/DockService.qml" line="199"/>
         <source>Small Space</source>
         <translation>窄间距</translation>
     </message>
@@ -3827,132 +3827,132 @@ Scroll to adjust</source>
 <context>
     <name>DockFilePopup</name>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="230"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="336"/>
-        <location filename="../Modules/Dock/DockFolderMenu.qml" line="199"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="235"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="341"/>
+        <location filename="../Modules/Dock/DockFolderMenu.qml" line="220"/>
         <source>Folder is unavailable</source>
         <translation>文件夹不可用</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="231"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="310"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="400"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="235"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="315"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="405"/>
         <source>Open in File Manager</source>
         <translation>在文件管理器中打开</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="231"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="336"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="237"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="341"/>
         <source>Folder is empty</source>
         <translation>文件夹为空</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="347"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="352"/>
         <source>Permanently delete all items in Trash?</source>
         <translation>永久删除废纸篓中的所有项目？</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="350"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="355"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="354"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="359"/>
         <source>Empty Trash</source>
         <translation>清空废纸篓</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="364"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="369"/>
         <source>Sort by</source>
         <translation>排序方式</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="366"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="371"/>
         <source>Name</source>
         <translation>名称</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="366"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="371"/>
         <source>Date Modified</source>
         <translation>修改时间</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="366"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="371"/>
         <source>Date Created</source>
         <translation>创建时间</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="373"/>
         <source>Kind</source>
         <translation>类型</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="373"/>
         <source>Size</source>
         <translation>大小</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="376"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="381"/>
         <source>Display as</source>
         <translation>显示为</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="379"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="384"/>
         <source>Folder</source>
         <translation>文件夹</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="384"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="389"/>
         <source>Stack</source>
         <translation>堆叠</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="389"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="394"/>
         <source>View content as</source>
         <translation>内容展开方式</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="391"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="396"/>
         <source>Fan</source>
         <translation>扇形</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="391"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="396"/>
         <source>Grid</source>
         <translation>网格</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="391"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="396"/>
         <source>List</source>
         <translation>列表</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="399"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="404"/>
         <source>Open Trash</source>
         <translation>打开废纸篓</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="399"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="404"/>
         <source>Open</source>
         <translation>打开</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="406"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="411"/>
         <source>Empty Trash…</source>
         <translation>清空废纸篓…</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="412"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="417"/>
         <source>Remove from Dock</source>
         <translation>从 Dock 移除</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="441"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="446"/>
         <source>Dismiss</source>
         <translation>关闭</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="448"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="453"/>
         <source>Trash is unavailable. Install or enable GVfs.</source>
         <translation>废纸篓不可用，请安装或启用 GVfs。</translation>
     </message>
@@ -3960,12 +3960,12 @@ Scroll to adjust</source>
 <context>
     <name>DockFolderMenu</name>
     <message>
-        <location filename="../Modules/Dock/DockFolderMenu.qml" line="200"/>
+        <location filename="../Modules/Dock/DockFolderMenu.qml" line="221"/>
         <source>Folder is empty</source>
         <translation>文件夹为空</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFolderMenu.qml" line="206"/>
+        <location filename="../Modules/Dock/DockFolderMenu.qml" line="227"/>
         <source>Open in File Manager</source>
         <translation>在文件管理器中打开</translation>
     </message>
@@ -4040,36 +4040,51 @@ Scroll to adjust</source>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/DockPage.qml" line="157"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="161"/>
+        <source>Minimize animation</source>
+        <translation>最小化动画</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="163"/>
+        <source>Scale</source>
+        <translation>缩放</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="167"/>
+        <source>Genie</source>
+        <translation>神奇效果</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="177"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="181"/>
         <source>Bounce when launching</source>
         <translation>启动时弹跳</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="168"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="172"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="188"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="192"/>
         <source>Show running indicators</source>
         <translation>显示运行指示标记</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="179"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="183"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="199"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="203"/>
         <source>Show recent applications</source>
         <translation>显示最近启动的应用</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="190"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="194"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="210"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="214"/>
         <source>Pin applications from the menu</source>
         <translation>允许从菜单固定应用</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="216"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="219"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="236"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="239"/>
         <source>Show window thumbnails</source>
         <translation>显示窗口缩略图</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="224"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="244"/>
         <source>Preview size</source>
         <translation>预览尺寸</translation>
     </message>
@@ -4077,42 +4092,42 @@ Scroll to adjust</source>
 <context>
     <name>DockPreviewPopup</name>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="348"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="403"/>
         <source>Unable to force quit this application.</source>
         <translation>无法强制退出此应用。</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="335"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="390"/>
         <source>Force quit</source>
         <translation>强制退出</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="320"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="375"/>
         <source>Close all windows</source>
         <translation>关闭所有窗口</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="291"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="346"/>
         <source>Application is unavailable</source>
         <translation>应用不可用</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="306"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="361"/>
         <source>Open application</source>
         <translation>打开应用</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
         <source>Remove from Dock</source>
         <translation>从程序坞移除</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
         <source>Pin to Dock</source>
         <translation>固定到程序坞</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="385"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="440"/>
         <source>Dock settings</source>
         <translation>程序坞设置</translation>
     </message>
@@ -4120,43 +4135,43 @@ Scroll to adjust</source>
 <context>
     <name>DockService</name>
     <message>
-        <location filename="../Services/DockService.qml" line="456"/>
+        <location filename="../Services/DockService.qml" line="497"/>
         <source>Dock settings cannot be saved because the configuration directory is unavailable.</source>
         <translation>配置目录不可用，无法保存程序坞设置。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="473"/>
+        <location filename="../Services/DockService.qml" line="514"/>
         <source>Dock settings could not be read. The existing file is preserved; changes apply to this session only.</source>
         <translation>无法读取程序坞设置。已保留原文件，更改仅在本次会话中生效。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="481"/>
+        <location filename="../Services/DockService.qml" line="522"/>
         <source>Dock settings could not be opened. Changes apply to this session only.</source>
         <translation>无法打开程序坞设置。更改仅在本次会话中生效。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="486"/>
+        <location filename="../Services/DockService.qml" line="527"/>
         <source>Dock settings could not be saved. Changes apply to this session only.</source>
         <translation>无法保存程序坞设置。更改仅在本次会话中生效。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="232"/>
+        <location filename="../Services/DockService.qml" line="248"/>
         <source>Trash</source>
         <translation>废纸篓</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="155"/>
-        <location filename="../Services/DockService.qml" line="250"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="160"/>
+        <location filename="../Services/DockService.qml" line="266"/>
         <source>This file or folder is unavailable.</source>
         <translation>此文件或文件夹不可用。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="444"/>
+        <location filename="../Services/DockService.qml" line="485"/>
         <source>Some files could not be processed.</source>
         <translation>部分文件未能处理。</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="444"/>
+        <location filename="../Services/DockService.qml" line="485"/>
         <source>The file operation failed.</source>
         <translation>文件操作失败。</translation>
     </message>
@@ -4164,7 +4179,7 @@ Scroll to adjust</source>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1175"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1239"/>
         <source>Drop apps here</source>
         <translation>将应用拖到此处</translation>
     </message>
@@ -4174,17 +4189,17 @@ Scroll to adjust</source>
         <translation>从程序坞移除</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1020"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1084"/>
         <source>Move to Trash</source>
         <translation>移入废纸篓</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1020"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1084"/>
         <source>Open with %1</source>
         <translation>使用 %1 打开</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1124"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1188"/>
         <source>The file operation could not be started.</source>
         <translation>无法开始文件操作。</translation>
     </message>
@@ -4192,37 +4207,37 @@ Scroll to adjust</source>
 <context>
     <name>DockWindowCard</name>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="86"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="101"/>
         <source>Close window</source>
         <translation>关闭窗口</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="126"/>
         <source>Preview unavailable</source>
         <translation>预览不可用</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="126"/>
         <source>Minimized</source>
         <translation>已最小化</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="144"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="159"/>
         <source>Previous track</source>
         <translation>上一首</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="168"/>
         <source>Pause</source>
         <translation>暂停</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="168"/>
         <source>Play</source>
         <translation>播放</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="162"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="177"/>
         <source>Next track</source>
         <translation>下一首</translation>
     </message>

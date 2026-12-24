@@ -8,6 +8,7 @@ function defaults() {
         magnification: true,
         magnificationScale: 1.5,
         autoHide: false,
+        minimizeAnimation: "scale",
         launchBounce: true,
         showIndicators: true,
         showRecent: true,
@@ -31,6 +32,7 @@ function option(name, value) {
     const standard = defaults();
     if (!Object.prototype.hasOwnProperty.call(standard, name)) return undefined;
     if (typeof standard[name] === "boolean") return typeof value === "boolean" ? value : undefined;
+    if (name === "minimizeAnimation") return ["scale", "genie"].includes(value) ? value : undefined;
     if (name === "position") return ["bottom", "left", "right"].indexOf(value) >= 0 ? value : undefined;
     if (typeof value !== "number" || !isFinite(value)) return undefined;
     if (name === "previewSize") return Math.round(Math.max(96, Math.min(240, value)));

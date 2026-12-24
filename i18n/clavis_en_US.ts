@@ -564,7 +564,7 @@
     <name>ApplicationService</name>
     <message>
         <location filename="../Services/ApplicationService.qml" line="32"/>
-        <location filename="../Services/DockService.qml" line="184"/>
+        <location filename="../Services/DockService.qml" line="200"/>
         <source>Space</source>
         <translation>Space</translation>
     </message>
@@ -576,7 +576,7 @@
     </message>
     <message>
         <location filename="../Services/ApplicationService.qml" line="41"/>
-        <location filename="../Services/DockService.qml" line="183"/>
+        <location filename="../Services/DockService.qml" line="199"/>
         <source>Small Space</source>
         <translation>Small Space</translation>
     </message>
@@ -3828,132 +3828,132 @@ Scroll to adjust</translation>
 <context>
     <name>DockFilePopup</name>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="230"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="336"/>
-        <location filename="../Modules/Dock/DockFolderMenu.qml" line="199"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="235"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="341"/>
+        <location filename="../Modules/Dock/DockFolderMenu.qml" line="220"/>
         <source>Folder is unavailable</source>
         <translation>Folder is unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="231"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="310"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="400"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="235"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="315"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="405"/>
         <source>Open in File Manager</source>
         <translation>Open in File Manager</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="231"/>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="336"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="237"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="341"/>
         <source>Folder is empty</source>
         <translation>Folder is empty</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="347"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="352"/>
         <source>Permanently delete all items in Trash?</source>
         <translation>Permanently delete all items in Trash?</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="350"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="355"/>
         <source>Cancel</source>
         <translation>Cancel</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="354"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="359"/>
         <source>Empty Trash</source>
         <translation>Empty Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="364"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="369"/>
         <source>Sort by</source>
         <translation>Sort by</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="366"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="371"/>
         <source>Name</source>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="366"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="371"/>
         <source>Date Modified</source>
         <translation>Date Modified</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="366"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="371"/>
         <source>Date Created</source>
         <translation>Date Created</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="373"/>
         <source>Kind</source>
         <translation>Kind</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="373"/>
         <source>Size</source>
         <translation>Size</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="376"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="381"/>
         <source>Display as</source>
         <translation>Display as</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="379"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="384"/>
         <source>Folder</source>
         <translation>Folder</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="384"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="389"/>
         <source>Stack</source>
         <translation>Stack</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="389"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="394"/>
         <source>View content as</source>
         <translation>View content as</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="391"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="396"/>
         <source>Fan</source>
         <translation>Fan</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="391"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="396"/>
         <source>Grid</source>
         <translation>Grid</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="391"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="396"/>
         <source>List</source>
         <translation>List</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="399"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="404"/>
         <source>Open Trash</source>
         <translation>Open Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="399"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="404"/>
         <source>Open</source>
         <translation>Open</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="406"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="411"/>
         <source>Empty Trash…</source>
         <translation>Empty Trash…</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="412"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="417"/>
         <source>Remove from Dock</source>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="441"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="446"/>
         <source>Dismiss</source>
         <translation>Dismiss</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="448"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="453"/>
         <source>Trash is unavailable. Install or enable GVfs.</source>
         <translation>Trash is unavailable. Install or enable GVfs.</translation>
     </message>
@@ -3961,12 +3961,12 @@ Scroll to adjust</translation>
 <context>
     <name>DockFolderMenu</name>
     <message>
-        <location filename="../Modules/Dock/DockFolderMenu.qml" line="200"/>
+        <location filename="../Modules/Dock/DockFolderMenu.qml" line="221"/>
         <source>Folder is empty</source>
         <translation>Folder is empty</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFolderMenu.qml" line="206"/>
+        <location filename="../Modules/Dock/DockFolderMenu.qml" line="227"/>
         <source>Open in File Manager</source>
         <translation>Open in File Manager</translation>
     </message>
@@ -4041,36 +4041,51 @@ Scroll to adjust</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/DockPage.qml" line="157"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="161"/>
+        <source>Minimize animation</source>
+        <translation>Minimize animation</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="163"/>
+        <source>Scale</source>
+        <translation>Scale</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="167"/>
+        <source>Genie</source>
+        <translation>Genie</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="177"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="181"/>
         <source>Bounce when launching</source>
         <translation>Bounce when launching</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="168"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="172"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="188"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="192"/>
         <source>Show running indicators</source>
         <translation>Show running indicators</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="179"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="183"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="199"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="203"/>
         <source>Show recent applications</source>
         <translation>Show recent applications</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="190"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="194"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="210"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="214"/>
         <source>Pin applications from the menu</source>
         <translation>Pin applications from the menu</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="216"/>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="219"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="236"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="239"/>
         <source>Show window thumbnails</source>
         <translation>Show window thumbnails</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/DockPage.qml" line="224"/>
+        <location filename="../Modules/ControlCenter/DockPage.qml" line="244"/>
         <source>Preview size</source>
         <translation>Preview size</translation>
     </message>
@@ -4078,42 +4093,42 @@ Scroll to adjust</translation>
 <context>
     <name>DockPreviewPopup</name>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="348"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="403"/>
         <source>Unable to force quit this application.</source>
         <translation>Unable to force quit this application.</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="335"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="390"/>
         <source>Force quit</source>
         <translation>Force quit</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="320"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="375"/>
         <source>Close all windows</source>
         <translation>Close all windows</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="291"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="346"/>
         <source>Application is unavailable</source>
         <translation>Application is unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="306"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="361"/>
         <source>Open application</source>
         <translation>Open application</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
         <source>Remove from Dock</source>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="368"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
         <source>Pin to Dock</source>
         <translation>Pin to Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="385"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="440"/>
         <source>Dock settings</source>
         <translation>Dock settings</translation>
     </message>
@@ -4121,43 +4136,43 @@ Scroll to adjust</translation>
 <context>
     <name>DockService</name>
     <message>
-        <location filename="../Services/DockService.qml" line="456"/>
+        <location filename="../Services/DockService.qml" line="497"/>
         <source>Dock settings cannot be saved because the configuration directory is unavailable.</source>
         <translation>Dock settings cannot be saved because the configuration directory is unavailable.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="473"/>
+        <location filename="../Services/DockService.qml" line="514"/>
         <source>Dock settings could not be read. The existing file is preserved; changes apply to this session only.</source>
         <translation>Dock settings could not be read. The existing file is preserved; changes apply to this session only.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="481"/>
+        <location filename="../Services/DockService.qml" line="522"/>
         <source>Dock settings could not be opened. Changes apply to this session only.</source>
         <translation>Dock settings could not be opened. Changes apply to this session only.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="486"/>
+        <location filename="../Services/DockService.qml" line="527"/>
         <source>Dock settings could not be saved. Changes apply to this session only.</source>
         <translation>Dock settings could not be saved. Changes apply to this session only.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="232"/>
+        <location filename="../Services/DockService.qml" line="248"/>
         <source>Trash</source>
         <translation>Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockFilePopup.qml" line="155"/>
-        <location filename="../Services/DockService.qml" line="250"/>
+        <location filename="../Modules/Dock/DockFilePopup.qml" line="160"/>
+        <location filename="../Services/DockService.qml" line="266"/>
         <source>This file or folder is unavailable.</source>
         <translation>This file or folder is unavailable.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="444"/>
+        <location filename="../Services/DockService.qml" line="485"/>
         <source>Some files could not be processed.</source>
         <translation>Some files could not be processed.</translation>
     </message>
     <message>
-        <location filename="../Services/DockService.qml" line="444"/>
+        <location filename="../Services/DockService.qml" line="485"/>
         <source>The file operation failed.</source>
         <translation>The file operation failed.</translation>
     </message>
@@ -4165,7 +4180,7 @@ Scroll to adjust</translation>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1175"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1239"/>
         <source>Drop apps here</source>
         <translation>Drop apps here</translation>
     </message>
@@ -4175,17 +4190,17 @@ Scroll to adjust</translation>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1020"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1084"/>
         <source>Move to Trash</source>
         <translation>Move to Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1020"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1084"/>
         <source>Open with %1</source>
         <translation>Open with %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1124"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1188"/>
         <source>The file operation could not be started.</source>
         <translation>The file operation could not be started.</translation>
     </message>
@@ -4193,37 +4208,37 @@ Scroll to adjust</translation>
 <context>
     <name>DockWindowCard</name>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="86"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="101"/>
         <source>Close window</source>
         <translation>Close window</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="126"/>
         <source>Preview unavailable</source>
         <translation>Preview unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="111"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="126"/>
         <source>Minimized</source>
         <translation>Minimized</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="144"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="159"/>
         <source>Previous track</source>
         <translation>Previous track</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="168"/>
         <source>Pause</source>
         <translation>Pause</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="153"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="168"/>
         <source>Play</source>
         <translation>Play</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockWindowCard.qml" line="162"/>
+        <location filename="../Modules/Dock/DockWindowCard.qml" line="177"/>
         <source>Next track</source>
         <translation>Next track</translation>
     </message>
