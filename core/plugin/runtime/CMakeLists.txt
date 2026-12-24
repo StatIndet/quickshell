@@ -44,3 +44,9 @@ qt_add_shaders(ClavisRuntime "clavis_palette_shaders"
     GLSL "300es,150"
     FILES "${CLAVIS_SOURCE_ROOT}/assets/shaders/zen-palette.frag"
 )
+
+qt_add_shaders(ClavisRuntime "clavis_dock_shaders"
+    PREFIX "/clavis/shaders"
+    BASE "${CLAVIS_SOURCE_ROOT}/assets/shaders"
+    FILES "${CLAVIS_SOURCE_ROOT}/assets/shaders/dock-minimize.frag"
+)

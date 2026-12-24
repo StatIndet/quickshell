@@ -94,3 +94,10 @@ Source: https://github.com/basmilius/meteocons, MIT © Bas Milius.
 The release bundles `@meteocons/svg@0.1.0` and `@meteocons/lottie@0.1.0` from npm.
 Their URLs and SHA-256 hashes are pinned in `packaging/dependencies.json`.
 The npm archives omit the license text; `Meteocons-MIT.txt` supplies it.
+
+## Dock window transitions
+
+`assets/shaders/dock-minimize.frag` adapts the Scale and Genie fragment shaders
+from niri-edge (`resources/minimize`) to Qt Quick. The Bézier control points
+come from [usagimaru/GenieWarpMesh](https://github.com/usagimaru/GenieWarpMesh/tree/5a6f2a4460dde2c487b0ac4138aa479732ee8d90).
+See [the MIT notice](GenieWarpMesh-MIT.txt).
