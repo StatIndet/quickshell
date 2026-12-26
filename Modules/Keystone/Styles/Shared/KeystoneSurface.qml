@@ -14,7 +14,7 @@ import qs.Modules.Keystone.MediaContent
 import qs.Modules.Keystone.NotificationContent
 import qs.Modules.Keystone.VolumeContent
 import qs.Modules.Keystone.LyricsContent
-import qs.Modules.Keystone.Hub
+import qs.Modules.Keystone.CloudUploadContent
 import qs.Modules.Keystone.Tools
 import qs.Modules.Keystone.Styles.Recording
 import qs.Modules.Keystone.FullDisplay
@@ -202,20 +202,6 @@ Variants {
                 anchors.fill: parent
                 focus: true
                 Keys.forwardTo: root.isToolsMode ? [toolsWidget, root] : [root]
-
-                // Shortcuts belong to their receiving window. Mouse interaction
-                // focuses the visible island, where HubContent handles them.
-                Shortcut {
-                    enabled: root.isHubMode
-                    sequence: "Tab"
-                    onActivated: hub.cycleTab(1)
-                }
-
-                Shortcut {
-                    enabled: root.isHubMode
-                    sequence: "Shift+Tab"
-                    onActivated: hub.cycleTab(-1)
-                }
             }
         }
 
@@ -632,7 +618,6 @@ Variants {
                     showLyrics = false;
                     showVolume = false;
                     showTools = false;
-                    hubTabIndex = 0;
                     showHub = true;
                 }
 
@@ -642,7 +627,7 @@ Variants {
                         return;
                     }
                     const addedCount = CloudUploadService.enqueueUrls(drop.urls);
-                    hub.finishCloudUploadDrop(addedCount);
+                    hub.finishDrop(addedCount);
                     drop.acceptProposedAction();
                 }
 
@@ -650,15 +635,10 @@ Variants {
                     if (action === "none" || action === "peak" || root.contentPresentationActive
                             || root.isNotifMode || root.isVolumeMode)
                         return;
-                    const tabs = {
-                        upload: 0,
-                        weather: 1
-                    };
-                    const isTab = Object.prototype.hasOwnProperty.call(tabs, action);
                     const alreadyOpen = action === "media" ? root.expanded : action === "lyrics"
                                                              ? root.showLyrics : action === "tools"
-                                                               ? root.showTools : isTab && root.showHub
-                                                                 && root.hubTabIndex === tabs[action];
+                                                               ? root.showTools : action === "upload"
+                                                                 && root.showHub;
                     if (toggle && alreadyOpen && root.hoverOpened) {
                         root.hoverOpened = false;
                         hoverIntent.cancel();
@@ -674,10 +654,8 @@ Variants {
                         root.showLyrics = true;
                     else if (action === "tools")
                         root.showTools = true;
-                    else if (isTab) {
-                        root.hubTabIndex = tabs[action];
+                    else if (action === "upload")
                         root.showHub = true;
-                    }
                 }
 
                 HoverHandler {
@@ -702,7 +680,6 @@ Variants {
                                                                    RecordingService.isSelecting
                                                                    || RecordingService.isStarting
                                                                    || AudioRecordingService.isStarting)
-                property int hubTabIndex: 0
                 property bool componentReady: false
                 property bool pillStopFusionMinimumActive: false
                 readonly property bool backendFinalizing: RecordingService.isFinalizing
@@ -904,14 +881,6 @@ Variants {
                     event.accepted = true;
                 }
                 state: keystoneWindow.edge
-                // HubContent changes its own currentIndex when a tab is
-                // clicked. Keep the two pieces of state synchronized
-                // explicitly; a child assignment would otherwise break a
-                // binding installed on HubContent.currentIndex.
-                onHubTabIndexChanged: {
-                    if (hub.currentIndex !== root.hubTabIndex)
-                        hub.currentIndex = root.hubTabIndex;
-                }
                 clip: true
                 z: 100
                 width: styleSurface.fullDisplay && fullFrame.item ? fullFrame.item.childWidth : targetW
@@ -1617,22 +1586,16 @@ Variants {
                         }
                     }
 
-                    HubContent {
+                    CloudUploadContent {
                         id: hub
+                        implicitWidth: 960
+                        implicitHeight: 480
 
                         anchors.top: parent.top
                         anchors.horizontalCenter: parent.horizontalCenter
                         width: implicitWidth
                         height: implicitHeight
                         dragActive: cloudUploadDropArea.containsDrag || fullCloudUploadDropArea.containsDrag
-                        onCurrentIndexChanged: {
-                            if (root.hubTabIndex !== currentIndex)
-                                root.hubTabIndex = currentIndex;
-                        }
-                        Component.onCompleted: {
-                            if (currentIndex !== root.hubTabIndex)
-                                currentIndex = root.hubTabIndex;
-                        }
                         opacity: root.isHubMode ? 1 : 0
                         visible: opacity > 0.01
 

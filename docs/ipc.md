@@ -75,7 +75,7 @@ hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("qs -c clavis ipc call keystone hub
 `LYRICS_OPENED` / `LYRICS_CLOSED`。两种样式均作用于当前输出（无匹配时使用首个屏幕），
 展开时收起其他灵动岛面板。快捷键设置提供歌词动作占位，不绑定默认快捷键。
 
-灵动岛 Hub 提供上传和天气页，首次打开时显示上传页。旧的 `keystone dashboard`
+灵动岛 Hub 直接打开云上传界面。旧的 `keystone dashboard`
 入口已移除，自定义快捷键可改用 `keystone hub`。
 
 ### Spotlight Files

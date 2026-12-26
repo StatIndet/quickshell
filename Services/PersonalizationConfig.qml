@@ -639,10 +639,6 @@ Singleton {
             label: qsTr("Upload")
         },
         {
-            value: "weather",
-            label: qsTr("Weather")
-        },
-        {
             value: "tools",
             label: qsTr("Tools")
         }

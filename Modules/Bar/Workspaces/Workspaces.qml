@@ -1,4 +1,4 @@
-import Quickshell
+pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import qs.Common
@@ -10,26 +10,44 @@ TopBarPill {
 
     property string screenName: ""
     property bool vertical: false
-    readonly property bool hasMultipleOutputs: HyprlandService.outputs.length > 1
+    readonly property real diameter: 12
+    readonly property real activeLength: 32
+    readonly property var workspaceState: {
+        const byId = {};
+        let last = 0;
+        for (const ws of HyprlandService.workspaces) {
+            if (ws.id <= 0 || ws.special)
+                continue;
+            byId[ws.id] = ws;
+            if (ws.windowCount > 0 || ws.isActive)
+                last = Math.max(last, ws.id);
+        }
+        return {
+            byId,
+            last
+        };
+    }
+    readonly property int lastWorkspace: workspaceState.last
 
     implicitHeight: vertical ? layout.implicitHeight + 2 * root.pillPadding : root.pillThickness
     implicitWidth: vertical ? root.pillThickness : layout.implicitWidth + 2 * root.pillPadding
 
-    animateResize: {
-        for (let index = 0; index < workspaceRepeater.count; ++index) {
-            const workspace = workspaceRepeater.itemAt(index);
-            if (workspace && workspace.resizing)
-                return false;
-        }
-        return true;
+    // Only change the tail. Existing indicators keep their animation state when
+    // Hyprland creates or destroys an empty workspace during a switch.
+    function syncIndicators() {
+        if (indicators.count > lastWorkspace)
+            indicators.remove(lastWorkspace, indicators.count - lastWorkspace);
+        while (indicators.count < lastWorkspace)
+            indicators.append({
+                                  workspaceId: indicators.count + 1
+                              });
     }
 
-    function acceptsOutput(outputName) {
-        if (root.screenName === "")
-            return true;
-        if (!root.hasMultipleOutputs && outputName === "")
-            return true;
-        return outputName === root.screenName;
+    onLastWorkspaceChanged: syncIndicators()
+    Component.onCompleted: syncIndicators()
+
+    ListModel {
+        id: indicators
     }
 
     GridLayout {
@@ -37,57 +55,47 @@ TopBarPill {
         anchors.centerIn: parent
         rowSpacing: Sizes.barItemSpacing
         columnSpacing: Sizes.barItemSpacing
-        columns: root.vertical ? 1 : Math.max(1, HyprlandService.workspaces.length)
+        columns: root.vertical ? 1 : Math.max(1, indicators.count)
 
         Repeater {
-            id: workspaceRepeater
-            model: HyprlandService.workspaces
+            model: indicators
 
-            delegate: Item {
-                id: delegateRoot
-                required property var modelData
+            delegate: Rectangle {
+                id: indicator
+                required property int workspaceId
+                readonly property var workspace: root.workspaceState.byId[workspaceId]
+                readonly property int windowCount: workspace?.windowCount ?? 0
+                readonly property bool active: !!workspace?.isActive && (!root.screenName || workspace.output
+                                                                         === root.screenName ||
+                                                                         !workspace.output)
+                readonly property string label: String(workspaceId)
+                property bool ready: false
+                property real expansion: ready && (active || mouseArea.containsMouse) ? 1 : 0
+                Component.onCompleted: ready = true
 
-                readonly property bool resizing: widthAnimation.running || heightAnimation.running
-
-                property bool belongsToScreen: root.acceptsOutput(modelData.output)
-                property bool active: modelData.isActive
-                property bool hasWindows: modelData.windowCount > 0
-                property bool isHovered: mouseArea.containsMouse
-
-                visible: belongsToScreen
-                implicitWidth: !belongsToScreen ? 0 : root.vertical ? 12 : ((active || isHovered) ? 32 : 12)
-                implicitHeight: !belongsToScreen ? 0 : root.vertical ? ((active || isHovered) ? 32 : 12) : 12
-
-                Behavior on implicitWidth {
-                    NumberAnimation {
-                        id: widthAnimation
-                        duration: 300
-                        easing.type: Easing.OutCubic
-                    }
-                }
-                Behavior on implicitHeight {
-                    NumberAnimation {
-                        id: heightAnimation
-                        duration: 300
-                        easing.type: Easing.OutCubic
-                    }
+                implicitWidth: root.diameter + (root.vertical ? 0 : (root.activeLength - root.diameter)
+                                                                * expansion)
+                implicitHeight: root.diameter + (root.vertical ? (root.activeLength - root.diameter) * expansion :
+                                                                 0)
+                radius: root.diameter / 2
+                color: {
+                    if (mouseArea.containsMouse)
+                        return BarColors.selected;
+                    if (windowCount === 0)
+                        return BarColors.emptyWorkspace;
+                    return active ? BarColors.selected : BarColors.inactiveWorkspace;
                 }
 
-                Rectangle {
-                    anchors.centerIn: parent
-                    width: parent.implicitWidth
-                    height: parent.implicitHeight
-                    radius: height / 2
+                Behavior on expansion {
+                    NumberAnimation {
+                        duration: 280
+                        easing.type: Easing.InOutCubic
+                    }
+                }
 
-                    color: delegateRoot.active || delegateRoot.isHovered ? BarColors.selected :
-                                                                           delegateRoot.hasWindows
-                                                                           ? BarColors.inactiveWorkspace :
-                                                                             BarColors.emptyWorkspace
-
-                    Behavior on color {
-                        ColorAnimation {
-                            duration: 200
-                        }
+                Behavior on color {
+                    ColorAnimation {
+                        duration: 200
                     }
                 }
 
@@ -96,15 +104,14 @@ TopBarPill {
                     anchors.fill: parent
                     hoverEnabled: true
                     cursorShape: Qt.PointingHandCursor
-                    onClicked: HyprlandService.focusWorkspaceById(delegateRoot.modelData.id)
+                    onClicked: HyprlandService.focusWorkspaceById(indicator.workspaceId)
                 }
 
                 PopupToolTip {
                     extraVisibleCondition: mouseArea.containsMouse
-                    text: delegateRoot.hasWindows ? qsTr("Workspace %1\nWindows: %2").arg(
-                                                        delegateRoot.modelData.name).arg(
-                                                        delegateRoot.modelData.windowCount) : qsTr(
-                                                        "Workspace %1").arg(delegateRoot.modelData.name)
+                    text: indicator.windowCount > 0 ? qsTr("Workspace %1\nWindows: %2").arg(
+                                                          indicator.label).arg(indicator.windowCount) : qsTr(
+                                                          "Workspace %1").arg(indicator.label)
                 }
             }
         }

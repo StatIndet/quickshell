@@ -5189,19 +5189,6 @@ Scroll to adjust</translation>
     </message>
 </context>
 <context>
-    <name>HubContent</name>
-    <message>
-        <location filename="../Modules/Keystone/Hub/HubContent.qml" line="52"/>
-        <source>Upload</source>
-        <translation>Upload</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/Hub/HubContent.qml" line="58"/>
-        <source>Weather</source>
-        <translation>Weather</translation>
-    </message>
-</context>
-<context>
     <name>HyprlandActions</name>
     <message>
         <location filename="../Common/HyprlandActionNames.js" line="17"/>
@@ -8527,7 +8514,6 @@ Click to open network settings</translation>
     </message>
     <message>
         <location filename="../Services/PersonalizationConfig.qml" line="543"/>
-        <location filename="../Services/PersonalizationConfig.qml" line="643"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
@@ -8666,12 +8652,12 @@ Click to open network settings</translation>
         <translation>Upload</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="647"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="643"/>
         <source>Tools</source>
         <translation>Tools</translation>
     </message>
     <message>
-        <location filename="../Services/PersonalizationConfig.qml" line="654"/>
+        <location filename="../Services/PersonalizationConfig.qml" line="650"/>
         <source>Peak</source>
         <translation>Peak</translation>
     </message>
@@ -11612,44 +11598,6 @@ Scroll to adjust; click to open sound</translation>
     </message>
 </context>
 <context>
-    <name>WeatherAQIIndicator</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherAQIIndicator.qml" line="40"/>
-        <source>Excellent</source>
-        <translation>Excellent</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherAQIIndicator.qml" line="42"/>
-        <source>Good</source>
-        <translation>Good</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherAQIIndicator.qml" line="44"/>
-        <source>Unhealthy for sensitive groups</source>
-        <translation>Unhealthy for sensitive groups</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherAQIIndicator.qml" line="46"/>
-        <source>Unhealthy</source>
-        <translation>Unhealthy</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherAQIIndicator.qml" line="48"/>
-        <source>Very unhealthy</source>
-        <translation>Very unhealthy</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherAQIIndicator.qml" line="49"/>
-        <source>Hazardous</source>
-        <translation>Hazardous</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherAQIIndicator.qml" line="77"/>
-        <source>Air quality</source>
-        <translation>Air quality</translation>
-    </message>
-</context>
-<context>
     <name>WeatherAqiCard</name>
     <message>
         <location filename="../Modules/Sidebars/Dashboard/WeatherAqiCard.qml" line="82"/>
@@ -11752,146 +11700,6 @@ Scroll to adjust; click to open sound</translation>
     </message>
 </context>
 <context>
-    <name>WeatherContent</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="16"/>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="102"/>
-        <source>Weather</source>
-        <translation>Weather</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="45"/>
-        <source>Refreshing</source>
-        <translation>Refreshing</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="45"/>
-        <source>Locating</source>
-        <translation>Locating</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="48"/>
-        <source>Data may be stale</source>
-        <translation>Data may be stale</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="51"/>
-        <source>Partially updated</source>
-        <translation>Partially updated</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="54"/>
-        <source>Update failed</source>
-        <translation>Update failed</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="59"/>
-        <source>Updated %1</source>
-        <translation>Updated %1</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="61"/>
-        <source>Live weather</source>
-        <translation>Live weather</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="65"/>
-        <source>Weather data unavailable</source>
-        <translation>Weather data unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="116"/>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="120"/>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="136"/>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="152"/>
-        <source>Unknown</source>
-        <translation>Unknown</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="149"/>
-        <source>Today</source>
-        <translation>Today</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="276"/>
-        <source>Loading weather</source>
-        <translation>Loading weather</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="276"/>
-        <source>Weather unavailable</source>
-        <translation>Weather unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherContent.qml" line="287"/>
-        <source>Finding your local forecast…</source>
-        <translation>Finding your local forecast…</translation>
-    </message>
-</context>
-<context>
-    <name>WeatherCurrent</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherCurrent.qml" line="12"/>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherCurrent.qml" line="23"/>
-        <source>Weather</source>
-        <translation>Weather</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherCurrent.qml" line="31"/>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherCurrent.qml" line="35"/>
-        <source>Unknown</source>
-        <translation>Unknown</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherCurrent.qml" line="128"/>
-        <source>Refresh weather</source>
-        <translation>Refresh weather</translation>
-    </message>
-</context>
-<context>
-    <name>WeatherFiveDayForecast</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="87"/>
-        <source>Sun</source>
-        <translation>Sun</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="87"/>
-        <source>Mon</source>
-        <translation>Mon</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="87"/>
-        <source>Tue</source>
-        <translation>Tue</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="87"/>
-        <source>Wed</source>
-        <translation>Wed</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="87"/>
-        <source>Thu</source>
-        <translation>Thu</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="87"/>
-        <source>Fri</source>
-        <translation>Fri</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="88"/>
-        <source>Sat</source>
-        <translation>Sat</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherFiveDayForecast.qml" line="95"/>
-        <source>Today</source>
-        <translation>Today</translation>
-    </message>
-</context>
-<context>
     <name>WeatherHumidityCard</name>
     <message>
         <location filename="../Modules/Sidebars/Dashboard/WeatherHumidityCard.qml" line="116"/>
@@ -11902,52 +11710,6 @@ Scroll to adjust; click to open sound</translation>
         <location filename="../Modules/Sidebars/Dashboard/WeatherHumidityCard.qml" line="191"/>
         <source>Dew point</source>
         <translation>Dew point</translation>
-    </message>
-</context>
-<context>
-    <name>WeatherMapCard</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapCard.qml" line="50"/>
-        <source>Radar reached maximum zoom</source>
-        <translation>Radar reached maximum zoom</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapCard.qml" line="51"/>
-        <source>Using OpenFreeMap</source>
-        <translation>Using OpenFreeMap</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapCard.qml" line="52"/>
-        <source>Using RainViewer</source>
-        <translation>Using RainViewer</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapCard.qml" line="53"/>
-        <source>Loading weather layer</source>
-        <translation>Loading weather layer</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapCard.qml" line="54"/>
-        <source>Weather layer temporarily unavailable</source>
-        <translation>Weather layer temporarily unavailable</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapCard.qml" line="176"/>
-        <source>Return to weather location</source>
-        <translation>Return to weather location</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapCard.qml" line="224"/>
-        <source>Weather location temporarily unavailable</source>
-        <translation>Weather location temporarily unavailable</translation>
-    </message>
-</context>
-<context>
-    <name>WeatherMapLayerSelector</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMapLayerSelector.qml" line="26"/>
-        <source>Weather map layer</source>
-        <translation>Weather map layer</translation>
     </message>
 </context>
 <context>
@@ -12054,88 +11816,6 @@ Scroll to adjust; click to open sound</translation>
         <location filename="../Modules/Sidebars/Dashboard/WeatherMetricTrendPane.qml" line="64"/>
         <source>Sat</source>
         <translation>Sat</translation>
-    </message>
-</context>
-<context>
-    <name>WeatherMoonPhase</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="15"/>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="51"/>
-        <source>New moon</source>
-        <translation>New moon</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="51"/>
-        <source>Waxing crescent</source>
-        <translation>Waxing crescent</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="51"/>
-        <source>First quarter</source>
-        <translation>First quarter</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="51"/>
-        <source>Waxing gibbous</source>
-        <translation>Waxing gibbous</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="52"/>
-        <source>Full moon</source>
-        <translation>Full moon</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="52"/>
-        <source>Waning gibbous</source>
-        <translation>Waning gibbous</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="52"/>
-        <source>Last quarter</source>
-        <translation>Last quarter</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="53"/>
-        <source>Waning crescent</source>
-        <translation>Waning crescent</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherMoonPhase.qml" line="107"/>
-        <source>Illumination</source>
-        <translation>Illumination</translation>
-    </message>
-</context>
-<context>
-    <name>WeatherParameters</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherParameters.qml" line="69"/>
-        <source>UV index</source>
-        <translation>UV index</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherParameters.qml" line="74"/>
-        <source>Feels like</source>
-        <translation>Feels like</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherParameters.qml" line="79"/>
-        <source>Humidity</source>
-        <translation>Humidity</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherParameters.qml" line="84"/>
-        <source>Wind speed</source>
-        <translation>Wind speed</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherParameters.qml" line="89"/>
-        <source>Pressure</source>
-        <translation>Pressure</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherParameters.qml" line="94"/>
-        <source>Visibility</source>
-        <translation>Visibility</translation>
     </message>
 </context>
 <context>
@@ -12256,19 +11936,6 @@ Scroll to adjust; click to open sound</translation>
         <location filename="../Modules/ControlCenter/WeatherServiceApiKeyCard.qml" line="262"/>
         <source>Save securely and apply immediately without restarting</source>
         <translation>Save securely and apply immediately without restarting</translation>
-    </message>
-</context>
-<context>
-    <name>WeatherSunriseSunset</name>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherSunriseSunset.qml" line="93"/>
-        <source>Sunrise</source>
-        <translation>Sunrise</translation>
-    </message>
-    <message>
-        <location filename="../Modules/Keystone/WeatherContent/WeatherSunriseSunset.qml" line="113"/>
-        <source>Sunset</source>
-        <translation>Sunset</translation>
     </message>
 </context>
 <context>
@@ -12579,14 +12246,14 @@ Scroll to adjust; click to open sound</translation>
 <context>
     <name>Workspaces</name>
     <message>
-        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="104"/>
+        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="112"/>
         <source>Workspace %1
 Windows: %2</source>
         <translation>Workspace %1
 Windows: %2</translation>
     </message>
     <message>
-        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="106"/>
+        <location filename="../Modules/Bar/Workspaces/Workspaces.qml" line="113"/>
         <source>Workspace %1</source>
         <translation>Workspace %1</translation>
     </message>

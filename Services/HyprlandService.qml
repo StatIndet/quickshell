@@ -71,8 +71,12 @@ Singleton {
     function focusWorkspaceById(id) {
         const ws = Hyprland.workspaces.values.find(item => item.id === id && item.name
                                                            !== minimizedWorkspace);
-        if (!ws)
+        if (!ws) {
+            // Hyprland creates an absent numbered workspace when it gains focus.
+            if (Number.isSafeInteger(id) && id > 0)
+                Hyprland.dispatch("hl.dsp.focus({workspace=" + id + "})");
             return;
+        }
         if (ws.name === "special" || ws.name.startsWith("special:")) {
             Hyprland.dispatch("hl.dsp.workspace.toggle_special(" + JSON.stringify(ws.name.slice(8)) + ")");
         } else {
