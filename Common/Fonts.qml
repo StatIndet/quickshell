@@ -29,8 +29,16 @@ Singleton {
     // to this family name; the clock must never switch to a user-selected
     // family.
     readonly property string systemClock: root.bundledFamilyName
+    // A single family per line keeps timed fragments on the same baseline.
+    readonly property string lyricLatin: root.resolveFamily("Roboto", "Noto Sans", root.bundledFamilyName)
+    readonly property string lyricCjk: root.resolveFamily("Source Han Sans CN", "Noto Sans CJK SC",
+                                                          root.lyricLatin)
     readonly property string materialSymbolsRounded: "Material Symbols Rounded"
     readonly property string materialSymbolsOutlined: "Material Symbols Outlined"
+
+    function lyricFamily(text) {
+        return /[\u3000-\u30ff\u3400-\u9fff\uac00-\ud7af\uf900-\ufaff]/.test(text) ? lyricCjk : lyricLatin;
+    }
 
     function familyAvailable(family) {
         const value = String(family || "").trim();

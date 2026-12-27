@@ -11,6 +11,7 @@ class ClavisBuildInfo : public QObject {
     Q_PROPERTY(QString release READ release CONSTANT)
     Q_PROPERTY(QString commit READ commit CONSTANT)
     Q_PROPERTY(QString buildTime READ buildTime CONSTANT)
+    Q_PROPERTY(QString gtkWindowControlsRenderer READ gtkWindowControlsRenderer CONSTANT)
 
   public:
     explicit ClavisBuildInfo(QObject *parent = nullptr);
@@ -18,4 +19,5 @@ class ClavisBuildInfo : public QObject {
     QString release() const;
     QString commit() const;
     QString buildTime() const;
+    QString gtkWindowControlsRenderer() const;
 };

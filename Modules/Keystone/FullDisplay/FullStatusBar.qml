@@ -12,9 +12,7 @@ Item {
     id: root
 
     required property var screen
-    required property string edge
-    readonly property string popupEdge: edge
-    readonly property bool vertical: edge === "left" || edge === "right"
+    readonly property string popupEdge: "top"
     readonly property bool clockHovered: clockHover.hovered
     readonly property bool hovered: mainHover.hovered
     readonly property alias clockItem: clock
@@ -36,9 +34,8 @@ Item {
     ClockContent {
         id: clock
         anchors.centerIn: parent
-        width: root.vertical ? PersonalizationConfig.keystoneThickness : root.clockLength
-        height: root.vertical ? root.clockLength : PersonalizationConfig.keystoneThickness
-        edge: root.edge
+        width: root.clockLength
+        height: PersonalizationConfig.keystoneThickness
         player: MediaManager.active
 
         HoverHandler {
@@ -55,24 +52,17 @@ Item {
     StatusLane {
         id: leadingLane
         items: PersonalizationConfig.keystoneFullLeading
-        x: root.vertical ? 0 : PersonalizationConfig.keystoneInsetPadding
-        y: root.vertical ? PersonalizationConfig.keystoneInsetPadding : 0
-        width: root.vertical ? root.width : Math.max(0, clock.x - PersonalizationConfig.keystoneInsetPadding
-                                                     - 12)
-        height: root.vertical ? Math.max(0, clock.y - PersonalizationConfig.keystoneInsetPadding - 12) :
-                                root.height
-
+        x: PersonalizationConfig.keystoneInsetPadding
+        width: Math.max(0, clock.x - x - 12)
+        height: root.height
     }
 
     StatusLane {
         id: trailingLane
         items: PersonalizationConfig.keystoneFullTrailing
-        x: root.vertical ? 0 : clock.x + clock.width + 12
-        y: root.vertical ? clock.y + clock.height + 12 : 0
-        width: root.vertical ? root.width : Math.max(0, root.width - x
-                                                     - PersonalizationConfig.keystoneInsetPadding)
-        height: root.vertical ? Math.max(0, root.height - y - PersonalizationConfig.keystoneInsetPadding) :
-                                root.height
+        x: clock.x + clock.width + 12
+        width: Math.max(0, root.width - x - PersonalizationConfig.keystoneInsetPadding)
+        height: root.height
         trailing: true
     }
 
@@ -80,17 +70,13 @@ Item {
         id: lane
         required property var items
         property bool trailing: false
-        readonly property real contentExtent: root.vertical ? itemsLayout.implicitHeight :
-                                                              itemsLayout.implicitWidth
+        readonly property real contentExtent: itemsLayout.implicitWidth
 
-        GridLayout {
+        RowLayout {
             id: itemsLayout
-            x: root.vertical ? (lane.width - width) / 2 : lane.trailing ? Math.max(0, lane.width - width) : 0
-            y: root.vertical ? (lane.trailing ? Math.max(0, lane.height - height) : 0) : (lane.height - height)
-                               / 2
-            columns: root.vertical ? 1 : Math.max(1, lane.items.length)
-            rowSpacing: PersonalizationConfig.keystoneItemSpacing
-            columnSpacing: PersonalizationConfig.keystoneItemSpacing
+            x: lane.trailing ? Math.max(0, lane.width - width) : 0
+            anchors.verticalCenter: parent.verticalCenter
+            spacing: PersonalizationConfig.keystoneItemSpacing
 
             Repeater {
                 model: lane.items
@@ -98,7 +84,6 @@ Item {
                     id: statusLoader
                     required property string modelData
                     Layout.alignment: Qt.AlignCenter
-                    Layout.preferredWidth: root.vertical ? root.width : implicitWidth
                     sourceComponent: modelData === "tray" ? tray : modelData === "workspaces" ? workspaces : modelData
                                                                                                 === "media"
                                                                                                 ? media : statusComponent
@@ -107,7 +92,6 @@ Item {
                         id: workspaces
                         Workspaces {
                             screenName: root.screen ? root.screen.name : ""
-                            vertical: root.vertical
                             useBarDimensions: false
                         }
                     }
@@ -116,8 +100,7 @@ Item {
                         id: tray
                         Tray {
                             screen: root.screen
-                            edge: root.edge
-                            vertical: root.vertical
+                            edge: root.popupEdge
                             barVisualItem: root
                             useBarDimensions: false
                         }
@@ -126,9 +109,8 @@ Item {
                     Component {
                         id: media
                         MediaBar {
-                            vertical: root.vertical
-                            edge: root.edge
-                            maximumTitleWidth: root.vertical ? 120 : 180
+                            edge: root.popupEdge
+                            maximumTitleWidth: 180
                             useBarDimensions: false
                         }
                     }
@@ -136,9 +118,8 @@ Item {
                     Component {
                         id: statusComponent
                         FullStatusItem {
-                            maximumNameWidth: root.vertical ? 96 : 160
+                            maximumNameWidth: 160
                             itemId: statusLoader.modelData
-                            edge: root.edge
                             screen: root.screen
                             onMediaRequested: root.mediaRequested()
                         }

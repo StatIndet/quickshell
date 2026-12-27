@@ -32,7 +32,10 @@ Item {
                                                                                          0
     readonly property bool caelestiaCover: PersonalizationConfig.keystoneMediaCoverStyle === "caelestia"
     readonly property real panelWidth: 440
-    readonly property real panelHeight: 228
+    property bool lyricsExpanded: false
+    readonly property real collapsedHeight: 228
+    readonly property real lyricsHeight: 84
+    readonly property real panelHeight: collapsedHeight + (lyricsExpanded ? lyricsHeight : 0)
     readonly property bool backgroundCover: PersonalizationConfig.keystoneMediaCoverStyle === "background"
     readonly property bool coverColors: PersonalizationConfig.keystoneMediaColorStyle === "cover"
                                         && root.artUrl !== ""
@@ -96,7 +99,7 @@ Item {
     ColumnLayout {
         anchors.fill: parent
         anchors.margins: 4
-        spacing: 10
+        spacing: 0
 
         RowLayout {
             Layout.fillWidth: true
@@ -152,7 +155,19 @@ Item {
             }
         }
 
+        Loader {
+            Layout.fillWidth: true
+            Layout.preferredHeight: Math.max(0, root.height - (root.collapsedHeight - 40))
+            Layout.minimumHeight: 0
+            active: root.visible && (root.lyricsExpanded || height > 0)
+            visible: active
+            opacity: Math.min(1, height / root.lyricsHeight)
+            clip: true
+            sourceComponent: InlineLyrics {}
+        }
+
         RowLayout {
+            Layout.topMargin: 10
             Layout.fillWidth: true
             spacing: 6
             Text {
@@ -183,6 +198,7 @@ Item {
         Item {
             Layout.fillWidth: true
             Layout.preferredHeight: 54
+            Layout.topMargin: 10
 
             MediaSourceIcon {
                 fallbackIcon: "music_note_2"
@@ -194,25 +210,19 @@ Item {
                 Accessible.name: MediaManager.getIdentity(MediaManager.active)
             }
 
-            Item {
-                id: outputDevice
+            IconButton {
                 anchors.right: parent.right
                 anchors.verticalCenter: parent.verticalCenter
-                width: 24
-                height: 24
-                readonly property string description: Volume.ready && Volume.outputAvailable ? qsTr(
-                                                                                                   "System default playback device: %1").arg(
-                                                                                                   Volume.sinkName) :
-                                                                                               qsTr("No default playback device")
-                Accessible.role: Accessible.StaticText
-                Accessible.name: description
-
-                MaterialSymbol {
-                    anchors.fill: parent
-                    iconSize: 24
-                    text: Volume.sinkIconName
-                    color: Appearance.colors.colOnSurfaceVariant
-                }
+                iconName: "lyrics"
+                controlSize: 36
+                iconSize: 22
+                selected: root.lyricsExpanded
+                selectedIconColor: root.accentColor
+                selectedContainerColor: Appearance.applyAlpha(root.accentColor, 0.14)
+                tooltipText: selected ? qsTr("Hide lyrics") : qsTr("Show lyrics")
+                Accessible.checkable: true
+                Accessible.checked: selected
+                onClicked: root.lyricsExpanded = !root.lyricsExpanded
             }
 
             MediaControlBar {

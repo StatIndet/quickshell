@@ -167,12 +167,12 @@ function translated(name) {
     case "Control center: open": return qsTranslate("HyprlandActions", "Control center: open");
     case "Control center: close": return qsTranslate("HyprlandActions", "Control center: close");
     case "Control center: toggle": return qsTranslate("HyprlandActions", "Control center: toggle");
-    case "Keystone: cancel record": return qsTranslate("HyprlandActions", "Keystone: cancel record");
-    case "Keystone: close all others": return qsTranslate("HyprlandActions", "Keystone: close all others");
-    case "Keystone: current style": return qsTranslate("HyprlandActions", "Keystone: current style");
-    case "Keystone: hub": return qsTranslate("HyprlandActions", "Keystone: hub");
-    case "Keystone: lyrics": return qsTranslate("HyprlandActions", "Keystone: lyrics");
-    case "Keystone: tools": return qsTranslate("HyprlandActions", "Keystone: tools");
+    case "Dynamic Island: cancel record": return qsTranslate("HyprlandActions", "Dynamic Island: cancel record");
+    case "Dynamic Island: close all others": return qsTranslate("HyprlandActions", "Dynamic Island: close all others");
+    case "Dynamic Island: current style": return qsTranslate("HyprlandActions", "Dynamic Island: current style");
+    case "Dynamic Island: hub": return qsTranslate("HyprlandActions", "Dynamic Island: hub");
+    case "Dynamic Island: lyrics": return qsTranslate("HyprlandActions", "Dynamic Island: lyrics");
+    case "Dynamic Island: tools": return qsTranslate("HyprlandActions", "Dynamic Island: tools");
     case "Sidebar: open": return qsTranslate("HyprlandActions", "Sidebar: open");
     case "Sidebar: close": return qsTranslate("HyprlandActions", "Sidebar: close");
     case "Sidebar: toggle": return qsTranslate("HyprlandActions", "Sidebar: toggle");
@@ -185,7 +185,7 @@ function translated(name) {
     case "Control center: open General": return qsTranslate("HyprlandActions", "Control center: open General");
     case "Control center: open Wallpaper": return qsTranslate("HyprlandActions", "Control center: open Wallpaper");
     case "Control center: open Theme": return qsTranslate("HyprlandActions", "Control center: open Theme");
-    case "Control center: open Keystone": return qsTranslate("HyprlandActions", "Control center: open Keystone");
+    case "Control center: open Dynamic Island": return qsTranslate("HyprlandActions", "Control center: open Dynamic Island");
     case "Control center: open Advanced": return qsTranslate("HyprlandActions", "Control center: open Advanced");
     case "Control center: open Language & region": return qsTranslate("HyprlandActions", "Control center: open Language & region");
     case "Control center: open current page": return qsTranslate("HyprlandActions", "Control center: open current page");
@@ -193,7 +193,7 @@ function translated(name) {
     case "Control center: toggle General": return qsTranslate("HyprlandActions", "Control center: toggle General");
     case "Control center: toggle Wallpaper": return qsTranslate("HyprlandActions", "Control center: toggle Wallpaper");
     case "Control center: toggle Theme": return qsTranslate("HyprlandActions", "Control center: toggle Theme");
-    case "Control center: toggle Keystone": return qsTranslate("HyprlandActions", "Control center: toggle Keystone");
+    case "Control center: toggle Dynamic Island": return qsTranslate("HyprlandActions", "Control center: toggle Dynamic Island");
     case "Control center: toggle Advanced": return qsTranslate("HyprlandActions", "Control center: toggle Advanced");
     case "Control center: toggle Language & region": return qsTranslate("HyprlandActions", "Control center: toggle Language & region");
     case "Control center: toggle current page": return qsTranslate("HyprlandActions", "Control center: toggle current page");

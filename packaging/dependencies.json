@@ -52,6 +52,11 @@
       "defaultInstall": true
     },
     {
+      "package": "gtk4>=4.14",
+      "purpose": "GTK 4 rendering for Settings window controls",
+      "defaultInstall": true
+    },
+    {
       "package": "qt6-declarative",
       "purpose": "Native QML modules",
       "defaultInstall": true
@@ -79,6 +84,11 @@
     {
       "package": "libpipewire",
       "purpose": "PipeWire headers",
+      "defaultInstall": true
+    },
+    {
+      "package": "yaml-cpp",
+      "purpose": "Word-synchronized LRCLIB lyrics",
       "defaultInstall": true
     },
     {
@@ -167,6 +177,11 @@
       "defaultInstall": true
     },
     {
+      "package": "gtk4>=4.14",
+      "purpose": "GTK 4 rendering for Settings window controls",
+      "defaultInstall": true
+    },
+    {
       "package": "qt6-declarative",
       "purpose": "Qt Quick and QML",
       "defaultInstall": true
@@ -214,6 +229,11 @@
     {
       "package": "libpipewire",
       "purpose": "Live audio capture",
+      "defaultInstall": true
+    },
+    {
+      "package": "yaml-cpp",
+      "purpose": "Word-synchronized LRCLIB lyrics",
       "defaultInstall": true
     },
     {
@@ -333,6 +353,11 @@
           "defaultInstall": true
         },
         {
+          "package": "gtk4>=4.14",
+          "purpose": "GTK 4 rendering for Settings window controls",
+          "defaultInstall": true
+        },
+        {
           "package": "qt6-declarative",
           "purpose": "Qt Quick and QML",
           "defaultInstall": true
@@ -380,6 +405,11 @@
         {
           "package": "libpipewire",
           "purpose": "Live audio capture",
+          "defaultInstall": true
+        },
+        {
+          "package": "yaml-cpp",
+          "purpose": "Word-synchronized LRCLIB lyrics",
           "defaultInstall": true
         },
         {
@@ -506,6 +536,11 @@
         }
       ],
       "optional": [
+        {
+          "package": "ksystemstats",
+          "purpose": "CPU and GPU bar indicators when key lacks sysmon",
+          "defaultInstall": true
+        },
         {
           "package": "gpu-screen-recorder",
           "purpose": "Screen recording through key-cli",

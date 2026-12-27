@@ -380,34 +380,63 @@ Singleton {
     property bool barOverlay: false
     property string barPosition: "top"
     readonly property var barComponentIds: ["workspaces", "information", "activeWindow", "media", "tray",
-        "quickSettings"]
+        "quickSettings", "date", "time", "cpu", "gpu"]
     readonly property var defaultBarLeadingComponents: ["workspaces", "information", "activeWindow"]
-    readonly property var defaultBarTrailingComponents: ["tray", "quickSettings"]
-    readonly property var barComponentOptions: [({
-                                                     "value": "media",
-                                                     "label": qsTr("Media"),
-                                                     "icon": "music_note"
-                                                 }), ({
-                                                          "value": "workspaces",
-                                                          "label": qsTr("Workspaces"),
-                                                          "icon": "grid_view"
-                                                      }), ({
-                                                               "value": "information",
-                                                               "label": qsTr("Information"),
-                                                               "icon": "info"
-                                                           }), ({
-                                                                    "value": "activeWindow",
-                                                                    "label": qsTr("Active Window"),
-                                                                    "icon": "web_asset"
-                                                                }), ({
-                                                                         "value": "tray",
-                                                                         "label": qsTr("Tray"),
-                                                                         "icon": "inbox"
-                                                                     }), ({
-                                                                              "value": "quickSettings",
-                                                                              "label": qsTr("Settings"),
-                                                                              "icon": "tune"
-                                                                          })]
+    readonly property var defaultBarTrailingComponents: ["tray", "quickSettings", "date", "time"]
+    readonly property string cpuLabel: qsTr("CPU")
+    readonly property string gpuLabel: qsTr("GPU")
+    readonly property var barComponentOptions: [
+        {
+            "value": "media",
+            "label": qsTr("Media"),
+            "icon": "music_note"
+        },
+        {
+            "value": "workspaces",
+            "label": qsTr("Workspaces"),
+            "icon": "grid_view"
+        },
+        {
+            "value": "information",
+            "label": qsTr("Information"),
+            "icon": "info"
+        },
+        {
+            "value": "activeWindow",
+            "label": qsTr("Active Window"),
+            "icon": "web_asset"
+        },
+        {
+            "value": "tray",
+            "label": qsTr("Tray"),
+            "icon": "inbox"
+        },
+        {
+            "value": "quickSettings",
+            "label": qsTr("Settings"),
+            "icon": "tune"
+        },
+        {
+            "value": "date",
+            "label": qsTr("Date"),
+            "icon": "calendar_today"
+        },
+        {
+            "value": "time",
+            "label": qsTr("Time"),
+            "icon": "schedule"
+        },
+        {
+            "value": "cpu",
+            "label": root.cpuLabel,
+            "icon": "memory"
+        },
+        {
+            "value": "gpu",
+            "label": root.gpuLabel,
+            "icon": "developer_board"
+        }
+    ]
     readonly property var quickSettingsComponentIds: ["network", "bluetooth", "brightness", "volume",
         "microphone", "battery", "settings", "power"]
     readonly property var defaultQuickSettingsComponents: root.quickSettingsComponentIds.slice()
@@ -450,7 +479,11 @@ Singleton {
     property var barLeadingComponents: root.defaultBarLeadingComponents.slice()
     property var barTrailingComponents: root.defaultBarTrailingComponents.slice()
     property var quickSettingsComponents: root.defaultQuickSettingsComponents.slice()
-    property string keystonePosition: "top"
+    property var barComponentOrder: root.restoredComponentOrder(root.defaultBarLeadingComponents.concat(
+                                                                    "divider",
+                                                                    root.defaultBarTrailingComponents), [],
+                                                                root.barComponentIds)
+    property var quickSettingsComponentOrder: root.defaultQuickSettingsComponents.slice()
     property bool keystoneCapsLockOsd: true
     property bool keystoneNumLockOsd: true
     property bool keystoneHideDate: false
@@ -464,6 +497,11 @@ Singleton {
     property string keystoneMediaProgressStyle: "wave"
     property string keystoneMediaCoverStyle: "rounded"
     property string keystoneMediaColorStyle: "theme"
+    property var lyricsOptions: ({})
+
+    function saveLyricsOptions(options) {
+        setValue("lyricsOptions", root.cloneMap(options));
+    }
     readonly property var keystoneMediaProgressOptions: [
         {
             value: "wave",
@@ -1472,64 +1510,28 @@ Singleton {
         };
     }
 
-    function barZoneComponents(zone) {
-        return zone === "leading" ? root.barLeadingComponents : zone === "trailing"
-                                    ? root.barTrailingComponents : [];
+    // Older configs only store enabled IDs. Keep their order authoritative and
+    // reinsert disabled rows at their saved positions, including across the divider.
+    function restoredComponentOrder(active, saved, ids) {
+        const order = active.slice();
+        if (Array.isArray(saved)) {
+            saved.forEach((id, index) => {
+                if (ids.includes(id) && !order.includes(id))
+                    order.splice(index, 0, id);
+            });
+        }
+        return order.concat(ids.filter(id => !order.includes(id)));
     }
 
-    function moveBarComponent(componentId, targetZone, targetIndex) {
-        const id = String(componentId || "");
-        if (root.barComponentIds.indexOf(id) === -1 || (targetZone !== "leading" && targetZone
-                                                        !== "trailing"))
-            return false;
+    function setBarLayout(order, enabledIds) {
+        const divider = order.indexOf("divider");
+        if (divider < 0)
+            return;
 
-        const leading = root.normalizedBarComponents(root.barLeadingComponents, []).filter(value => {
-            return value !== id;
-        });
-        const trailing = root.normalizedBarComponents(root.barTrailingComponents, leading).filter(value => {
-            return value !== id;
-        });
-        const target = targetZone === "leading" ? leading : trailing;
-        const numericIndex = Number(targetIndex);
-        const insertionIndex = isFinite(numericIndex) ? Math.max(0, Math.min(target.length, Math.round(
-                                                                                 numericIndex))) :
-                                                        target.length;
-        target.splice(insertionIndex, 0, id);
-        root.barLeadingComponents = leading;
-        root.barTrailingComponents = trailing;
+        root.barComponentOrder = order;
+        root.barLeadingComponents = order.slice(0, divider).filter(id => enabledIds.includes(id));
+        root.barTrailingComponents = order.slice(divider + 1).filter(id => enabledIds.includes(id));
         root.save();
-        return true;
-    }
-
-    function removeBarComponent(componentId) {
-        const id = String(componentId || "");
-        if (root.barComponentIds.indexOf(id) === -1)
-            return false;
-
-        const leading = root.barLeadingComponents.filter(value => {
-            return value !== id;
-        });
-        const trailing = root.barTrailingComponents.filter(value => {
-            return value !== id;
-        });
-        if (leading.length === root.barLeadingComponents.length && trailing.length
-                === root.barTrailingComponents.length)
-            return false;
-
-        root.barLeadingComponents = root.normalizedBarComponents(leading, []);
-        root.barTrailingComponents = root.normalizedBarComponents(trailing, root.barLeadingComponents);
-        root.save();
-        return true;
-    }
-
-    function toggleBarComponent(componentId, zone) {
-        if (zone !== "leading" && zone !== "trailing")
-            return false;
-
-        if (root.barZoneComponents(zone).indexOf(componentId) !== -1)
-            return root.removeBarComponent(componentId);
-
-        return root.moveBarComponent(componentId, zone, root.barZoneComponents(zone).length);
     }
 
     function normalizedQuickSettingsComponents(raw) {
@@ -1546,49 +1548,10 @@ Singleton {
         return result;
     }
 
-    function moveQuickSettingsComponent(componentId, targetIndex) {
-        const id = String(componentId || "");
-        if (root.quickSettingsComponentIds.indexOf(id) === -1)
-            return false;
-
-        const components = root.normalizedQuickSettingsComponents(root.quickSettingsComponents).filter(value
-                                                                                                       => {
-                                                                                                           return value
-                                                                                                                   !== id;
-                                                                                                       });
-        const numericIndex = Number(targetIndex);
-        const insertionIndex = isFinite(numericIndex) ? Math.max(0, Math.min(components.length, Math.round(
-                                                                                 numericIndex))) :
-                                                        components.length;
-        components.splice(insertionIndex, 0, id);
-        root.quickSettingsComponents = components;
+    function setQuickSettingsLayout(order, enabledIds) {
+        root.quickSettingsComponentOrder = order;
+        root.quickSettingsComponents = order.filter(id => enabledIds.includes(id));
         root.save();
-        return true;
-    }
-
-    function removeQuickSettingsComponent(componentId) {
-        const id = String(componentId || "");
-        const components = root.quickSettingsComponents.filter(value => {
-            return value !== id;
-        });
-        if (components.length === root.quickSettingsComponents.length)
-            return false;
-
-        root.quickSettingsComponents = root.normalizedQuickSettingsComponents(components);
-        root.save();
-        return true;
-    }
-
-    function toggleQuickSettingsComponent(componentId) {
-        const id = String(componentId || "");
-        if (root.quickSettingsComponents.indexOf(id) !== -1)
-            return root.removeQuickSettingsComponent(id);
-
-        return root.moveQuickSettingsComponent(id, root.quickSettingsComponents.length);
-    }
-
-    function setKeystonePosition(value) {
-        setValue("keystonePosition", normalizedEdgePosition(value));
     }
 
     function setKeystoneCapsLockOsd(value) {
@@ -1764,7 +1727,6 @@ Singleton {
                 "overlay": root.keystoneOverlay,
                 "style": root.keystoneStyle,
                 "fullDisplay": root.keystoneFullDisplay,
-                "position": root.keystonePosition,
                 "capsLockOsd": root.keystoneCapsLockOsd,
                 "numLockOsd": root.keystoneNumLockOsd,
                 "hideDate": root.keystoneHideDate,
@@ -1780,7 +1742,8 @@ Singleton {
                 "media": {
                     "progressStyle": root.keystoneMediaProgressStyle,
                     "coverStyle": root.keystoneMediaCoverStyle,
-                    "colorStyle": root.keystoneMediaColorStyle
+                    "colorStyle": root.keystoneMediaColorStyle,
+                    "lyrics": root.cloneMap(root.lyricsOptions)
                 },
                 "horizontalClock": {
                     "fontSize": root.horizontalClockFontSize,
@@ -1795,6 +1758,8 @@ Singleton {
                 "position": root.barPosition,
                 "showValues": root.barShowValues,
                 "showNames": root.barShowNames,
+                "barComponentOrder": root.barComponentOrder.slice(),
+                "quickSettingsComponentOrder": root.quickSettingsComponentOrder.slice(),
                 "barLeadingComponents": root.barLeadingComponents.slice(),
                 "barTrailingComponents": root.barTrailingComponents.slice(),
                 "quickSettingsComponents": root.quickSettingsComponents.slice()
@@ -1891,6 +1856,8 @@ Singleton {
         root.shellBlurEnabled = typeof effects.shellBlurEnabled === "boolean" ? effects.shellBlurEnabled :
                                                                                 false;
         root.shellBlurXray = typeof effects.shellBlurXray === "boolean" ? effects.shellBlurXray : true;
+        root.lyricsOptions = media.lyrics && typeof media.lyrics === "object" ? root.cloneMap(media.lyrics) :
+                                                                                {};
         root.keystoneMediaProgressStyle = normalizedOption(root.keystoneMediaProgressOptions,
                                                            media.progressStyle, "wave");
         root.keystoneMediaCoverStyle = normalizedOption(root.keystoneMediaCoverOptions, media.coverStyle
@@ -1907,7 +1874,6 @@ Singleton {
                                               "pill");
         root.keystoneFullDisplay = typeof keystone.fullDisplay === "boolean" ? keystone.fullDisplay :
                                                                                keystone.style === "long";
-        root.keystonePosition = normalizedEdgePosition(keystone.position);
         root.keystoneCapsLockOsd = typeof keystone.capsLockOsd === "boolean" ? keystone.capsLockOsd : true;
         root.keystoneNumLockOsd = typeof keystone.numLockOsd === "boolean" ? keystone.numLockOsd : true;
         root.keystoneFullShowValues = typeof keystone.longShowValues === "boolean" ? keystone.longShowValues :
@@ -1949,6 +1915,12 @@ Singleton {
         root.barLeadingComponents = barLayout.leading;
         root.barTrailingComponents = barLayout.trailing;
         root.quickSettingsComponents = root.normalizedQuickSettingsComponents(bar.quickSettingsComponents);
+        const enabledBarOrder = barLayout.leading.concat("divider", barLayout.trailing);
+        root.barComponentOrder = root.restoredComponentOrder(enabledBarOrder, bar.barComponentOrder,
+                                                             root.barComponentIds);
+        root.quickSettingsComponentOrder = root.restoredComponentOrder(root.quickSettingsComponents,
+                                                                       bar.quickSettingsComponentOrder,
+                                                                       root.quickSettingsComponentIds);
         root.keepSidebarsLoaded = sidebar.keepLoaded === undefined ? true : !!sidebar.keepLoaded;
         root.dashboardSidebarSide = SidebarPolicy.normalizeSide(sidebar.dashboardSide, "left");
         root.hotCornerActions = root.normalizedHotCornerActions(parsed.hotCorners);
@@ -1982,13 +1954,10 @@ Singleton {
                 === undefined || theme.fonts === undefined;
     }
 
-    function needsEdgePositionMigration(parsed) {
+    function needsBarPositionMigration(parsed) {
         const bar = parsed && parsed.bar;
-        const keystone = parsed && parsed.keystone;
         return !bar || typeof bar !== "object" || Array.isArray(bar) || bar.position
-                !== root.normalizedEdgePosition(bar.position) || !keystone || typeof keystone !== "object"
-                || Array.isArray(keystone) || keystone.position !== root.normalizedEdgePosition(
-                    keystone.position);
+                !== root.normalizedEdgePosition(bar.position);
     }
 
     function commitPalette(scope, source) {
@@ -2097,7 +2066,7 @@ Singleton {
             try {
                 parsed = JSON.parse(configFile.text().trim() || "{}");
                 shouldRepair = root.needsWallpaperMigration(parsed) || root.needsEffectsMigration(parsed)
-                        || root.needsThemeMigration(parsed) || root.needsEdgePositionMigration(parsed)
+                        || root.needsThemeMigration(parsed) || root.needsBarPositionMigration(parsed)
                         || root.needsScrollingMigration(parsed);
                 root.loadFromObject(parsed);
                 shouldRepair = shouldRepair || JSON.stringify(parsed.wallpaper || {}) !== JSON.stringify(

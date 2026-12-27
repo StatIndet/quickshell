@@ -5,6 +5,7 @@ import QtQuick
 Singleton {
     id: root
 
+    readonly property date minuteDate: clock.date
     property double now: Date.now()
     readonly property string day: {
         Qt.formatDateTime(clock.date, "d");
@@ -35,5 +36,4 @@ Singleton {
         repeat: true
         onTriggered: root.refreshNow()
     }
-
 }

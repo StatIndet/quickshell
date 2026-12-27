@@ -52,7 +52,7 @@ hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("qs -c clavis ipc call keystone hub
 | Mod+N | 侧栏消息页 | sidebar toggle dashboard |
 | Mod+A | 侧栏设置页 | sidebar toggle quicksettings |
 | Mod+Ctrl+Comma | 设置中心 | control-center toggle general |
-| Mod+Shift+W | Keystone 主面板 | keystone hub |
+| Mod+Shift+W | 灵动岛主面板 | keystone hub |
 | Mod+Shift+T | 工具面板 | keystone tools |
 | Alt+Shift+L | 锁屏 | lock open |
 

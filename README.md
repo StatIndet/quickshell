@@ -19,6 +19,8 @@ A desktop shell for [Hyprland](https://hypr.land), built with [Quickshell](https
   </tr>
 </table>
 
+See [Custom HTTP lyrics](docs/lyrics-providers.md) for direct URLs and JSON provider files.
+
 ## Acknowledgements
 
 Clavis takes inspiration from and integrates ideas or components from projects including:

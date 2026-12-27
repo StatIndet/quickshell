@@ -171,106 +171,28 @@ StyledFlickable {
             }
             supportingText: qsTr("Drag components to reorder them or move them to the other side.")
 
-            SettingsRow {
-                id: leadingFieldRow
+            BarComponentList {
                 Layout.fillWidth: true
+                viewport: root
                 title: root.horizontalBar ? qsTr("Left") : qsTr("Top")
-
-                trailing: SortableMultiSelectField {
-                    id: leadingField
-
-                    Layout.minimumWidth: 0
-                    Layout.preferredWidth: Math.max(0, leadingFieldRow.width - 96 - 3 * Metrics.spacingS)
-                    values: PersonalizationConfig.barLeadingComponents
-                    options: PersonalizationConfig.barComponentOptions
-                    zone: "leading"
-                    dragCoordinator: dragCoordinator
-                    onToggled: componentId => {
-                        return PersonalizationConfig.toggleBarComponent(componentId, zone);
-                    }
-                    onRemoved: componentId => {
-                        return PersonalizationConfig.removeBarComponent(componentId);
-                    }
-                }
+                dividerTitle: root.horizontalBar ? qsTr("Right") : qsTr("Bottom")
+                options: PersonalizationConfig.barComponentOptions
+                order: PersonalizationConfig.barComponentOrder
+                enabledIds: PersonalizationConfig.barLeadingComponents.concat(
+                                PersonalizationConfig.barTrailingComponents)
+                onEdited: (newOrder, activeIds) => PersonalizationConfig.setBarLayout(newOrder, activeIds)
             }
 
-            SettingsRow {
-                id: trailingFieldRow
+            BarComponentList {
                 Layout.fillWidth: true
-                title: root.horizontalBar ? qsTr("Right") : qsTr("Bottom")
-
-                trailing: SortableMultiSelectField {
-                    id: trailingField
-
-                    Layout.minimumWidth: 0
-                    Layout.preferredWidth: Math.max(0, trailingFieldRow.width - 96 - 3 * Metrics.spacingS)
-                    values: PersonalizationConfig.barTrailingComponents
-                    options: PersonalizationConfig.barComponentOptions
-                    zone: "trailing"
-                    dragCoordinator: dragCoordinator
-                    onToggled: componentId => {
-                        return PersonalizationConfig.toggleBarComponent(componentId, zone);
-                    }
-                    onRemoved: componentId => {
-                        return PersonalizationConfig.removeBarComponent(componentId);
-                    }
-                }
+                viewport: root
+                title: qsTr("Settings widgets")
+                options: PersonalizationConfig.quickSettingsComponentOptions
+                order: PersonalizationConfig.quickSettingsComponentOrder
+                enabledIds: PersonalizationConfig.quickSettingsComponents
+                onEdited: (newOrder, activeIds) => PersonalizationConfig.setQuickSettingsLayout(newOrder,
+                                                                                                activeIds)
             }
-
-            ColumnLayout {
-                Layout.fillWidth: true
-                Layout.leftMargin: Metrics.spacingS
-                Layout.rightMargin: Metrics.spacingS
-                spacing: Metrics.spacingS
-
-                Text {
-                    Layout.fillWidth: true
-                    text: qsTr("Settings widgets")
-                    color: Appearance.colors.colOnSurface
-                    font.family: Fonts.ui
-                    font.pixelSize: Typography.bodyLarge.pixelSize
-                    font.weight: Font.Medium
-                    elide: Text.ElideRight
-                }
-
-                SortableMultiSelectField {
-                    id: quickSettingsField
-
-                    Layout.fillWidth: true
-                    values: PersonalizationConfig.quickSettingsComponents
-                    options: PersonalizationConfig.quickSettingsComponentOptions
-                    zone: "quickSettings"
-                    dragCoordinator: quickSettingsDragCoordinator
-                    onToggled: componentId => {
-                        return PersonalizationConfig.toggleQuickSettingsComponent(componentId);
-                    }
-                    onRemoved: componentId => {
-                        return PersonalizationConfig.removeQuickSettingsComponent(componentId);
-                    }
-                }
-            }
-        }
-    }
-
-    BarLayoutDragCoordinator {
-        id: dragCoordinator
-
-        anchors.fill: parent
-        z: 1000
-        fields: [leadingField, trailingField]
-        onDropped: (componentId, targetZone, targetIndex) => {
-            return PersonalizationConfig.moveBarComponent(componentId, targetZone, targetIndex);
-        }
-    }
-
-    BarLayoutDragCoordinator {
-        id: quickSettingsDragCoordinator
-
-        anchors.fill: parent
-        z: 1001
-        fields: [quickSettingsField]
-        onDropped: (componentId, targetZone, targetIndex) => {
-            return PersonalizationConfig.moveQuickSettingsComponent(componentId, targetIndex);
         }
     }
 }

@@ -79,7 +79,7 @@ Item {
         anchors.top: parent.top
         visible: root.currentSection !== "overview"
         title: SpotlightCatalog.title("keystone." + root.currentSection)
-        backAccessibleName: qsTr("Back to Keystone settings")
+        backAccessibleName: qsTr("Back to Dynamic Island settings")
         z: 2
         onBackRequested: root.showOverview()
     }
@@ -107,16 +107,16 @@ Item {
                     id: searchAnchor0
                     target: searchSection0
                     declaration:
-                        '{"id":"keystone.section.keystone-style","route":"keystone","title":"Keystone style","context":"KeystonePage","icon":"toggle_off","aliases":[]}'
+                        '{"id":"keystone.section.keystone-style","route":"keystone","title":"Dynamic Island style","context":"KeystonePage","icon":"toggle_off","aliases":[]}'
                 }
                 iconName: "toggle_off"
 
                 SettingsRow {
                     Layout.fillWidth: true
-                    title: qsTr("Show Keystone")
+                    title: qsTr("Show Dynamic Island")
                     trailing: StyledSwitch {
                         checked: PersonalizationConfig.keystoneEnabled
-                        Accessible.name: qsTr("Show Keystone")
+                        Accessible.name: qsTr("Show Dynamic Island")
                         onToggled: PersonalizationConfig.setValue("keystoneEnabled", checked)
                     }
                 }
@@ -135,7 +135,7 @@ Item {
                     title: qsTr("Style")
                     options: PersonalizationConfig.keystoneStyles
                     value: PersonalizationConfig.keystoneStyle
-                    placeholder: qsTr("Choose Keystone style")
+                    placeholder: qsTr("Choose Dynamic Island style")
                     onAccepted: value => {
                         return PersonalizationConfig.setKeystoneStyle(value);
                     }
@@ -148,18 +148,6 @@ Item {
                         checked: PersonalizationConfig.keystoneFullDisplay
                         Accessible.name: qsTr("Full display")
                         onToggled: PersonalizationConfig.setValue("keystoneFullDisplay", checked)
-                    }
-                }
-
-                SettingsRow {
-                    Layout.fillWidth: true
-                    title: qsTr("Screen edge")
-
-                    trailing: EdgePositionSelector {
-                        position: PersonalizationConfig.keystonePosition
-                        onPositionSelected: position => {
-                            return PersonalizationConfig.setKeystonePosition(position);
-                        }
                     }
                 }
             }
@@ -177,7 +165,7 @@ Item {
                 }
 
                 GeneralSliderSetting {
-                    title: qsTr("Edge spacing")
+                    title: qsTr("Top spacing")
                     value: PersonalizationConfig.keystoneStyle === "pill"
                            ? PersonalizationConfig.keystoneEdgeSpacing : 0
                     from: PersonalizationConfig.keystoneDimensionLimits.edgeSpacing[1]
@@ -340,6 +328,17 @@ Item {
                 }
             }
 
+            LyricsSettings {
+                id: lyricsSection
+                title: lyricsSearchAnchor.title
+                SettingsSearchAnchor {
+                    id: lyricsSearchAnchor
+                    target: lyricsSection
+                    declaration:
+                        '{"id":"keystone.section.lyrics","route":"keystone","title":"Lyrics","context":"KeystonePage","icon":"lyrics","aliases":["HTTP","LRC","YRC","TTML"]}'
+                }
+            }
+
             KeystoneSection {
                 visible: PersonalizationConfig.keystoneFullDisplay
                 title: qsTr("Status items")
@@ -368,8 +367,7 @@ Item {
                 SettingsRow {
                     id: fullLeadingFieldRow
                     Layout.fillWidth: true
-                    title: PersonalizationConfig.keystonePosition === "top"
-                           || PersonalizationConfig.keystonePosition === "bottom" ? qsTr("Left") : qsTr("Top")
+                    title: qsTr("Left")
                     trailing: SortableMultiSelectField {
                         id: fullLeadingField
                         Layout.minimumWidth: 0
@@ -387,9 +385,7 @@ Item {
                 SettingsRow {
                     id: fullTrailingFieldRow
                     Layout.fillWidth: true
-                    title: PersonalizationConfig.keystonePosition === "top"
-                           || PersonalizationConfig.keystonePosition === "bottom" ? qsTr("Right") : qsTr(
-                                                                                        "Bottom")
+                    title: qsTr("Right")
                     trailing: SortableMultiSelectField {
                         id: fullTrailingField
                         Layout.minimumWidth: 0
@@ -445,7 +441,7 @@ Item {
                     id: searchAnchor2
                     target: searchSection2
                     declaration:
-                        '{"id":"keystone.section.horizontal-clock","route":"keystone","title":"Horizontal clock","context":"KeystonePage","icon":"toggle_off","aliases":[]}'
+                        '{"id":"keystone.section.horizontal-clock","route":"keystone","title":"Clock","context":"KeystonePage","icon":"toggle_off","aliases":[]}'
                 }
                 iconName: "schedule"
 
@@ -479,7 +475,7 @@ Item {
                 SettingsActionRow {
                     Layout.fillWidth: true
                     iconName: "tune"
-                    text: qsTr("Horizontal clock style")
+                    text: qsTr("Clock style")
                     description: qsTr("Font and colors")
                     trailingIconName: "chevron_right"
                     onClicked: root.openSection("horizontal-clock")

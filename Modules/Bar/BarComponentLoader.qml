@@ -1,4 +1,7 @@
+pragma ComponentBehavior: Bound
+
 import QtQuick
+import qs.Common
 import qs.Services
 import QtQuick.Layouts
 import qs.Modules.Bar.Workspaces
@@ -30,6 +33,12 @@ Loader {
             return trayComponent;
         case "quickSettings":
             return quickSettingsComponent;
+        case "cpu":
+        case "gpu":
+            return usageComponent;
+        case "date":
+        case "time":
+            return clockComponent;
         default:
             return null;
         }
@@ -88,6 +97,40 @@ Loader {
         QuickSettings {
             screen: root.screen
             vertical: root.vertical
+        }
+    }
+
+    Component {
+        id: usageComponent
+
+        BarUsageIndicator {
+            vertical: root.vertical
+            label: root.componentId === "cpu" ? PersonalizationConfig.cpuLabel :
+                                                PersonalizationConfig.gpuLabel
+            percent: root.componentId === "cpu" ? BarUsage.cpu : BarUsage.gpu
+        }
+    }
+
+    Component {
+        id: clockComponent
+
+        Item {
+            implicitWidth: root.vertical ? label.implicitHeight : label.implicitWidth
+            implicitHeight: root.vertical ? label.implicitWidth : label.implicitHeight
+
+            Text {
+                id: label
+
+                anchors.centerIn: parent
+                text: root.componentId === "date" ? Time.minuteDate.toLocaleDateString(Qt.locale("en_US"),
+                                                                                       "ddd d MMM") :
+                                                    UiPreferences.shortTime(Time.minuteDate)
+                color: BarColors.foreground
+                font.family: Fonts.ui
+                font.pixelSize: Typography.bodyLarge.pixelSize
+                font.weight: Font.Medium
+                rotation: !root.vertical ? 0 : root.axis.edge === "left" ? -90 : 90
+            }
         }
     }
 }

@@ -78,12 +78,6 @@ Variants {
         id: keystoneWindow
 
         required property var modelData
-        readonly property string edge: PersonalizationConfig.keystonePosition
-        readonly property bool horizontalEdge: edge === "top" || edge === "bottom"
-        readonly property bool topEdge: edge === "top"
-        readonly property bool bottomEdge: edge === "bottom"
-        readonly property bool leftEdge: edge === "left"
-        readonly property bool rightEdge: edge === "right"
         readonly property bool sidebarHasPriority: WidgetState.sidebarHasPriority(screen ? screen.name : "")
         property int edgeCurveAlong: styleSurface.showAttachedEdgeCurves ? 8 : 0
         property int edgeCurveDepth: styleSurface.showAttachedEdgeCurves ? 14 : 0
@@ -148,7 +142,7 @@ Variants {
                                      ? WlrKeyboardFocus.OnDemand : WlrKeyboardFocus.None
 
         // The interactive surface spans the screen for expansion and animations.
-        // Reserve only the resting island thickness on a separately edge-anchored
+        // Reserve only the resting island thickness on a separate top-anchored
         // surface, so opening content never resizes the desktop's work area.
         PanelWindow {
             visible: !PersonalizationConfig.keystoneOverlay
@@ -158,11 +152,9 @@ Variants {
                                                                + styleSurface.edgeMargin + (
                                                                    styleSurface.fullDisplay && fullFrame.item
                                                                    ? fullFrame.item.thickness :
-                                                                     keystoneWindow.horizontalEdge
-                                                                     ? horizontalLayout.collapsedHeight :
-                                                                       verticalLayout.collapsedWidth))
-            implicitWidth: keystoneWindow.horizontalEdge ? 1 : reservedThickness
-            implicitHeight: keystoneWindow.horizontalEdge ? reservedThickness : 1
+                                                                     horizontalLayout.collapsedHeight))
+            implicitWidth: 1
+            implicitHeight: reservedThickness
             color: "transparent"
             exclusiveZone: reservedThickness
             WlrLayershell.layer: WlrLayer.Top
@@ -170,10 +162,9 @@ Variants {
             WlrLayershell.exclusionMode: ExclusionMode.Normal
             WlrLayershell.keyboardFocus: WlrKeyboardFocus.None
             anchors {
-                top: !keystoneWindow.bottomEdge
-                bottom: !keystoneWindow.topEdge
-                left: !keystoneWindow.rightEdge
-                right: !keystoneWindow.leftEdge
+                top: true
+                left: true
+                right: true
             }
             mask: Region {}
         }
@@ -217,7 +208,7 @@ Variants {
         }
 
         // ============================================================
-        // 【视觉 Keystone bangs 本体】
+        // 灵动岛主体
         // ============================================================
         Item {
             id: maskContainer
@@ -250,7 +241,6 @@ Variants {
                             id: shadowLeftTopCurve
 
                             visible: styleSurface.showAttachedEdgeCurves
-                            edge: keystoneWindow.edge
                             after: false
                             along: keystoneWindow.edgeCurveAlong
                             depth: keystoneWindow.edgeCurveDepth
@@ -258,16 +248,8 @@ Variants {
                             edgeControl: keystoneWindow.edgeCurveOuterControl
                             fillColor: "black"
 
-                            anchors {
-                                right: keystoneWindow.horizontalEdge ? rootShadow.left :
-                                                                       keystoneWindow.rightEdge
-                                                                       ? rootShadow.right : undefined
-                                left: keystoneWindow.leftEdge ? rootShadow.left : undefined
-                                bottom: !keystoneWindow.horizontalEdge ? rootShadow.top :
-                                                                         keystoneWindow.bottomEdge
-                                                                         ? rootShadow.bottom : undefined
-                                top: keystoneWindow.topEdge ? rootShadow.top : undefined
-                            }
+                            anchors.right: rootShadow.left
+                            anchors.top: rootShadow.top
                         }
 
                         Item {
@@ -275,61 +257,8 @@ Variants {
 
                             width: root.width
                             height: root.height
-                            state: keystoneWindow.edge
-                            states: [
-                                State {
-                                    name: "top"
-
-                                    AnchorChanges {
-                                        target: rootShadow
-                                        anchors.top: shadowSource.top
-                                        anchors.bottom: undefined
-                                        anchors.left: undefined
-                                        anchors.right: undefined
-                                        anchors.horizontalCenter: shadowSource.horizontalCenter
-                                        anchors.verticalCenter: undefined
-                                    }
-                                },
-                                State {
-                                    name: "bottom"
-
-                                    AnchorChanges {
-                                        target: rootShadow
-                                        anchors.top: undefined
-                                        anchors.bottom: shadowSource.bottom
-                                        anchors.left: undefined
-                                        anchors.right: undefined
-                                        anchors.horizontalCenter: shadowSource.horizontalCenter
-                                        anchors.verticalCenter: undefined
-                                    }
-                                },
-                                State {
-                                    name: "left"
-
-                                    AnchorChanges {
-                                        target: rootShadow
-                                        anchors.top: undefined
-                                        anchors.bottom: undefined
-                                        anchors.left: shadowSource.left
-                                        anchors.right: undefined
-                                        anchors.horizontalCenter: undefined
-                                        anchors.verticalCenter: shadowSource.verticalCenter
-                                    }
-                                },
-                                State {
-                                    name: "right"
-
-                                    AnchorChanges {
-                                        target: rootShadow
-                                        anchors.top: undefined
-                                        anchors.bottom: undefined
-                                        anchors.left: undefined
-                                        anchors.right: shadowSource.right
-                                        anchors.horizontalCenter: undefined
-                                        anchors.verticalCenter: shadowSource.verticalCenter
-                                    }
-                                }
-                            ]
+                            anchors.top: shadowSource.top
+                            anchors.horizontalCenter: shadowSource.horizontalCenter
 
                             SurfaceShape {
                                 surfaceColor: "black"
@@ -344,7 +273,6 @@ Variants {
                             id: shadowRightTopCurve
 
                             visible: styleSurface.showAttachedEdgeCurves
-                            edge: keystoneWindow.edge
                             after: true
                             along: keystoneWindow.edgeCurveAlong
                             depth: keystoneWindow.edgeCurveDepth
@@ -352,16 +280,8 @@ Variants {
                             edgeControl: keystoneWindow.edgeCurveOuterControl
                             fillColor: "black"
 
-                            anchors {
-                                left: keystoneWindow.leftEdge ? rootShadow.left : (
-                                                                    keystoneWindow.horizontalEdge
-                                                                    ? rootShadow.right : undefined)
-                                right: keystoneWindow.rightEdge ? rootShadow.right : undefined
-                                top: keystoneWindow.topEdge ? rootShadow.top : (
-                                                                  !keystoneWindow.horizontalEdge
-                                                                  ? rootShadow.bottom : undefined)
-                                bottom: keystoneWindow.bottomEdge ? rootShadow.bottom : undefined
-                            }
+                            anchors.left: rootShadow.right
+                            anchors.top: rootShadow.top
                         }
                     }
                     // Keep the Canvas paintable without showing its black shadow source.
@@ -377,8 +297,7 @@ Variants {
 
                         anchors.fill: shadowSource
                         source: shadowTexture
-                        horizontalOffset: keystoneWindow.leftEdge ? 6 : keystoneWindow.rightEdge ? -6 : 0
-                        verticalOffset: keystoneWindow.topEdge ? 6 : keystoneWindow.bottomEdge ? -6 : 0
+                        verticalOffset: 6
                         radius: 20
                         samples: 32
                         color: "#80000000"
@@ -390,7 +309,6 @@ Variants {
                         z: 1
 
                         visible: styleSurface.showAttachedEdgeCurves
-                        edge: keystoneWindow.edge
                         after: false
                         along: keystoneWindow.edgeCurveAlong
                         depth: keystoneWindow.edgeCurveDepth
@@ -398,17 +316,8 @@ Variants {
                         edgeControl: keystoneWindow.edgeCurveOuterControl
                         fillColor: backgroundVisual.surfaceColor
 
-                        anchors {
-                            right: keystoneWindow.horizontalEdge ? rootSurface.left :
-                                                                   keystoneWindow.rightEdge
-                                                                   ? rootSurface.right : undefined
-
-                            left: keystoneWindow.leftEdge ? rootSurface.left : undefined
-                            bottom: !keystoneWindow.horizontalEdge ? rootSurface.top :
-                                                                     keystoneWindow.bottomEdge
-                                                                     ? rootSurface.bottom : undefined
-                            top: keystoneWindow.topEdge ? rootSurface.top : undefined
-                        }
+                        anchors.right: rootSurface.left
+                        anchors.top: rootSurface.top
 
                         Connections {
                             function onColorChanged() {
@@ -428,18 +337,10 @@ Variants {
                         width: root.width
                         height: root.height
                         surfaceColor: backgroundVisual.surfaceColor
-                        topLeftRadius: styleSurface.detached || root.isMediaMode || (!keystoneWindow.topEdge
-                                                                                     && !keystoneWindow.leftEdge)
-                                       ? root.radius : 0
-                        topRightRadius: styleSurface.detached || root.isMediaMode || (!keystoneWindow.topEdge
-                                                                                      && !keystoneWindow.rightEdge)
-                                        ? root.radius : 0
-                        bottomRightRadius: styleSurface.detached || root.isMediaMode || (
-                                               !keystoneWindow.bottomEdge && !keystoneWindow.rightEdge)
-                                           ? root.radius : 0
-                        bottomLeftRadius: styleSurface.detached || root.isMediaMode || (
-                                              !keystoneWindow.bottomEdge && !keystoneWindow.leftEdge)
-                                          ? root.radius : 0
+                        topLeftRadius: styleSurface.detached || root.isMediaMode ? root.radius : 0
+                        topRightRadius: topLeftRadius
+                        bottomRightRadius: root.radius
+                        bottomLeftRadius: root.radius
                     }
                     AttachedEdgeCurve {
                         id: rightTopCurve
@@ -447,7 +348,6 @@ Variants {
                         z: 1
 
                         visible: styleSurface.showAttachedEdgeCurves
-                        edge: keystoneWindow.edge
                         after: true
                         along: keystoneWindow.edgeCurveAlong
                         depth: keystoneWindow.edgeCurveDepth
@@ -455,16 +355,8 @@ Variants {
                         edgeControl: keystoneWindow.edgeCurveOuterControl
                         fillColor: backgroundVisual.surfaceColor
 
-                        anchors {
-                            left: keystoneWindow.leftEdge ? rootSurface.left : (keystoneWindow.horizontalEdge
-                                                                                ? rootSurface.right :
-                                                                                  undefined)
-
-                            right: keystoneWindow.rightEdge ? rootSurface.right : undefined
-                            top: keystoneWindow.topEdge ? rootSurface.top : (!keystoneWindow.horizontalEdge
-                                                                             ? rootSurface.bottom : undefined)
-                            bottom: keystoneWindow.bottomEdge ? rootSurface.bottom : undefined
-                        }
+                        anchors.left: rootSurface.right
+                        anchors.top: rootSurface.top
 
                         Connections {
                             function onColorChanged() {
@@ -477,71 +369,12 @@ Variants {
                 }
             }
 
-            anchors.topMargin: keystoneWindow.topEdge ? styleSurface.edgeMargin : 0
-            anchors.bottomMargin: keystoneWindow.bottomEdge ? styleSurface.edgeMargin : 0
-            anchors.leftMargin: keystoneWindow.leftEdge ? styleSurface.edgeMargin : 0
-            anchors.rightMargin: keystoneWindow.rightEdge ? styleSurface.edgeMargin : 0
-            width: styleSurface.fullDisplay && fullFrame.item ? fullFrame.item.implicitWidth : root.width + (
-                                                                    keystoneWindow.horizontalEdge
-                                                                    ? keystoneWindow.edgeCurveAlong * 2 : 0)
+            anchors.top: keystoneWindow.contentItem.top
+            anchors.horizontalCenter: keystoneWindow.contentItem.horizontalCenter
+            anchors.topMargin: styleSurface.edgeMargin
+            width: styleSurface.fullDisplay && fullFrame.item ? fullFrame.item.implicitWidth : root.width + keystoneWindow.edgeCurveAlong
+                                                                * 2
             height: styleSurface.fullDisplay && fullFrame.item ? fullFrame.item.implicitHeight : root.height
-                                                                 + (!keystoneWindow.horizontalEdge
-                                                                    ? keystoneWindow.edgeCurveAlong * 2 : 0)
-            state: keystoneWindow.edge
-            states: [
-                State {
-                    name: "top"
-
-                    AnchorChanges {
-                        target: maskContainer
-                        anchors.top: keystoneWindow.contentItem.top
-                        anchors.bottom: undefined
-                        anchors.left: undefined
-                        anchors.right: undefined
-                        anchors.horizontalCenter: keystoneWindow.contentItem.horizontalCenter
-                        anchors.verticalCenter: undefined
-                    }
-                },
-                State {
-                    name: "bottom"
-
-                    AnchorChanges {
-                        target: maskContainer
-                        anchors.top: undefined
-                        anchors.bottom: keystoneWindow.contentItem.bottom
-                        anchors.left: undefined
-                        anchors.right: undefined
-                        anchors.horizontalCenter: keystoneWindow.contentItem.horizontalCenter
-                        anchors.verticalCenter: undefined
-                    }
-                },
-                State {
-                    name: "left"
-
-                    AnchorChanges {
-                        target: maskContainer
-                        anchors.top: undefined
-                        anchors.bottom: undefined
-                        anchors.left: keystoneWindow.contentItem.left
-                        anchors.right: undefined
-                        anchors.horizontalCenter: undefined
-                        anchors.verticalCenter: keystoneWindow.contentItem.verticalCenter
-                    }
-                },
-                State {
-                    name: "right"
-
-                    AnchorChanges {
-                        target: maskContainer
-                        anchors.top: undefined
-                        anchors.bottom: undefined
-                        anchors.left: undefined
-                        anchors.right: keystoneWindow.contentItem.right
-                        anchors.horizontalCenter: undefined
-                        anchors.verticalCenter: keystoneWindow.contentItem.verticalCenter
-                    }
-                }
-            ]
 
             Loader {
                 id: fullFrame
@@ -552,7 +385,6 @@ Variants {
                     compactLength: clockContent.restingLength
                     expandedRadius: mediaWidget.visible ? 44 : 24
                     screen: keystoneWindow.screen
-                    edge: keystoneWindow.edge
                     expanded: !root.isCollapsedMode
                     targetWidth: root.targetW
                     targetHeight: root.targetH
@@ -749,26 +581,22 @@ Variants {
                                                                   && mediaWidget.coverColors
                                                                   ? mediaWidget.surfaceColor :
                                                                     Appearance.colors.colLayer0)
-                readonly property QtObject activeLayout: keystoneWindow.horizontalEdge ? horizontalLayout :
-                                                                                         verticalLayout
                 readonly property real recordingVisualWidth: styleSurface.splitRecording
                                                              && pillRecordingPresenter.item
                                                              ? pillRecordingPresenter.item.implicitWidth :
-                                                               activeLayout.attachedRecordingWidth
+                                                               horizontalLayout.attachedRecordingWidth
                 readonly property real recordingVisualHeight: styleSurface.splitRecording
                                                               && pillRecordingPresenter.item
                                                               ? pillRecordingPresenter.item.implicitHeight :
-                                                                activeLayout.attachedRecordingHeight
+                                                                horizontalLayout.attachedRecordingHeight
                 readonly property bool useRecordingBlurRegions: styleSurface.splitRecording
                                                                 && root.recordingPresentationActive
                                                                 && pillRecordingPresenter.item !== null
                 readonly property var recordingBlurBackgroundItems: useRecordingBlurRegions
                                                                     ? pillRecordingPresenter.item.blurBackgroundItems :
                                                                       []
-                property real targetW: isVolumeMode && keyboardOsd ? (keystoneWindow.horizontalEdge ? 260 :
-                                                                                                      112) : activeLayout.targetWidth
-                property real targetH: isVolumeMode && keyboardOsd ? (keystoneWindow.horizontalEdge ? 64 :
-                                                                                                      144) : activeLayout.targetHeight
+                property real targetW: isVolumeMode && keyboardOsd ? 260 : horizontalLayout.targetWidth
+                property real targetH: isVolumeMode && keyboardOsd ? 64 : horizontalLayout.targetHeight
                 // The resting detached island has semicircular ends at every thickness.
                 property real targetR: styleSurface.detached && isCollapsedMode ? Math.min(targetW, targetH)
                                                                                   / 2 : isMediaMode ? 44 :
@@ -880,7 +708,6 @@ Variants {
                     WidgetState.closeAllPopups();
                     event.accepted = true;
                 }
-                state: keystoneWindow.edge
                 clip: true
                 z: 100
                 width: styleSurface.fullDisplay && fullFrame.item ? fullFrame.item.childWidth : targetW
@@ -888,14 +715,9 @@ Variants {
                 opacity: styleSurface.fullDisplay ? (fullFrame.item ? fullFrame.item.contentOpacity : 0) : 1
                 visible: !styleSurface.fullDisplay || (!!fullFrame.item && fullFrame.item.progress > 0)
                 enabled: !styleSurface.fullDisplay || (!!fullFrame.item && fullFrame.item.progress > 0.02)
-                anchors.topMargin: styleSurface.fullDisplay && keystoneWindow.topEdge && fullFrame.item
-                                   ? fullFrame.item.childOffset : 0
-                anchors.bottomMargin: styleSurface.fullDisplay && keystoneWindow.bottomEdge && fullFrame.item
-                                      ? fullFrame.item.childOffset : 0
-                anchors.leftMargin: styleSurface.fullDisplay && keystoneWindow.leftEdge && fullFrame.item
-                                    ? fullFrame.item.childOffset : 0
-                anchors.rightMargin: styleSurface.fullDisplay && keystoneWindow.rightEdge && fullFrame.item
-                                     ? fullFrame.item.childOffset : 0
+                anchors.top: maskContainer.top
+                anchors.horizontalCenter: maskContainer.horizontalCenter
+                anchors.topMargin: styleSurface.fullDisplay && fullFrame.item ? fullFrame.item.childOffset : 0
                 onAudioSessionActiveChanged: {
                     if (root.audioSessionActive) {
                         if (styleSurface.fullDisplay) {
@@ -1020,7 +842,7 @@ Variants {
                         wBezier = KeystoneMotion.hoverBezier;
                         return;
                     }
-                    if (targetW === root.activeLayout.audioWidth && root.audioGeometryActive) {
+                    if (targetW === horizontalLayout.audioWidth && root.audioGeometryActive) {
                         wDuration = KeystoneMotion.audioExpandDuration;
                         wBezier = KeystoneMotion.hoverBezier;
                         return;
@@ -1041,7 +863,7 @@ Variants {
                         hBezier = KeystoneMotion.hoverBezier;
                         return;
                     }
-                    if (targetH === root.activeLayout.audioHeight && root.audioGeometryActive) {
+                    if (targetH === horizontalLayout.audioHeight && root.audioGeometryActive) {
                         hDuration = KeystoneMotion.audioExpandDuration;
                         hBezier = KeystoneMotion.hoverBezier;
                         return;
@@ -1065,90 +887,8 @@ Variants {
                         rBezier = KeystoneMotion.radiusBezier;
                     }
                 }
-                states: [
-                    State {
-                        name: "top"
-
-                        AnchorChanges {
-                            target: root
-                            anchors.top: maskContainer.top
-                            anchors.bottom: undefined
-                            anchors.left: undefined
-                            anchors.right: undefined
-                            anchors.horizontalCenter: maskContainer.horizontalCenter
-                            anchors.verticalCenter: undefined
-                        }
-                    },
-                    State {
-                        name: "bottom"
-
-                        AnchorChanges {
-                            target: root
-                            anchors.top: undefined
-                            anchors.bottom: maskContainer.bottom
-                            anchors.left: undefined
-                            anchors.right: undefined
-                            anchors.horizontalCenter: maskContainer.horizontalCenter
-                            anchors.verticalCenter: undefined
-                        }
-                    },
-                    State {
-                        name: "left"
-
-                        AnchorChanges {
-                            target: root
-                            anchors.top: undefined
-                            anchors.bottom: undefined
-                            anchors.left: maskContainer.left
-                            anchors.right: undefined
-                            anchors.horizontalCenter: undefined
-                            anchors.verticalCenter: maskContainer.verticalCenter
-                        }
-                    },
-                    State {
-                        name: "right"
-
-                        AnchorChanges {
-                            target: root
-                            anchors.top: undefined
-                            anchors.bottom: undefined
-                            anchors.left: undefined
-                            anchors.right: maskContainer.right
-                            anchors.horizontalCenter: undefined
-                            anchors.verticalCenter: maskContainer.verticalCenter
-                        }
-                    }
-                ]
-
                 HorizontalKeystoneLayout {
                     id: horizontalLayout
-                    clockLength: clockContent.restingLength
-
-                    recordingActive: root.recordingPresentationActive
-                    audioActive: root.audioGeometryActive
-                    toolsActive: root.isToolsMode
-                    hubActive: root.isHubMode
-                    lyricsActive: root.isLyricsMode
-                    expandedActive: root.expanded
-                    expandedWidth: mediaWidget.panelWidth
-                    expandedHeight: mediaWidget.panelHeight
-                    volumeActive: root.isVolumeMode
-                    notificationsActive: root.isNotifMode
-                    collapsedHovered: root.isCollapsedHovered
-                    recordingWidth: root.recordingVisualWidth
-                    recordingHeight: root.recordingVisualHeight
-                    toolsWidth: toolsWidget.implicitWidth
-                    toolsHeight: toolsWidget.implicitHeight
-                    hubWidth: hub.implicitWidth
-                    hubHeight: hub.implicitHeight
-                    lyricsWidth: lyricsWidget.implicitWidth
-                    lyricsHeight: lyricsWidget.implicitHeight
-                    notificationsWidth: root.notifW
-                    notificationsHeight: root.notifH
-                }
-
-                VerticalKeystoneLayout {
-                    id: verticalLayout
                     clockLength: clockContent.restingLength
 
                     recordingActive: root.recordingPresentationActive
@@ -1470,14 +1210,7 @@ Variants {
                     transform: Translate {
                         id: contentParallax
 
-                        x: styleSurface.fullDisplay && fullFrame.item ? (keystoneWindow.leftEdge ? -1 :
-                                                                                                   keystoneWindow.rightEdge
-                                                                                                   ? 1 : 0)
-                                                                        * fullFrame.item.contentOffset : 0
-                        y: styleSurface.fullDisplay && fullFrame.item ? (keystoneWindow.topEdge ? -1 :
-                                                                                                  keystoneWindow.bottomEdge
-                                                                                                  ? 1 : 0)
-                                                                        * fullFrame.item.contentOffset : 0
+                        y: styleSurface.fullDisplay && fullFrame.item ? -fullFrame.item.contentOffset : 0
                     }
                     enabled: !styleSurface.fullDisplay || root.opacity > 0.1
                     anchors.top: parent.top
@@ -1488,9 +1221,8 @@ Variants {
                     KeyboardLockIndicator {
                         anchors.top: parent.top
                         anchors.horizontalCenter: parent.horizontalCenter
-                        width: keystoneWindow.horizontalEdge ? 260 : 112
-                        height: keystoneWindow.horizontalEdge ? 64 : 144
-                        vertical: !keystoneWindow.horizontalEdge
+                        width: 260
+                        height: 64
                         capsLock: root.sliderMode === "capslock"
                         lockEnabled: root.lockEnabled
                         visible: root.isVolumeMode && root.keyboardOsd
@@ -1501,9 +1233,8 @@ Variants {
 
                         anchors.top: parent.top
                         anchors.horizontalCenter: parent.horizontalCenter
-                        width: root.activeLayout.volumeWidth
-                        height: root.activeLayout.volumeHeight
-                        vertical: !keystoneWindow.horizontalEdge
+                        width: horizontalLayout.volumeWidth
+                        height: horizontalLayout.volumeHeight
                         mode: root.sliderMode
                         audioNode: root.sliderMode === "volume" ? root.audioNode : root.sliderMode === "mic"
                                                                   ? root.sourceAudioNode : null
@@ -1552,8 +1283,6 @@ Variants {
                         width: implicitWidth
                         height: implicitHeight
                         player: root.currentPlayer
-                        vertical: !keystoneWindow.horizontalEdge
-                        edge: keystoneWindow.edge
                         opacity: root.isLyricsMode ? 1 : 0
                         visible: opacity > 0.01
 
@@ -1572,8 +1301,10 @@ Variants {
                         anchors.top: parent.top
                         anchors.horizontalCenter: parent.horizontalCenter
                         anchors.topMargin: 20
-                        width: root.activeLayout.expandedWidth - 40
-                        height: root.activeLayout.expandedHeight - 40
+                        width: horizontalLayout.expandedWidth - 40
+                        // Follow the island's height animation while opening or closing inline lyrics.
+                        height: Math.max(collapsedHeight, Math.min(root.height, collapsedHeight
+                                                                   + lyricsHeight)) - 40
                         opacity: root.isMediaMode ? 1 : 0
                         visible: opacity > 0.01
 
@@ -1617,8 +1348,6 @@ Variants {
                         anchors.horizontalCenter: parent.horizontalCenter
                         width: implicitWidth
                         height: implicitHeight
-                        vertical: !keystoneWindow.horizontalEdge
-                        edge: keystoneWindow.edge
                         opacity: root.isToolsMode ? 1 : 0
                         visible: opacity > 0.01
                         onRequestHideKeystone: {
@@ -1678,8 +1407,7 @@ Variants {
 
                 Behavior on width {
                     enabled: !styleSurface.fullDisplay && !(styleSurface.splitRecording
-                                                            && root.recordingPresentationActive
-                                                            && keystoneWindow.horizontalEdge)
+                                                            && root.recordingPresentationActive)
 
                     NumberAnimation {
                         duration: root.wDuration
@@ -1689,9 +1417,7 @@ Variants {
                 }
 
                 Behavior on height {
-                    enabled: !styleSurface.fullDisplay && !(styleSurface.splitRecording
-                                                            && root.recordingPresentationActive &&
-                                                            !keystoneWindow.horizontalEdge)
+                    enabled: !styleSurface.fullDisplay
 
                     NumberAnimation {
                         duration: root.hDuration
@@ -1722,8 +1448,6 @@ Variants {
                 sourceNodeName: AudioRecordingService.sourceNodeName
                 captureSink: AudioRecordingService.captureSink
                 elapsedMs: AudioRecordingService.elapsedMs
-                vertical: !keystoneWindow.horizontalEdge
-                edge: keystoneWindow.edge
                 visible: root.audioPresentationActive || contentProgress > 0.01
                 opacity: 1
                 z: root.z + 3
@@ -1743,7 +1467,6 @@ Variants {
 
                 anchors.fill: root
                 player: root.currentPlayer
-                edge: keystoneWindow.edge
                 opacity: !styleSurface.fullDisplay && root.isCollapsedMode ? 1 : 0
                 scale: 0.96 + 0.04 * opacity
                 visible: opacity > 0.01
@@ -1771,15 +1494,8 @@ Variants {
 
                 anchors.fill: root
                 visible: styleSurface.splitRecording && root.recordingPresentationActive
-                sourceComponent: keystoneWindow.horizontalEdge ? horizontalPillRecordingComponent :
-                                                                 verticalPillRecordingComponent
                 z: root.z + 2
-            }
-
-            Component {
-                id: horizontalPillRecordingComponent
-
-                HorizontalPillRecordingVisual {
+                sourceComponent: HorizontalPillRecordingVisual {
                     active: root.recordingPresentationActive
                     recording: root.isRecording
                     finalizing: root.isFinalizing
@@ -1791,26 +1507,6 @@ Variants {
                     processingContentProgress: root.processingContentProgress
                     baseMainWidth: horizontalLayout.collapsedWidth
                     layoutHeight: horizontalLayout.collapsedHeight
-                    edge: keystoneWindow.edge
-                }
-            }
-
-            Component {
-                id: verticalPillRecordingComponent
-
-                VerticalPillRecordingVisual {
-                    active: root.recordingPresentationActive
-                    recording: root.isRecording
-                    finalizing: root.isFinalizing
-                    recordingType: RecordingService.recordingType
-                    elapsedMs: RecordingService.elapsedMs
-                    morphProgress: root.pillMorphProgress
-                    recordingInfoProgress: root.recordingInfoProgress
-                    recordingActionProgress: root.recordingActionProgress
-                    processingContentProgress: root.processingContentProgress
-                    baseMainHeight: verticalLayout.collapsedHeight
-                    layoutWidth: verticalLayout.collapsedWidth
-                    edge: keystoneWindow.edge
                 }
             }
 
@@ -1841,8 +1537,6 @@ Variants {
                 recordingInfoProgress: root.recordingInfoProgress
                 recordingActionProgress: root.recordingActionProgress
                 processingContentProgress: root.processingContentProgress
-                vertical: !keystoneWindow.horizontalEdge
-                edge: keystoneWindow.edge
                 visible: !styleSurface.splitRecording && (active || opacity > 0.01)
                 z: root.z + 2
                 onStopRequested: RecordingService.stop()

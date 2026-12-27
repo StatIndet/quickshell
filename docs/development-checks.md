@@ -42,7 +42,7 @@ normalize。仅明确格式迁移时使用全树写入 `--all`；`--check-all` �
 
 ```bash
 sudo pacman -S --needed base-devel cmake ninja qt6-base qt6-declarative \
-  qt6-shadertools qt6-tools qt6-wayland qtkeychain-qt6 libpipewire glib2 gvfs \
+  qt6-shadertools qt6-tools qt6-wayland qtkeychain-qt6 libpipewire yaml-cpp glib2 gtk4 gvfs \
   clang shellcheck python git libxkbcommon systemd-libs wayland wayland-protocols
 # libcava 的 AUR 包提供所需共享库与 pkg-config 接口，另行构建安装。
 # Matugen 集成测试需要：

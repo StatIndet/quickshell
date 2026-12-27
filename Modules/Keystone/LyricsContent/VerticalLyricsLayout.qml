@@ -1,10 +1,13 @@
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import qs.Common
 
 Item {
     id: root
 
-    required property string lyric
+    required property var lyric
+    required property real position
     required property string artUrl
     required property var player
     required property string edge
@@ -16,55 +19,78 @@ Item {
     readonly property int lyricWidth: 42
     readonly property real lyricExtent: Math.max(20, currentTokens.implicitHeight)
 
-    function isCjk(character) {
-        return /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uac00-\ud7af]/.test(character);
+    // The column changes height with the line. Slide only the text in from
+    // the screen edge so the cover and spectrum keep their anchors.
+    property real reveal: 1
+
+    onLyricChanged: {
+        const elapsed = position - (lyric?.time ?? -1);
+        if (visible && player?.isPlaying && elapsed >= 0 && elapsed <= 0.3)
+            enter.restart();
+        else
+            enter.complete();
     }
 
-    function isLatinCore(character) {
-        return /[A-Za-z0-9]/.test(character);
+    NumberAnimation on reveal {
+        id: enter
+        running: false
+        from: 0.35
+        to: 1
+        duration: 240
+        easing.type: Easing.OutCubic
     }
 
-    function isLatinPunctuation(character) {
-        return /['’\-….,!?]/.test(character);
-    }
-
-    function tokenize(text) {
+    // Keep Latin words rotated as a unit even if the timeline splits them into
+    // syllables. Upright characters share their parent segment's time interval.
+    function tokenize(line) {
+        if (!line)
+            return [];
+        // Array.from in QML splits surrogate pairs. Keep common accents, flags
+        // and joined emoji together when assigning upright glyphs their timing.
+        const cluster =
+              /[\u{1f1e6}-\u{1f1ff}]{2}|.(?:[\u0300-\u036f\ufe00-\ufe0f\u{1f3fb}-\u{1f3ff}]|\u200d.)*/gu;
+        const letter = /[A-Za-z0-9\u00c0-\u00d6\u00d8-\u00f6\u00f8-\u024f]/;
+        const punctuation = /['’\-….,!?]/;
         const result = [];
-        const source = String(text || "");
-        let index = 0;
-        while (index < source.length) {
-            const character = source[index];
-            if (/\s/.test(character)) {
-                ++index;
-                continue;
-            }
-            if (isCjk(character)) {
-                result.push({
-                                "text": character,
-                                "latin": false
-                            });
-                ++index;
-                continue;
-            }
-            if (isLatinCore(character)) {
-                let token = character;
-                ++index;
-                while (index < source.length && (isLatinCore(source[index]) || isLatinPunctuation(
-                                                     source[index]))) {
-                    token += source[index];
-                    ++index;
+        let latinRun = null;
+        for (const part of (line.words?.length ? line.words : [line])) {
+            // Boundary spaces separate words without consuming note time.
+            if (/^\s/.test(part.text))
+                latinRun = null;
+            const chars = part.text.trim().match(cluster) ?? [];
+            for (let i = 0; i < chars.length; ) {
+                const first = i;
+                const character = chars[i++];
+                if (/\s/.test(character)) {
+                    latinRun = null;
+                    continue;
                 }
-                result.push({
-                                "text": token,
-                                "latin": true
-                            });
-                continue;
+                const latin = letter.test(character) || (latinRun && punctuation.test(character));
+                if (latin) {
+                    while (i < chars.length && (letter.test(chars[i]) || punctuation.test(chars[i])))
+                        ++i;
+                }
+                const segment = {
+                    text: chars.slice(first, i).join("")
+                };
+                if (part.start !== undefined) {
+                    const duration = part.end - part.start;
+                    segment.start = part.start + duration * first / chars.length;
+                    segment.end = part.start + duration * i / chars.length;
+                }
+                if (latin && latinRun) {
+                    latinRun.parts.push(segment);
+                } else {
+                    const token = {
+                        latin: !!latin,
+                        parts: [segment]
+                    };
+                    result.push(token);
+                    latinRun = latin ? token : null;
+                }
             }
-            result.push({
-                            "text": character,
-                            "latin": false
-                        });
-            ++index;
+            if (/\s$/.test(part.text))
+                latinRun = null;
         }
         return result;
     }
@@ -90,12 +116,44 @@ Item {
         width: root.lyricWidth
         height: root.lyricExtent
 
-        TokenColumn {
+        Column {
             id: currentTokens
 
             anchors.top: parent.top
             anchors.horizontalCenter: parent.horizontalCenter
-            lyricText: root.lyric
+            width: root.lyricWidth
+            spacing: root.tokenSpacing
+            opacity: root.reveal * (!root.lyric?.words?.length && root.position < root.lyric?.time ? 0.52 : 1)
+            transform: Translate {
+                x: (root.edge === "left" ? -5 : 5) * (1 - root.reveal)
+            }
+
+            Repeater {
+                id: tokens
+                model: root.tokenize(root.lyric)
+
+                delegate: Item {
+                    id: token
+                    required property var modelData
+                    required property int index
+                    readonly property bool latin: modelData.latin
+
+                    width: root.lyricWidth
+                    height: latin ? run.implicitWidth : Math.max(18, run.implicitHeight)
+
+                    LyricRun {
+                        id: run
+
+                        anchors.centerIn: parent
+                        segments: token.modelData.parts
+                        family: token.latin ? Fonts.lyricLatin : Fonts.lyricCjk
+                        finalRun: token.index === tokens.count - 1
+                        position: root.position
+                        topDown: !token.latin
+                        rotation: token.latin ? (root.edge === "left" ? -90 : 90) : 0
+                    }
+                }
+            }
         }
 
         Text {
@@ -119,38 +177,5 @@ Item {
         width: 21
         height: 21
         player: root.player
-    }
-
-    component TokenColumn: Column {
-        required property string lyricText
-        property var tokenModel: root.tokenize(lyricText)
-
-        width: root.lyricWidth
-        spacing: root.tokenSpacing
-
-        Repeater {
-            model: parent.tokenModel
-
-            delegate: Item {
-                required property var modelData
-                readonly property bool latin: modelData.latin
-
-                width: root.lyricWidth
-                height: latin ? tokenText.implicitWidth : Math.max(18, tokenText.implicitHeight)
-
-                Text {
-                    id: tokenText
-
-                    anchors.centerIn: parent
-                    text: parent.modelData.text
-                    color: Appearance.m3colors.darkmode ? "white" : "black"
-                    font.family: Fonts.ui
-                    font.pixelSize: 15
-                    font.weight: Font.Bold
-                    rotation: parent.latin ? (root.edge === "left" ? -90 : 90) : 0
-                    horizontalAlignment: Text.AlignHCenter
-                }
-            }
-        }
     }
 }

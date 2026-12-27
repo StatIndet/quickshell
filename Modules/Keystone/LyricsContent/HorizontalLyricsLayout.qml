@@ -1,18 +1,20 @@
+pragma ComponentBehavior: Bound
+
 import QtQuick
 import qs.Common
-import qs.Widgets.common
 
 Item {
     id: root
 
     required property var lyricsModel
     required property int currentLineIndex
+    required property real position
     required property string artUrl
     required property var player
     required property string status
     required property string errorText
-    property int defaultTextWidth: 350
-    property int currentTextWidth: defaultTextWidth
+    readonly property int currentTextWidth: Math.max(350, Math.min(lyricsView.currentItem?.implicitWidth ?? 0,
+                                                                   800))
 
     implicitWidth: 102 + currentTextWidth
     implicitHeight: 42
@@ -26,7 +28,7 @@ Item {
         sourceUrl: root.artUrl
     }
 
-    StyledListView {
+    LyricLineView {
         id: lyricsView
 
         anchors.left: albumArt.right
@@ -34,48 +36,32 @@ Item {
         anchors.top: parent.top
         anchors.bottom: parent.bottom
         width: root.currentTextWidth
-        interactive: false
-        animateAppearance: false
-        animateMovement: false
-        showVerticalScrollBar: false
         model: root.lyricsModel
-        currentIndex: root.currentLineIndex
-        highlightRangeMode: ListView.StrictlyEnforceRange
-        preferredHighlightBegin: 0
-        preferredHighlightEnd: 0
-        highlightMoveDuration: 400
+        lineIndex: root.currentLineIndex
+        position: root.position
 
-        delegate: Item {
-            required property var modelData
-            required property int index
-            readonly property bool isCurrent: index === root.currentLineIndex
+        delegate: LyricLineView.Line {
+            id: lineItem
 
-            width: ListView.view.width
-            height: 42
-            onIsCurrentChanged: {
-                if (isCurrent)
-                    root.currentTextWidth = Math.max(root.defaultTextWidth, Math.min(lyricText.implicitWidth,
-                                                                                     800));
-            }
+            readonly property bool timed: !!modelData.words?.length
+            implicitWidth: Math.ceil(run.implicitWidth)
 
-            Text {
-                id: lyricText
+            LyricRun {
+                id: run
 
-                anchors.centerIn: parent
-                text: parent.modelData.text
-                color: Appearance.m3colors.darkmode ? "white" : "black"
-                font.family: Fonts.ui
-                font.pixelSize: 15
-                font.weight: Font.Bold
-                elide: Text.ElideRight
-                horizontalAlignment: Text.AlignHCenter
-
-                Behavior on color {
-                    ColorAnimation {
-                        duration: Appearance.animation.expressiveFastEffects.duration
-                        easing.type: Appearance.animation.expressiveFastEffects.type
-                        easing.bezierCurve: Appearance.animation.expressiveFastEffects.bezierCurve
-                    }
+                anchors.verticalCenter: parent.verticalCenter
+                segments: lineItem.timed ? lineItem.modelData.words : [lineItem.modelData]
+                family: Fonts.lyricFamily(lineItem.modelData.text)
+                position: lineItem.position
+                opacity: !lineItem.timed && lineItem.modelData.time >= 0 && root.currentLineIndex < 0 ? 0.52 :
+                                                                                                        1
+                x: {
+                    const available = lineItem.width;
+                    if (width <= available)
+                        return (available - width) / 2;
+                    if (!lineItem.timed)
+                        return 0;
+                    return Math.max(available - width, Math.min(0, available / 2 - sungWidth()));
                 }
             }
         }

@@ -9,7 +9,7 @@ import qs.Services
 import qs.Components
 import qs.Widgets.common
 
-FloatingWindow {
+FramelessFloatingWindow {
     id: root
 
     property bool _wasShown: false
@@ -214,11 +214,12 @@ FloatingWindow {
             anchors.margins: root.contentPadding
             spacing: root.contentPadding
 
-            Item {
-                id: searchBarSlot
-                Layout.alignment: Qt.AlignHCenter
-                Layout.preferredWidth: 360
-                Layout.preferredHeight: 36
+            SettingsHeader {
+                id: header
+                Layout.fillWidth: true
+                host: root
+                buttonColor: Appearance.m3colors.m3surfaceContainerHigh
+                iconColor: Appearance.colors.colOnSurface
             }
 
             RowLayout {
@@ -357,8 +358,8 @@ FloatingWindow {
             id: settingsSearch
             anchors.fill: parent
             z: 500
-            barSlot: searchBarSlot
-            sideMargin: root.contentPadding + Metrics.spacingXL
+            barSlot: header.searchSlot
+            sideMargin: root.contentPadding + header.reservedWidth + Metrics.spacingXL
             onCollapsed: focusBoundary.forceActiveFocus(Qt.OtherFocusReason)
         }
     }

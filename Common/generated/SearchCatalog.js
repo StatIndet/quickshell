@@ -196,13 +196,13 @@ var catalog = {
       "availability": "keystone",
       "confirmation": "none",
       "context": "SpotlightActions",
-      "description": "Dismiss open Keystone panels",
+      "description": "Dismiss open Dynamic Island panels",
       "icon": "close",
       "id": "clavis:keystone:closeAllOthers",
       "method": "closeAllOthers",
       "policy": "include",
       "target": "keystone",
-      "title": "Close Keystone panels"
+      "title": "Close Dynamic Island panels"
     },
     {
       "aliases": [
@@ -212,13 +212,13 @@ var catalog = {
       "availability": "keystone",
       "confirmation": "none",
       "context": "SpotlightActions",
-      "description": "Toggle the Keystone hub",
+      "description": "Toggle the Dynamic Island hub",
       "icon": "hub",
       "id": "clavis:keystone:hub",
       "method": "hub",
       "policy": "include",
       "target": "keystone",
-      "title": "Keystone hub"
+      "title": "Dynamic Island hub"
     },
     {
       "aliases": [
@@ -228,7 +228,7 @@ var catalog = {
       "availability": "keystone",
       "confirmation": "none",
       "context": "SpotlightActions",
-      "description": "Toggle Keystone lyrics",
+      "description": "Toggle Dynamic Island lyrics",
       "icon": "lyrics",
       "id": "clavis:keystone:lyrics",
       "method": "lyrics",
@@ -245,13 +245,13 @@ var catalog = {
       "availability": "keystone",
       "confirmation": "none",
       "context": "SpotlightActions",
-      "description": "Toggle the Keystone tools panel",
+      "description": "Toggle the Dynamic Island tools panel",
       "icon": "handyman",
       "id": "clavis:keystone:tools",
       "method": "tools",
       "policy": "include",
       "target": "keystone",
-      "title": "Keystone tools"
+      "title": "Dynamic Island tools"
     },
     {
       "aliases": [
@@ -398,7 +398,7 @@ var catalog = {
         "keystone"
       ],
       "source": "KeystonePage.qml",
-      "title": "Keystone"
+      "title": "Dynamic Island"
     },
     {
       "aliases": [],
@@ -609,7 +609,7 @@ var catalog = {
         "horizontal-clock"
       ],
       "source": "HorizontalClockPage.qml",
-      "title": "Horizontal clock style"
+      "title": "Clock style"
     }
   ],
   "schemaVersion": 1,
@@ -677,7 +677,7 @@ var catalog = {
       ],
       "route": "keystone",
       "source": "KeystonePage.qml",
-      "title": "Keystone"
+      "title": "Dynamic Island"
     },
     {
       "aliases": [],
@@ -922,7 +922,7 @@ var catalog = {
       ],
       "route": "keystone.horizontal-clock",
       "source": "HorizontalClockPage.qml",
-      "title": "Horizontal clock style"
+      "title": "Clock style"
     },
     {
       "aliases": [],
@@ -1438,7 +1438,7 @@ var catalog = {
       ],
       "route": "keystone.horizontal-clock",
       "source": "HorizontalClockPage.qml",
-      "title": "Horizontal clock style"
+      "title": "Clock style"
     },
     {
       "aliases": [],
@@ -1451,7 +1451,7 @@ var catalog = {
       ],
       "route": "keystone",
       "source": "KeystonePage.qml",
-      "title": "Keystone style"
+      "title": "Dynamic Island style"
     },
     {
       "aliases": [],
@@ -1493,6 +1493,24 @@ var catalog = {
       "title": "Media controls"
     },
     {
+      "aliases": [
+        "HTTP",
+        "LRC",
+        "YRC",
+        "TTML"
+      ],
+      "anchor": true,
+      "context": "KeystonePage",
+      "icon": "lyrics",
+      "id": "keystone.section.lyrics",
+      "path": [
+        "keystone"
+      ],
+      "route": "keystone",
+      "source": "KeystonePage.qml",
+      "title": "Lyrics"
+    },
+    {
       "aliases": [],
       "anchor": true,
       "availability": "keyboard-lock",
@@ -1517,7 +1535,7 @@ var catalog = {
       ],
       "route": "keystone",
       "source": "KeystonePage.qml",
-      "title": "Horizontal clock"
+      "title": "Clock"
     },
     {
       "aliases": [],
@@ -1839,7 +1857,7 @@ function title(id) {
     case "general": return qsTranslate("ControlCenterWindow", "General");
     case "wallpaper": return qsTranslate("ControlCenterWindow", "Wallpaper");
     case "theme": return qsTranslate("ControlCenterWindow", "Theme");
-    case "keystone": return qsTranslate("ControlCenterWindow", "Keystone");
+    case "keystone": return qsTranslate("ControlCenterWindow", "Dynamic Island");
     case "advanced": return qsTranslate("ControlCenterWindow", "Advanced");
     case "general.displays": return qsTranslate("GeneralPage", "Displays");
     case "general.bar": return qsTranslate("GeneralPage", "Bar");
@@ -1856,7 +1874,7 @@ function title(id) {
     case "general.bluetooth-pairing": return qsTranslate("GeneralPage", "Pair new device");
     case "general.displays.configuration": return qsTranslate("DisplaysPage", "Display configuration");
     case "general.displays.gamma": return qsTranslate("DisplaysPage", "Gamma Control");
-    case "keystone.horizontal-clock": return qsTranslate("KeystonePage", "Horizontal clock style");
+    case "keystone.horizontal-clock": return qsTranslate("KeystonePage", "Clock style");
     case "account.section.language": return qsTranslate("AccountPage", "Language");
     case "account.section.bluetooth-devices": return qsTranslate("AccountPage", "Bluetooth devices");
     case "account.section.keyboard-shortcuts": return qsTranslate("AccountPage", "Keyboard shortcuts");
@@ -1892,13 +1910,14 @@ function title(id) {
     case "general.section.system": return qsTranslate("GeneralOverviewPage", "System");
     case "general.section.applications": return qsTranslate("GeneralOverviewPage", "Applications");
     case "general.sidebar.section.sidebars": return qsTranslate("GeneralSidebarPage", "Sidebar");
-    case "keystone.horizontal-clock.section.horizontal-clock-style": return qsTranslate("HorizontalClockPage", "Horizontal clock style");
-    case "keystone.section.keystone-style": return qsTranslate("KeystonePage", "Keystone style");
+    case "keystone.horizontal-clock.section.horizontal-clock-style": return qsTranslate("HorizontalClockPage", "Clock style");
+    case "keystone.section.keystone-style": return qsTranslate("KeystonePage", "Dynamic Island style");
     case "keystone.section.size-spacing": return qsTranslate("KeystonePage", "Size and spacing");
     case "keystone.section.mouse-actions": return qsTranslate("KeystonePage", "Mouse actions");
     case "keystone.section.media-controls": return qsTranslate("KeystonePage", "Media controls");
+    case "keystone.section.lyrics": return qsTranslate("KeystonePage", "Lyrics");
     case "keystone.section.keyboard-indicators": return qsTranslate("KeystonePage", "Keyboard indicators");
-    case "keystone.section.horizontal-clock": return qsTranslate("KeystonePage", "Horizontal clock");
+    case "keystone.section.horizontal-clock": return qsTranslate("KeystonePage", "Clock");
     case "keystone.section.recording": return qsTranslate("KeystonePage", "Recording");
     case "general.language-region.section.language": return qsTranslate("LanguageAndRegionPage", "Language");
     case "general.language-region.section.region-weather-location": return qsTranslate("LanguageAndRegionPage", "Region & weather location");
@@ -1933,10 +1952,10 @@ function title(id) {
     case "clavis:wallpaper:previous": return qsTranslate("SpotlightActions", "Previous wallpaper");
     case "clavis:wallpaper:next": return qsTranslate("SpotlightActions", "Next wallpaper");
     case "clavis:wallpaper:random": return qsTranslate("SpotlightActions", "Random wallpaper");
-    case "clavis:keystone:closeAllOthers": return qsTranslate("SpotlightActions", "Close Keystone panels");
-    case "clavis:keystone:hub": return qsTranslate("SpotlightActions", "Keystone hub");
+    case "clavis:keystone:closeAllOthers": return qsTranslate("SpotlightActions", "Close Dynamic Island panels");
+    case "clavis:keystone:hub": return qsTranslate("SpotlightActions", "Dynamic Island hub");
     case "clavis:keystone:lyrics": return qsTranslate("SpotlightActions", "Lyrics");
-    case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Keystone tools");
+    case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Dynamic Island tools");
     case "clavis:sidebar:open:dashboard": return qsTranslate("SpotlightActions", "Notifications");
     case "clavis:sidebar:open:quicksettings": return qsTranslate("SpotlightActions", "Settings");
     case "clavis:sidebar:toggle:weather": return qsTranslate("SpotlightActions", "Weather sidebar");
@@ -1959,10 +1978,10 @@ function description(id) {
     case "clavis:wallpaper:previous": return qsTranslate("SpotlightActions", "Apply the previous wallpaper");
     case "clavis:wallpaper:next": return qsTranslate("SpotlightActions", "Apply the next wallpaper");
     case "clavis:wallpaper:random": return qsTranslate("SpotlightActions", "Apply a random wallpaper");
-    case "clavis:keystone:closeAllOthers": return qsTranslate("SpotlightActions", "Dismiss open Keystone panels");
-    case "clavis:keystone:hub": return qsTranslate("SpotlightActions", "Toggle the Keystone hub");
-    case "clavis:keystone:lyrics": return qsTranslate("SpotlightActions", "Toggle Keystone lyrics");
-    case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Toggle the Keystone tools panel");
+    case "clavis:keystone:closeAllOthers": return qsTranslate("SpotlightActions", "Dismiss open Dynamic Island panels");
+    case "clavis:keystone:hub": return qsTranslate("SpotlightActions", "Toggle the Dynamic Island hub");
+    case "clavis:keystone:lyrics": return qsTranslate("SpotlightActions", "Toggle Dynamic Island lyrics");
+    case "clavis:keystone:tools": return qsTranslate("SpotlightActions", "Toggle the Dynamic Island tools panel");
     case "clavis:sidebar:open:dashboard": return qsTranslate("SpotlightActions", "Open the notifications sidebar");
     case "clavis:sidebar:open:quicksettings": return qsTranslate("SpotlightActions", "Open the Settings tab");
     case "clavis:sidebar:toggle:weather": return qsTranslate("SpotlightActions", "Toggle the weather sidebar");

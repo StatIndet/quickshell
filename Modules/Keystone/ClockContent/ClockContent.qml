@@ -6,30 +6,18 @@ import "../../../Common/functions/DateFormat.js" as DateFormat
 Item {
     id: root
 
-    readonly property real contentLength: vertical ? verticalClockLayout.implicitHeight :
-                                                     horizontalClockLayout.implicitWidth
+    readonly property real contentLength: horizontalClockLayout.implicitWidth
 
     // Keep a pill-sized resting surface even with a short 24-hour clock.
     readonly property real restingLength: Math.max(180, contentLength + 2
                                                    * PersonalizationConfig.keystoneClockPadding)
 
     property var player
-    property string edge: "top"
-    readonly property bool vertical: edge === "left" || edge === "right"
     readonly property bool hideDate: PersonalizationConfig.keystoneHideDate
     property string dateStr: ""
-    property var verticalDateParts: []
     readonly property string clockFamily: Fonts.systemClock
     readonly property var horizontalClockAxes: root.safeHorizontalClockAxes(
                                                    PersonalizationConfig.horizontalClockAxes)
-    readonly property var verticalClockAxes: Fonts.familyAvailable(Fonts.systemClock) ? ({
-                                                                                             "wght": 900,
-                                                                                             "wdth": 85,
-                                                                                             "opsz": 24,
-                                                                                             "GRAD": 75,
-                                                                                             "ROND": 25,
-                                                                                             "slnt": 0
-                                                                                         }) : ({})
     readonly property real horizontalFontSize: root.boundedNumber(
                                                    PersonalizationConfig.horizontalClockFontSize, 22, 16, 28)
     // 【核心变化1】把时间拆分成 4 个独立的整数型变量，绑定动画目标值
@@ -84,20 +72,6 @@ Item {
                                       "ddd dd MMM");
     }
 
-    // Side Keystone uses short horizontal rows: up to three Latin letters,
-    // two digits, or one Han character per row. This keeps every glyph
-    // upright while preserving the existing narrow pill geometry.
-    function sideDateParts(date) {
-        if (DateFormat.isChinese(I18nService.language)) {
-            const weekday = DateFormat.shortWeekdays(I18nService.language)[date.getDay()];
-            return [String(date.getMonth() + 1).padStart(2, "0"), "月", String(date.getDate()).padStart(2, "0"),
-                    "日", weekday.slice(0, 1), weekday.slice(1, 2)];
-        }
-        const locale = Qt.locale(I18nService.language);
-        return [date.toLocaleDateString(locale, "ddd").slice(0, 3), String(date.getDate()).padStart(2, "0"),
-                date.toLocaleDateString(locale, "MMM").slice(0, 3)];
-    }
-
     Timer {
         interval: 1000
         running: true
@@ -106,7 +80,6 @@ Item {
         onTriggered: {
             let d = new Date();
             root.dateStr = root.formatDate(d);
-            root.verticalDateParts = root.sideDateParts(d);
             const hour24 = d.getHours();
             const displayHour = UiPreferences.useTwelveHourClock ? ((hour24 + 11) % 12) + 1 : hour24;
             let hStr = displayHour.toString().padStart(2, '0');
@@ -124,7 +97,6 @@ Item {
         id: horizontalClockLayout
         anchors.centerIn: parent
         spacing: root.hideDate ? 0 : 10
-        visible: !root.vertical
 
         // --- 左侧日期部分 ---
         Text {
@@ -207,124 +179,6 @@ Item {
                     letterId: "periodM"
                     value: "M"
                 }
-            }
-        }
-    }
-
-    Column {
-        id: verticalClockLayout
-
-        anchors.centerIn: parent
-        spacing: 4
-        visible: root.vertical
-
-        Column {
-            anchors.horizontalCenter: parent.horizontalCenter
-            spacing: 0
-            visible: !root.hideDate
-
-            Repeater {
-                model: root.verticalDateParts
-
-                Text {
-                    required property string modelData
-
-                    width: 28
-                    height: 15
-                    text: modelData
-                    color: Appearance.colors.colPrimary
-                    font.family: Fonts.ui
-                    font.pixelSize: 12
-                    font.bold: true
-                    horizontalAlignment: Text.AlignHCenter
-                    verticalAlignment: Text.AlignVCenter
-                }
-            }
-        }
-
-        Item {
-            anchors.horizontalCenter: parent.horizontalCenter
-            width: 28
-            height: 10
-            visible: !root.hideDate
-
-            Rectangle {
-                anchors.centerIn: parent
-                width: 12
-                height: 2
-                radius: height / 2
-                color: Appearance.colors.colOutlineVariant
-            }
-        }
-
-        Column {
-            anchors.horizontalCenter: parent.horizontalCenter
-            spacing: -1
-
-            Text {
-                width: 28
-                height: 20
-                text: String(root.h0) + String(root.h1)
-                color: Appearance.colors.colPrimary
-                font.family: root.clockFamily
-                font.pixelSize: 20
-                font.weight: Font.Black
-                font.letterSpacing: -1.5
-                font.variableAxes: root.verticalClockAxes
-                horizontalAlignment: Text.AlignHCenter
-                verticalAlignment: Text.AlignVCenter
-            }
-
-            Item {
-                width: 28
-                height: 10
-
-                Row {
-                    anchors.centerIn: parent
-                    spacing: 4
-
-                    Repeater {
-                        model: 2
-
-                        Rectangle {
-                            required property int index
-
-                            width: 3
-                            height: 3
-                            radius: width / 2
-                            color: Appearance.colors.colOutlineVariant
-                        }
-                    }
-                }
-            }
-
-            Text {
-                width: 28
-                height: 20
-                text: String(root.m0) + String(root.m1)
-                color: Appearance.colors.colPrimary
-                font.family: root.clockFamily
-                font.pixelSize: 20
-                font.weight: Font.Black
-                font.letterSpacing: -1.5
-                font.variableAxes: root.verticalClockAxes
-                horizontalAlignment: Text.AlignHCenter
-                verticalAlignment: Text.AlignVCenter
-            }
-
-            Text {
-                visible: UiPreferences.useTwelveHourClock
-                width: 28
-                height: 15
-                text: root.periodLead + "M"
-                color: Appearance.colors.colPrimary
-                font.family: root.clockFamily
-                font.pixelSize: 14
-                font.weight: Font.Black
-                font.letterSpacing: -2
-                font.variableAxes: root.verticalClockAxes
-                horizontalAlignment: Text.AlignHCenter
-                verticalAlignment: Text.AlignVCenter
             }
         }
     }

@@ -47,7 +47,7 @@
     },
     {
       "id": "keystone",
-      "title": "Keystone",
+      "title": "Dynamic Island",
       "context": "ControlCenterWindow",
       "icon": "toggle_off",
       "source": "KeystonePage.qml",
@@ -254,7 +254,7 @@
     },
     {
       "id": "keystone.horizontal-clock",
-      "title": "Horizontal clock style",
+      "title": "Clock style",
       "context": "KeystonePage",
       "icon": "schedule",
       "source": "HorizontalClockPage.qml",

@@ -10,7 +10,6 @@ Item {
     id: root
 
     required property var screen
-    required property string edge
     required property bool expanded
     required property real targetWidth
     required property real targetHeight
@@ -19,20 +18,17 @@ Item {
     property real expandedRadius: 24
     property bool attached: false
     property color surfaceColor: Appearance.colors.colLayer0
-    readonly property bool horizontal: edge === "top" || edge === "bottom"
     readonly property real length: mainBar.contentLength
     readonly property real screenMargin: attached ? 0 : PersonalizationConfig.keystoneEdgeSpacing
-    readonly property real availableChildWidth: Math.max(24, screen.width - (horizontal ? 32 : thickness + gap
-                                                                                          + screenMargin
-                                                                                          + 24))
-    readonly property real availableChildHeight: Math.max(24, screen.height - (horizontal ? thickness + gap + screenMargin
-                                                                                            + 24 : 32))
+    readonly property real availableChildWidth: Math.max(24, screen.width - 32)
+    readonly property real availableChildHeight: Math.max(24, screen.height - thickness - gap - screenMargin
+                                                          - 24)
     readonly property real thickness: PersonalizationConfig.keystoneThickness
     readonly property real gap: PersonalizationConfig.keystonePopupGap
     // Match the collapsed Pill surface. Only the child deforms; the status
     // bar and its clock remain fixed throughout the split and fusion.
-    readonly property real pillWidth: horizontal ? root.compactLength : thickness
-    readonly property real pillHeight: horizontal ? thickness : root.compactLength
+    readonly property real pillWidth: root.compactLength
+    readonly property real pillHeight: thickness
     property real progress: 0
     property bool componentReady: false
     // Capture the visible pose when changing direction. Closing uses a single
@@ -67,10 +63,8 @@ Item {
                                                                                                             0.055, 6.4,
                                                                                                             5.4, legStart))
                                                    * openingCorrection
-    readonly property real childWidth: pillWidth + (heldWidth - pillWidth) * (horizontal ? alongGrowth :
-                                                                                           inwardGrowth)
-    readonly property real childHeight: pillHeight + (heldHeight - pillHeight) * (horizontal ? inwardGrowth :
-                                                                                               alongGrowth)
+    readonly property real childWidth: pillWidth + (heldWidth - pillWidth) * alongGrowth
+    readonly property real childHeight: pillHeight + (heldHeight - pillHeight) * inwardGrowth
     readonly property real childOffset: (thickness + gap) * travel
     readonly property real childRadius: Math.min(childWidth / 2, childHeight / 2, thickness / 2 + (
                                                      expandedRadius - thickness / 2) * Math.min(1,
@@ -94,12 +88,6 @@ Item {
     readonly property bool mainHovered: mainBar.hovered
     readonly property var blurItems: [mainBar, attachedCap, childBlur, neckBlur].concat(edgeStrips.instances)
     readonly property alias mainInputRegion: mainRegion
-    readonly property vector2d inwardDirection: edge === "top" ? Qt.vector2d(0, 1) : edge === "bottom" ? Qt.vector2d(0,
-                                                                                                                     -1) : edge
-                                                                                                         === "left"
-                                                                                                         ? Qt.vector2d(
-                                                                                                               1, 0) : Qt.vector2d(
-                                                                                                               -1, 0)
 
     signal clockClicked(int button)
     signal mediaRequested
@@ -172,9 +160,8 @@ Item {
         componentReady = true;
     }
 
-    implicitWidth: horizontal ? Math.max(length, childWidth) : Math.max(thickness, childOffset + childWidth)
-    implicitHeight: horizontal ? Math.max(thickness, childOffset + childHeight) : Math.max(length,
-                                                                                           childHeight)
+    implicitWidth: Math.max(length, childWidth)
+    implicitHeight: Math.max(thickness, childOffset + childHeight)
 
     NumberAnimation {
         id: progressAnimation
@@ -200,11 +187,9 @@ Item {
     FullStatusBar {
         id: mainBar
         screen: root.screen
-        edge: root.edge
-        x: root.horizontal ? (root.width - width) / 2 : root.edge === "right" ? root.width - width : 0
-        y: !root.horizontal ? (root.height - height) / 2 : root.edge === "bottom" ? root.height - height : 0
-        width: root.horizontal ? root.length : root.thickness
-        height: root.horizontal ? root.thickness : root.length
+        x: (root.width - width) / 2
+        width: root.length
+        height: root.thickness
         property real radius: root.thickness / 2
         onClockClicked: button => root.clockClicked(button)
         onMediaRequested: root.mediaRequested()
@@ -214,10 +199,9 @@ Item {
     Item {
         id: attachedCap
         visible: root.attached
-        x: mainBar.x + (root.edge === "right" ? root.thickness / 2 : 0)
-        y: mainBar.y + (root.edge === "bottom" ? root.thickness / 2 : 0)
-        width: root.horizontal ? mainBar.width : root.thickness / 2
-        height: root.horizontal ? root.thickness / 2 : mainBar.height
+        x: mainBar.x
+        width: mainBar.width
+        height: root.thickness / 2
         property real radius: 0
     }
 
@@ -232,12 +216,10 @@ Item {
             required property int modelData
             parent: root
             readonly property real extension: 8 * (1 - Math.sqrt(1 - Math.pow(1 - (modelData + 0.5) / 14, 2)))
-            x: mainBar.x + (root.horizontal ? -extension : root.edge === "left" ? modelData : root.thickness
-                                                                                  - modelData - 1)
-            y: mainBar.y + (!root.horizontal ? -extension : root.edge === "top" ? modelData : root.thickness
-                                                                                  - modelData - 1)
-            width: root.horizontal ? mainBar.width + 2 * extension : 1
-            height: root.horizontal ? 1 : mainBar.height + 2 * extension
+            x: mainBar.x - extension
+            y: modelData
+            width: mainBar.width + 2 * extension
+            height: 1
             property real radius: 0
         }
     }
@@ -279,12 +261,10 @@ Item {
         // space is neither blurred nor included in the window input mask.
         id: neckBlur
         visible: root.separation > 0 && root.blendRadius > root.separation * 2.8
-        x: root.horizontal ? root.width / 2 - 6 : root.edge === "left" ? root.thickness : root.width
-                                                                         - root.childOffset
-        y: !root.horizontal ? root.height / 2 - 6 : root.edge === "top" ? root.thickness : root.height
-                                                                          - root.childOffset
-        width: root.horizontal ? 12 : root.separation
-        height: root.horizontal ? root.separation : 12
+        x: root.width / 2 - 6
+        y: root.thickness
+        width: 12
+        height: root.separation
         property real radius: 0
     }
 
@@ -308,8 +288,7 @@ Item {
         DropShadow {
             anchors.fill: shadowSource
             source: shadowSource
-            horizontalOffset: root.edge === "left" ? 4 : root.edge === "right" ? -4 : 0
-            verticalOffset: root.edge === "top" ? 4 : root.edge === "bottom" ? -4 : 0
+            verticalOffset: 4
             radius: 14
             samples: 29
             color: Appearance.colors.colShadow
@@ -328,7 +307,7 @@ Item {
         property vector2d mainSize: Qt.vector2d(mainBar.width, mainBar.height)
         property real mainRadius: root.thickness / 2
         property real attached: root.attached ? 1 : 0
-        property vector2d inwardDirection: root.inwardDirection
+        property vector2d inwardDirection: Qt.vector2d(0, 1)
         property vector2d satelliteCenter: Qt.vector2d(root.childItem.x + root.childWidth / 2 + 24,
                                                        root.childItem.y + root.childHeight / 2 + 24)
         property vector2d satelliteSize: Qt.vector2d(root.childWidth, root.childHeight)

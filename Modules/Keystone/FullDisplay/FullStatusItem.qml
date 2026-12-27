@@ -11,10 +11,7 @@ Item {
 
     required property string itemId
     required property var screen
-    property string edge: "top"
-    readonly property bool vertical: edge === "left" || edge === "right"
     readonly property bool nameLabel: itemId === "network" || itemId === "bluetooth"
-    readonly property bool rotateLabel: vertical && nameLabel
     property real maximumNameWidth: 160
     readonly property var connectedDeviceNames: BluetoothService.connectedDevices.map(device => device.name)
     readonly property var player: MediaManager.active
@@ -192,7 +189,7 @@ Item {
     GridLayout {
         id: contentLayout
         anchors.centerIn: parent
-        columns: root.vertical ? 1 : 2
+        columns: 2
         rowSpacing: 4
         columnSpacing: 6
 
@@ -216,8 +213,8 @@ Item {
             visible: root.displayText !== "" && (root.nameLabel ? PersonalizationConfig.keystoneFullShowNames :
                                                                   root.itemId === "weather"
                                                                   || PersonalizationConfig.keystoneFullShowValues)
-            implicitWidth: root.rotateLabel ? statusText.implicitHeight : labelExtent
-            implicitHeight: root.rotateLabel ? labelExtent : statusText.implicitHeight
+            implicitWidth: labelExtent
+            implicitHeight: statusText.implicitHeight
             Layout.alignment: Qt.AlignCenter
 
             Item {
@@ -225,7 +222,6 @@ Item {
                 anchors.centerIn: parent
                 width: labelSlot.labelExtent
                 height: statusText.implicitHeight
-                rotation: root.rotateLabel ? (root.edge === "left" ? -90 : 90) : 0
                 clip: true
                 readonly property bool overflowing: root.nameLabel && statusText.implicitWidth > width
                                                     && width > 0

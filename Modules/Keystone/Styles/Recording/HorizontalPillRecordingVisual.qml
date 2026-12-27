@@ -16,7 +16,6 @@ Item {
     required property real recordingInfoProgress
     required property real recordingActionProgress
     required property real processingContentProgress
-    required property string edge
     property real baseMainWidth: 220
     property real layoutHeight: 42
     property color surfaceColor: Appearance.colors.colLayer0
@@ -34,8 +33,6 @@ Item {
     readonly property real satelliteCenterX: mainWidth + satelliteOffset
     readonly property real visualWidth: Math.max(mainWidth, satelliteCenterX + satelliteWidth / 2)
     readonly property real visualHeight: 52
-    readonly property real mainY: edge === "top" ? 0 : visualHeight - mainHeight
-    readonly property real satelliteY: edge === "top" ? 0 : visualHeight - satelliteHeight
     readonly property color typeContainerColor: Appearance.colors.colTertiaryContainer
     readonly property color typeContentColor: Appearance.colors.colOnTertiaryContainer
     readonly property var blurBackgroundItems: [mainBlurRegion, satelliteBlurRegion]
@@ -98,7 +95,6 @@ Item {
         id: mainBlurRegion
 
         x: 0
-        y: root.mainY
         width: root.mainWidth
         height: root.mainHeight
         radius: height / 2
@@ -110,7 +106,6 @@ Item {
         id: satelliteBlurRegion
 
         x: root.satelliteCenterX - root.satelliteWidth / 2
-        y: root.satelliteY
         width: root.satelliteWidth
         height: root.satelliteHeight
         radius: height / 2
@@ -120,10 +115,10 @@ Item {
 
     PillMorphSurface {
         anchors.fill: parent
-        mainCenter: Qt.vector2d(root.mainWidth / 2, root.mainY + root.mainHeight / 2)
+        mainCenter: Qt.vector2d(root.mainWidth / 2, root.mainHeight / 2)
         mainSize: Qt.vector2d(root.mainWidth, root.mainHeight)
         mainRadius: root.mainHeight / 2
-        satelliteCenter: Qt.vector2d(root.satelliteCenterX, root.satelliteY + root.satelliteHeight / 2)
+        satelliteCenter: Qt.vector2d(root.satelliteCenterX, root.satelliteHeight / 2)
         satelliteSize: Qt.vector2d(root.satelliteWidth, root.satelliteHeight)
         satelliteRadius: root.satelliteHeight / 2
         blendRadius: root.satelliteMorphValue(0, 50, 28, 18, 0)
@@ -132,7 +127,7 @@ Item {
 
     Row {
         x: (root.mainWidth - width) / 2
-        y: root.mainY + (root.mainHeight - height) / 2
+        y: (root.mainHeight - height) / 2
         spacing: 10
         opacity: root.infoProgress
 
@@ -165,7 +160,7 @@ Item {
 
     Row {
         x: (root.mainWidth - width) / 2
-        y: root.mainY + (root.mainHeight - height) / 2
+        y: (root.mainHeight - height) / 2
         spacing: 10
         opacity: root.processingProgress
 
@@ -194,7 +189,6 @@ Item {
 
     Item {
         x: root.satelliteCenterX - root.satelliteWidth / 2
-        y: root.satelliteY
         width: root.satelliteWidth
         height: root.satelliteHeight
         opacity: root.actionProgress

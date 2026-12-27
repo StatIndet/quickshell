@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QFileSystemWatcher>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QNetworkAccessManager>
@@ -17,6 +18,7 @@ class Lyrics : public QObject {
     QML_NAMED_ELEMENT(Lyrics)
     QML_SINGLETON
 
+    Q_PROPERTY(QVariantList sourceFiles READ sourceFiles NOTIFY sourceFilesChanged)
     Q_PROPERTY(QString status READ status NOTIFY statusChanged)
     Q_PROPERTY(bool loading READ loading NOTIFY loadingChanged)
     Q_PROPERTY(bool hasLyrics READ hasLyrics NOTIFY hasLyricsChanged)
@@ -60,6 +62,14 @@ class Lyrics : public QObject {
 
     Q_INVOKABLE void setTrack(const QString &artist, const QString &title, const QString &album = {},
                               double duration = 0.0, const QString &playerId = {});
+    QVariantList sourceFiles() const { return m_sourceFiles; }
+    Q_INVOKABLE void watchSources(const QString &configHome);
+    Q_INVOKABLE QUrl sourceDirectory();
+    Q_INVOKABLE QVariantMap importSource(const QUrl &url, const QString &reserved);
+    Q_INVOKABLE void configureSource(const QVariantMap &settings);
+    Q_INVOKABLE bool validSourceUrl(const QString &pattern) const;
+    Q_INVOKABLE void testSource(const QVariantMap &settings);
+    Q_INVOKABLE QString playerName(const QString &identity) const;
     Q_INVOKABLE void clearTrack();
     Q_INVOKABLE void refresh();
     Q_INVOKABLE void requestCandidates();
@@ -69,6 +79,8 @@ class Lyrics : public QObject {
     Q_INVOKABLE double timeForIndex(int index) const;
 
   signals:
+    void sourceFilesChanged();
+    void sourceTested(const QVariantMap &result);
     void statusChanged();
     void loadingChanged();
     void hasLyricsChanged();
@@ -122,6 +134,7 @@ class Lyrics : public QObject {
     bool m_hasSynchronizedLyrics = false;
     QString m_status = QStringLiteral("idle");
     QVariantList m_lyrics;
+    int m_syncedCount = 0;
     QVariantList m_candidates;
     QVariantMap m_selectedCandidate;
     QVariantList m_netEaseCandidates;
@@ -136,11 +149,36 @@ class Lyrics : public QObject {
     QString m_playerId;
     double m_offsetMs = 0.0;
 
-    // The raw provider payload is retained so changing offset can rebuild the
-    // timeline without asking a provider again.
-    QString m_sourceText;
-    QString m_sourceProvider;
-    QVariantMap m_sourceCandidate;
+    // Unmodified timing is also the basis for ranking, even with simulation enabled.
+    QVariantList m_original;
+    QString m_sourceDirectory;
+    QFileSystemWatcher m_sourceWatcher;
+    QTimer m_sourceDebounce;
+    QVariantList m_sourceFiles;
+    void scanSources();
+    QVariantMap readSource(const QString &path, QByteArray &bytes) const;
+
+    QVariantMap m_http;
+    QPointer<QNetworkReply> m_probe;
+    QString m_lastHttpId;
+    QString m_lastHttpKey;
+    bool m_httpTried = false;
+    bool m_legacyRequest = false;
+    bool m_manual = false;
+    bool m_upgrading = false;
+    bool m_cachedNetEase = false;
+
+    bool httpEnabled() const;
+    bool tryHttp(quint64 generation);
+    QUrl sourceUrl(const QString &pattern) const;
+    void requestHttp(const QVariantMap &settings, bool probe, int attempt = 0, bool refreshTiming = false);
+    QVariantList parseHttp(const QByteArray &body, const QVariantMap &settings, QVariantMap &result) const;
+    void startBuiltins(quint64 generation);
+    void scheduleUpgrade(quint64 generation, bool cached);
+    void finishUpgrade();
+    void writeCacheIndex(const QString &provider, const QString &id, bool checked) const;
+    static int quality(const QVariantList &lines);
+    void publish(const QString &provider, const QVariantList &lines);
 
     void setStatus(const QString &status);
     void setLoading(bool loading);
@@ -151,7 +189,6 @@ class Lyrics : public QObject {
     void setSelectedCandidate(const QVariantMap &candidate);
     void clearLyrics();
     void clearCandidates();
-    void clearSource();
     void resetProviderOutcomes();
     void resetNetEaseSession();
 
@@ -161,11 +198,12 @@ class Lyrics : public QObject {
     void startLoad(quint64 generation, bool bypassCache);
 
     bool loadLocalLyrics(quint64 generation);
-    bool loadCachedLyrics(quint64 generation);
+    bool loadCachedLyrics(quint64 generation, bool manualOnly = false);
     bool acceptRawLyrics(const QString &provider, const QString &synced, const QString &plain,
                          const QVariantMap &candidate, quint64 generation, bool writeCache);
     void finishEmpty(const QString &message = {});
     void finishError(const QString &message);
+    QVariantList parseTimeline(const QString &raw, const QVariantMap &candidate) const;
     void rebuildTimelineFromSource();
 
     void startLrclibTrack(quint64 generation);

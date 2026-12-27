@@ -16,11 +16,13 @@ tests independently of other Clavis repositories. CI installs only build, check 
 | `pkgconf` | Native dependency discovery | Yes |
 | `qt6-base>=6.8` | Native Qt Core, GUI and DBus | Yes |
 | `qt6-declarative` | Native QML modules | Yes |
+| `gtk4>=4.14` | GTK 4 rendering for Settings window controls | Yes |
 | `qt6-wayland` | Gamma protocol client | Yes |
 | `qt6-shadertools` | Shader compiler | Yes |
 | `qt6-tools` | LinguistTools | Yes |
 | `qtkeychain-qt6` | Keychain headers | Yes |
 | `libpipewire` | PipeWire headers | Yes |
+| `yaml-cpp` | Word-synchronized LRCLIB lyrics | Yes |
 | `libcava` (AUR) | Cava headers and shared library | Yes |
 | `systemd-libs` | libudev headers | Yes |
 | `libxkbcommon` | Keyboard headers | Yes |
@@ -49,6 +51,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `quickshell` | QML runtime with Hyprland Lua and toplevel support | Yes |
 | `qt6-base>=6.8` | Core, GUI, network and DBus | Yes |
 | `qt6-declarative` | Qt Quick and QML | Yes |
+| `gtk4>=4.14` | GTK 4 rendering for Settings window controls | Yes |
 | `qt6-svg` | SVG icons | Yes |
 | `qt6-wayland` | Wayland client and gamma control | Yes |
 | `qt6-5compat` | GraphicalEffects | Yes |
@@ -58,6 +61,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `maplibre-native-qt` | MapLibre 3.0 and maplibre location plugin | Yes |
 | `qtkeychain-qt6` | Weather map credential storage | Yes |
 | `libpipewire` | Live audio capture | Yes |
+| `yaml-cpp` | Word-synchronized LRCLIB lyrics | Yes |
 | `libcava` (AUR) | Cava shared library, not the cava executable | Yes |
 | `systemd-libs` | libudev device notifications | Yes |
 | `libxkbcommon` | Shortcut key names | Yes |
@@ -84,6 +88,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `key-cli>=2026.9.25` (GitHub Release) | Shell lifecycle, IPC and desktop commands | Yes |
 | `qt6-base>=6.8` | Core, GUI, network and DBus | Yes |
 | `qt6-declarative` | Qt Quick and QML | Yes |
+| `gtk4>=4.14` | GTK 4 rendering for Settings window controls | Yes |
 | `qt6-svg` | SVG icons | Yes |
 | `qt6-wayland` | Wayland client and gamma control | Yes |
 | `qt6-5compat` | GraphicalEffects | Yes |
@@ -93,6 +98,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 | `maplibre-native-qt` | MapLibre 3.0 and maplibre location plugin | Yes |
 | `qtkeychain-qt6` | Weather map credential storage | Yes |
 | `libpipewire` | Live audio capture | Yes |
+| `yaml-cpp` | Word-synchronized LRCLIB lyrics | Yes |
 | `libcava` (AUR) | Cava shared library, not the cava executable | Yes |
 | `systemd-libs` | libudev device notifications | Yes |
 | `libxkbcommon` | Shortcut key names | Yes |
@@ -119,6 +125,7 @@ This phase is used only in CI; these tools are not installer runtime requests.
 
 | Arch package | Purpose | Full install |
 | --- | --- | --- |
+| `ksystemstats` | CPU and GPU bar indicators when key lacks sysmon | Yes |
 | `gpu-screen-recorder` | Screen recording through key-cli | Yes |
 | `ffmpeg` | Audio recording, ffprobe and GIF conversion | Yes |
 | `libpulse` | pactl audio source discovery | Yes |

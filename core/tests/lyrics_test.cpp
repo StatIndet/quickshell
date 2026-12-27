@@ -10,6 +10,7 @@
 #include <QNetworkCookieJar>
 #include <QNetworkReply>
 #include <QNetworkRequest>
+#include <QSignalSpy>
 #include <QTemporaryDir>
 #include <QTest>
 #include <QTimer>
@@ -156,12 +157,21 @@ class LyricsTest : public QObject {
     void parsesNormalAndMillisecondTimestamps();
     void parsesMultipleTimestampsWithSharedText();
     void parsesSortingOffsetAndPlainLyrics();
+    void parsesEnhancedLrc();
+    void fallsBackToLinesForInvalidWordTiming();
     void ignoresMalformedLrcMetadata();
     void mapsTimelineAndOffset();
     void localLyricsUseReadableFilename();
     void cacheUsesProviderIdentityAndDuration();
     void trackDurationIsSafe_data();
     void trackDurationIsSafe();
+    void providerManifest();
+    void httpTemplatesAndMapping();
+    void httpProbeFormats();
+    void httpRetryAndFallback();
+    void delayedHttpTimingAndIsolation();
+    void preserveCachedLinesDuringUpgrade();
+    void upgradeAndSimulation();
     void netEaseRequestUsesCompatibleContract();
     void missingMetadataDoesNotRejectCandidates();
     void fallsBackToNetEaseWithScoring();
@@ -193,7 +203,7 @@ void waitForRequests(const FixtureNetworkAccessManager &manager, int count)
     QTRY_VERIFY_WITH_TIMEOUT(manager.requests >= count, 1500);
 }
 
-QByteArray lrclibResponse(const QString &id, const QString &lyrics)
+QByteArray lrclibResponse(const QString &id, const QString &lyrics, const QString &lyricsfile = {})
 {
     QJsonObject object{
         {QStringLiteral("id"), id},
@@ -203,6 +213,10 @@ QByteArray lrclibResponse(const QString &id, const QString &lyrics)
         {QStringLiteral("duration"), 120.0},
         {QStringLiteral("syncedLyrics"), lyrics},
     };
+    if (!lyricsfile.isEmpty()) {
+        object.insert(QStringLiteral("hasWordSync"), true);
+        object.insert(QStringLiteral("lyricsfile"), lyricsfile);
+    }
     return QJsonDocument(object).toJson(QJsonDocument::Compact);
 }
 
@@ -241,6 +255,40 @@ void LyricsTest::parsesSortingOffsetAndPlainLyrics()
     QCOMPARE(lines.at(0).toMap().value(QStringLiteral("time")).toDouble(), 1.5);
     QCOMPARE(lines.at(1).toMap().value(QStringLiteral("time")).toDouble(), -1.0);
     QCOMPARE(lines.at(1).toMap().value(QStringLiteral("text")).toString(), QStringLiteral("plain line"));
+}
+
+void LyricsTest::parsesEnhancedLrc()
+{
+    Lyrics lyrics;
+    const auto lines =
+        lyrics.parseLrc(QStringLiteral("[offset:100]\n[00:01][00:07]<00:01>First <00:01.50>step<00:02.00>\n"
+                                       "[00:10]下<00:10.25>雨"),
+                        150);
+    QCOMPARE(lines.size(), 3);
+    QCOMPARE(lines[0].toMap().value("text").toString(), QStringLiteral("First step"));
+    const auto words = lines[0].toMap().value("words").toList();
+    QCOMPARE(words.size(), 2);
+    QCOMPARE(words[0].toMap().value("text").toString(), QStringLiteral("First "));
+    QCOMPARE(words[0].toMap().value("start").toDouble(), 1.25);
+    QCOMPARE(words[0].toMap().value("end").toDouble(), 1.75);
+    QCOMPARE(words[1].toMap().value("end").toDouble(), 2.25);
+    const auto repeat = lines[1].toMap().value("words").toList();
+    QCOMPARE(repeat.size(), 2);
+    QCOMPARE(repeat[0].toMap().value("start").toDouble(), 7.25);
+    const auto finalWords = lines[2].toMap().value("words").toList();
+    QCOMPARE(finalWords.size(), 2);
+    QCOMPARE(finalWords[1].toMap().value("start").toDouble(), 10.5);
+    QCOMPARE(finalWords[1].toMap().value("end").toDouble(), 10.5);
+}
+
+void LyricsTest::fallsBackToLinesForInvalidWordTiming()
+{
+    Lyrics lyrics;
+    const auto lines = lyrics.parseLrc(QStringLiteral("[00:01]<00:02>One <00:01>two\n[00:03]three"));
+    QCOMPARE(lines.size(), 2);
+    QCOMPARE(lines.first().toMap().value("text").toString(), QStringLiteral("One two"));
+    QVERIFY(!lines.first().toMap().contains("words"));
+    QVERIFY(!lines.last().toMap().contains("words"));
 }
 
 void LyricsTest::ignoresMalformedLrcMetadata()
@@ -284,8 +332,12 @@ void LyricsTest::localLyricsUseReadableFilename()
         QDir(temporary.path() + QStringLiteral("/local")).filePath(QStringLiteral("Artist - Title.lrc"));
     QFile local(path);
     QVERIFY(local.open(QIODevice::WriteOnly));
-    local.write("[00:01.00]local line\n");
+    local.write("[00:01.00]local line\n[00:02]gap\n[00:03]last line\n");
     local.close();
+    QFile translation(temporary.filePath(QStringLiteral("local/Artist - Title.translated.lrc")));
+    QVERIFY(translation.open(QIODevice::WriteOnly));
+    translation.write("[00:01.10]第一句\n[00:03]最后一句\n");
+    translation.close();
 
     FixtureNetworkAccessManager manager;
     Lyrics lyrics;
@@ -296,6 +348,11 @@ void LyricsTest::localLyricsUseReadableFilename()
     QCOMPARE(lyrics.provider(), QStringLiteral("Local"));
     QCOMPARE(lyrics.lyrics().first().toMap().value(QStringLiteral("text")).toString(),
              QStringLiteral("local line"));
+    lyrics.setOffsetMs(500);
+    QCOMPARE(lyrics.lyrics().size(), 3);
+    QCOMPARE(lyrics.lyrics()[0].toMap().value("translation").toString(), QStringLiteral("第一句"));
+    QVERIFY(!lyrics.lyrics()[1].toMap().contains("translation"));
+    QCOMPARE(lyrics.lyrics()[2].toMap().value("translation").toString(), QStringLiteral("最后一句"));
 }
 
 void LyricsTest::cacheUsesProviderIdentityAndDuration()
@@ -309,7 +366,18 @@ void LyricsTest::cacheUsesProviderIdentityAndDuration()
 
     FixtureNetworkAccessManager firstManager;
     firstManager.responder = [](const QUrl &, int) {
-        return lrclibResponse(QStringLiteral("42"), QStringLiteral("[00:01.00]cached"));
+        return lrclibResponse(QStringLiteral("42"), QStringLiteral("[00:01.00]Two steps\n[00:04]Next line"),
+                              QStringLiteral(R"(version: '1.0'
+lines:
+  - text: Two steps
+    start_ms: 1000
+    end_ms: 2500
+    words:
+      - {text: 'Two ', start_ms: 1000}
+      - {text: steps, start_ms: 1500}
+  - text: Next line
+    start_ms: 4000
+)"));
     };
     Lyrics first;
     first.setNetworkAccessManager(&firstManager);
@@ -326,13 +394,24 @@ void LyricsTest::cacheUsesProviderIdentityAndDuration()
     QCOMPARE(cached.provider(), QStringLiteral("LRCLIB"));
     QCOMPARE(cached.selectedCandidate().value(QStringLiteral("id")).toString(), QStringLiteral("42"));
 
+    cached.setOffsetMs(250.0);
+    QCOMPARE(cached.lyrics().size(), 2);
+    QVERIFY(!cached.lyrics().last().toMap().contains("words"));
+    const auto words = cached.lyrics().first().toMap().value("words").toList();
+    QCOMPARE(words.size(), 2);
+    QCOMPARE(words[0].toMap().value("end").toDouble(), 1.75);
+    QCOMPARE(words[1].toMap().value("end").toDouble(), 2.75);
     cacheManager.responder = [](const QUrl &, int) {
-        return lrclibResponse(QStringLiteral("43"), QStringLiteral("[00:02.00]refreshed"));
+        return lrclibResponse(QStringLiteral("43"), QStringLiteral("[00:02.00]refreshed"),
+                              QStringLiteral("lines: ["));
     };
     cached.refresh();
     waitForRequests(cacheManager, 1);
     QTRY_COMPARE_WITH_TIMEOUT(cached.selectedCandidate().value(QStringLiteral("id")).toString(),
                               QStringLiteral("43"), 1000);
+
+    QCOMPARE(cached.lyrics().first().toMap().value("text").toString(), QStringLiteral("refreshed"));
+    QVERIFY(!cached.lyrics().first().toMap().contains("words"));
 
     FixtureNetworkAccessManager differentDurationManager;
     Lyrics differentDuration;
@@ -400,6 +479,291 @@ void LyricsTest::trackDurationIsSafe()
              QStringLiteral("240"));
 }
 
+void LyricsTest::providerManifest()
+{
+    QTemporaryDir temp;
+    QVERIFY(temp.isValid());
+    Lyrics lyrics;
+    lyrics.watchSources(temp.path());
+    FixtureNetworkAccessManager manager;
+    manager.autoFinish = false;
+    lyrics.setNetworkAccessManager(&manager);
+    const auto input = temp.filePath("example.json");
+    const auto url = QUrl::fromLocalFile(input);
+    const auto write = [](const QString &path, const QByteArray &data) {
+        QFile file(path);
+        QVERIFY(file.open(QIODevice::WriteOnly));
+        QCOMPARE(file.write(data), data.size());
+    };
+    write(input, R"({"version":2,"name":"Example","url":"https://example.org"})");
+    QCOMPARE(lyrics.importSource(url, {}).value("error").toString(), "version");
+    write(input, R"({"version":1,"name":"Example","url":"https://{title}/"})");
+    QCOMPARE(lyrics.importSource(url, {}).value("error").toString(), "url");
+    write(input, R"({"version":1,"name":"Example","url":"https://example.org","mapping":{"words":1}})");
+    QCOMPARE(lyrics.importSource(url, {}).value("error").toString(), "manifest");
+    QVERIFY(lyrics.sourceFiles().isEmpty());
+    write(input, R"({"version":1,"name":"Example","url":"https://example.org","format":"json","unit":"s",
+                     "mapping":{"lyrics":"result.0.rows","words":"parts","start":"begin","end":"finish","word":"value"}})");
+    QCOMPARE(lyrics.importSource(url, {}).value("file").toString(), "example.json");
+    QCOMPARE(lyrics.importSource(url, {}).value("error").toString(), "exists");
+    QCOMPARE(lyrics.sourceFiles().size(), 1);
+    QCOMPARE(manager.requests, 0);
+    QSignalSpy results(&lyrics, &Lyrics::sourceTested);
+    lyrics.testSource(lyrics.sourceFiles().first().toMap().value("settings").toMap());
+    QCOMPARE(manager.requests, 1);
+    manager.replyAt(0)->complete(R"({"result":[{"rows":[{"parts":[{"begin":1,"finish":2,"value":"a"},
+                                  {"begin":2,"finish":3,"value":"b"}]}]}]})");
+    QCOMPARE(results.size(), 1);
+    QCOMPARE(results.first().first().toMap().value("words").toInt(), 2);
+    QCOMPARE(results.first().first().toMap().value("timing").toInt(), 3);
+
+    const auto installed = temp.filePath("lyrics/providers/example.json");
+    write(installed, "{}");
+    QTRY_VERIFY(lyrics.sourceFiles().value(0).toMap().contains("error"));
+    write(installed, R"({"version":1,"name":"Updated","url":"https://example.org"})");
+    QTRY_COMPARE(lyrics.sourceFiles().value(0).toMap().value("name").toString(), "Updated");
+    QVERIFY(QFile::remove(installed));
+    QTRY_VERIFY(lyrics.sourceFiles().isEmpty());
+    QCOMPARE(lyrics.importSource(url, "example.json").value("error").toString(), "exists");
+}
+
+void LyricsTest::httpTemplatesAndMapping()
+{
+    QTemporaryDir temp;
+    ScopedEnvironment cache("XDG_CACHE_HOME"), data("XDG_DATA_HOME"), local("CLAVIS_LYRICS_DIR");
+    configureTemporaryPaths(temp.path(), cache, data, local);
+    FixtureNetworkAccessManager manager;
+    manager.autoFinish = false;
+    Lyrics lyrics;
+    lyrics.setNetworkAccessManager(&manager);
+    QVariantMap config{
+        {"enabled", true},
+        {"url", "https://lyrics.invalid/{player}/{title}?a={artist}&b={album}&s={duration}&ms={durationMs}"},
+        {"player", "audio"},
+        {"path", "data.0.verses"},
+        {"words", "parts"},
+        {"word", "token"},
+        {"start", "from"},
+        {"end", "to"},
+        {"text", "label"},
+        {"translation", "sub.text"},
+        {"offset", "shift"},
+        {"unit", "s"}};
+    lyrics.configureSource(config);
+    lyrics.setTrack("A + B", "蓝/天? #", "A&B", 42.25, "org.mpris.MediaPlayer2.audio.instance12:/song");
+    waitForRequests(manager, 1);
+    const auto url = manager.requestAt(0).url();
+    QCOMPARE(url.host(), QStringLiteral("lyrics.invalid"));
+    QVERIFY(url.toEncoded().contains("/audio/%E8%93%9D%2F%E5%A4%A9%3F%20%23"));
+    const QUrlQuery params(url);
+    QCOMPARE(params.queryItemValue("a", QUrl::FullyDecoded), QStringLiteral("A + B"));
+    QCOMPARE(params.queryItemValue("b", QUrl::FullyDecoded), QStringLiteral("A&B"));
+    QCOMPARE(params.queryItemValue("ms"), QStringLiteral("42250"));
+    QCOMPARE(params.queryItemValue("s").toDouble(), 42.25);
+    manager.replyAt(0)->complete(R"({"shift":0.25,"data":[{"verses":[
+        {"from":1,"to":3,"sub":{"text":"Sky"},"parts":[{"from":1,"token":"蓝"},{"from":2,"token":"天"}]},
+        {"from":3,"label":"Line"}]}]})");
+    QCOMPARE(lyrics.provider(), QStringLiteral("HTTP"));
+    QCOMPARE(lyrics.lyrics().size(), 2);
+    QCOMPARE(lyrics.timeForIndex(0), 0.75);
+    QCOMPARE(lyrics.lyrics().first().toMap().value("translation").toString(), QStringLiteral("Sky"));
+    QCOMPARE(lyrics.lyrics().last().toMap().value("text").toString(), QStringLiteral("Line"));
+    lyrics.setOffsetMs(500);
+    QCOMPARE(lyrics.timeForIndex(0), 1.25);
+    const auto words = lyrics.lyrics().first().toMap().value("words").toList();
+    QCOMPARE(words.size(), 2);
+    QCOMPARE(words.last().toMap().value("end").toDouble(), 3.25);
+    lyrics.setTrack("A", "B", {}, 42, "org.mpris.MediaPlayer2.other:2");
+    waitForRequests(manager, 2);
+    QCOMPARE(manager.requestAt(1).url().host(), QStringLiteral("lrclib.net"));
+}
+
+void LyricsTest::httpProbeFormats()
+{
+    FixtureNetworkAccessManager manager;
+    manager.autoFinish = false;
+    Lyrics lyrics;
+    lyrics.setNetworkAccessManager(&manager);
+    QSignalSpy results(&lyrics, &Lyrics::sourceTested);
+    const QVariantMap options{{"url", "http://127.0.0.1:9999/current"}};
+    const auto check = [&](const QByteArray &body, const QString &name, int words, int translations) {
+        int count = manager.requests;
+        lyrics.testSource(options);
+        QCOMPARE(manager.requests, count + 1);
+        manager.replyAt(count)->complete(body);
+        QCOMPARE(results.size(), 1);
+        const auto report = results.takeFirst().first().toMap();
+        QCOMPARE(report.value("format").toString(), name);
+        QCOMPARE(report.value("words").toInt(), words);
+        QCOMPARE(report.value("translations").toInt(), translations);
+        QVERIFY(!lyrics.hasLyrics());
+    };
+    check(
+        R"({"lyric":[{"startTime":1000,"endTime":2000,"words":[{"word":"a","startTime":1000,"endTime":1500},{"word":"b","startTime":1500,"endTime":2000}],"translatedLyric":"test"}]})",
+        "JSON", 2, 1);
+    check("<tt xmlns:ttm=\"http://www.w3.org/ns/ttml#metadata\"><body><p begin=\"00:01.0\" end=\"3s\"><span "
+          "begin=\"1s\" end=\"2s\">One</span> <span begin=\"2s\">two</span><span "
+          "ttm:role=\"x-translation\">Test</span></p></body></tt>",
+          "TTML", 2, 1);
+    check("[00:01]one", "LRC", 0, 0);
+    check("[00:01]<00:01>one <00:02>two", "Enhanced LRC", 2, 0);
+    check("[1000,500](1000,250,0)a(1250,250,0)b", "YRC", 2, 0);
+    check("First line\nSecond line", "TXT", 0, 0);
+    check(R"({"error":"unavailable"})", "", 0, 0);
+    for (const auto url :
+         {"file:///tmp/list", "http://{title}/", "https://example.org/{unknown}", "http://login:pw@host/"}) {
+        lyrics.testSource({{"url", url}});
+        QCOMPARE(results.size(), 1);
+        QCOMPARE(results.takeFirst().first().toMap().value("error").toString(), QStringLiteral("url"));
+    }
+}
+
+void LyricsTest::httpRetryAndFallback()
+{
+    QTemporaryDir temp;
+    ScopedEnvironment cache("XDG_CACHE_HOME"), data("XDG_DATA_HOME"), local("CLAVIS_LYRICS_DIR");
+    configureTemporaryPaths(temp.path(), cache, data, local);
+    FixtureNetworkAccessManager manager;
+    manager.autoFinish = false;
+    Lyrics lyrics;
+    lyrics.setNetworkAccessManager(&manager);
+    lyrics.configureSource({{"url", "http://localhost/current"}, {"enabled", true}});
+    lyrics.setTrack("artist", "first");
+    waitForRequests(manager, 1);
+    manager.replyAt(0)->complete(R"({"trackId":71,"lyrics":[{"time":1000,"text":"old"}]})");
+    QCOMPARE(lyrics.timeForIndex(0), 1.0);
+    lyrics.setTrack("artist", "second");
+    waitForRequests(manager, 2);
+    manager.replyAt(1)->complete(R"({"trackId":71,"lyrics":[{"time":1000,"text":"old"}]})");
+    QVERIFY(!lyrics.hasLyrics());
+    waitForRequests(manager, 3);
+    manager.replyAt(2)->complete("[00:01]second");
+    QCOMPARE(lyrics.provider(), QStringLiteral("HTTP"));
+    lyrics.setTrack("artist", "third");
+    waitForRequests(manager, 4);
+    manager.replyAt(3)->complete({}, 503);
+    waitForRequests(manager, 5);
+    QCOMPARE(manager.requestAt(4).url().host(), QStringLiteral("lrclib.net"));
+    manager.replyAt(4)->complete(lrclibResponse("120", "[00:01]fallback"));
+    QCOMPARE(lyrics.provider(), QStringLiteral("LRCLIB"));
+    lyrics.setTrack("artist", "fourth");
+    waitForRequests(manager, 6);
+    manager.replyAt(5)->complete(R"({"title":"another track","lyrics":"[00:01]bad"})");
+    lyrics.setTrack("artist", "fifth");
+    waitForRequests(manager, 7);
+    manager.replyAt(6)->complete("[00:01]fifth");
+    QTest::qWait(600);
+    QCOMPARE(manager.requests, 7);
+    QCOMPARE(lyrics.lyrics().first().toMap().value("text").toString(), QStringLiteral("fifth"));
+}
+
+void LyricsTest::delayedHttpTimingAndIsolation()
+{
+    QTemporaryDir temp;
+    ScopedEnvironment cache("XDG_CACHE_HOME"), data("XDG_DATA_HOME"), local("CLAVIS_LYRICS_DIR");
+    configureTemporaryPaths(temp.path(), cache, data, local);
+    FixtureNetworkAccessManager manager;
+    manager.autoFinish = false;
+    Lyrics lyrics;
+    lyrics.setNetworkAccessManager(&manager);
+    const QVariantMap options{{"url", "http://localhost/current"}, {"enabled", true}, {"prefer", false}};
+    lyrics.configureSource(options);
+    lyrics.setTrack("artist", "title");
+    waitForRequests(manager, 1);
+    QCOMPARE(manager.requestAt(0).url().host(), QStringLiteral("lrclib.net"));
+    manager.replyAt(0)->complete({}, 404);
+    waitForRequests(manager, 2);
+    manager.replyAt(1)->complete(R"({"result":{"songs":[]}})");
+    waitForRequests(manager, 3);
+    QCOMPARE(manager.requestAt(2).url().host(), QStringLiteral("localhost"));
+    manager.replyAt(2)->complete("[00:01]Red blue");
+    QCOMPARE(lyrics.provider(), QStringLiteral("HTTP"));
+    QTRY_COMPARE_WITH_TIMEOUT(manager.requests, 4, 2500);
+    manager.replyAt(3)->complete("[00:01]<00:01>Red <00:02>blue<00:03>");
+    QCOMPARE(lyrics.lyrics().first().toMap().value("words").toList().size(), 2);
+    lyrics.configureSource({{"enabled", false}});
+    waitForRequests(manager, 5);
+    QCOMPARE(manager.requestAt(4).url().host(), QStringLiteral("lrclib.net"));
+    QVERIFY(!lyrics.hasLyrics());
+}
+
+void LyricsTest::preserveCachedLinesDuringUpgrade()
+{
+    QTemporaryDir temp;
+    ScopedEnvironment cache("XDG_CACHE_HOME"), data("XDG_DATA_HOME"), local("CLAVIS_LYRICS_DIR");
+    configureTemporaryPaths(temp.path(), cache, data, local);
+    FixtureNetworkAccessManager manager;
+    manager.autoFinish = false;
+    Lyrics lyrics;
+    lyrics.setNetworkAccessManager(&manager);
+    lyrics.setTrack("artist", "title");
+    waitForRequests(manager, 1);
+    manager.replyAt(0)->complete(lrclibResponse("123", "[00:01]A quiet evening"));
+    lyrics.clearTrack();
+    lyrics.setTrack("artist", "title");
+    QTRY_VERIFY_WITH_TIMEOUT(lyrics.hasLyrics(), 500);
+    QCOMPARE(manager.requests, 1);
+    waitForRequests(manager, 2);
+    manager.replyAt(1)->complete(lrclibResponse("123", "[00:01]A quiet evening"));
+    waitForRequests(manager, 3);
+    manager.replyAt(2)->complete(
+        R"({"result":{"songs":[{"id":1,"name":"title","artists":[{"name":"artist"}]}]}})");
+    waitForRequests(manager, 4);
+    manager.replyAt(3)->complete({}, 503);
+    waitForRequests(manager, 5);
+    QCOMPARE(manager.requestAt(4).url().path(), QStringLiteral("/api/song/lyric"));
+    QCOMPARE(QUrlQuery(manager.requestAt(4).url()).queryItemValue("lv"), QStringLiteral("-1"));
+    manager.replyAt(4)->complete(R"({"lrc":{"lyric":"[00:01]<00:01>Different <00:02>recording"}})");
+    QCOMPARE(lyrics.provider(), QStringLiteral("LRCLIB"));
+    QCOMPARE(lyrics.status(), QStringLiteral("ready"));
+    QCOMPARE(lyrics.lyrics().first().toMap().value("text").toString(), QStringLiteral("A quiet evening"));
+    lyrics.clearTrack();
+    lyrics.setTrack("artist", "title");
+    QTRY_VERIFY_WITH_TIMEOUT(lyrics.hasLyrics(), 500);
+    QTest::qWait(750);
+    QCOMPARE(manager.requests, 5);
+}
+
+void LyricsTest::upgradeAndSimulation()
+{
+    QTemporaryDir temp;
+    ScopedEnvironment cache("XDG_CACHE_HOME"), data("XDG_DATA_HOME"), local("CLAVIS_LYRICS_DIR");
+    configureTemporaryPaths(temp.path(), cache, data, local);
+    FixtureNetworkAccessManager manager;
+    manager.autoFinish = false;
+    Lyrics lyrics;
+    lyrics.setNetworkAccessManager(&manager);
+    lyrics.setTrack("artist", "title", {}, 120);
+    waitForRequests(manager, 1);
+    manager.replyAt(0)->complete(lrclibResponse("42", QStringLiteral("[00:01]A🌤️\n[00:03]B")));
+    QCOMPARE(lyrics.provider(), QStringLiteral("LRCLIB"));
+    lyrics.configureSource({{"simulate", true}});
+    const auto words = lyrics.lyrics().first().toMap().value("words").toList();
+    QCOMPARE(words.size(), 2);
+    QCOMPARE(words.last().toMap().value("start").toDouble(), 2.);
+    lyrics.configureSource({{"simulate", false}});
+    QVERIFY(!lyrics.lyrics().first().toMap().contains("words"));
+    lyrics.configureSource({{"simulate", true}});
+    waitForRequests(manager, 2);
+    manager.replyAt(1)->complete(
+        R"({"result":{"songs":[{"id":7,"name":"title","artists":[{"name":"artist"}],"dt":120000}]}})");
+    waitForRequests(manager, 3);
+    QCOMPARE(manager.requestAt(2).url().path(), QStringLiteral("/api/song/lyric/v1"));
+    manager.replyAt(2)->complete(
+        R"({"yrc":{"lyric":"[1000,2000](1000,250,0)A(1250,1750,0)B"},"ytlrc":{"lyric":"[00:01]Test"}})");
+    QCOMPARE(lyrics.provider(), QStringLiteral("NetEase"));
+    lyrics.configureSource({{"simulate", false}});
+    const auto real = lyrics.lyrics().first().toMap().value("words").toList();
+    QCOMPARE(real.size(), 2);
+    QCOMPARE(real.last().toMap().value("start").toDouble(), 1.25);
+    FixtureNetworkAccessManager offline;
+    Lyrics restored;
+    restored.setNetworkAccessManager(&offline);
+    restored.setTrack("artist", "title", {}, 120);
+    QTRY_COMPARE_WITH_TIMEOUT(restored.provider(), QStringLiteral("NetEase"), 1500);
+    QCOMPARE(offline.requests, 0);
+}
+
 void LyricsTest::netEaseRequestUsesCompatibleContract()
 {
     QTemporaryDir temporary;
@@ -437,18 +801,26 @@ void LyricsTest::netEaseRequestUsesCompatibleContract()
     ]}})JSON"));
     waitForRequests(manager, 3);
     const QNetworkRequest lyricRequest = manager.requestAt(2);
-    QCOMPARE(lyricRequest.url().path(), QStringLiteral("/api/song/lyric"));
+    QCOMPARE(lyricRequest.url().path(), QStringLiteral("/api/song/lyric/v1"));
     QUrlQuery lyricQuery(lyricRequest.url());
     QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("id")), QStringLiteral("7"));
-    QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("lv")), QStringLiteral("-1"));
-    QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("kv")), QStringLiteral("1"));
-    QCOMPARE(lyricQuery.queryItemValue(QStringLiteral("tv")), QStringLiteral("-1"));
+    for (const auto key : {"lv", "kv", "tv", "yv", "ytv", "yrv"})
+        QCOMPARE(lyricQuery.queryItemValue(key), QStringLiteral("0"));
     QVERIFY(lyricRequest.rawHeader("User-Agent").startsWith("Mozilla/"));
     QCOMPARE(lyricRequest.rawHeader("Referer"), QByteArrayLiteral("https://music.163.com/"));
 
-    manager.replyAt(2)->complete(QByteArrayLiteral(R"({"lrc":{"version":1,"lyric":"[00:01.00]found"}})"));
+    manager.replyAt(2)->complete(QByteArrayLiteral(R"JSON({
+        "lrc":{"version":1,"lyric":"[00:01.00]found it"},
+        "yrc":{"lyric":"[1000,750](1000,500,0)found (1500,250,0)it"},
+        "tlyric":{"lyric":"[00:01.00]找到了"}
+    })JSON"));
     QTRY_VERIFY_WITH_TIMEOUT(lyrics.hasLyrics(), 1000);
     QCOMPARE(lyrics.provider(), QStringLiteral("NetEase"));
+    QCOMPARE(lyrics.lyrics().first().toMap().value("translation").toString(), QStringLiteral("找到了"));
+    const auto words = lyrics.lyrics().first().toMap().value("words").toList();
+    QCOMPARE(words.size(), 2);
+    QCOMPARE(words.last().toMap().value("start").toDouble(), 1.5);
+    QCOMPARE(words.last().toMap().value("end").toDouble(), 1.75);
 }
 
 void LyricsTest::missingMetadataDoesNotRejectCandidates()

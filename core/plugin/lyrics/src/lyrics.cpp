@@ -1,6 +1,7 @@
 #include "lyrics.h"
 
 #include <QCryptographicHash>
+#include <QDateTime>
 #include <QDir>
 #include <QDirIterator>
 #include <QFile>
@@ -22,6 +23,8 @@ namespace {
 
 constexpr int kLoadDebounceMs = 80;
 constexpr int kNetEaseSearchLimit = 5;
+const QStringList kSupplementaryLyrics = {QStringLiteral("lyricsfile"), QStringLiteral("yrc"),
+                                          QStringLiteral("translatedLyrics")};
 
 constexpr auto kNetEaseUserAgent = "Mozilla/5.0 (X11; Linux x86_64; rv:120.0) Gecko/20100101 Firefox/120.0";
 
@@ -51,22 +54,6 @@ QString sanitizePathPart(const QString &value)
         }
     }
     return result.trimmed();
-}
-
-double fractionalSeconds(const QString &fraction)
-{
-    if (fraction.isEmpty())
-        return 0.0;
-
-    bool ok = false;
-    const int value = fraction.toInt(&ok);
-    if (!ok)
-        return 0.0;
-    if (fraction.size() == 1)
-        return value / 10.0;
-    if (fraction.size() == 2)
-        return value / 100.0;
-    return value / 1000.0;
 }
 
 QString firstString(const QJsonObject &object, const QStringList &keys)
@@ -210,19 +197,6 @@ QString candidateIdentity(const QVariantMap &candidate)
            candidate.value(QStringLiteral("id")).toString();
 }
 
-bool isMetadataLine(const QString &line)
-{
-    static const QRegularExpression metadata(QStringLiteral(R"(^\[(?:ar|ti|al|by|re|ve|offset)\s*:)"),
-                                             QRegularExpression::CaseInsensitiveOption);
-    return metadata.match(line.trimmed()).hasMatch();
-}
-
-bool looksLikeMalformedTimestamp(const QString &line)
-{
-    static const QRegularExpression malformed(QStringLiteral(R"(^\[\d+\s*:[^\]]+\])"));
-    return malformed.match(line.trimmed()).hasMatch();
-}
-
 } // namespace
 
 Lyrics::Lyrics(QObject *parent) : QObject(parent)
@@ -250,7 +224,7 @@ void Lyrics::setOffsetMs(double offsetMs)
 
     m_offsetMs = offsetMs;
     emit offsetMsChanged();
-    if (!m_sourceText.isEmpty())
+    if (!m_original.isEmpty())
         rebuildTimelineFromSource();
 }
 
@@ -285,7 +259,6 @@ void Lyrics::setTrack(const QString &artist, const QString &title, const QString
 
     clearCandidates();
     clearLyrics();
-    clearSource();
     setProvider({});
     setError({});
     resetProviderOutcomes();
@@ -326,7 +299,6 @@ void Lyrics::clearTrack()
     resetProviderOutcomes();
     clearCandidates();
     clearLyrics();
-    clearSource();
     setProvider({});
     setError({});
     setLoading(false);
@@ -348,7 +320,6 @@ void Lyrics::refresh()
     resetProviderOutcomes();
     clearCandidates();
     clearLyrics();
-    clearSource();
     setProvider({});
     setError({});
     setLoading(true);
@@ -393,7 +364,7 @@ void Lyrics::selectCandidate(int index)
     m_autoFallback = false;
     resetProviderOutcomes();
     clearLyrics();
-    clearSource();
+    m_manual = true;
     setSelectedCandidate(candidate);
     setProvider(provider);
     setError({});
@@ -402,7 +373,7 @@ void Lyrics::selectCandidate(int index)
 
     const QString synced = candidate.value(QStringLiteral("syncedLyrics")).toString();
     const QString plain = candidate.value(QStringLiteral("plainLyrics")).toString();
-    if (!synced.isEmpty() || !plain.isEmpty()) {
+    if (!synced.isEmpty() || !plain.isEmpty() || candidate.contains(QStringLiteral("yrc"))) {
         if (!acceptRawLyrics(provider, synced, plain, candidate, generation, true))
             finishError(QStringLiteral("歌词内容不可用"));
         return;
@@ -419,78 +390,13 @@ void Lyrics::selectCandidate(int index)
     }
 }
 
-QVariantList Lyrics::parseLrc(const QString &text, double offsetMs) const
-{
-    QVariantList result;
-    if (text.trimmed().isEmpty())
-        return result;
-
-    double fileOffsetMs = 0.0;
-    static const QRegularExpression offsetExpression(QStringLiteral(R"(\[offset\s*:\s*(-?\d+(?:\.\d+)?)\])"),
-                                                     QRegularExpression::CaseInsensitiveOption);
-    const QRegularExpressionMatch offsetMatch = offsetExpression.match(text);
-    if (offsetMatch.hasMatch())
-        fileOffsetMs = offsetMatch.captured(1).toDouble();
-
-    static const QRegularExpression timestampExpression(
-        QStringLiteral(R"(\[(\d+):(\d{1,2})(?:[\.:](\d{1,3}))?\])"));
-    const QStringList lines = text.split(QRegularExpression(QStringLiteral("\\r?\\n")));
-    for (const QString &line : lines) {
-        QList<double> timestamps;
-        QRegularExpressionMatchIterator iterator = timestampExpression.globalMatch(line);
-        while (iterator.hasNext()) {
-            const QRegularExpressionMatch match = iterator.next();
-            const double seconds = match.captured(1).toDouble() * 60.0 + match.captured(2).toDouble() +
-                                   fractionalSeconds(match.captured(3));
-            timestamps.append(seconds + (fileOffsetMs + offsetMs) / 1000.0);
-        }
-
-        // Remove every timestamp from the original line in one operation.
-        // This keeps match offsets valid for multi-timestamp lines.
-        QString lyricText = line;
-        lyricText.replace(timestampExpression, QString());
-        lyricText = lyricText.trimmed();
-
-        if (!timestamps.isEmpty()) {
-            if (lyricText.isEmpty())
-                continue;
-            for (const double time : timestamps)
-                result.append(
-                    QVariantMap{{QStringLiteral("time"), time}, {QStringLiteral("text"), lyricText}});
-            continue;
-        }
-
-        const QString trimmed = line.trimmed();
-        if (lyricText.isEmpty() || isMetadataLine(trimmed) || looksLikeMalformedTimestamp(trimmed))
-            continue;
-        result.append(QVariantMap{{QStringLiteral("time"), -1.0}, {QStringLiteral("text"), lyricText}});
-    }
-
-    std::stable_sort(result.begin(), result.end(), [](const QVariant &left, const QVariant &right) {
-        const double leftTime = left.toMap().value(QStringLiteral("time"), -1.0).toDouble();
-        const double rightTime = right.toMap().value(QStringLiteral("time"), -1.0).toDouble();
-        const bool leftSynced = leftTime >= 0.0;
-        const bool rightSynced = rightTime >= 0.0;
-        if (leftSynced != rightSynced)
-            return leftSynced;
-        return leftSynced && leftTime < rightTime;
-    });
-    return result;
-}
-
 int Lyrics::indexForTime(double positionSeconds) const
 {
     if (!m_hasSynchronizedLyrics || !std::isfinite(positionSeconds) || positionSeconds < 0.0)
         return -1;
 
-    int syncedCount = 0;
-    while (syncedCount < m_lyrics.size() &&
-           m_lyrics.at(syncedCount).toMap().value(QStringLiteral("time"), -1.0).toDouble() >= 0.0) {
-        ++syncedCount;
-    }
-
     int low = 0;
-    int high = syncedCount;
+    int high = m_syncedCount;
     while (low < high) {
         const int middle = low + (high - low) / 2;
         const double time = m_lyrics.at(middle).toMap().value(QStringLiteral("time"), -1.0).toDouble();
@@ -569,7 +475,9 @@ void Lyrics::setSelectedCandidate(const QVariantMap &candidate)
 void Lyrics::clearLyrics()
 {
     const bool hadLines = !m_lyrics.isEmpty();
+    m_original.clear();
     m_lyrics.clear();
+    m_syncedCount = 0;
     setHasLyrics(false);
     setHasSynchronizedLyrics(false);
     if (hadLines)
@@ -583,13 +491,6 @@ void Lyrics::clearCandidates()
         emit candidatesChanged();
     }
     setSelectedCandidate({});
-}
-
-void Lyrics::clearSource()
-{
-    m_sourceText.clear();
-    m_sourceProvider.clear();
-    m_sourceCandidate.clear();
 }
 
 void Lyrics::resetProviderOutcomes()
@@ -612,6 +513,10 @@ quint64 Lyrics::beginGeneration()
 {
     ++m_generation;
     cancelInFlight();
+    m_httpTried = false;
+    m_manual = false;
+    m_upgrading = false;
+    m_cachedNetEase = false;
     return m_generation;
 }
 
@@ -633,17 +538,31 @@ void Lyrics::startLoad(quint64 generation, bool bypassCache)
     if (generation != m_generation || m_title.isEmpty())
         return;
 
-    if (loadLocalLyrics(generation))
-        return;
-    if (!bypassCache && loadCachedLyrics(generation))
-        return;
-
     m_forceNetwork = bypassCache;
     m_autoFallback = true;
     m_netEaseCandidates.clear();
     m_pendingCandidate.clear();
     m_netEaseCandidateIndex = 0;
     resetProviderOutcomes();
+    if (!bypassCache && loadCachedLyrics(generation, true))
+        return;
+    if (m_http.value("prefer", true).toBool() && tryHttp(generation))
+        return;
+    startBuiltins(generation);
+}
+
+void Lyrics::startBuiltins(quint64 generation)
+{
+    if (generation != m_generation)
+        return;
+    if (loadLocalLyrics(generation)) {
+        if (quality(m_original) < 3)
+            tryHttp(generation);
+        return;
+    }
+    if (!m_forceNetwork && loadCachedLyrics(generation))
+        return;
+
     startLrclibTrack(generation);
 }
 
@@ -659,10 +578,14 @@ bool Lyrics::loadLocalLyrics(quint64 generation)
     const QString text = QString::fromUtf8(file.readAll());
     QVariantMap candidate =
         candidateWithIdentity(QStringLiteral("Local"), path, m_title, m_artist, m_album, m_duration);
+    const QFileInfo info(path);
+    QFile translation(info.dir().filePath(info.completeBaseName() + QStringLiteral(".translated.lrc")));
+    if (translation.open(QIODevice::ReadOnly))
+        candidate.insert(QStringLiteral("translatedLyrics"), QString::fromUtf8(translation.readAll()));
     return acceptRawLyrics(QStringLiteral("Local"), text, {}, candidate, generation, false);
 }
 
-bool Lyrics::loadCachedLyrics(quint64 generation)
+bool Lyrics::loadCachedLyrics(quint64 generation, bool manualOnly)
 {
     QFile indexFile(cacheIndexPath());
     if (!indexFile.open(QIODevice::ReadOnly))
@@ -674,6 +597,8 @@ bool Lyrics::loadCachedLyrics(quint64 generation)
         return false;
 
     const QJsonObject entry = indexDocument.object().value(cacheKey()).toObject();
+    if (manualOnly != entry.value("manual").toBool())
+        return false;
     const QString provider = entry.value(QStringLiteral("provider")).toString();
     const QString id = entry.value(QStringLiteral("id")).toString();
     if (provider.isEmpty() || id.isEmpty())
@@ -691,16 +616,27 @@ bool Lyrics::loadCachedLyrics(quint64 generation)
         return false;
     const QString synced = content.value(QStringLiteral("syncedLyrics")).toString();
     const QString plain = content.value(QStringLiteral("plainLyrics")).toString();
-    if (synced.isEmpty() && plain.isEmpty())
-        return false;
-
     QVariantMap candidate = candidateWithIdentity(
         provider, id, content.value(QStringLiteral("title")).toString(),
         content.value(QStringLiteral("artist")).toString(), content.value(QStringLiteral("album")).toString(),
         content.value(QStringLiteral("duration")).toDouble());
     candidate.insert(QStringLiteral("syncedLyrics"), synced);
     candidate.insert(QStringLiteral("plainLyrics"), plain);
-    return acceptRawLyrics(provider, synced, plain, candidate, generation, false);
+    for (const auto &key : kSupplementaryLyrics) {
+        if (content.contains(key))
+            candidate.insert(key, content.value(key).toString());
+    }
+    if (!acceptRawLyrics(provider, synced, plain, candidate, generation, false))
+        return false;
+    m_manual = manualOnly;
+    const qint64 checked = entry.value("checkedAt").toInteger();
+    if (!manualOnly && quality(m_original) < 3) {
+        if (checked <= 0 || QDateTime::currentSecsSinceEpoch() - checked > 86400)
+            scheduleUpgrade(generation, true);
+        else
+            tryHttp(generation);
+    }
+    return true;
 }
 
 bool Lyrics::acceptRawLyrics(const QString &provider, const QString &synced, const QString &plain,
@@ -710,47 +646,105 @@ bool Lyrics::acceptRawLyrics(const QString &provider, const QString &synced, con
         return false;
 
     const QString raw = synced.isEmpty() ? plain : synced;
-    if (raw.trimmed().isEmpty())
-        return false;
-    const QVariantList lines = parseLrc(raw, m_offsetMs);
+    const QVariantList lines = parseTimeline(raw, candidate);
     if (lines.isEmpty())
         return false;
 
-    m_sourceText = raw;
-    m_sourceProvider = provider;
-    m_sourceCandidate = candidate;
-    m_lyrics = lines;
-
-    bool synchronized = false;
-    for (const QVariant &line : m_lyrics) {
-        if (line.toMap().value(QStringLiteral("time"), -1.0).toDouble() >= 0.0) {
-            synchronized = true;
-            break;
+    if (m_upgrading && !m_original.isEmpty()) {
+        if (quality(lines) <= quality(m_original))
+            return false;
+        // A fuzzy title match is not enough to replace an already usable version.
+        const auto duration = candidate.value("duration").toDouble();
+        if (duration > 0 && m_duration > 0 && std::abs(duration - m_duration) > 5)
+            return false;
+        const auto linesText = [](const QVariantList &list) {
+            QString text;
+            for (const auto &line : list)
+                text += line.toMap().value("text").toString() + QLatin1Char(' ');
+            return comparable(text).remove(QLatin1Char(' '));
+        };
+        const auto current = linesText(m_original);
+        const auto next = linesText(lines);
+        if (current.size() < 12 || next.size() < 12) {
+            if (!current.isEmpty() && !next.isEmpty() && !current.contains(next) && !next.contains(current))
+                return false;
+        } else {
+            int matches = 0, samples = 0;
+            for (int i = 0; i + 8 <= current.size() && samples < 40; i += 8, ++samples)
+                matches += next.contains(current.mid(i, 8));
+            if (matches * 2 < samples)
+                return false;
         }
     }
-    setHasLyrics(!m_lyrics.isEmpty());
-    setHasSynchronizedLyrics(synchronized);
-    setProvider(provider);
-    setError({});
-    setLoading(false);
-    setStatus(QStringLiteral("ready"));
-    emit lyricsChanged();
+    publish(provider, lines);
 
     if (!candidate.isEmpty()) {
         appendCandidates({candidate});
         setSelectedCandidate(candidate);
     }
 
-    if (writeCache && provider.compare(QStringLiteral("Local"), Qt::CaseInsensitive) != 0)
-        cacheLyrics(provider, candidate.value(QStringLiteral("id")).toString(), synced, plain, candidate);
+    if (writeCache && provider != "Local") {
+        cacheLyrics(provider, candidate.value("id").toString(), synced, plain, candidate);
+        if (m_autoFallback && !m_upgrading && quality(lines) < 3) {
+            if (provider == "NetEase")
+                finishUpgrade(); // Both built-ins have already been queried.
+            else
+                scheduleUpgrade(generation, false);
+        }
+    }
     return true;
+}
+
+void Lyrics::publish(const QString &provider, const QVariantList &lines)
+{
+    m_original = lines;
+    setProvider(provider);
+    setError({});
+    setLoading(false);
+    setStatus(QStringLiteral("ready"));
+    rebuildTimelineFromSource();
+}
+
+void Lyrics::scheduleUpgrade(quint64 generation, bool cached)
+{
+    // Allow immediate rendering and avoid speculative lookups while skipping tracks.
+    QTimer::singleShot(550, this, [this, generation, cached] {
+        if (generation != m_generation || !m_autoFallback || m_manual || quality(m_original) >= 3)
+            return;
+        m_upgrading = true;
+        if (cached && m_provider == "NetEase") {
+            m_cachedNetEase = true;
+            startNetEaseLyrics(m_selectedCandidate, generation);
+        } else if (cached) {
+            startLrclibTrack(generation);
+        } else {
+            startNetEaseSearch(generation);
+        }
+    });
+}
+
+void Lyrics::finishUpgrade()
+{
+    m_upgrading = false;
+    if (!m_selectedCandidate.value("id").toString().isEmpty() &&
+        m_lrclibOutcome != ProviderOutcome::TransportError &&
+        m_netEaseSearchOutcome != ProviderOutcome::TransportError &&
+        m_netEaseCandidateOutcome != ProviderOutcome::TransportError)
+        writeCacheIndex(m_provider, m_selectedCandidate.value("id").toString(), true);
+    if (quality(m_original) < 3)
+        tryHttp(m_generation);
 }
 
 void Lyrics::finishEmpty(const QString &message)
 {
+    if (m_upgrading) {
+        finishUpgrade();
+        return;
+    }
+    if (m_autoFallback && tryHttp(m_generation))
+        return;
     Q_UNUSED(message)
     clearLyrics();
-    clearSource();
     setProvider({});
     setError({});
     setLoading(false);
@@ -759,31 +753,17 @@ void Lyrics::finishEmpty(const QString &message)
 
 void Lyrics::finishError(const QString &message)
 {
+    if (m_upgrading) {
+        finishUpgrade();
+        return;
+    }
+    if (m_autoFallback && tryHttp(m_generation))
+        return;
     clearLyrics();
-    clearSource();
     setProvider({});
     setError(message);
     setLoading(false);
     setStatus(QStringLiteral("error"));
-}
-
-void Lyrics::rebuildTimelineFromSource()
-{
-    const QVariantList lines = parseLrc(m_sourceText, m_offsetMs);
-    if (lines.isEmpty())
-        return;
-
-    m_lyrics = lines;
-    bool synchronized = false;
-    for (const QVariant &line : m_lyrics) {
-        if (line.toMap().value(QStringLiteral("time"), -1.0).toDouble() >= 0.0) {
-            synchronized = true;
-            break;
-        }
-    }
-    setHasLyrics(true);
-    setHasSynchronizedLyrics(synchronized);
-    emit lyricsChanged();
 }
 
 void Lyrics::startLrclibTrack(quint64 generation)
@@ -801,6 +781,10 @@ void Lyrics::startNetEaseSearch(quint64 generation)
     if (generation != m_generation)
         return;
 
+    if (m_upgrading && m_provider == "NetEase") {
+        finishUpgrade();
+        return;
+    }
     // NetEase may reject a request carrying stale cookies. Start every
     // search/fallback chain with a fresh jar, while keeping it alive for the
     // subsequent lyric requests for the selected candidates.
@@ -816,6 +800,7 @@ void Lyrics::startNetEaseLyrics(const QVariantMap &candidate, quint64 generation
         tryNextNetEaseCandidate(generation);
         return;
     }
+    m_legacyRequest = false;
     m_pendingCandidate = candidate;
     startReply(netEaseLyricsUrl(id), ReplyKind::NetEaseLyrics, generation);
 }
@@ -833,6 +818,7 @@ void Lyrics::startReply(const QUrl &url, ReplyKind kind, quint64 generation)
     }
 
     QNetworkRequest request(url);
+    request.setTransferTimeout(6000);
     request.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::AlwaysNetwork);
     request.setRawHeader("Accept", "application/json");
     request.setRawHeader("Cache-Control", "no-cache, no-store");
@@ -876,6 +862,19 @@ void Lyrics::handleReply(QNetworkReply *reply, ReplyKind kind, quint64 generatio
     const bool httpFailure = statusCode >= 400;
     const bool notFound = statusCode == 404;
 
+    QJsonParseError parseError;
+    const QJsonDocument document = QJsonDocument::fromJson(body, &parseError);
+    if (kind == ReplyKind::NetEaseLyrics && !m_legacyRequest) {
+        const auto json = document.object();
+        if (requestFailed || httpFailure ||
+            (!json.value("lrc").isObject() && !json.value("yrc").isObject() &&
+             !json.value("tlyric").isObject())) {
+            m_legacyRequest = true;
+            startReply(netEaseLyricsUrl(m_pendingCandidate.value("id").toString()), kind, generation);
+            return;
+        }
+    }
+
     if (requestFailed || httpFailure) {
         switch (kind) {
         case ReplyKind::LrclibTrack:
@@ -917,8 +916,6 @@ void Lyrics::handleReply(QNetworkReply *reply, ReplyKind kind, quint64 generatio
         }
     }
 
-    QJsonParseError parseError;
-    const QJsonDocument document = QJsonDocument::fromJson(body, &parseError);
     const bool validJson = parseError.error == QJsonParseError::NoError;
     if (!validJson) {
         switch (kind) {
@@ -963,6 +960,13 @@ void Lyrics::handleReply(QNetworkReply *reply, ReplyKind kind, quint64 generatio
             return;
         }
         if (handleLrclibTrack(document.object(), generation)) {
+            if (!m_upgrading || quality(m_original) >= 3) {
+                m_upgrading = false;
+                return;
+            }
+        }
+        if (m_upgrading && m_provider == "NetEase") {
+            finishUpgrade();
             return;
         }
         if (m_autoFallback) {
@@ -1008,6 +1012,9 @@ void Lyrics::handleReply(QNetworkReply *reply, ReplyKind kind, quint64 generatio
         if (!document.isObject()) {
             m_netEaseCandidateOutcome = ProviderOutcome::InvalidResponse;
         } else if (handleNetEaseLyrics(document.object(), generation)) {
+            if (m_upgrading && quality(m_original) < 3)
+                finishUpgrade();
+            m_upgrading = false;
             return;
         }
         if (m_autoFallback)
@@ -1030,7 +1037,7 @@ bool Lyrics::handleLrclibTrack(const QJsonObject &json, quint64 generation)
         return false;
     }
 
-    QVariantMap candidate = m_selectedCandidate;
+    QVariantMap candidate = m_upgrading ? QVariantMap{} : m_selectedCandidate;
     const QString id = jsonId(json.value(QStringLiteral("id")));
     if (candidate.value(QStringLiteral("provider")).toString().isEmpty())
         candidate.insert(QStringLiteral("provider"), QStringLiteral("LRCLIB"));
@@ -1045,6 +1052,9 @@ bool Lyrics::handleLrclibTrack(const QJsonObject &json, quint64 generation)
     candidate.insert(QStringLiteral("duration"), jsonDurationSeconds(json));
     candidate.insert(QStringLiteral("syncedLyrics"), synced);
     candidate.insert(QStringLiteral("plainLyrics"), plain);
+
+    if (json.value(QStringLiteral("hasWordSync")).toBool())
+        candidate.insert(QStringLiteral("lyricsfile"), json.value(QStringLiteral("lyricsfile")).toString());
 
     const bool accepted =
         acceptRawLyrics(QStringLiteral("LRCLIB"), synced, plain, candidate, generation, true);
@@ -1086,19 +1096,31 @@ bool Lyrics::handleNetEaseLyrics(const QJsonObject &json, quint64 generation)
 {
     const QJsonValue lrcValue = json.value(QStringLiteral("lrc"));
     const QJsonValue translatedValue = json.value(QStringLiteral("tlyric"));
-    if ((!lrcValue.isUndefined() && !lrcValue.isObject()) ||
-        (!translatedValue.isUndefined() && !translatedValue.isObject()) ||
-        (lrcValue.isUndefined() && translatedValue.isUndefined())) {
+    const QString yrc = firstString(json.value(QStringLiteral("yrc")).toObject(), {QStringLiteral("lyric")});
+    if (!lrcValue.isObject() && !translatedValue.isObject() && yrc.isEmpty()) {
         m_netEaseCandidateOutcome = ProviderOutcome::InvalidResponse;
         return false;
     }
 
     m_netEaseSawValidLyricResponse = true;
-    const QJsonObject lrc = json.value(QStringLiteral("lrc")).toObject();
-    const QJsonObject translated = json.value(QStringLiteral("tlyric")).toObject();
-    const QString synced = firstString(lrc, {QStringLiteral("lyric")});
-    const QString plain = synced.isEmpty() ? firstString(translated, {QStringLiteral("lyric")}) : QString();
-    if (synced.isEmpty() && plain.isEmpty()) {
+    if (json.value("uncollected").toBool() || json.value("nolyric").toBool()) {
+        m_netEaseCandidateOutcome = ProviderOutcome::NoLyrics;
+        m_netEaseSawNoLyrics = true;
+        return false;
+    }
+    const QString synced = firstString(lrcValue.toObject(), {QStringLiteral("lyric")});
+    QString translation = firstString(translatedValue.toObject(), {QStringLiteral("lyric")});
+    if (!yrc.isEmpty()) {
+        m_pendingCandidate.insert(QStringLiteral("yrc"), yrc);
+        const QString timedTranslation =
+            firstString(json.value(QStringLiteral("ytlrc")).toObject(), {QStringLiteral("lyric")});
+        if (!timedTranslation.isEmpty())
+            translation = timedTranslation;
+    }
+    const QString plain = synced.isEmpty() && yrc.isEmpty() ? translation : QString();
+    if (plain.isEmpty() && !translation.isEmpty())
+        m_pendingCandidate.insert(QStringLiteral("translatedLyrics"), translation);
+    if (synced.isEmpty() && plain.isEmpty() && yrc.isEmpty()) {
         m_netEaseCandidateOutcome = ProviderOutcome::NoLyrics;
         m_netEaseSawNoLyrics = true;
         return false;
@@ -1117,9 +1139,14 @@ void Lyrics::tryNextNetEaseCandidate(quint64 generation)
     if (generation != m_generation)
         return;
 
+    if (m_cachedNetEase) {
+        m_cachedNetEase = false;
+        startLrclibTrack(generation);
+        return;
+    }
     while (m_netEaseCandidateIndex < m_netEaseCandidates.size()) {
         const QVariantMap candidate = m_netEaseCandidates.at(m_netEaseCandidateIndex++).toMap();
-        if (candidate.value(QStringLiteral("score")).toDouble() < 0.0)
+        if (candidate.value(QStringLiteral("score")).toDouble() < (m_upgrading ? 85.0 : 0.0))
             continue;
         startNetEaseLyrics(candidate, generation);
         return;
@@ -1197,6 +1224,9 @@ QVariantList Lyrics::parseLrclibCandidates(const QJsonDocument &document) const
                                   jsonDurationSeconds(item));
         candidate.insert(QStringLiteral("syncedLyrics"), synced);
         candidate.insert(QStringLiteral("plainLyrics"), plain);
+        if (item.value(QStringLiteral("hasWordSync")).toBool())
+            candidate.insert(QStringLiteral("lyricsfile"),
+                             item.value(QStringLiteral("lyricsfile")).toString());
         result.append(candidate);
     }
     return result;
@@ -1253,8 +1283,7 @@ QVariantList Lyrics::parseNetEaseCandidates(const QJsonDocument &document) const
 void Lyrics::cacheLyrics(const QString &provider, const QString &id, const QString &synced,
                          const QString &plain, const QVariantMap &candidate)
 {
-    if (id.isEmpty() || (synced.isEmpty() && plain.isEmpty()) ||
-        provider.compare(QStringLiteral("Local"), Qt::CaseInsensitive) == 0)
+    if (id.isEmpty() || provider.compare(QStringLiteral("Local"), Qt::CaseInsensitive) == 0)
         return;
 
     const QString path = cachePath(provider, id);
@@ -1272,6 +1301,10 @@ void Lyrics::cacheLyrics(const QString &provider, const QString &id, const QStri
         {QStringLiteral("syncedLyrics"), synced},
         {QStringLiteral("plainLyrics"), plain},
     };
+    for (const auto &key : kSupplementaryLyrics) {
+        if (!candidate.value(key).toString().isEmpty())
+            content.insert(key, candidate.value(key).toString());
+    }
 
     QSaveFile contentFile(path);
     if (contentFile.open(QIODevice::WriteOnly | QIODevice::Truncate)) {
@@ -1280,6 +1313,13 @@ void Lyrics::cacheLyrics(const QString &provider, const QString &id, const QStri
         contentFile.commit();
     }
 
+    writeCacheIndex(provider, id, false);
+}
+
+void Lyrics::writeCacheIndex(const QString &provider, const QString &id, bool checked) const
+{
+    if (id.isEmpty())
+        return;
     QJsonObject index;
     QFile indexFile(cacheIndexPath());
     if (indexFile.open(QIODevice::ReadOnly)) {
@@ -1288,11 +1328,14 @@ void Lyrics::cacheLyrics(const QString &provider, const QString &id, const QStri
         if (parseError.error == QJsonParseError::NoError && document.isObject())
             index = document.object();
     }
-    index.insert(cacheKey(), QJsonObject{
-                                 {QStringLiteral("provider"), provider},
-                                 {QStringLiteral("id"), id},
-                                 {QStringLiteral("duration"), m_duration},
-                             });
+    index.insert(cacheKey(),
+                 QJsonObject{
+                     {QStringLiteral("manual"), m_manual},
+                     {QStringLiteral("checkedAt"), checked ? QDateTime::currentSecsSinceEpoch() : 0},
+                     {QStringLiteral("provider"), provider},
+                     {QStringLiteral("id"), id},
+                     {QStringLiteral("duration"), m_duration},
+                 });
 
     QDir().mkpath(cacheDirectory());
     QSaveFile indexOutput(cacheIndexPath());
@@ -1392,6 +1435,8 @@ QString Lyrics::findLocalLyricsPath(const QString &directory) const
         const QFileInfo info(path);
         if (info.suffix().compare(QStringLiteral("lrc"), Qt::CaseInsensitive) != 0)
             continue;
+        if (path.endsWith(QStringLiteral(".translated.lrc"), Qt::CaseInsensitive))
+            continue;
         const QString base = comparable(info.completeBaseName());
         if (base == comparable(canonicalBase))
             return info.absoluteFilePath();
@@ -1433,14 +1478,19 @@ QUrl Lyrics::netEaseSearchUrl() const
 
 QUrl Lyrics::netEaseLyricsUrl(const QString &id) const
 {
-    QUrl url(QStringLiteral("https://music.163.com/api/song/lyric"));
+    QUrl url(m_legacyRequest ? QStringLiteral("https://music.163.com/api/song/lyric")
+                             : QStringLiteral("https://music.163.com/api/song/lyric/v1"));
     QUrlQuery query;
-    query.addQueryItem(QStringLiteral("id"), id);
-    // Request the lyric body regardless of its version. Sending lv=1 can
-    // return an empty lyric for tracks whose current lyric version is 1.
-    query.addQueryItem(QStringLiteral("lv"), QStringLiteral("-1"));
-    query.addQueryItem(QStringLiteral("kv"), QStringLiteral("1"));
-    query.addQueryItem(QStringLiteral("tv"), QStringLiteral("-1"));
+    query.addQueryItem("id", id);
+    if (m_legacyRequest) {
+        query.addQueryItem("lv", "-1");
+        query.addQueryItem("kv", "1");
+        query.addQueryItem("tv", "-1");
+    } else {
+        query.addQueryItem("cp", "false");
+        for (const auto key : {"lv", "kv", "tv", "rv", "yv", "ytv", "yrv"})
+            query.addQueryItem(key, "0");
+    }
     url.setQuery(query);
     return url;
 }
