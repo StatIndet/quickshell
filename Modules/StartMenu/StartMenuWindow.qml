@@ -58,6 +58,18 @@ PanelWindow {
                 height: parent.height
                 onLaunch: (app, source) => transition.launch(app, source, root.tileColor(app.id))
             }
+            TileBoard {
+                id: board
+                anchors {
+                    left: apps.right
+                    leftMargin: 46
+                    right: parent.right
+                    top: parent.top
+                    bottom: parent.bottom
+                }
+                tileColor: root.tileColor
+                onLaunch: (app, source, tint) => transition.launch(app, source, tint)
+            }
             Rectangle {
                 anchors.left: apps.right
                 anchors.leftMargin: 12
@@ -72,8 +84,8 @@ PanelWindow {
             anchors.horizontalCenter: parent.horizontalCenter
             anchors.bottom: parent.bottom
             bottomPadding: 12
-            visible: notice.running
-            text: qsTr("Could not launch the application.")
+            visible: notice.running || !!StartMenuLayoutService.error
+            text: notice.running ? qsTr("Could not launch the application.") : StartMenuLayoutService.error
             color: Appearance.colors.colError
             Timer {
                 id: notice

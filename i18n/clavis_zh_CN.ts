@@ -11008,9 +11008,27 @@ Right click: Control Center</source>
     </message>
 </context>
 <context>
+    <name>StartMenuLayoutService</name>
+    <message>
+        <location filename="../Services/StartMenuLayoutService.qml" line="53"/>
+        <source>Invalid tile layout. The existing file is preserved. Changes apply to this session only.</source>
+        <translation>磁贴布局无效。已保留原文件，更改仅在本次会话生效。</translation>
+    </message>
+    <message>
+        <location filename="../Services/StartMenuLayoutService.qml" line="63"/>
+        <source>Could not open the tile layout. Changes apply to this session only.</source>
+        <translation>无法打开磁贴布局，更改仅在本次会话生效。</translation>
+    </message>
+    <message>
+        <location filename="../Services/StartMenuLayoutService.qml" line="69"/>
+        <source>Could not save the tile layout. Changes apply to this session only.</source>
+        <translation>无法保存磁贴布局，更改仅在本次会话生效。</translation>
+    </message>
+</context>
+<context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="76"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="88"/>
         <source>Could not launch the application.</source>
         <translation>无法启动应用。</translation>
     </message>
@@ -11281,6 +11299,39 @@ Right click: Control Center</source>
         <location filename="../Services/ThemeService.qml" line="382"/>
         <source>Some Matugen templates failed to generate</source>
         <translation>部分 Matugen 模板生成失败</translation>
+    </message>
+</context>
+<context>
+    <name>TileBoard</name>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="19"/>
+        <source>Favorites</source>
+        <translation>常用</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="19"/>
+        <source>Live</source>
+        <translation>动态</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="20"/>
+        <source>New group</source>
+        <translation>新建分组</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="24"/>
+        <source>Weather</source>
+        <translation>天气</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="24"/>
+        <source>Calendar</source>
+        <translation>日历</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="24"/>
+        <source>Now playing</source>
+        <translation>正在播放</translation>
     </message>
 </context>
 <context>

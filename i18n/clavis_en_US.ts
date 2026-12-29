@@ -11015,9 +11015,27 @@ Right click: Control Center</translation>
     </message>
 </context>
 <context>
+    <name>StartMenuLayoutService</name>
+    <message>
+        <location filename="../Services/StartMenuLayoutService.qml" line="53"/>
+        <source>Invalid tile layout. The existing file is preserved. Changes apply to this session only.</source>
+        <translation>Invalid tile layout. The existing file is preserved. Changes apply to this session only.</translation>
+    </message>
+    <message>
+        <location filename="../Services/StartMenuLayoutService.qml" line="63"/>
+        <source>Could not open the tile layout. Changes apply to this session only.</source>
+        <translation>Could not open the tile layout. Changes apply to this session only.</translation>
+    </message>
+    <message>
+        <location filename="../Services/StartMenuLayoutService.qml" line="69"/>
+        <source>Could not save the tile layout. Changes apply to this session only.</source>
+        <translation>Could not save the tile layout. Changes apply to this session only.</translation>
+    </message>
+</context>
+<context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="76"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="88"/>
         <source>Could not launch the application.</source>
         <translation>Could not launch the application.</translation>
     </message>
@@ -11290,6 +11308,39 @@ Right click: Control Center</translation>
         <location filename="../Services/ThemeService.qml" line="382"/>
         <source>Some Matugen templates failed to generate</source>
         <translation>Some Matugen templates failed to generate</translation>
+    </message>
+</context>
+<context>
+    <name>TileBoard</name>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="19"/>
+        <source>Favorites</source>
+        <translation>Favorites</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="19"/>
+        <source>Live</source>
+        <translation>Live</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="20"/>
+        <source>New group</source>
+        <translation>New group</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="24"/>
+        <source>Weather</source>
+        <translation>Weather</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="24"/>
+        <source>Calendar</source>
+        <translation>Calendar</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="24"/>
+        <source>Now playing</source>
+        <translation>Now playing</translation>
     </message>
 </context>
 <context>
