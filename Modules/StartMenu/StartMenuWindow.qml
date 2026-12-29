@@ -38,7 +38,11 @@ PanelWindow {
         color: BlurService.backgroundColor(Appearance.colors.colSurfaceContainer)
         focus: true
         Keys.onEscapePressed: {
-            if (!transition.busy && apps.searching)
+            if (contextMenu.visible)
+                contextMenu.close();
+            else if (board.editingDrag)
+                board.cancelDrag();
+            else if (!transition.busy && apps.searching)
                 apps.clearSearch();
             else
                 StartMenuService.close();
@@ -54,6 +58,7 @@ PanelWindow {
 
             ApplicationList {
                 id: apps
+                tileBoard: board
                 width: shown ? Math.min(340, parent.width * 0.32) : 48
                 height: parent.height
                 onLaunch: (app, source) => transition.launch(app, source, root.tileColor(app.id))
@@ -67,6 +72,8 @@ PanelWindow {
                     top: parent.top
                     bottom: parent.bottom
                 }
+                menu: contextMenu
+                onFinishedEditing: apps.focusSearch()
                 tileColor: root.tileColor
                 onLaunch: (app, source, tint) => transition.launch(app, source, tint)
             }
@@ -92,6 +99,28 @@ PanelWindow {
                 interval: 3000
             }
         }
+        Rectangle {
+            visible: board.editingDrag
+            x: desktop.x + board.x + board.pointer.x + 12
+            y: desktop.y + board.pointer.y + 12
+            width: ghostText.implicitWidth + 26
+            height: 40
+            radius: 8
+            color: Appearance.colors.colPrimaryContainer
+            Text {
+                id: ghostText
+                anchors.centerIn: parent
+                text: board.drag?.label ?? ""
+                font.family: Fonts.ui
+                color: Appearance.colors.colOnPrimaryContainer
+            }
+        }
+
+        BoardMenu {
+            id: contextMenu
+            anchors.fill: parent
+        }
+
         LaunchTransition {
             id: transition
             anchors.fill: parent

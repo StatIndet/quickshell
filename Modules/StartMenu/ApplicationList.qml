@@ -8,6 +8,7 @@ import "../../Common/functions/SpotlightLocalSearch.js" as LocalSearch
 
 Item {
     id: root
+    required property var tileBoard
     property bool expanded: true
     readonly property bool searching: search.text !== "" || search.preeditText !== ""
     readonly property bool shown: expanded || searching
@@ -68,7 +69,8 @@ Item {
                 visible: !root.searching
                 text: qsTr("Search applications")
                 color: Appearance.colors.colOnSurfaceVariant
-                font: search.font
+                font.family: Fonts.ui
+                font.pixelSize: 16
             }
         }
         IconButton {
@@ -156,8 +158,17 @@ Item {
             HoverHandler {
                 id: hover
             }
-            TapHandler {
-                onTapped: root.launch(row.modelData, row)
+            DragSource {
+                board: root.tileBoard
+                payload: ({
+                              tile: {
+                                  kind: "app",
+                                  desktopId: row.modelData.id,
+                                  size: "medium"
+                              },
+                              label: row.modelData.name
+                          })
+                onActivate: root.launch(row.modelData, row)
             }
         }
     }
