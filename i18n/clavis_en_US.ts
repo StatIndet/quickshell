@@ -4041,7 +4041,7 @@ Scroll to adjust</translation>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1237"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1250"/>
         <source>Drop apps here</source>
         <translation>Drop apps here</translation>
     </message>
@@ -4051,17 +4051,22 @@ Scroll to adjust</translation>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1082"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="867"/>
+        <source>Start menu</source>
+        <translation>Start menu</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
         <source>Move to Trash</source>
         <translation>Move to Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1082"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
         <source>Open with %1</source>
         <translation>Open with %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1186"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1199"/>
         <source>The file operation could not be started.</source>
         <translation>The file operation could not be started.</translation>
     </message>

@@ -4040,7 +4040,7 @@ Scroll to adjust</source>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1237"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1250"/>
         <source>Drop apps here</source>
         <translation>將應用程式拖到此處</translation>
     </message>
@@ -4050,17 +4050,22 @@ Scroll to adjust</source>
         <translation>從 Dock 移除</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1082"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="867"/>
+        <source>Start menu</source>
+        <translation>開始功能表</translation>
+    </message>
+    <message>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
         <source>Move to Trash</source>
         <translation>移至垃圾桶</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1082"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
         <source>Open with %1</source>
         <translation>使用 %1 開啟</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1186"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1199"/>
         <source>The file operation could not be started.</source>
         <translation>無法開始檔案操作。</translation>
     </message>

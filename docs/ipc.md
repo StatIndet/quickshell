@@ -43,6 +43,7 @@ hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("qs -c clavis ipc call keystone hub
 
 | 快捷键 | 功能 | IPC target / method / arguments |
 | --- | --- | --- |
+| Super 单独松开 | 开始菜单 | start-menu toggle |
 | Mod+Space | Spotlight 搜索 | spotlight toggle |
 | Mod+BackSpace | 电源菜单 | power-menu toggle |
 | Mod+Slash | 快捷键配置图 | shortcut-map toggle |
@@ -55,6 +56,10 @@ hl.bind("SUPER + SHIFT + W", hl.dsp.exec_cmd("qs -c clavis ipc call keystone hub
 | Mod+Shift+W | 灵动岛主面板 | keystone hub |
 | Mod+Shift+T | 工具面板 | keystone tools |
 | Alt+Shift+L | 锁屏 | lock open |
+
+`qs -c clavis ipc call start-menu toggle` 在焦点屏幕切换全屏开始菜单。
+`start-menu open` 打开菜单，`start-menu close` 关闭菜单。Dock 按钮始终使用所在屏幕。
+首次接入快捷键时为左右 Super 创建释放绑定。已有配置需在开始菜单设置中手动开启。
 
 首次接入前检查当前会话中的同键绑定。检测到冲突会停止写入并列出键名。
 已有片段即使为空也不补写。详见[托管范围](architecture/config-isolation.md)。

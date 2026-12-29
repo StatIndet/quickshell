@@ -79,6 +79,29 @@ CATALOG = json.loads(Path(__file__).with_name("hypr-actions.json").read_text())
 DISPATCHERS = {a["expression"] for a in CATALOG if a["category"] == "hyprland"}
 
 
+START_ACTION = next(
+    a["expression"] for a in CATALOG if a["id"] == "clavis:start-menu:toggle"
+)
+SUPER_KEYS = ("Super_L", "Super_R")
+
+
+def start_binding(key):
+    return dict(
+        id=str(uuid.uuid4()),
+        key=key,
+        action=START_ACTION,
+        props={"repeat": False, "release": True},
+    )
+
+
+def is_start_binding(row):
+    return (
+        row["action"] == START_ACTION
+        and row["key"] in SUPER_KEYS
+        and row["props"].get("release", False)
+    )
+
+
 def key_spec(key):
     key_identity(key)
     parts = key.split("+")
@@ -119,6 +142,8 @@ def render(rows):
             "dont_inhibit": not props.get("allow-inhibiting", True),
             "description": props.get("hotkey-overlay-title") or "",
         }
+        if props.get("release"):
+            options["release"] = True
         opts = ", ".join(
             k + " = " + json.dumps(v, ensure_ascii=False) for k, v in options.items()
         )
@@ -146,7 +171,7 @@ def defaults():
             props={"repeat": False},
         )
         for key, *cmd in DEFAULT_BINDINGS
-    ]
+    ] + [start_binding(key) for key in SUPER_KEYS]
 
 
 def runtime(rows):
@@ -205,7 +230,14 @@ def runtime(rows):
 
 def describe(rows, path):
     items = [
-        dict(r, managed=True, editable=True, source=str(path)) for r in rows
+        dict(
+            r,
+            managed=True,
+            editable=not is_start_binding(r),
+            startMenu=is_start_binding(r),
+            source=str(path),
+        )
+        for r in rows
     ] + runtime(rows)
     keys = [key_identity(r["key"]) for r in items]
     return [
@@ -223,6 +255,22 @@ def edit(rows, request):
         if conflicts:
             raise ValueError("Shortcut conflicts: " + ", ".join(conflicts))
         return rows
+    if operation == "update" and "startMenu" in request:
+        if not request["startMenu"]:
+            return [r for r in rows if not is_start_binding(r)]
+        occupied = {
+            key_identity(r["key"])
+            for r in rows + runtime(rows)
+            if not is_start_binding(r)
+        }
+        existing = {r["key"] for r in rows if is_start_binding(r)}
+        result = rows.copy()
+        for key in SUPER_KEYS:
+            if key_identity(key) in occupied:
+                raise ValueError("Shortcut conflict: " + key)
+            if key not in existing:
+                result.append(start_binding(key))
+        return result
     if operation == "delete-group":
         return [r for r in rows if r["action"] + ";" != request["group"]]
     item_id = request.get("id")

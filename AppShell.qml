@@ -11,6 +11,7 @@ import qs.Modules.Lock
 import qs.Modules.PowerMenu
 import qs.Modules.RegionSelector
 import qs.Modules.Sidebars
+import qs.Modules.StartMenu
 import qs.Modules.Wallpaper
 import qs.Common
 import qs.Services
@@ -235,8 +236,40 @@ Item {
         target: "lock"
     }
 
+    Binding {
+        target: StartMenuService
+        property: "locked"
+        value: sessionLocker.active
+    }
+
+    Loader {
+        active: StartMenuService.active
+        sourceComponent: StartMenuWindow {}
+        onActiveChanged: {
+            if (active && spotlightLauncher.showing)
+                spotlightLauncher.requestClose();
+        }
+    }
+
+    IpcHandler {
+        target: "start-menu"
+        function toggle(): void {
+            StartMenuService.toggle();
+        }
+        function open(): void {
+            StartMenuService.open();
+        }
+        function close(): void {
+            StartMenuService.close();
+        }
+    }
+
     LauncherWindow {
         id: spotlightLauncher
+        onShowingChanged: {
+            if (showing)
+                StartMenuService.close();
+        }
     }
 
     IpcHandler {

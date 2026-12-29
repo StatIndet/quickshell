@@ -115,6 +115,18 @@
     }
   },
   {
+    "id": "clavis:start-menu:toggle",
+    "category": "clavis",
+    "name": "Start menu",
+    "expression": "spawn \"qs\" \"-c\" \"clavis\" \"ipc\" \"call\" \"start-menu\" \"toggle\"",
+    "parameters": false,
+    "target": "start-menu",
+    "method": "toggle",
+    "search": {
+      "policy": "internal"
+    }
+  },
+  {
     "id": "clavis:spotlight:toggle",
     "category": "clavis",
     "name": "Spotlight: toggle",

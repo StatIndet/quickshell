@@ -18,7 +18,12 @@ PanelWindow {
 
     readonly property bool horizontal: edge === "bottom"
     readonly property real axisLength: horizontal ? width : height
-    readonly property real availableLength: Math.max(80, axisLength - 32)
+    readonly property real startSpan: DockService.iconSize + 16
+    readonly property real availableLength: Math.max(80, axisLength - 32 - startSpan)
+
+    function appOrigin(length) {
+        return (axisLength + startSpan - length) / 2;
+    }
     readonly property real edgeOffset: 8
     readonly property var kinds: {
         const revision = DockService.revision;
@@ -33,9 +38,8 @@ PanelWindow {
                                                             kinds, DockService.pinnedAppCount))
     readonly property real scrollOffset: horizontal ? icons.contentX - icons.originX : icons.contentY
                                                       - icons.originY
-    readonly property real pointerInBase: pointerAxis - (axisLength - Math.min(baseLayout.baseLength,
-                                                                               availableLength)) / 2
-                                          + scrollOffset
+    readonly property real pointerInBase: pointerAxis - appOrigin(Math.min(baseLayout.baseLength,
+                                                                           availableLength)) + scrollOffset
     readonly property bool dragInside: dragKey !== "" && insideDropBand(dragPoint)
     readonly property int previewSource: dragKey ? DockService.rowIndex(dragKey) : externalOver &&
                                                    !externalFiles && !dropTargetKey ? DockService.rowIndex(
@@ -47,7 +51,8 @@ PanelWindow {
                                                            ? draggedEntry.kind : externalKind)
     readonly property bool magnificationRequested: magnification > 1 && (dragInside || externalOver
                                                                          || handoffKey !== "" || (!dragKey
-                                                                                                  && magnificationActive
+                                                                                                  && pointerInBase
+                                                                                                  >= 0 && magnificationActive
                                                                                                   && !DockService.externalDragActive))
     // One continuous envelope for hover and drag, including an interrupted
     // entrance/exit. Never ease the moving centre or each derived icon slot.
@@ -202,9 +207,8 @@ PanelWindow {
     function targetAt(point) {
         if (!insideDropBand(point))
             return null;
-        const axis = (horizontal ? point.x : point.y) - (axisLength - Math.min(baseLayout.baseLength,
-                                                                               availableLength)) / 2
-              + scrollOffset;
+        const axis = (horizontal ? point.x : point.y) - appOrigin(Math.min(baseLayout.baseLength,
+                                                                           availableLength)) + scrollOffset;
         for (let i = 0; i < baseLayout.slots.length; ++i) {
             const slot = baseLayout.slots[i];
             if (Math.abs(axis - slot.center) < slot.span * 0.3)
@@ -346,8 +350,7 @@ PanelWindow {
         previewViewport.following = follow;
         const slot = slotForKey(key);
         popupIconSize = slot ? slot.size : baseLayout.size;
-        popupAxis = slot ? (axisLength - bandLength) / 2 + slot.start + slot.span / 2 - scrollOffset :
-                           pointerAxis;
+        popupAxis = slot ? appOrigin(bandLength) + slot.start + slot.span / 2 - scrollOffset : pointerAxis;
         // Anchor to visible artwork / tray, not the oversized interaction band.
         // Snapshot the edge so the popup stays put when the pointer moves into
         // it and the dock's hover magnification subsequently settles down.
@@ -403,7 +406,7 @@ PanelWindow {
     // Hit testing stays in the unchanged model's coordinate system. Animated
     // neighbours and the provisional gap must not move their own thresholds.
     function insertionAt(point) {
-        const origin = (axisLength - Math.min(baseLayout.baseLength, availableLength)) / 2;
+        const origin = appOrigin(Math.min(baseLayout.baseLength, availableLength));
         const coordinate = (horizontal ? point.x : point.y) - origin + scrollOffset;
         const kind = draggedEntry ? draggedEntry.kind : externalKind;
         const files = kind === "file" || kind === "folder";
@@ -551,7 +554,7 @@ PanelWindow {
             dragGhost.remove();
             return;
         }
-        const major = (axisLength - bandLength) / 2 + slot.start + slot.span / 2 - scrollOffset;
+        const major = appOrigin(bandLength) + slot.start + slot.span / 2 - scrollOffset;
         const cross = horizontal ? height - edgeOffset - 12 - slot.size / 2 : edge === "left" ? edgeOffset
                                                                                                 + 10 + slot.size
                                                                                                 / 2 : width
@@ -742,10 +745,10 @@ PanelWindow {
 
         Item {
             id: edgeTrigger
-            width: root.horizontal ? Math.max(96, Math.min(root.availableLength, root.baseLayout.baseLength)) :
-                                     3
-            height: root.horizontal ? 3 : Math.max(96, Math.min(root.availableLength,
-                                                                root.baseLayout.baseLength))
+            width: root.horizontal ? root.startSpan + Math.max(96, Math.min(root.availableLength,
+                                                                            root.baseLayout.baseLength)) : 3
+            height: root.horizontal ? 3 : root.startSpan + Math.max(96, Math.min(root.availableLength,
+                                                                                 root.baseLayout.baseLength))
             x: root.horizontal ? (parent.width - width) / 2 : root.edge === "left" ? 0 : parent.width - width
             y: root.horizontal ? parent.height - height : (parent.height - height) / 2
             HoverHandler {
@@ -774,7 +777,7 @@ PanelWindow {
             // Publish the destination footprint immediately and bridge the
             // edge gap, so entering/leaving the animated tray cannot unmap
             // its input or strand the pointer on the desktop underneath.
-            x: root.horizontal ? band.x : root.edge === "left" ? 0 : band.x + glass.x
+            x: root.horizontal ? band.x + glass.x : root.edge === "left" ? 0 : band.x + glass.x
             y: band.y + glass.y
             width: glass.width + (root.horizontal ? 0 : root.edgeOffset)
             height: glass.height + (root.horizontal ? root.edgeOffset : 0)
@@ -784,10 +787,10 @@ PanelWindow {
             id: band
             width: root.horizontal ? root.bandLength : root.bandThickness
             height: root.horizontal ? root.bandThickness : root.bandLength
-            x: root.horizontal ? (parent.width - width) / 2 : root.edge === "left" ? root.edgeOffset :
-                                                                                     parent.width - width
-                                                                                     - root.edgeOffset
-            y: root.horizontal ? parent.height - height - root.edgeOffset : (parent.height - height) / 2
+            x: root.horizontal ? root.appOrigin(width) : root.edge === "left" ? root.edgeOffset :
+                                                                                parent.width - width
+                                                                                - root.edgeOffset
+            y: root.horizontal ? parent.height - height - root.edgeOffset : root.appOrigin(height)
             opacity: root.shown ? 1 : 0
             // Keep effective visibility (and image sources/folder loaders)
             // alive while hidden. Opacity/translation hide the visuals; the
@@ -836,10 +839,10 @@ PanelWindow {
 
             Rectangle {
                 id: glass
-                x: root.horizontal ? 0 : root.edge === "left" ? 0 : parent.width - width
-                y: root.horizontal ? parent.height - height : 0
-                width: root.horizontal ? parent.width : root.restingThickness
-                height: root.horizontal ? root.restingThickness : parent.height
+                x: root.horizontal ? -root.startSpan : root.edge === "left" ? 0 : parent.width - width
+                y: root.horizontal ? parent.height - height : -root.startSpan
+                width: root.horizontal ? parent.width + root.startSpan : root.restingThickness
+                height: root.horizontal ? root.restingThickness : parent.height + root.startSpan
                 radius: 20
                 color: BlurService.backgroundColor(Appearance.colors.colSurfaceContainer)
                 border.color: Appearance.applyAlpha(Appearance.colors.colOutlineVariant, 0.65)
@@ -854,6 +857,16 @@ PanelWindow {
                         else
                             ControlCenterService.openSearch("general.dock");
                     }
+                }
+                IconButton {
+                    controlSize: Math.min(root.restingThickness - 6, root.startSpan - 4)
+                    x: ((root.horizontal ? root.startSpan : parent.width) - width) / 2
+                    y: ((root.horizontal ? parent.height : root.startSpan) - height) / 2
+                    iconName: "apps"
+                    iconSize: DockService.iconSize * 0.78
+                    accessibleName: qsTr("Start menu")
+                    selected: StartMenuService.output === root.screen.name
+                    onClicked: StartMenuService.toggle(root.screen)
                 }
             }
 

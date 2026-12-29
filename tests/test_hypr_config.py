@@ -119,6 +119,23 @@ class ConfigurationContracts(unittest.TestCase):
             )
         )
 
+    def test_start_menu_switch_preserves_other_bindings_and_rejects_conflicts(self):
+        rows = self.run_op("setup")["bindings"]
+        start = [r for r in rows if r["startMenu"]]
+        self.assertEqual({r["key"] for r in start}, {"Super_L", "Super_R"})
+        for row in start:
+            self.assertTrue(row["props"]["release"])
+            self.assertFalse(row["props"]["repeat"])
+        disabled = self.run_op("update", startMenu=False)["bindings"]
+        self.assertEqual(disabled, [r for r in rows if not r["startMenu"]])
+        self.assertEqual(self.run_op("setup")["bindings"], disabled)
+        self.run_op("update", startMenu=True)
+        self.run_op("update", startMenu=False)
+        custom = self.run_op("save", key="Super_R", action='spawn "true"')
+        with self.assertRaises(ValueError):
+            self.run_op("update", startMenu=True)
+        self.assertEqual(self.run_op("status")["bindings"], custom["bindings"])
+
     def test_key_conflict_or_invalid_action_preserves_existing_bindings(self):
         initial = self.run_op("setup")
         for key, action in [("Super+Space", 'spawn "echo"'), ("Alt+F11", "unknown")]:
