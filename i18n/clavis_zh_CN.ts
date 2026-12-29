@@ -556,6 +556,34 @@
     </message>
 </context>
 <context>
+    <name>ApplicationList</name>
+    <message>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="29"/>
+        <source>Hide application list</source>
+        <translation>收起应用列表</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="29"/>
+        <source>Show application list</source>
+        <translation>展开应用列表</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="69"/>
+        <source>Search applications</source>
+        <translation>搜索应用</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="79"/>
+        <source>Clear search</source>
+        <translation>清空搜索</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="121"/>
+        <source>No matching applications</source>
+        <translation>没有匹配的应用</translation>
+    </message>
+</context>
+<context>
     <name>ApplicationService</name>
     <message>
         <location filename="../Services/ApplicationService.qml" line="32"/>
@@ -10977,6 +11005,14 @@ Right click: Control Center</source>
         <location filename="../Services/SpotlightToolService.qml" line="228"/>
         <source>Could not copy the result</source>
         <translation>无法复制结果</translation>
+    </message>
+</context>
+<context>
+    <name>StartMenuWindow</name>
+    <message>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="76"/>
+        <source>Could not launch the application.</source>
+        <translation>无法启动应用。</translation>
     </message>
 </context>
 <context>
