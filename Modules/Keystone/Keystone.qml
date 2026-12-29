@@ -9,6 +9,11 @@ Item {
 
     readonly property bool searchActionsAvailable: styleLoader.item !== null
 
+    function openMedia(screenName) {
+        if (styleLoader.item)
+            styleLoader.item.openMedia(screenName);
+    }
+
     function invoke(methodName): string {
         if (!styleLoader.item || typeof styleLoader.item[methodName] !== "function")
             return "KEYSTONE_UNAVAILABLE";

@@ -8,6 +8,7 @@ import "../../Common/functions/StartMenuLayout.js" as Grid
 Flickable {
     id: board
     required property var tileColor
+    signal mediaUnavailable
     signal launch(var app, Item source, color tint)
     readonly property var groups: StartMenuLayoutService.groups
     readonly property int step: Math.max(24, Math.floor(Math.min(96, (height - header - 20) / Grid.rows)))
@@ -387,7 +388,18 @@ Flickable {
                         scale: click.pressed ? 0.97 : 1
                         Accessible.role: Accessible.Button
                         Accessible.name: label
+                        Loader {
+                            id: live
+                            anchors.fill: parent
+                            anchors.margins: tile.border.width
+                            active: tile.dynamicTile
+                            sourceComponent: LiveTile {
+                                tile: live.dataTile
+                            }
+                            readonly property var dataTile: tile.modelData
+                        }
                         StartIcon {
+                            visible: !live.item?.available
                             anchors.centerIn: parent
                             app: tile.entry
                             width: Math.min(parent.width, parent.height) * 0.48
@@ -400,7 +412,7 @@ Flickable {
                                 bottom: parent.bottom
                                 margins: 9
                             }
-                            visible: tile.modelData.size !== "small"
+                            visible: !live.item?.available && tile.modelData.size !== "small"
                             color: "white"
                             text: tile.label
                             elide: Text.ElideRight
@@ -421,6 +433,11 @@ Flickable {
                             onActivate: {
                                 if (!tile.dynamicTile)
                                     group.boardItem.launch(tile.entry, tile, tile.color);
+                                else if (tile.modelData.kind === "media" &&
+                                         !PersonalizationConfig.keystoneEnabled)
+                                    group.boardItem.mediaUnavailable();
+                                else
+                                    StartMenuService.openPanel(tile.modelData.kind);
                             }
                         }
                     }

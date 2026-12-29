@@ -41,6 +41,17 @@ Singleton {
             open(screen);
     }
 
+    signal panelRequested(string kind, string screenName)
+
+    function openPanel(kind) {
+        const name = output;
+        close();
+        Qt.callLater(function () {
+            if (!root.locked && !root.active && Quickshell.screens.some(s => s.name === name))
+                root.panelRequested(kind, name);
+        });
+    }
+
     function close() {
         output = "";
     }

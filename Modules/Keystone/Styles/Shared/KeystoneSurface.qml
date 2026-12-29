@@ -29,11 +29,11 @@ Variants {
     property int maxPillRadius: 24
     property bool showAttachedEdgeCurves: !detached
 
-    function targetInstance() {
+    function targetInstance(screenName = "") {
         if (instances.length === 0)
             return null;
 
-        const outputName = String(HyprlandService.currentOutput || "");
+        const outputName = String(screenName || HyprlandService.currentOutput || "");
         if (outputName.length > 0) {
             for (let index = 0; index < instances.length; ++index) {
                 const instance = instances[index];
@@ -41,7 +41,13 @@ Variants {
                     return instance;
             }
         }
-        return instances[0];
+        return screenName ? null : instances[0];
+    }
+
+    function openMedia(screenName) {
+        const instance = targetInstance(screenName);
+        if (instance)
+            instance.openMedia();
     }
 
     function invoke(methodName) {
@@ -83,6 +89,13 @@ Variants {
         property int edgeCurveDepth: styleSurface.showAttachedEdgeCurves ? 14 : 0
         property real edgeCurveSideControl: 0.58
         property real edgeCurveOuterControl: 0.42
+
+        function openMedia() {
+            if (!root.contentPresentationActive) {
+                keystoneWindow.closeAllOthers();
+                root.expanded = true;
+            }
+        }
 
         function cancelRecord(): string {
             return "RECORD_CANCELLED";

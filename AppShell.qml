@@ -126,6 +126,21 @@ Item {
         id: sidebarHost
     }
 
+    Connections {
+        target: StartMenuService
+        function onPanelRequested(kind, screenName) {
+            if (kind === "media") {
+                keystone.openMedia(screenName);
+                return;
+            }
+            if (kind === "calendar") {
+                InfoDrawerState.setCollapsed(false);
+                InfoDrawerState.setSelectedTab(0);
+            }
+            sidebarHost.openOnScreen("dashboard", kind === "weather" ? "weather" : "info", screenName);
+        }
+    }
+
     HotCorners {
         locked: sessionLocker.active
         onTriggered: (action, screenName) => {

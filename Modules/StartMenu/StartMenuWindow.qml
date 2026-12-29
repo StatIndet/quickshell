@@ -73,6 +73,10 @@ PanelWindow {
                     bottom: parent.bottom
                 }
                 menu: contextMenu
+                onMediaUnavailable: {
+                    failure.message = qsTr("The media panel is unavailable while Keystone is disabled.");
+                    notice.restart();
+                }
                 onFinishedEditing: apps.focusSearch()
                 tileColor: root.tileColor
                 onLaunch: (app, source, tint) => transition.launch(app, source, tint)
@@ -92,7 +96,8 @@ PanelWindow {
             anchors.bottom: parent.bottom
             bottomPadding: 12
             visible: notice.running || !!StartMenuLayoutService.error
-            text: notice.running ? qsTr("Could not launch the application.") : StartMenuLayoutService.error
+            property string message: ""
+            text: notice.running ? message : StartMenuLayoutService.error
             color: Appearance.colors.colError
             Timer {
                 id: notice
@@ -124,7 +129,10 @@ PanelWindow {
         LaunchTransition {
             id: transition
             anchors.fill: parent
-            onFailed: notice.restart()
+            onFailed: {
+                failure.message = qsTr("Could not launch the application.");
+                notice.restart();
+            }
         }
     }
 

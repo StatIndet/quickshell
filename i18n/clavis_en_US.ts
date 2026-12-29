@@ -6935,6 +6935,14 @@ Scroll to adjust</translation>
     </message>
 </context>
 <context>
+    <name>LiveTile</name>
+    <message>
+        <location filename="../Modules/StartMenu/LiveTile.qml" line="142"/>
+        <source>%1  %2 / %3</source>
+        <translation>%1  %2 / %3</translation>
+    </message>
+</context>
+<context>
     <name>LocationPicker</name>
     <message>
         <location filename="../Modules/ControlCenter/LocationPicker.qml" line="41"/>
@@ -11035,7 +11043,12 @@ Right click: Control Center</translation>
 <context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="95"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="77"/>
+        <source>The media panel is unavailable while Keystone is disabled.</source>
+        <translation>The media panel is unavailable while Keystone is disabled.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="133"/>
         <source>Could not launch the application.</source>
         <translation>Could not launch the application.</translation>
     </message>
@@ -11313,79 +11326,79 @@ Right click: Control Center</translation>
 <context>
     <name>TileBoard</name>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="262"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="263"/>
         <source>Favorites</source>
         <translation>Favorites</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="262"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="263"/>
         <source>Live</source>
         <translation>Live</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="188"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="255"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="263"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="189"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="256"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="264"/>
         <source>New group</source>
         <translation>New group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="139"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
         <source>Small</source>
         <translation>Small</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="139"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
         <source>Medium</source>
         <translation>Medium</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="139"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
         <source>Wide</source>
         <translation>Wide</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="139"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
         <source>Large</source>
         <translation>Large</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="156"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="157"/>
         <source>Live content</source>
         <translation>Live content</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="169"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="170"/>
         <source>Unpin</source>
         <translation>Unpin</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="176"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="177"/>
         <source>Rename group</source>
         <translation>Rename group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="182"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="183"/>
         <source>Remove empty group</source>
         <translation>Remove empty group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="199"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="200"/>
         <source>Pin %1</source>
         <translation>Pin %1</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="267"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="267"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
         <source>Calendar</source>
         <translation>Calendar</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="267"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
         <source>Now playing</source>
         <translation>Now playing</translation>
     </message>
