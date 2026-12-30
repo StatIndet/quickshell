@@ -104,6 +104,18 @@
       "aliases": ["taskbar", "launcher"]
     },
     {
+      "id": "general.start-menu",
+      "title": "Start menu",
+      "context": "GeneralPage",
+      "icon": "apps",
+      "source": "StartMenuPage.qml",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "aliases": ["tiles", "super", "launcher"]
+    },
+    {
       "id": "general.sidebar",
       "title": "Sidebar",
       "context": "GeneralPage",

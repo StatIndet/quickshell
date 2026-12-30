@@ -100,7 +100,7 @@
         <translation>已连接，开放</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1878"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2003"/>
         <source>Language</source>
         <translation>语言</translation>
     </message>
@@ -115,7 +115,7 @@
         <translation>选择语言</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1879"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2004"/>
         <source>Bluetooth devices</source>
         <translation>蓝牙设备</translation>
     </message>
@@ -161,7 +161,7 @@
         <translation>更多蓝牙设置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1880"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2005"/>
         <source>Keyboard shortcuts</source>
         <translation>快捷键</translation>
     </message>
@@ -176,7 +176,7 @@
         <translation>快捷键配置图</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1881"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2006"/>
         <source>Cloud storage</source>
         <translation>云存储</translation>
     </message>
@@ -246,7 +246,7 @@
         <translation>管理云存储</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1882"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2007"/>
         <source>Personalization</source>
         <translation>个性化</translation>
     </message>
@@ -395,12 +395,12 @@
         <translation>请输入有效的远程目录</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1883"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2008"/>
         <source>Map and weather services</source>
         <translation>地图与天气服务</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1884"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2009"/>
         <source>Cloud storage</source>
         <translation>云存储</translation>
     </message>
@@ -445,7 +445,7 @@
         <translation>电脑备份位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1885"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2010"/>
         <source>Matugen template generation</source>
         <translation>Matugen 模板生成</translation>
     </message>
@@ -558,27 +558,27 @@
 <context>
     <name>ApplicationList</name>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="30"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
         <source>Hide application list</source>
         <translation>收起应用列表</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="30"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
         <source>Show application list</source>
         <translation>展开应用列表</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="70"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="74"/>
         <source>Search applications</source>
         <translation>搜索应用</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="81"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="85"/>
         <source>Clear search</source>
         <translation>清空搜索</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="123"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="127"/>
         <source>No matching applications</source>
         <translation>没有匹配的应用</translation>
     </message>
@@ -586,19 +586,19 @@
 <context>
     <name>ApplicationService</name>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="32"/>
+        <location filename="../Services/ApplicationService.qml" line="33"/>
         <location filename="../Services/DockService.qml" line="200"/>
         <source>Space</source>
         <translation>空白占位</translation>
     </message>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="33"/>
-        <location filename="../Services/ApplicationService.qml" line="42"/>
+        <location filename="../Services/ApplicationService.qml" line="34"/>
+        <location filename="../Services/ApplicationService.qml" line="43"/>
         <source>Drag to Dock to add a blank space</source>
         <translation>拖入 Dock 添加空白占位</translation>
     </message>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="41"/>
+        <location filename="../Services/ApplicationService.qml" line="42"/>
         <location filename="../Services/DockService.qml" line="199"/>
         <source>Small Space</source>
         <translation>窄间距</translation>
@@ -761,7 +761,7 @@
         <translation>重试</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1886"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2011"/>
         <source>Add application to autostart</source>
         <translation>添加应用到开机启动</translation>
     </message>
@@ -777,7 +777,7 @@
         <translation>选择一个已安装应用加入用户级开机启动</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1887"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2012"/>
         <source>User autostart applications</source>
         <translation>用户自启应用</translation>
     </message>
@@ -1829,7 +1829,7 @@
 <context>
     <name>BluetoothPairingPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1888"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2013"/>
         <source>Nearby devices</source>
         <translation>附近设备</translation>
     </message>
@@ -2554,7 +2554,7 @@ Scroll to adjust</source>
         <translation>Bluetooth 开关</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1889"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2014"/>
         <source>Saved devices</source>
         <translation>已保存的设备</translation>
     </message>
@@ -2569,7 +2569,7 @@ Scroll to adjust</source>
         <translation>配对新设备</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1890"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2015"/>
         <location filename="../Modules/ControlCenter/ConnectedDevicesPage.qml" line="154"/>
         <source>Bluetooth adapter</source>
         <translation>蓝牙适配器</translation>
@@ -2585,7 +2585,7 @@ Scroll to adjust</source>
         <translation>切换适配器 %1</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1891"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2016"/>
         <source>Advanced settings</source>
         <translation>高级设置</translation>
     </message>
@@ -2619,37 +2619,37 @@ Scroll to adjust</source>
 <context>
     <name>ControlCenterWindow</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1856"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1980"/>
         <source>Account</source>
         <translation>账户</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1857"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1981"/>
         <source>General</source>
         <translation>通用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1858"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
         <source>Wallpaper</source>
         <translation>壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1859"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
         <source>Theme</source>
         <translation>主题</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1860"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
         <source>Dynamic Island</source>
         <translation>灵动岛</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1861"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
         <source>Advanced</source>
         <translation>高级</translation>
     </message>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="23"/>
+        <location filename="../Services/ApplicationService.qml" line="24"/>
         <location filename="../Services/ControlCenterService.qml" line="44"/>
         <source>Settings</source>
         <translation>设置</translation>
@@ -3133,7 +3133,7 @@ Scroll to adjust</source>
         <translation>没有找到可用的系统应用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1892"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2017"/>
         <source>Internet</source>
         <translation>互联网</translation>
     </message>
@@ -3148,7 +3148,7 @@ Scroll to adjust</source>
         <translation>邮件</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1893"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2018"/>
         <source>Utilities</source>
         <translation>实用工具</translation>
     </message>
@@ -3163,7 +3163,7 @@ Scroll to adjust</source>
         <translation>终端</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1894"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2019"/>
         <source>Documents</source>
         <translation>文档</translation>
     </message>
@@ -3178,7 +3178,7 @@ Scroll to adjust</source>
         <translation>PDF 阅读器</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1895"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2020"/>
         <source>Multimedia</source>
         <translation>多媒体</translation>
     </message>
@@ -3510,7 +3510,7 @@ Scroll to adjust</source>
         <translation>显示器配置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1896"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2021"/>
         <source>Layout</source>
         <translation>布局</translation>
     </message>
@@ -3546,7 +3546,7 @@ Scroll to adjust</source>
         <translation>此输出为只读。请在 %1 中解决冲突或不支持的设置。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1897"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2022"/>
         <source>Output settings</source>
         <translation>输出设置</translation>
     </message>
@@ -3703,12 +3703,12 @@ Scroll to adjust</source>
 <context>
     <name>DisplaysPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1875"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2000"/>
         <source>Display configuration</source>
         <translation>显示器配置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1876"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2001"/>
         <source>Gamma Control</source>
         <translation>Gamma 控制</translation>
     </message>
@@ -3862,17 +3862,17 @@ Scroll to adjust</source>
 <context>
     <name>DockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1899"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2024"/>
         <source>Appearance</source>
         <translation>外观</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1900"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2025"/>
         <source>Behavior</source>
         <translation>行为</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1901"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2026"/>
         <source>Window previews</source>
         <translation>窗口预览</translation>
     </message>
@@ -4068,7 +4068,7 @@ Scroll to adjust</source>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1250"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1252"/>
         <source>Drop apps here</source>
         <translation>将应用拖到此处</translation>
     </message>
@@ -4078,22 +4078,22 @@ Scroll to adjust</source>
         <translation>从程序坞移除</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="867"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="869"/>
         <source>Start menu</source>
         <translation>开始菜单</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1097"/>
         <source>Move to Trash</source>
         <translation>移入废纸篓</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1097"/>
         <source>Open with %1</source>
         <translation>使用 %1 打开</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1199"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1201"/>
         <source>The file operation could not be started.</source>
         <translation>无法开始文件操作。</translation>
     </message>
@@ -4433,7 +4433,7 @@ Scroll to adjust</source>
         <translation>合成器未提供 Gamma 控制</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1902"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2027"/>
         <source>Color</source>
         <translation>色彩</translation>
     </message>
@@ -4464,7 +4464,7 @@ Scroll to adjust</source>
         <translation>夜间色温</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1903"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2028"/>
         <source>Schedule</source>
         <translation>调度</translation>
     </message>
@@ -4572,7 +4572,7 @@ Scroll to adjust</source>
         <translation>使用天气位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1904"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2029"/>
         <source>Current status</source>
         <translation>当前状态</translation>
     </message>
@@ -4595,12 +4595,12 @@ Scroll to adjust</source>
 <context>
     <name>GeneralBarPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1905"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2030"/>
         <source>Position</source>
         <translation>位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1906"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2031"/>
         <source>Size and spacing</source>
         <translation>尺寸与间距</translation>
     </message>
@@ -4610,7 +4610,7 @@ Scroll to adjust</source>
         <translation>屏幕边缘</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1907"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2032"/>
         <source>Components</source>
         <translation>组件</translation>
     </message>
@@ -4727,7 +4727,7 @@ Scroll to adjust</source>
         <translation>创建或接入 Clavis X-Ray 规则。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1908"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2033"/>
         <source>Background</source>
         <translation>背景</translation>
     </message>
@@ -4762,37 +4762,37 @@ Scroll to adjust</source>
 <context>
     <name>GeneralOverviewPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1909"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2034"/>
         <source>Interface</source>
         <translation>界面</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1910"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2035"/>
         <source>System</source>
         <translation>系统</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="135"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="143"/>
         <source>Bluetooth unavailable</source>
         <translation>蓝牙不可用</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="138"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="146"/>
         <source>Bluetooth is off</source>
         <translation>蓝牙已关闭</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="144"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="152"/>
         <source>%1 devices connected</source>
         <translation>%1 台设备已连接</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1911"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2036"/>
         <source>Applications</source>
         <translation>应用</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="123"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="131"/>
         <source>Network unavailable</source>
         <translation>网络不可用</translation>
     </message>
@@ -4800,67 +4800,72 @@ Scroll to adjust</source>
 <context>
     <name>GeneralPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1862"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
         <source>Displays</source>
         <translation>显示器</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1863"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
         <source>Bar</source>
         <translation>条栏</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1864"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
         <source>Dock</source>
         <translation>程序坞</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1865"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
+        <source>Start menu</source>
+        <translation>开始菜单</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="1990"/>
         <source>Sidebar</source>
         <translation>侧边栏</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1866"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1991"/>
         <source>Spotlight</source>
         <translation>Spotlight</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1867"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1992"/>
         <source>Transparency and blur</source>
         <translation>透明与模糊</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1868"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1993"/>
         <source>Keyboard shortcuts</source>
         <translation>快捷键</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1869"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1994"/>
         <source>Language &amp; region</source>
         <translation>语言与地区</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1870"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1995"/>
         <source>Autostart</source>
         <translation>开机启动</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1871"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1996"/>
         <source>Default applications</source>
         <translation>默认应用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1872"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1997"/>
         <source>Network</source>
         <translation>网络</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1873"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1998"/>
         <source>Connected devices</source>
         <translation>连接的设备</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1874"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1999"/>
         <source>Pair new device</source>
         <translation>配对新设备</translation>
     </message>
@@ -4899,7 +4904,7 @@ Scroll to adjust</source>
         <translation>再次打开更快，但会增加内存占用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1912"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2037"/>
         <source>Sidebar</source>
         <translation>侧边栏</translation>
     </message>
@@ -4915,7 +4920,7 @@ Scroll to adjust</source>
 <context>
     <name>HorizontalClockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1913"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2038"/>
         <source>Clock style</source>
         <translation>时钟样式</translation>
     </message>
@@ -5108,7 +5113,7 @@ Scroll to adjust</source>
         <translation>夜间模式</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1898"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2023"/>
         <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="78"/>
         <source>Hot corners</source>
         <translation>触发角</translation>
@@ -5233,952 +5238,952 @@ Scroll to adjust</source>
 <context>
     <name>HyprlandActions</name>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="17"/>
+        <location filename="../Common/HyprlandActionNames.js" line="18"/>
         <source>Quit</source>
         <translation>退出</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="18"/>
+        <location filename="../Common/HyprlandActionNames.js" line="19"/>
         <source>Suspend</source>
         <translation>挂起</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="19"/>
+        <location filename="../Common/HyprlandActionNames.js" line="20"/>
         <source>Power off monitors</source>
         <translation>关闭显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="20"/>
+        <location filename="../Common/HyprlandActionNames.js" line="21"/>
         <source>Power on monitors</source>
         <translation>开启显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="21"/>
+        <location filename="../Common/HyprlandActionNames.js" line="22"/>
         <source>Toggle debug tint</source>
         <translation>切换调试着色</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="22"/>
+        <location filename="../Common/HyprlandActionNames.js" line="23"/>
         <source>Debug toggle opaque regions</source>
         <translation>切换不透明区域调试</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="23"/>
+        <location filename="../Common/HyprlandActionNames.js" line="24"/>
         <source>Debug toggle damage</source>
         <translation>切换重绘区域调试</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="24"/>
+        <location filename="../Common/HyprlandActionNames.js" line="25"/>
         <source>Do screen transition</source>
         <translation>执行屏幕过渡</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="25"/>
+        <location filename="../Common/HyprlandActionNames.js" line="26"/>
         <source>Screenshot</source>
         <translation>截图</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="26"/>
+        <location filename="../Common/HyprlandActionNames.js" line="27"/>
         <source>Screenshot screen</source>
         <translation>截取屏幕</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="27"/>
+        <location filename="../Common/HyprlandActionNames.js" line="28"/>
         <source>Screenshot window</source>
         <translation>截取窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="28"/>
+        <location filename="../Common/HyprlandActionNames.js" line="29"/>
         <source>Toggle keyboard shortcuts inhibit</source>
         <translation>切换快捷键抑制</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="29"/>
+        <location filename="../Common/HyprlandActionNames.js" line="30"/>
         <source>Close window</source>
         <translation>关闭窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="30"/>
+        <location filename="../Common/HyprlandActionNames.js" line="31"/>
         <source>Minimize window</source>
         <translation>最小化窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="31"/>
+        <location filename="../Common/HyprlandActionNames.js" line="32"/>
         <source>Restore last minimized window</source>
         <translation>恢复最后一个最小化的窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="32"/>
+        <location filename="../Common/HyprlandActionNames.js" line="33"/>
         <source>Fullscreen window</source>
         <translation>全屏窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="33"/>
+        <location filename="../Common/HyprlandActionNames.js" line="34"/>
         <source>Toggle windowed fullscreen</source>
         <translation>切换窗口化全屏</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="34"/>
+        <location filename="../Common/HyprlandActionNames.js" line="35"/>
         <source>Focus window in column</source>
         <translation>聚焦列中的窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="35"/>
+        <location filename="../Common/HyprlandActionNames.js" line="36"/>
         <source>Focus window previous</source>
         <translation>聚焦上一个窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="36"/>
+        <location filename="../Common/HyprlandActionNames.js" line="37"/>
         <source>Focus column left</source>
         <translation>聚焦左侧列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="37"/>
+        <location filename="../Common/HyprlandActionNames.js" line="38"/>
         <source>Focus column right</source>
         <translation>聚焦右侧列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="38"/>
+        <location filename="../Common/HyprlandActionNames.js" line="39"/>
         <source>Focus column first</source>
         <translation>聚焦第一列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="39"/>
+        <location filename="../Common/HyprlandActionNames.js" line="40"/>
         <source>Focus column last</source>
         <translation>聚焦最后一列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="40"/>
+        <location filename="../Common/HyprlandActionNames.js" line="41"/>
         <source>Focus column right or first</source>
         <translation>聚焦右侧列或第一列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="41"/>
+        <location filename="../Common/HyprlandActionNames.js" line="42"/>
         <source>Focus column left or last</source>
         <translation>聚焦左侧列或最后一列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="42"/>
+        <location filename="../Common/HyprlandActionNames.js" line="43"/>
         <source>Focus column</source>
         <translation>聚焦指定列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="43"/>
+        <location filename="../Common/HyprlandActionNames.js" line="44"/>
         <source>Focus window or monitor up</source>
         <translation>聚焦上方窗口或显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="44"/>
+        <location filename="../Common/HyprlandActionNames.js" line="45"/>
         <source>Focus window or monitor down</source>
         <translation>聚焦下方窗口或显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="45"/>
+        <location filename="../Common/HyprlandActionNames.js" line="46"/>
         <source>Focus column or monitor left</source>
         <translation>聚焦左侧列或显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="46"/>
+        <location filename="../Common/HyprlandActionNames.js" line="47"/>
         <source>Focus column or monitor right</source>
         <translation>聚焦右侧列或显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="47"/>
+        <location filename="../Common/HyprlandActionNames.js" line="48"/>
         <source>Focus window down</source>
         <translation>聚焦下方窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="48"/>
+        <location filename="../Common/HyprlandActionNames.js" line="49"/>
         <source>Focus window up</source>
         <translation>聚焦上方窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="49"/>
+        <location filename="../Common/HyprlandActionNames.js" line="50"/>
         <source>Focus window down or column left</source>
         <translation>聚焦下方窗口或左侧列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="50"/>
+        <location filename="../Common/HyprlandActionNames.js" line="51"/>
         <source>Focus window down or column right</source>
         <translation>聚焦下方窗口或右侧列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="51"/>
+        <location filename="../Common/HyprlandActionNames.js" line="52"/>
         <source>Focus window up or column left</source>
         <translation>聚焦上方窗口或左侧列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="52"/>
+        <location filename="../Common/HyprlandActionNames.js" line="53"/>
         <source>Focus window up or column right</source>
         <translation>聚焦上方窗口或右侧列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="53"/>
+        <location filename="../Common/HyprlandActionNames.js" line="54"/>
         <source>Focus window or workspace down</source>
         <translation>聚焦下方窗口或工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="54"/>
+        <location filename="../Common/HyprlandActionNames.js" line="55"/>
         <source>Focus window or workspace up</source>
         <translation>聚焦上方窗口或工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="55"/>
+        <location filename="../Common/HyprlandActionNames.js" line="56"/>
         <source>Focus window top</source>
         <translation>聚焦顶部窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="56"/>
+        <location filename="../Common/HyprlandActionNames.js" line="57"/>
         <source>Focus window bottom</source>
         <translation>聚焦底部窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="57"/>
+        <location filename="../Common/HyprlandActionNames.js" line="58"/>
         <source>Focus window down or top</source>
         <translation>聚焦下方或顶部窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="58"/>
+        <location filename="../Common/HyprlandActionNames.js" line="59"/>
         <source>Focus window up or bottom</source>
         <translation>聚焦上方或底部窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="59"/>
+        <location filename="../Common/HyprlandActionNames.js" line="60"/>
         <source>Move column left</source>
         <translation>向左移动列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="60"/>
+        <location filename="../Common/HyprlandActionNames.js" line="61"/>
         <source>Move column right</source>
         <translation>向右移动列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="61"/>
+        <location filename="../Common/HyprlandActionNames.js" line="62"/>
         <source>Move column to first</source>
         <translation>移至第一列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="62"/>
+        <location filename="../Common/HyprlandActionNames.js" line="63"/>
         <source>Move column to last</source>
         <translation>移至最后一列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="63"/>
+        <location filename="../Common/HyprlandActionNames.js" line="64"/>
         <source>Move column left or to monitor left</source>
         <translation>向左移动列或移至左侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="64"/>
+        <location filename="../Common/HyprlandActionNames.js" line="65"/>
         <source>Move column right or to monitor right</source>
         <translation>向右移动列或移至右侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="65"/>
+        <location filename="../Common/HyprlandActionNames.js" line="66"/>
         <source>Move column to index</source>
         <translation>将列移至指定位置</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="66"/>
+        <location filename="../Common/HyprlandActionNames.js" line="67"/>
         <source>Move window down</source>
         <translation>向下移动窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="67"/>
+        <location filename="../Common/HyprlandActionNames.js" line="68"/>
         <source>Move window up</source>
         <translation>向上移动窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="68"/>
+        <location filename="../Common/HyprlandActionNames.js" line="69"/>
         <source>Move window down or to workspace down</source>
         <translation>向下移动窗口或移至下方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="69"/>
+        <location filename="../Common/HyprlandActionNames.js" line="70"/>
         <source>Move window up or to workspace up</source>
         <translation>向上移动窗口或移至上方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="70"/>
+        <location filename="../Common/HyprlandActionNames.js" line="71"/>
         <source>Consume or expel window left</source>
         <translation>向左合并或移出窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="71"/>
+        <location filename="../Common/HyprlandActionNames.js" line="72"/>
         <source>Consume or expel window right</source>
         <translation>向右合并或移出窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="72"/>
+        <location filename="../Common/HyprlandActionNames.js" line="73"/>
         <source>Consume window into column</source>
         <translation>将窗口合并到列中</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="73"/>
+        <location filename="../Common/HyprlandActionNames.js" line="74"/>
         <source>Expel window from column</source>
         <translation>将窗口移出列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="74"/>
+        <location filename="../Common/HyprlandActionNames.js" line="75"/>
         <source>Swap window left</source>
         <translation>向左交换窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="75"/>
+        <location filename="../Common/HyprlandActionNames.js" line="76"/>
         <source>Swap window right</source>
         <translation>向右交换窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="76"/>
+        <location filename="../Common/HyprlandActionNames.js" line="77"/>
         <source>Toggle column tabbed display</source>
         <translation>切换列标签页显示</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="77"/>
+        <location filename="../Common/HyprlandActionNames.js" line="78"/>
         <source>Set column display</source>
         <translation>设置列显示方式</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="78"/>
+        <location filename="../Common/HyprlandActionNames.js" line="79"/>
         <source>Center column</source>
         <translation>居中列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="79"/>
+        <location filename="../Common/HyprlandActionNames.js" line="80"/>
         <source>Center window</source>
         <translation>居中窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="80"/>
+        <location filename="../Common/HyprlandActionNames.js" line="81"/>
         <source>Center visible columns</source>
         <translation>居中可见列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="81"/>
+        <location filename="../Common/HyprlandActionNames.js" line="82"/>
         <source>Focus workspace down</source>
         <translation>聚焦下方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="82"/>
+        <location filename="../Common/HyprlandActionNames.js" line="83"/>
         <source>Focus workspace up</source>
         <translation>聚焦上方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="83"/>
+        <location filename="../Common/HyprlandActionNames.js" line="84"/>
         <source>Focus workspace</source>
         <translation>聚焦指定工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="84"/>
+        <location filename="../Common/HyprlandActionNames.js" line="85"/>
         <source>Focus workspace previous</source>
         <translation>聚焦上一个工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="85"/>
+        <location filename="../Common/HyprlandActionNames.js" line="86"/>
         <source>Move window to workspace down</source>
         <translation>将窗口移至下方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="86"/>
+        <location filename="../Common/HyprlandActionNames.js" line="87"/>
         <source>Move window to workspace up</source>
         <translation>将窗口移至上方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="87"/>
+        <location filename="../Common/HyprlandActionNames.js" line="88"/>
         <source>Move window to workspace</source>
         <translation>将窗口移至指定工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="88"/>
+        <location filename="../Common/HyprlandActionNames.js" line="89"/>
         <source>Move column to workspace down</source>
         <translation>将列移至下方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="89"/>
+        <location filename="../Common/HyprlandActionNames.js" line="90"/>
         <source>Move column to workspace up</source>
         <translation>将列移至上方工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="90"/>
+        <location filename="../Common/HyprlandActionNames.js" line="91"/>
         <source>Move column to workspace</source>
         <translation>将列移至指定工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="91"/>
+        <location filename="../Common/HyprlandActionNames.js" line="92"/>
         <source>Move workspace down</source>
         <translation>向下移动工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="92"/>
+        <location filename="../Common/HyprlandActionNames.js" line="93"/>
         <source>Move workspace up</source>
         <translation>向上移动工作区</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="93"/>
+        <location filename="../Common/HyprlandActionNames.js" line="94"/>
         <source>Move workspace to index</source>
         <translation>将工作区移至指定位置</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="94"/>
+        <location filename="../Common/HyprlandActionNames.js" line="95"/>
         <source>Move workspace to monitor</source>
         <translation>将工作区移至指定显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="95"/>
+        <location filename="../Common/HyprlandActionNames.js" line="96"/>
         <source>Set workspace name</source>
         <translation>设置工作区名称</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="96"/>
+        <location filename="../Common/HyprlandActionNames.js" line="97"/>
         <source>Unset workspace name</source>
         <translation>清除工作区名称</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="97"/>
+        <location filename="../Common/HyprlandActionNames.js" line="98"/>
         <source>Focus monitor left</source>
         <translation>聚焦左侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="98"/>
+        <location filename="../Common/HyprlandActionNames.js" line="99"/>
         <source>Focus monitor right</source>
         <translation>聚焦右侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="99"/>
+        <location filename="../Common/HyprlandActionNames.js" line="100"/>
         <source>Focus monitor down</source>
         <translation>聚焦下方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="100"/>
+        <location filename="../Common/HyprlandActionNames.js" line="101"/>
         <source>Focus monitor up</source>
         <translation>聚焦上方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="101"/>
+        <location filename="../Common/HyprlandActionNames.js" line="102"/>
         <source>Focus monitor previous</source>
         <translation>聚焦上一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="102"/>
+        <location filename="../Common/HyprlandActionNames.js" line="103"/>
         <source>Focus monitor next</source>
         <translation>聚焦下一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="103"/>
+        <location filename="../Common/HyprlandActionNames.js" line="104"/>
         <source>Focus monitor</source>
         <translation>聚焦指定显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="104"/>
+        <location filename="../Common/HyprlandActionNames.js" line="105"/>
         <source>Move window to monitor left</source>
         <translation>将窗口移至左侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="105"/>
+        <location filename="../Common/HyprlandActionNames.js" line="106"/>
         <source>Move window to monitor right</source>
         <translation>将窗口移至右侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="106"/>
+        <location filename="../Common/HyprlandActionNames.js" line="107"/>
         <source>Move window to monitor down</source>
         <translation>将窗口移至下方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="107"/>
+        <location filename="../Common/HyprlandActionNames.js" line="108"/>
         <source>Move window to monitor up</source>
         <translation>将窗口移至上方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="108"/>
+        <location filename="../Common/HyprlandActionNames.js" line="109"/>
         <source>Move window to monitor previous</source>
         <translation>将窗口移至上一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="109"/>
+        <location filename="../Common/HyprlandActionNames.js" line="110"/>
         <source>Move window to monitor next</source>
         <translation>将窗口移至下一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="110"/>
+        <location filename="../Common/HyprlandActionNames.js" line="111"/>
         <source>Move window to monitor</source>
         <translation>将窗口移至指定显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="111"/>
+        <location filename="../Common/HyprlandActionNames.js" line="112"/>
         <source>Move column to monitor left</source>
         <translation>将列移至左侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="112"/>
+        <location filename="../Common/HyprlandActionNames.js" line="113"/>
         <source>Move column to monitor right</source>
         <translation>将列移至右侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="113"/>
+        <location filename="../Common/HyprlandActionNames.js" line="114"/>
         <source>Move column to monitor down</source>
         <translation>将列移至下方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="114"/>
+        <location filename="../Common/HyprlandActionNames.js" line="115"/>
         <source>Move column to monitor up</source>
         <translation>将列移至上方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="115"/>
+        <location filename="../Common/HyprlandActionNames.js" line="116"/>
         <source>Move column to monitor previous</source>
         <translation>将列移至上一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="116"/>
+        <location filename="../Common/HyprlandActionNames.js" line="117"/>
         <source>Move column to monitor next</source>
         <translation>将列移至下一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="117"/>
+        <location filename="../Common/HyprlandActionNames.js" line="118"/>
         <source>Move column to monitor</source>
         <translation>将列移至指定显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="118"/>
+        <location filename="../Common/HyprlandActionNames.js" line="119"/>
         <source>Set window width</source>
         <translation>设置窗口宽度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="119"/>
+        <location filename="../Common/HyprlandActionNames.js" line="120"/>
         <source>Set window height</source>
         <translation>设置窗口高度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="120"/>
+        <location filename="../Common/HyprlandActionNames.js" line="121"/>
         <source>Reset window height</source>
         <translation>重置窗口高度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="121"/>
+        <location filename="../Common/HyprlandActionNames.js" line="122"/>
         <source>Switch preset column width</source>
         <translation>切换预设列宽</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="122"/>
+        <location filename="../Common/HyprlandActionNames.js" line="123"/>
         <source>Switch preset column width back</source>
         <translation>反向切换预设列宽</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="123"/>
+        <location filename="../Common/HyprlandActionNames.js" line="124"/>
         <source>Switch preset window width</source>
         <translation>切换预设窗口宽度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="124"/>
+        <location filename="../Common/HyprlandActionNames.js" line="125"/>
         <source>Switch preset window width back</source>
         <translation>反向切换预设窗口宽度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="125"/>
+        <location filename="../Common/HyprlandActionNames.js" line="126"/>
         <source>Switch preset window height</source>
         <translation>切换预设窗口高度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="126"/>
+        <location filename="../Common/HyprlandActionNames.js" line="127"/>
         <source>Switch preset window height back</source>
         <translation>反向切换预设窗口高度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="127"/>
+        <location filename="../Common/HyprlandActionNames.js" line="128"/>
         <source>Maximize column</source>
         <translation>最大化列</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="128"/>
+        <location filename="../Common/HyprlandActionNames.js" line="129"/>
         <source>Maximize window to edges</source>
         <translation>将窗口最大化至边缘</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="129"/>
+        <location filename="../Common/HyprlandActionNames.js" line="130"/>
         <source>Set column width</source>
         <translation>设置列宽</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="130"/>
+        <location filename="../Common/HyprlandActionNames.js" line="131"/>
         <source>Expand column to available width</source>
         <translation>将列扩展至可用宽度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="131"/>
+        <location filename="../Common/HyprlandActionNames.js" line="132"/>
         <source>Switch layout</source>
         <translation>切换键盘布局</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="132"/>
+        <location filename="../Common/HyprlandActionNames.js" line="133"/>
         <source>Show hotkey overlay</source>
         <translation>显示快捷键提示</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="133"/>
+        <location filename="../Common/HyprlandActionNames.js" line="134"/>
         <source>Move workspace to monitor left</source>
         <translation>将工作区移至左侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="134"/>
+        <location filename="../Common/HyprlandActionNames.js" line="135"/>
         <source>Move workspace to monitor right</source>
         <translation>将工作区移至右侧显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="135"/>
+        <location filename="../Common/HyprlandActionNames.js" line="136"/>
         <source>Move workspace to monitor down</source>
         <translation>将工作区移至下方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="136"/>
+        <location filename="../Common/HyprlandActionNames.js" line="137"/>
         <source>Move workspace to monitor up</source>
         <translation>将工作区移至上方显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="137"/>
+        <location filename="../Common/HyprlandActionNames.js" line="138"/>
         <source>Move workspace to monitor previous</source>
         <translation>将工作区移至上一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="138"/>
+        <location filename="../Common/HyprlandActionNames.js" line="139"/>
         <source>Move workspace to monitor next</source>
         <translation>将工作区移至下一个显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="139"/>
+        <location filename="../Common/HyprlandActionNames.js" line="140"/>
         <source>Toggle window floating</source>
         <translation>切换窗口浮动状态</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="140"/>
+        <location filename="../Common/HyprlandActionNames.js" line="141"/>
         <source>Move window to floating</source>
         <translation>将窗口设为浮动</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="141"/>
+        <location filename="../Common/HyprlandActionNames.js" line="142"/>
         <source>Move window to tiling</source>
         <translation>将窗口设为平铺</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="142"/>
+        <location filename="../Common/HyprlandActionNames.js" line="143"/>
         <source>Focus floating</source>
         <translation>聚焦浮动窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="143"/>
+        <location filename="../Common/HyprlandActionNames.js" line="144"/>
         <source>Focus tiling</source>
         <translation>聚焦平铺窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="144"/>
+        <location filename="../Common/HyprlandActionNames.js" line="145"/>
         <source>Switch focus between floating and tiling</source>
         <translation>在浮动与平铺窗口间切换焦点</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="145"/>
+        <location filename="../Common/HyprlandActionNames.js" line="146"/>
         <source>Toggle window rule opacity</source>
         <translation>切换窗口规则不透明度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="146"/>
+        <location filename="../Common/HyprlandActionNames.js" line="147"/>
         <source>Set dynamic cast window</source>
         <translation>设置动态投屏窗口</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="147"/>
+        <location filename="../Common/HyprlandActionNames.js" line="148"/>
         <source>Set dynamic cast monitor</source>
         <translation>设置动态投屏显示器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="148"/>
+        <location filename="../Common/HyprlandActionNames.js" line="149"/>
         <source>Clear dynamic cast target</source>
         <translation>清除动态投屏目标</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="149"/>
+        <location filename="../Common/HyprlandActionNames.js" line="150"/>
         <source>Toggle overview</source>
         <translation>切换概览</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="150"/>
+        <location filename="../Common/HyprlandActionNames.js" line="151"/>
         <source>Open overview</source>
         <translation>打开概览</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="151"/>
+        <location filename="../Common/HyprlandActionNames.js" line="152"/>
         <source>Close overview</source>
         <translation>关闭概览</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="152"/>
+        <location filename="../Common/HyprlandActionNames.js" line="153"/>
         <source>Lock: open</source>
         <translation>锁屏：打开</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="153"/>
+        <location filename="../Common/HyprlandActionNames.js" line="154"/>
         <source>Lock: is locked</source>
         <translation>锁屏：查询锁定状态</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="154"/>
+        <location filename="../Common/HyprlandActionNames.js" line="155"/>
         <source>Spotlight: toggle</source>
         <translation>Spotlight：切换</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="155"/>
+        <location filename="../Common/HyprlandActionNames.js" line="156"/>
         <source>Spotlight: open</source>
         <translation>Spotlight：打开</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="156"/>
+        <location filename="../Common/HyprlandActionNames.js" line="157"/>
         <source>Spotlight: close</source>
         <translation>Spotlight：关闭</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="157"/>
+        <location filename="../Common/HyprlandActionNames.js" line="158"/>
         <source>Spotlight: web</source>
         <translation>Spotlight：网页搜索</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="158"/>
+        <location filename="../Common/HyprlandActionNames.js" line="159"/>
         <source>Spotlight: open mode</source>
         <translation>Spotlight：打开指定模式</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="159"/>
+        <location filename="../Common/HyprlandActionNames.js" line="160"/>
         <source>Wallpaper: set</source>
         <translation>壁纸：设置</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="160"/>
+        <location filename="../Common/HyprlandActionNames.js" line="161"/>
         <source>Wallpaper: set for screen</source>
         <translation>壁纸：为屏幕设置</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="161"/>
+        <location filename="../Common/HyprlandActionNames.js" line="162"/>
         <source>Wallpaper: clear</source>
         <translation>壁纸：清除</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="162"/>
+        <location filename="../Common/HyprlandActionNames.js" line="163"/>
         <source>Wallpaper: clear for screen</source>
         <translation>壁纸：清除屏幕壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="163"/>
+        <location filename="../Common/HyprlandActionNames.js" line="164"/>
         <source>Wallpaper: previous</source>
         <translation>壁纸：上一张</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="164"/>
+        <location filename="../Common/HyprlandActionNames.js" line="165"/>
         <source>Wallpaper: next</source>
         <translation>壁纸：下一张</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="165"/>
+        <location filename="../Common/HyprlandActionNames.js" line="166"/>
         <source>Wallpaper: random</source>
         <translation>壁纸：随机</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="166"/>
+        <location filename="../Common/HyprlandActionNames.js" line="167"/>
         <source>Wallpaper: set folder</source>
         <translation>壁纸：设置文件夹</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="167"/>
+        <location filename="../Common/HyprlandActionNames.js" line="168"/>
         <source>Control center: open</source>
         <translation>设置中心：打开</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="168"/>
+        <location filename="../Common/HyprlandActionNames.js" line="169"/>
         <source>Control center: close</source>
         <translation>设置中心：关闭</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="169"/>
+        <location filename="../Common/HyprlandActionNames.js" line="170"/>
         <source>Control center: toggle</source>
         <translation>设置中心：切换</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="170"/>
+        <location filename="../Common/HyprlandActionNames.js" line="171"/>
         <source>Dynamic Island: cancel record</source>
         <translation>灵动岛：取消录制</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="171"/>
+        <location filename="../Common/HyprlandActionNames.js" line="172"/>
         <source>Dynamic Island: close all others</source>
         <translation>灵动岛：关闭其他面板</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="172"/>
+        <location filename="../Common/HyprlandActionNames.js" line="173"/>
         <source>Dynamic Island: current style</source>
         <translation>灵动岛：查询当前样式</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="173"/>
+        <location filename="../Common/HyprlandActionNames.js" line="174"/>
         <source>Dynamic Island: hub</source>
         <translation>灵动岛：控制面板</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="174"/>
+        <location filename="../Common/HyprlandActionNames.js" line="175"/>
         <source>Dynamic Island: lyrics</source>
         <translation>灵动岛：歌词</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="175"/>
+        <location filename="../Common/HyprlandActionNames.js" line="176"/>
         <source>Dynamic Island: tools</source>
         <translation>灵动岛：工具</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="176"/>
+        <location filename="../Common/HyprlandActionNames.js" line="177"/>
         <source>Sidebar: open</source>
         <translation>侧边栏：打开</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="177"/>
+        <location filename="../Common/HyprlandActionNames.js" line="178"/>
         <source>Sidebar: close</source>
         <translation>侧边栏：关闭</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="178"/>
+        <location filename="../Common/HyprlandActionNames.js" line="179"/>
         <source>Sidebar: toggle</source>
         <translation>侧边栏：切换</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="179"/>
+        <location filename="../Common/HyprlandActionNames.js" line="180"/>
         <source>Run program</source>
         <translation>运行程序</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="180"/>
+        <location filename="../Common/HyprlandActionNames.js" line="181"/>
         <source>Run shell command</source>
         <translation>运行 Shell 命令</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="181"/>
+        <location filename="../Common/HyprlandActionNames.js" line="182"/>
         <source>Spotlight: open applications</source>
         <translation>Spotlight：打开应用</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="182"/>
+        <location filename="../Common/HyprlandActionNames.js" line="183"/>
         <source>Spotlight: open clipboard</source>
         <translation>Spotlight：打开剪贴板</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="183"/>
+        <location filename="../Common/HyprlandActionNames.js" line="184"/>
         <source>Spotlight: open wallpaper picker</source>
         <translation>Spotlight：打开壁纸选择</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="184"/>
+        <location filename="../Common/HyprlandActionNames.js" line="185"/>
         <source>Control center: open Account</source>
         <translation>设置中心：打开账户页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="185"/>
+        <location filename="../Common/HyprlandActionNames.js" line="186"/>
         <source>Control center: open General</source>
         <translation>设置中心：打开通用页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="186"/>
+        <location filename="../Common/HyprlandActionNames.js" line="187"/>
         <source>Control center: open Wallpaper</source>
         <translation>设置中心：打开壁纸页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="187"/>
+        <location filename="../Common/HyprlandActionNames.js" line="188"/>
         <source>Control center: open Theme</source>
         <translation>设置中心：打开主题页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="188"/>
+        <location filename="../Common/HyprlandActionNames.js" line="189"/>
         <source>Control center: open Dynamic Island</source>
         <translation>设置中心：打开灵动岛页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="189"/>
+        <location filename="../Common/HyprlandActionNames.js" line="190"/>
         <source>Control center: open Advanced</source>
         <translation>设置中心：打开高级页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="190"/>
+        <location filename="../Common/HyprlandActionNames.js" line="191"/>
         <source>Control center: open Language &amp; region</source>
         <translation>设置中心：打开语言与地区页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="191"/>
+        <location filename="../Common/HyprlandActionNames.js" line="192"/>
         <source>Control center: open current page</source>
         <translation>设置中心：打开当前页面</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="192"/>
+        <location filename="../Common/HyprlandActionNames.js" line="193"/>
         <source>Control center: toggle Account</source>
         <translation>设置中心：切换账户页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="193"/>
+        <location filename="../Common/HyprlandActionNames.js" line="194"/>
         <source>Control center: toggle General</source>
         <translation>设置中心：切换通用页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="194"/>
+        <location filename="../Common/HyprlandActionNames.js" line="195"/>
         <source>Control center: toggle Wallpaper</source>
         <translation>设置中心：切换壁纸页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="195"/>
+        <location filename="../Common/HyprlandActionNames.js" line="196"/>
         <source>Control center: toggle Theme</source>
         <translation>设置中心：切换主题页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="196"/>
+        <location filename="../Common/HyprlandActionNames.js" line="197"/>
         <source>Control center: toggle Dynamic Island</source>
         <translation>设置中心：切换灵动岛页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="197"/>
+        <location filename="../Common/HyprlandActionNames.js" line="198"/>
         <source>Control center: toggle Advanced</source>
         <translation>设置中心：切换高级页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="198"/>
+        <location filename="../Common/HyprlandActionNames.js" line="199"/>
         <source>Control center: toggle Language &amp; region</source>
         <translation>设置中心：切换语言与地区页</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="199"/>
+        <location filename="../Common/HyprlandActionNames.js" line="200"/>
         <source>Control center: toggle current page</source>
         <translation>设置中心：切换当前页面</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="200"/>
+        <location filename="../Common/HyprlandActionNames.js" line="201"/>
         <source>Notifications: open</source>
         <translation>通知侧栏：打开</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="202"/>
+        <location filename="../Common/HyprlandActionNames.js" line="203"/>
         <source>Notifications: close</source>
         <translation>通知侧栏：关闭</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="204"/>
+        <location filename="../Common/HyprlandActionNames.js" line="205"/>
         <source>Notifications: toggle</source>
         <translation>通知侧栏：切换</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="209"/>
+        <location filename="../Common/HyprlandActionNames.js" line="210"/>
         <source>Shortcut map: open</source>
         <translation>快捷键配置图：打开</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="210"/>
+        <location filename="../Common/HyprlandActionNames.js" line="211"/>
         <source>Shortcut map: close</source>
         <translation>快捷键配置图：关闭</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="211"/>
+        <location filename="../Common/HyprlandActionNames.js" line="212"/>
         <source>Shortcut map: toggle</source>
         <translation>快捷键配置图：切换</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="206"/>
+        <location filename="../Common/HyprlandActionNames.js" line="207"/>
         <source>Power menu: open</source>
         <translation>电源菜单：打开</translation>
     </message>
@@ -6193,27 +6198,32 @@ Scroll to adjust</source>
         <translation>Spotlight：查找文件</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="201"/>
+        <location filename="../Common/HyprlandActionNames.js" line="17"/>
+        <source>Start menu</source>
+        <translation>开始菜单</translation>
+    </message>
+    <message>
+        <location filename="../Common/HyprlandActionNames.js" line="202"/>
         <source>Settings: open</source>
         <translation>设置：打开</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="203"/>
+        <location filename="../Common/HyprlandActionNames.js" line="204"/>
         <source>Settings: close</source>
         <translation>设置：关闭</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="205"/>
+        <location filename="../Common/HyprlandActionNames.js" line="206"/>
         <source>Settings: toggle</source>
         <translation>设置：切换</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="207"/>
+        <location filename="../Common/HyprlandActionNames.js" line="208"/>
         <source>Power menu: close</source>
         <translation>电源菜单：关闭</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="208"/>
+        <location filename="../Common/HyprlandActionNames.js" line="209"/>
         <source>Power menu: toggle</source>
         <translation>电源菜单：切换</translation>
     </message>
@@ -6271,57 +6281,57 @@ Scroll to adjust</source>
 <context>
     <name>HyprlandCommands</name>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="229"/>
+        <location filename="../Common/HyprlandActionNames.js" line="230"/>
         <source>Toggle screen reader</source>
         <translation>切换屏幕阅读器</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="230"/>
+        <location filename="../Common/HyprlandActionNames.js" line="231"/>
         <source>Increase volume</source>
         <translation>提高音量</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="231"/>
+        <location filename="../Common/HyprlandActionNames.js" line="232"/>
         <source>Decrease volume</source>
         <translation>降低音量</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="232"/>
+        <location filename="../Common/HyprlandActionNames.js" line="233"/>
         <source>Toggle audio mute</source>
         <translation>切换静音</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="233"/>
+        <location filename="../Common/HyprlandActionNames.js" line="234"/>
         <source>Toggle microphone mute</source>
         <translation>切换麦克风静音</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="234"/>
+        <location filename="../Common/HyprlandActionNames.js" line="235"/>
         <source>Play/pause media</source>
         <translation>播放/暂停</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="235"/>
+        <location filename="../Common/HyprlandActionNames.js" line="236"/>
         <source>Stop media</source>
         <translation>停止播放</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="236"/>
+        <location filename="../Common/HyprlandActionNames.js" line="237"/>
         <source>Previous track</source>
         <translation>上一曲</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="237"/>
+        <location filename="../Common/HyprlandActionNames.js" line="238"/>
         <source>Next track</source>
         <translation>下一曲</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="238"/>
+        <location filename="../Common/HyprlandActionNames.js" line="239"/>
         <source>Increase screen brightness</source>
         <translation>提高屏幕亮度</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="239"/>
+        <location filename="../Common/HyprlandActionNames.js" line="240"/>
         <source>Decrease screen brightness</source>
         <translation>降低屏幕亮度</translation>
     </message>
@@ -6551,7 +6561,7 @@ Scroll to adjust</source>
 <context>
     <name>KeystonePage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1877"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2002"/>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="478"/>
         <source>Clock style</source>
         <translation>时钟样式</translation>
@@ -6562,7 +6572,7 @@ Scroll to adjust</source>
         <translation>返回灵动岛设置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1914"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2039"/>
         <source>Dynamic Island style</source>
         <translation>灵动岛样式</translation>
     </message>
@@ -6577,7 +6587,7 @@ Scroll to adjust</source>
         <translation>选择灵动岛样式</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1919"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2044"/>
         <source>Keyboard indicators</source>
         <translation>键盘状态提示</translation>
     </message>
@@ -6594,22 +6604,22 @@ Scroll to adjust</source>
         <translation>小键盘数字锁定状态变化</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1915"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2040"/>
         <source>Size and spacing</source>
         <translation>尺寸与间距</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1917"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2042"/>
         <source>Media controls</source>
         <translation>媒体控制</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1918"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2043"/>
         <source>Lyrics</source>
         <translation>歌词</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1920"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2045"/>
         <source>Clock</source>
         <translation>时钟</translation>
     </message>
@@ -6625,7 +6635,7 @@ Scroll to adjust</source>
         <translation>字体和颜色</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1921"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2046"/>
         <source>Recording</source>
         <translation>录制</translation>
     </message>
@@ -6698,7 +6708,7 @@ Scroll to adjust</source>
         <translation>可选择当前文件夹或选中的子文件夹</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1916"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2041"/>
         <source>Mouse actions</source>
         <translation>鼠标操作</translation>
     </message>
@@ -6823,7 +6833,7 @@ Scroll to adjust</source>
 <context>
     <name>LanguageAndRegionPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1922"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2047"/>
         <source>Language</source>
         <translation>语言</translation>
     </message>
@@ -6838,12 +6848,12 @@ Scroll to adjust</source>
         <translation>选择语言</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1923"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2048"/>
         <source>Region &amp; weather location</source>
         <translation>地区与天气位置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1924"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2049"/>
         <source>Weather map</source>
         <translation>天气地图</translation>
     </message>
@@ -6868,7 +6878,7 @@ Scroll to adjust</source>
         <translation>OpenWeather 未配置，当前使用 RainViewer</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1925"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2050"/>
         <source>Units</source>
         <translation>单位</translation>
     </message>
@@ -6878,7 +6888,7 @@ Scroll to adjust</source>
         <translation>天气温度</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1926"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2051"/>
         <source>Time &amp; date</source>
         <translation>时间与日期</translation>
     </message>
@@ -7921,7 +7931,7 @@ Click to open network settings</source>
         <translation>网络服务不可用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1927"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2052"/>
         <source>Wired connections</source>
         <translation>有线连接</translation>
     </message>
@@ -7949,7 +7959,7 @@ Click to open network settings</source>
         <translation>无可编辑连接</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1928"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2053"/>
         <location filename="../Modules/ControlCenter/NetworkPage.qml" line="302"/>
         <source>Wi-Fi</source>
         <translation>Wi-Fi</translation>
@@ -8006,7 +8016,7 @@ Click to open network settings</source>
         <translation>连接</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1929"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2054"/>
         <source>Other settings</source>
         <translation>其他设置</translation>
     </message>
@@ -8021,7 +8031,7 @@ Click to open network settings</source>
         <translation>添加网络</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1930"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2055"/>
         <source>Connection information</source>
         <translation>连接信息</translation>
     </message>
@@ -9842,202 +9852,202 @@ Right click: Control Center</source>
 <context>
     <name>SpotlightActions</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1944"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2074"/>
         <source>Lock screen</source>
         <translation>锁屏</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1945"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2075"/>
         <source>Search</source>
         <translation>搜索</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1946"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2076"/>
         <source>Web search</source>
         <translation>网页搜索</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1947"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2077"/>
         <source>Find files</source>
         <translation>查找文件</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1948"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2078"/>
         <source>Applications</source>
         <translation>应用</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1949"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2079"/>
         <source>Clipboard history</source>
         <translation>剪贴板历史</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1950"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2080"/>
         <source>Wallpaper picker</source>
         <translation>壁纸选择</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1951"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2081"/>
         <source>Reset wallpaper</source>
         <translation>重置壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1952"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2082"/>
         <source>Previous wallpaper</source>
         <translation>上一张壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1953"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2083"/>
         <source>Next wallpaper</source>
         <translation>下一张壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1954"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2084"/>
         <source>Random wallpaper</source>
         <translation>随机壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1955"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2085"/>
         <source>Close Dynamic Island panels</source>
         <translation>关闭灵动岛面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1956"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2086"/>
         <source>Dynamic Island hub</source>
         <translation>灵动岛主面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1957"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2087"/>
         <source>Lyrics</source>
         <translation>歌词</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1958"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2088"/>
         <source>Dynamic Island tools</source>
         <translation>灵动岛工具</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1959"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2089"/>
         <source>Notifications</source>
         <translation>通知</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1960"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2090"/>
         <source>Settings</source>
         <translation>设置</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1962"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2092"/>
         <source>Shortcut map</source>
         <translation>快捷键配置图</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1963"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2093"/>
         <source>Power menu</source>
         <translation>电源菜单</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1970"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2100"/>
         <source>Lock the current session</source>
         <translation>锁定当前会话</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1971"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2101"/>
         <source>Open Spotlight Search</source>
         <translation>打开 Spotlight 搜索</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1972"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2102"/>
         <source>Enter Spotlight Web search</source>
         <translation>进入 Spotlight 网页搜索</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1973"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2103"/>
         <source>Open Spotlight Files</source>
         <translation>打开 Spotlight 文件搜索</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1974"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2104"/>
         <source>Open the application launcher</source>
         <translation>打开应用启动器</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1975"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2105"/>
         <source>Open clipboard history</source>
         <translation>打开剪贴板历史</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1976"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2106"/>
         <source>Browse and apply wallpapers</source>
         <translation>浏览并应用壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1977"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2107"/>
         <source>Clear the global wallpaper selection</source>
         <translation>清除全局壁纸选择</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1978"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2108"/>
         <source>Apply the previous wallpaper</source>
         <translation>应用上一张壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1979"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2109"/>
         <source>Apply the next wallpaper</source>
         <translation>应用下一张壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1980"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2110"/>
         <source>Apply a random wallpaper</source>
         <translation>应用随机壁纸</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1981"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2111"/>
         <source>Dismiss open Dynamic Island panels</source>
         <translation>收起已打开的灵动岛面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2112"/>
         <source>Toggle the Dynamic Island hub</source>
         <translation>展开或收起灵动岛主面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2113"/>
         <source>Toggle Dynamic Island lyrics</source>
         <translation>展开或收起灵动岛歌词</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2114"/>
         <source>Toggle the Dynamic Island tools panel</source>
         <translation>展开或收起灵动岛工具面板</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2115"/>
         <source>Open the notifications sidebar</source>
         <translation>打开通知侧栏</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2116"/>
         <source>Open the Settings tab</source>
         <translation>打开设置标签页</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2118"/>
         <source>Show keyboard shortcuts</source>
         <translation>显示键盘快捷键</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2119"/>
         <source>Choose a session or power action</source>
         <translation>选择会话或电源操作</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1961"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2091"/>
         <source>Weather sidebar</source>
         <translation>天气侧边栏</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2117"/>
         <source>Toggle the weather sidebar</source>
         <translation>切换天气侧边栏</translation>
     </message>
@@ -10459,7 +10469,7 @@ Right click: Control Center</source>
 <context>
     <name>SpotlightPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1931"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2056"/>
         <source>Applications</source>
         <translation>应用</translation>
     </message>
@@ -10511,7 +10521,7 @@ Right click: Control Center</source>
         <translation>名称</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1932"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2057"/>
         <source>Web search</source>
         <translation>网页搜索</translation>
     </message>
@@ -10522,7 +10532,7 @@ Right click: Control Center</source>
         <translation>搜索引擎</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1933"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2058"/>
         <source>Clipboard</source>
         <translation>剪贴板</translation>
     </message>
@@ -11034,14 +11044,161 @@ Right click: Control Center</source>
     </message>
 </context>
 <context>
+    <name>StartMenuPage</name>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2059"/>
+        <source>Entry points</source>
+        <translation>入口</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2060"/>
+        <source>Application list</source>
+        <translation>应用列表</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2061"/>
+        <source>Tiles</source>
+        <translation>磁贴</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2062"/>
+        <source>Animation</source>
+        <translation>动画</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2063"/>
+        <source>Layout</source>
+        <translation>布局</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="42"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="44"/>
+        <source>Show Start button in Dock</source>
+        <translation>在程序坞显示开始按钮</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="51"/>
+        <source>Keyboard shortcuts</source>
+        <translation>键盘快捷键</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="52"/>
+        <source>Connect the Hyprland shortcuts file to manage the Super key.</source>
+        <translation>接入 Hyprland 快捷键文件以管理 Super 键。</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="60"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="63"/>
+        <source>Open with Super</source>
+        <translation>单按 Super 打开</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="61"/>
+        <source>Press and release either Super key on its own.</source>
+        <translation>单独按下并松开左侧或右侧的 Super 键。</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="80"/>
+        <source>Super is already assigned. The existing shortcut was kept.</source>
+        <translation>Super 键已被占用，已保留原有快捷键。</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="101"/>
+        <source>When opened</source>
+        <translation>打开时</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="108"/>
+        <source>Expand</source>
+        <translation>展开</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="112"/>
+        <source>Collapse</source>
+        <translation>收起</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="116"/>
+        <source>Remember</source>
+        <translation>记住上次状态</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="137"/>
+        <source>Tile scale</source>
+        <translation>磁贴缩放</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="146"/>
+        <source>Tile spacing</source>
+        <translation>磁贴间距</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="155"/>
+        <source>Tile colors</source>
+        <translation>磁贴配色</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="161"/>
+        <source>Multicolor</source>
+        <translation>经典多彩</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="165"/>
+        <source>Clavis theme</source>
+        <translation>跟随 Clavis 主题</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="187"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="189"/>
+        <source>Flip tiles when launching apps</source>
+        <translation>启动应用时翻转磁贴</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="195"/>
+        <source>Animation speed</source>
+        <translation>动画速度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="226"/>
+        <source>Restore initial layout</source>
+        <translation>恢复初始布局</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="227"/>
+        <source>Use up to six pinned Dock apps and the three live tiles.</source>
+        <translation>使用程序坞中最多六个固定应用和三个动态磁贴。</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="229"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="251"/>
+        <source>Restore</source>
+        <translation>恢复</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="239"/>
+        <source>Restore initial layout?</source>
+        <translation>恢复初始布局？</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="240"/>
+        <source>This replaces all tile groups and positions. Your Dock stays unchanged.</source>
+        <translation>将替换所有磁贴分组和位置，程序坞保持不变。</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="247"/>
+        <source>Cancel</source>
+        <translation>取消</translation>
+    </message>
+</context>
+<context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="77"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="84"/>
         <source>The media panel is unavailable while Keystone is disabled.</source>
         <translation>灵动岛已停用，无法打开媒体面板。</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="133"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="141"/>
         <source>Could not launch the application.</source>
         <translation>无法启动应用。</translation>
     </message>
@@ -11157,12 +11314,12 @@ Right click: Control Center</source>
         <translation>深色</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1934"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2064"/>
         <source>matugen color scheme</source>
         <translation>matugen配色方案</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1936"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2066"/>
         <source>Lock screen</source>
         <translation>锁屏</translation>
     </message>
@@ -11177,12 +11334,12 @@ Right click: Control Center</source>
         <translation>创建或接入 Clavis 光标配置。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1935"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2065"/>
         <source>Super key appearance</source>
         <translation>Super 键样式</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1937"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2067"/>
         <source>Cursor theme</source>
         <translation>光标主题</translation>
     </message>
@@ -11217,7 +11374,7 @@ Right click: Control Center</source>
         <translation>毫秒</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1938"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2068"/>
         <location filename="../Modules/ControlCenter/ThemePage.qml" line="624"/>
         <source>Icon theme</source>
         <translation>图标主题</translation>
@@ -11228,7 +11385,7 @@ Right click: Control Center</source>
         <translation>选择图标主题</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1939"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2069"/>
         <source>Fonts</source>
         <translation>字体</translation>
     </message>
@@ -11317,79 +11474,79 @@ Right click: Control Center</source>
 <context>
     <name>TileBoard</name>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="263"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
         <source>Favorites</source>
         <translation>常用</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="263"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
         <source>Live</source>
         <translation>动态</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="189"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="256"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="264"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="192"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="259"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="267"/>
         <source>New group</source>
         <translation>新建分组</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Small</source>
         <translation>小</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Medium</source>
         <translation>中</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Wide</source>
         <translation>宽</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Large</source>
         <translation>大</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="157"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="165"/>
         <source>Live content</source>
         <translation>动态内容</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="170"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="172"/>
         <source>Unpin</source>
         <translation>取消固定</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="177"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="179"/>
         <source>Rename group</source>
         <translation>重命名分组</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="183"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="185"/>
         <source>Remove empty group</source>
         <translation>删除空组</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="200"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="203"/>
         <source>Pin %1</source>
         <translation>固定%1</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
         <source>Weather</source>
         <translation>天气</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
         <source>Calendar</source>
         <translation>日历</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
         <source>Now playing</source>
         <translation>正在播放</translation>
     </message>
@@ -11549,7 +11706,7 @@ Right click: Control Center</source>
 <context>
     <name>UiPreferences</name>
     <message>
-        <location filename="../Services/UiPreferences.qml" line="465"/>
+        <location filename="../Services/UiPreferences.qml" line="493"/>
         <source>Unable to sync the system color scheme</source>
         <translation>无法同步系统亮暗色设置</translation>
     </message>
@@ -11767,7 +11924,7 @@ Scroll to adjust; click to open sound</source>
         <translation>翻转</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1940"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2070"/>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="293"/>
         <source>Desktop wallpaper manager</source>
         <translation>桌面壁纸管理器</translation>
@@ -11788,7 +11945,7 @@ Scroll to adjust; click to open sound</source>
         <translation>正在检测 awww…</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1941"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2071"/>
         <source>Current wallpaper</source>
         <translation>当前壁纸</translation>
     </message>
@@ -11829,7 +11986,7 @@ Scroll to adjust; click to open sound</source>
         <translation>桌面壁纸输出</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1942"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2072"/>
         <source>Transition</source>
         <translation>过渡效果</translation>
     </message>
@@ -11900,7 +12057,7 @@ Scroll to adjust; click to open sound</source>
         <translation>当前转场不使用缓动曲线。</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1943"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2073"/>
         <source>Parallax effects</source>
         <translation>视差效果</translation>
     </message>

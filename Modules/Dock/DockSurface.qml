@@ -18,7 +18,7 @@ PanelWindow {
 
     readonly property bool horizontal: edge === "bottom"
     readonly property real axisLength: horizontal ? width : height
-    readonly property real startSpan: DockService.iconSize + 16
+    readonly property real startSpan: UiPreferences.startMenu.showButton ? DockService.iconSize + 16 : 0
     readonly property real availableLength: Math.max(80, axisLength - 32 - startSpan)
 
     function appOrigin(length) {
@@ -52,7 +52,8 @@ PanelWindow {
     readonly property bool magnificationRequested: magnification > 1 && (dragInside || externalOver
                                                                          || handoffKey !== "" || (!dragKey
                                                                                                   && pointerInBase
-                                                                                                  >= 0 && magnificationActive
+                                                                                                  >= scrollOffset
+                                                                                                  && magnificationActive
                                                                                                   && !DockService.externalDragActive))
     // One continuous envelope for hover and drag, including an interrupted
     // entrance/exit. Never ease the moving centre or each derived icon slot.
@@ -859,13 +860,14 @@ PanelWindow {
                     }
                 }
                 IconButton {
-                    controlSize: Math.min(root.restingThickness - 6, root.startSpan - 4)
+                    visible: root.startSpan > 0
+                    controlSize: Math.max(0, Math.min(root.restingThickness - 6, root.startSpan - 4))
                     x: ((root.horizontal ? root.startSpan : parent.width) - width) / 2
                     y: ((root.horizontal ? parent.height : root.startSpan) - height) / 2
                     iconName: "apps"
                     iconSize: DockService.iconSize * 0.78
                     accessibleName: qsTr("Start menu")
-                    selected: StartMenuService.output === root.screen.name
+                    selected: StartMenuService.output === root.screen?.name
                     onClicked: StartMenuService.toggle(root.screen)
                 }
             }

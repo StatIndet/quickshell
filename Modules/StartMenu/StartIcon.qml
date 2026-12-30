@@ -9,6 +9,7 @@ Item {
     readonly property string symbol: app?.symbol || ""
 
     Image {
+        id: image
         anchors.fill: parent
         visible: !root.symbol
         source: visible && root.app ? ApplicationService.iconSourceForEntry(root.app) : ""
@@ -19,8 +20,8 @@ Item {
     }
     MaterialSymbol {
         anchors.centerIn: parent
-        visible: !!root.symbol
-        text: root.symbol
+        visible: !!root.symbol || image.status === Image.Error
+        text: root.symbol || "apps"
         color: "white"
         iconSize: Math.max(1, Math.min(root.width, root.height))
     }

@@ -13,7 +13,7 @@ Singleton {
     property bool writable: false
     property string error: ""
     property bool missing: false
-    readonly property bool canSeed: DockService.ready && ApplicationService.applications.length > 0
+    readonly property bool canSeed: DockService.ready && ApplicationService.ready
 
     function defaults() {
         return Grid.initial(DockService.pinnedEntries, id => ApplicationService.findById(id));

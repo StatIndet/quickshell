@@ -100,7 +100,7 @@
         <translation>Connected, open</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1878"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2003"/>
         <source>Language</source>
         <translation>Language</translation>
     </message>
@@ -115,7 +115,7 @@
         <translation>Choose language</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1879"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2004"/>
         <source>Bluetooth devices</source>
         <translation>Bluetooth devices</translation>
     </message>
@@ -161,7 +161,7 @@
         <translation>More Bluetooth settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1880"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2005"/>
         <source>Keyboard shortcuts</source>
         <translation>Keyboard shortcuts</translation>
     </message>
@@ -176,7 +176,7 @@
         <translation>Shortcut map</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1881"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2006"/>
         <source>Cloud storage</source>
         <translation>Cloud storage</translation>
     </message>
@@ -246,7 +246,7 @@
         <translation>Manage cloud storage</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1882"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2007"/>
         <source>Personalization</source>
         <translation>Personalization</translation>
     </message>
@@ -395,12 +395,12 @@
         <translation>Enter a valid remote directory</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1883"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2008"/>
         <source>Map and weather services</source>
         <translation>Map and weather services</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1884"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2009"/>
         <source>Cloud storage</source>
         <translation>Cloud storage</translation>
     </message>
@@ -445,7 +445,7 @@
         <translation>Computer backup location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1885"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2010"/>
         <source>Matugen template generation</source>
         <translation>Matugen template generation</translation>
     </message>
@@ -558,27 +558,27 @@
 <context>
     <name>ApplicationList</name>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="30"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
         <source>Hide application list</source>
         <translation>Hide application list</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="30"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
         <source>Show application list</source>
         <translation>Show application list</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="70"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="74"/>
         <source>Search applications</source>
         <translation>Search applications</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="81"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="85"/>
         <source>Clear search</source>
         <translation>Clear search</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="123"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="127"/>
         <source>No matching applications</source>
         <translation>No matching applications</translation>
     </message>
@@ -586,19 +586,19 @@
 <context>
     <name>ApplicationService</name>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="32"/>
+        <location filename="../Services/ApplicationService.qml" line="33"/>
         <location filename="../Services/DockService.qml" line="200"/>
         <source>Space</source>
         <translation>Space</translation>
     </message>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="33"/>
-        <location filename="../Services/ApplicationService.qml" line="42"/>
+        <location filename="../Services/ApplicationService.qml" line="34"/>
+        <location filename="../Services/ApplicationService.qml" line="43"/>
         <source>Drag to Dock to add a blank space</source>
         <translation>Drag to Dock to add a blank space</translation>
     </message>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="41"/>
+        <location filename="../Services/ApplicationService.qml" line="42"/>
         <location filename="../Services/DockService.qml" line="199"/>
         <source>Small Space</source>
         <translation>Small Space</translation>
@@ -761,7 +761,7 @@
         <translation>Retry</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1886"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2011"/>
         <source>Add application to autostart</source>
         <translation>Add application to autostart</translation>
     </message>
@@ -777,7 +777,7 @@
         <translation>Select an installed app to add to user-level startup</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1887"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2012"/>
         <source>User autostart applications</source>
         <translation>User autostart applications</translation>
     </message>
@@ -1829,7 +1829,7 @@
 <context>
     <name>BluetoothPairingPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1888"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2013"/>
         <source>Nearby devices</source>
         <translation>Nearby devices</translation>
     </message>
@@ -2554,7 +2554,7 @@ Scroll to adjust</translation>
         <translation>Bluetooth switch</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1889"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2014"/>
         <source>Saved devices</source>
         <translation>Saved devices</translation>
     </message>
@@ -2569,7 +2569,7 @@ Scroll to adjust</translation>
         <translation>Pair new device</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1890"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2015"/>
         <location filename="../Modules/ControlCenter/ConnectedDevicesPage.qml" line="154"/>
         <source>Bluetooth adapter</source>
         <translation>Bluetooth adapter</translation>
@@ -2585,7 +2585,7 @@ Scroll to adjust</translation>
         <translation>Toggle adapter %1</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1891"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2016"/>
         <source>Advanced settings</source>
         <translation>Advanced settings</translation>
     </message>
@@ -2619,37 +2619,37 @@ Scroll to adjust</translation>
 <context>
     <name>ControlCenterWindow</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1856"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1980"/>
         <source>Account</source>
         <translation>Account</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1857"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1981"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1858"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
         <source>Wallpaper</source>
         <translation>Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1859"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
         <source>Theme</source>
         <translation>Theme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1860"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
         <source>Dynamic Island</source>
         <translation>Dynamic Island</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1861"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
         <source>Advanced</source>
         <translation>Advanced</translation>
     </message>
     <message>
-        <location filename="../Services/ApplicationService.qml" line="23"/>
+        <location filename="../Services/ApplicationService.qml" line="24"/>
         <location filename="../Services/ControlCenterService.qml" line="44"/>
         <source>Settings</source>
         <translation>Settings</translation>
@@ -3133,7 +3133,7 @@ Scroll to adjust</translation>
         <translation>No available system applications were found</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1892"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2017"/>
         <source>Internet</source>
         <translation>Internet</translation>
     </message>
@@ -3148,7 +3148,7 @@ Scroll to adjust</translation>
         <translation>Email</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1893"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2018"/>
         <source>Utilities</source>
         <translation>Utilities</translation>
     </message>
@@ -3163,7 +3163,7 @@ Scroll to adjust</translation>
         <translation>Terminal</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1894"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2019"/>
         <source>Documents</source>
         <translation>Documents</translation>
     </message>
@@ -3178,7 +3178,7 @@ Scroll to adjust</translation>
         <translation>PDF reader</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1895"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2020"/>
         <source>Multimedia</source>
         <translation>Multimedia</translation>
     </message>
@@ -3510,7 +3510,7 @@ Scroll to adjust</translation>
         <translation>Display configuration</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1896"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2021"/>
         <source>Layout</source>
         <translation>Layout</translation>
     </message>
@@ -3546,7 +3546,7 @@ Scroll to adjust</translation>
         <translation>This output is read-only. Resolve conflicting or unsupported settings in %1.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1897"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2022"/>
         <source>Output settings</source>
         <translation>Output settings</translation>
     </message>
@@ -3704,12 +3704,12 @@ Scroll to adjust</translation>
 <context>
     <name>DisplaysPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1875"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2000"/>
         <source>Display configuration</source>
         <translation>Display configuration</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1876"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2001"/>
         <source>Gamma Control</source>
         <translation>Gamma Control</translation>
     </message>
@@ -3863,17 +3863,17 @@ Scroll to adjust</translation>
 <context>
     <name>DockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1899"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2024"/>
         <source>Appearance</source>
         <translation>Appearance</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1900"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2025"/>
         <source>Behavior</source>
         <translation>Behavior</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1901"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2026"/>
         <source>Window previews</source>
         <translation>Window previews</translation>
     </message>
@@ -4069,7 +4069,7 @@ Scroll to adjust</translation>
 <context>
     <name>DockSurface</name>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1250"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1252"/>
         <source>Drop apps here</source>
         <translation>Drop apps here</translation>
     </message>
@@ -4079,22 +4079,22 @@ Scroll to adjust</translation>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="867"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="869"/>
         <source>Start menu</source>
         <translation>Start menu</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1097"/>
         <source>Move to Trash</source>
         <translation>Move to Trash</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1095"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1097"/>
         <source>Open with %1</source>
         <translation>Open with %1</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockSurface.qml" line="1199"/>
+        <location filename="../Modules/Dock/DockSurface.qml" line="1201"/>
         <source>The file operation could not be started.</source>
         <translation>The file operation could not be started.</translation>
     </message>
@@ -4435,7 +4435,7 @@ Scroll to adjust</translation>
         <translation>The compositor does not provide Gamma control</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1902"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2027"/>
         <source>Color</source>
         <translation>Color</translation>
     </message>
@@ -4466,7 +4466,7 @@ Scroll to adjust</translation>
         <translation>Night temperature</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1903"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2028"/>
         <source>Schedule</source>
         <translation>Schedule</translation>
     </message>
@@ -4574,7 +4574,7 @@ Scroll to adjust</translation>
         <translation>Use weather location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1904"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2029"/>
         <source>Current status</source>
         <translation>Current status</translation>
     </message>
@@ -4597,12 +4597,12 @@ Scroll to adjust</translation>
 <context>
     <name>GeneralBarPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1905"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2030"/>
         <source>Position</source>
         <translation>Position</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1906"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2031"/>
         <source>Size and spacing</source>
         <translation>Size and spacing</translation>
     </message>
@@ -4612,7 +4612,7 @@ Scroll to adjust</translation>
         <translation>Screen edge</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1907"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2032"/>
         <source>Components</source>
         <translation>Components</translation>
     </message>
@@ -4729,7 +4729,7 @@ Scroll to adjust</translation>
         <translation>Create or connect the Clavis X-Ray rules.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1908"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2033"/>
         <source>Background</source>
         <translation>Background</translation>
     </message>
@@ -4764,37 +4764,37 @@ Scroll to adjust</translation>
 <context>
     <name>GeneralOverviewPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1909"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2034"/>
         <source>Interface</source>
         <translation>Interface</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1910"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2035"/>
         <source>System</source>
         <translation>System</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="135"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="143"/>
         <source>Bluetooth unavailable</source>
         <translation>Bluetooth unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="138"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="146"/>
         <source>Bluetooth is off</source>
         <translation>Bluetooth is off</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="144"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="152"/>
         <source>%1 devices connected</source>
         <translation>%1 devices connected</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1911"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2036"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="123"/>
+        <location filename="../Modules/ControlCenter/GeneralOverviewPage.qml" line="131"/>
         <source>Network unavailable</source>
         <translation>Network unavailable</translation>
     </message>
@@ -4802,67 +4802,72 @@ Scroll to adjust</translation>
 <context>
     <name>GeneralPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1862"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
         <source>Displays</source>
         <translation>Displays</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1863"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
         <source>Bar</source>
         <translation>Bar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1864"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
         <source>Dock</source>
         <translation>Dock</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1865"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
+        <source>Start menu</source>
+        <translation>Start menu</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="1990"/>
         <source>Sidebar</source>
         <translation>Sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1866"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1991"/>
         <source>Spotlight</source>
         <translation>Spotlight</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1867"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1992"/>
         <source>Transparency and blur</source>
         <translation>Transparency and blur</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1868"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1993"/>
         <source>Keyboard shortcuts</source>
         <translation>Keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1869"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1994"/>
         <source>Language &amp; region</source>
         <translation>Language &amp; region</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1870"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1995"/>
         <source>Autostart</source>
         <translation>Autostart</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1871"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1996"/>
         <source>Default applications</source>
         <translation>Default applications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1872"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1997"/>
         <source>Network</source>
         <translation>Network</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1873"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1998"/>
         <source>Connected devices</source>
         <translation>Connected devices</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1874"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="1999"/>
         <source>Pair new device</source>
         <translation>Pair new device</translation>
     </message>
@@ -4901,7 +4906,7 @@ Scroll to adjust</translation>
         <translation>Opens faster next time, but uses more memory</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1912"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2037"/>
         <source>Sidebar</source>
         <translation>Sidebar</translation>
     </message>
@@ -4917,7 +4922,7 @@ Scroll to adjust</translation>
 <context>
     <name>HorizontalClockPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1913"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2038"/>
         <source>Clock style</source>
         <translation>Clock style</translation>
     </message>
@@ -5110,7 +5115,7 @@ Scroll to adjust</translation>
         <translation>Night light</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1898"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2023"/>
         <location filename="../Modules/ControlCenter/DisplayHotCornerSettings.qml" line="78"/>
         <source>Hot corners</source>
         <translation>Hot corners</translation>
@@ -5235,952 +5240,952 @@ Scroll to adjust</translation>
 <context>
     <name>HyprlandActions</name>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="17"/>
+        <location filename="../Common/HyprlandActionNames.js" line="18"/>
         <source>Quit</source>
         <translation>Quit</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="18"/>
+        <location filename="../Common/HyprlandActionNames.js" line="19"/>
         <source>Suspend</source>
         <translation>Suspend</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="19"/>
+        <location filename="../Common/HyprlandActionNames.js" line="20"/>
         <source>Power off monitors</source>
         <translation>Power off monitors</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="20"/>
+        <location filename="../Common/HyprlandActionNames.js" line="21"/>
         <source>Power on monitors</source>
         <translation>Power on monitors</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="21"/>
+        <location filename="../Common/HyprlandActionNames.js" line="22"/>
         <source>Toggle debug tint</source>
         <translation>Toggle debug tint</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="22"/>
+        <location filename="../Common/HyprlandActionNames.js" line="23"/>
         <source>Debug toggle opaque regions</source>
         <translation>Debug toggle opaque regions</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="23"/>
+        <location filename="../Common/HyprlandActionNames.js" line="24"/>
         <source>Debug toggle damage</source>
         <translation>Debug toggle damage</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="24"/>
+        <location filename="../Common/HyprlandActionNames.js" line="25"/>
         <source>Do screen transition</source>
         <translation>Do screen transition</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="25"/>
+        <location filename="../Common/HyprlandActionNames.js" line="26"/>
         <source>Screenshot</source>
         <translation>Screenshot</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="26"/>
+        <location filename="../Common/HyprlandActionNames.js" line="27"/>
         <source>Screenshot screen</source>
         <translation>Screenshot screen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="27"/>
+        <location filename="../Common/HyprlandActionNames.js" line="28"/>
         <source>Screenshot window</source>
         <translation>Screenshot window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="28"/>
+        <location filename="../Common/HyprlandActionNames.js" line="29"/>
         <source>Toggle keyboard shortcuts inhibit</source>
         <translation>Toggle keyboard shortcuts inhibit</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="29"/>
+        <location filename="../Common/HyprlandActionNames.js" line="30"/>
         <source>Close window</source>
         <translation>Close window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="30"/>
+        <location filename="../Common/HyprlandActionNames.js" line="31"/>
         <source>Minimize window</source>
         <translation>Minimize window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="31"/>
+        <location filename="../Common/HyprlandActionNames.js" line="32"/>
         <source>Restore last minimized window</source>
         <translation>Restore last minimized window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="32"/>
+        <location filename="../Common/HyprlandActionNames.js" line="33"/>
         <source>Fullscreen window</source>
         <translation>Fullscreen window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="33"/>
+        <location filename="../Common/HyprlandActionNames.js" line="34"/>
         <source>Toggle windowed fullscreen</source>
         <translation>Toggle windowed fullscreen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="34"/>
+        <location filename="../Common/HyprlandActionNames.js" line="35"/>
         <source>Focus window in column</source>
         <translation>Focus window in column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="35"/>
+        <location filename="../Common/HyprlandActionNames.js" line="36"/>
         <source>Focus window previous</source>
         <translation>Focus window previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="36"/>
+        <location filename="../Common/HyprlandActionNames.js" line="37"/>
         <source>Focus column left</source>
         <translation>Focus column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="37"/>
+        <location filename="../Common/HyprlandActionNames.js" line="38"/>
         <source>Focus column right</source>
         <translation>Focus column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="38"/>
+        <location filename="../Common/HyprlandActionNames.js" line="39"/>
         <source>Focus column first</source>
         <translation>Focus column first</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="39"/>
+        <location filename="../Common/HyprlandActionNames.js" line="40"/>
         <source>Focus column last</source>
         <translation>Focus column last</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="40"/>
+        <location filename="../Common/HyprlandActionNames.js" line="41"/>
         <source>Focus column right or first</source>
         <translation>Focus column right or first</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="41"/>
+        <location filename="../Common/HyprlandActionNames.js" line="42"/>
         <source>Focus column left or last</source>
         <translation>Focus column left or last</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="42"/>
+        <location filename="../Common/HyprlandActionNames.js" line="43"/>
         <source>Focus column</source>
         <translation>Focus column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="43"/>
+        <location filename="../Common/HyprlandActionNames.js" line="44"/>
         <source>Focus window or monitor up</source>
         <translation>Focus window or monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="44"/>
+        <location filename="../Common/HyprlandActionNames.js" line="45"/>
         <source>Focus window or monitor down</source>
         <translation>Focus window or monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="45"/>
+        <location filename="../Common/HyprlandActionNames.js" line="46"/>
         <source>Focus column or monitor left</source>
         <translation>Focus column or monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="46"/>
+        <location filename="../Common/HyprlandActionNames.js" line="47"/>
         <source>Focus column or monitor right</source>
         <translation>Focus column or monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="47"/>
+        <location filename="../Common/HyprlandActionNames.js" line="48"/>
         <source>Focus window down</source>
         <translation>Focus window down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="48"/>
+        <location filename="../Common/HyprlandActionNames.js" line="49"/>
         <source>Focus window up</source>
         <translation>Focus window up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="49"/>
+        <location filename="../Common/HyprlandActionNames.js" line="50"/>
         <source>Focus window down or column left</source>
         <translation>Focus window down or column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="50"/>
+        <location filename="../Common/HyprlandActionNames.js" line="51"/>
         <source>Focus window down or column right</source>
         <translation>Focus window down or column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="51"/>
+        <location filename="../Common/HyprlandActionNames.js" line="52"/>
         <source>Focus window up or column left</source>
         <translation>Focus window up or column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="52"/>
+        <location filename="../Common/HyprlandActionNames.js" line="53"/>
         <source>Focus window up or column right</source>
         <translation>Focus window up or column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="53"/>
+        <location filename="../Common/HyprlandActionNames.js" line="54"/>
         <source>Focus window or workspace down</source>
         <translation>Focus window or workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="54"/>
+        <location filename="../Common/HyprlandActionNames.js" line="55"/>
         <source>Focus window or workspace up</source>
         <translation>Focus window or workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="55"/>
+        <location filename="../Common/HyprlandActionNames.js" line="56"/>
         <source>Focus window top</source>
         <translation>Focus window top</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="56"/>
+        <location filename="../Common/HyprlandActionNames.js" line="57"/>
         <source>Focus window bottom</source>
         <translation>Focus window bottom</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="57"/>
+        <location filename="../Common/HyprlandActionNames.js" line="58"/>
         <source>Focus window down or top</source>
         <translation>Focus window down or top</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="58"/>
+        <location filename="../Common/HyprlandActionNames.js" line="59"/>
         <source>Focus window up or bottom</source>
         <translation>Focus window up or bottom</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="59"/>
+        <location filename="../Common/HyprlandActionNames.js" line="60"/>
         <source>Move column left</source>
         <translation>Move column left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="60"/>
+        <location filename="../Common/HyprlandActionNames.js" line="61"/>
         <source>Move column right</source>
         <translation>Move column right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="61"/>
+        <location filename="../Common/HyprlandActionNames.js" line="62"/>
         <source>Move column to first</source>
         <translation>Move column to first</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="62"/>
+        <location filename="../Common/HyprlandActionNames.js" line="63"/>
         <source>Move column to last</source>
         <translation>Move column to last</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="63"/>
+        <location filename="../Common/HyprlandActionNames.js" line="64"/>
         <source>Move column left or to monitor left</source>
         <translation>Move column left or to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="64"/>
+        <location filename="../Common/HyprlandActionNames.js" line="65"/>
         <source>Move column right or to monitor right</source>
         <translation>Move column right or to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="65"/>
+        <location filename="../Common/HyprlandActionNames.js" line="66"/>
         <source>Move column to index</source>
         <translation>Move column to index</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="66"/>
+        <location filename="../Common/HyprlandActionNames.js" line="67"/>
         <source>Move window down</source>
         <translation>Move window down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="67"/>
+        <location filename="../Common/HyprlandActionNames.js" line="68"/>
         <source>Move window up</source>
         <translation>Move window up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="68"/>
+        <location filename="../Common/HyprlandActionNames.js" line="69"/>
         <source>Move window down or to workspace down</source>
         <translation>Move window down or to workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="69"/>
+        <location filename="../Common/HyprlandActionNames.js" line="70"/>
         <source>Move window up or to workspace up</source>
         <translation>Move window up or to workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="70"/>
+        <location filename="../Common/HyprlandActionNames.js" line="71"/>
         <source>Consume or expel window left</source>
         <translation>Consume or expel window left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="71"/>
+        <location filename="../Common/HyprlandActionNames.js" line="72"/>
         <source>Consume or expel window right</source>
         <translation>Consume or expel window right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="72"/>
+        <location filename="../Common/HyprlandActionNames.js" line="73"/>
         <source>Consume window into column</source>
         <translation>Consume window into column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="73"/>
+        <location filename="../Common/HyprlandActionNames.js" line="74"/>
         <source>Expel window from column</source>
         <translation>Expel window from column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="74"/>
+        <location filename="../Common/HyprlandActionNames.js" line="75"/>
         <source>Swap window left</source>
         <translation>Swap window left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="75"/>
+        <location filename="../Common/HyprlandActionNames.js" line="76"/>
         <source>Swap window right</source>
         <translation>Swap window right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="76"/>
+        <location filename="../Common/HyprlandActionNames.js" line="77"/>
         <source>Toggle column tabbed display</source>
         <translation>Toggle column tabbed display</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="77"/>
+        <location filename="../Common/HyprlandActionNames.js" line="78"/>
         <source>Set column display</source>
         <translation>Set column display</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="78"/>
+        <location filename="../Common/HyprlandActionNames.js" line="79"/>
         <source>Center column</source>
         <translation>Center column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="79"/>
+        <location filename="../Common/HyprlandActionNames.js" line="80"/>
         <source>Center window</source>
         <translation>Center window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="80"/>
+        <location filename="../Common/HyprlandActionNames.js" line="81"/>
         <source>Center visible columns</source>
         <translation>Center visible columns</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="81"/>
+        <location filename="../Common/HyprlandActionNames.js" line="82"/>
         <source>Focus workspace down</source>
         <translation>Focus workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="82"/>
+        <location filename="../Common/HyprlandActionNames.js" line="83"/>
         <source>Focus workspace up</source>
         <translation>Focus workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="83"/>
+        <location filename="../Common/HyprlandActionNames.js" line="84"/>
         <source>Focus workspace</source>
         <translation>Focus workspace</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="84"/>
+        <location filename="../Common/HyprlandActionNames.js" line="85"/>
         <source>Focus workspace previous</source>
         <translation>Focus workspace previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="85"/>
+        <location filename="../Common/HyprlandActionNames.js" line="86"/>
         <source>Move window to workspace down</source>
         <translation>Move window to workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="86"/>
+        <location filename="../Common/HyprlandActionNames.js" line="87"/>
         <source>Move window to workspace up</source>
         <translation>Move window to workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="87"/>
+        <location filename="../Common/HyprlandActionNames.js" line="88"/>
         <source>Move window to workspace</source>
         <translation>Move window to workspace</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="88"/>
+        <location filename="../Common/HyprlandActionNames.js" line="89"/>
         <source>Move column to workspace down</source>
         <translation>Move column to workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="89"/>
+        <location filename="../Common/HyprlandActionNames.js" line="90"/>
         <source>Move column to workspace up</source>
         <translation>Move column to workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="90"/>
+        <location filename="../Common/HyprlandActionNames.js" line="91"/>
         <source>Move column to workspace</source>
         <translation>Move column to workspace</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="91"/>
+        <location filename="../Common/HyprlandActionNames.js" line="92"/>
         <source>Move workspace down</source>
         <translation>Move workspace down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="92"/>
+        <location filename="../Common/HyprlandActionNames.js" line="93"/>
         <source>Move workspace up</source>
         <translation>Move workspace up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="93"/>
+        <location filename="../Common/HyprlandActionNames.js" line="94"/>
         <source>Move workspace to index</source>
         <translation>Move workspace to index</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="94"/>
+        <location filename="../Common/HyprlandActionNames.js" line="95"/>
         <source>Move workspace to monitor</source>
         <translation>Move workspace to monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="95"/>
+        <location filename="../Common/HyprlandActionNames.js" line="96"/>
         <source>Set workspace name</source>
         <translation>Set workspace name</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="96"/>
+        <location filename="../Common/HyprlandActionNames.js" line="97"/>
         <source>Unset workspace name</source>
         <translation>Unset workspace name</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="97"/>
+        <location filename="../Common/HyprlandActionNames.js" line="98"/>
         <source>Focus monitor left</source>
         <translation>Focus monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="98"/>
+        <location filename="../Common/HyprlandActionNames.js" line="99"/>
         <source>Focus monitor right</source>
         <translation>Focus monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="99"/>
+        <location filename="../Common/HyprlandActionNames.js" line="100"/>
         <source>Focus monitor down</source>
         <translation>Focus monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="100"/>
+        <location filename="../Common/HyprlandActionNames.js" line="101"/>
         <source>Focus monitor up</source>
         <translation>Focus monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="101"/>
+        <location filename="../Common/HyprlandActionNames.js" line="102"/>
         <source>Focus monitor previous</source>
         <translation>Focus monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="102"/>
+        <location filename="../Common/HyprlandActionNames.js" line="103"/>
         <source>Focus monitor next</source>
         <translation>Focus monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="103"/>
+        <location filename="../Common/HyprlandActionNames.js" line="104"/>
         <source>Focus monitor</source>
         <translation>Focus monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="104"/>
+        <location filename="../Common/HyprlandActionNames.js" line="105"/>
         <source>Move window to monitor left</source>
         <translation>Move window to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="105"/>
+        <location filename="../Common/HyprlandActionNames.js" line="106"/>
         <source>Move window to monitor right</source>
         <translation>Move window to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="106"/>
+        <location filename="../Common/HyprlandActionNames.js" line="107"/>
         <source>Move window to monitor down</source>
         <translation>Move window to monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="107"/>
+        <location filename="../Common/HyprlandActionNames.js" line="108"/>
         <source>Move window to monitor up</source>
         <translation>Move window to monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="108"/>
+        <location filename="../Common/HyprlandActionNames.js" line="109"/>
         <source>Move window to monitor previous</source>
         <translation>Move window to monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="109"/>
+        <location filename="../Common/HyprlandActionNames.js" line="110"/>
         <source>Move window to monitor next</source>
         <translation>Move window to monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="110"/>
+        <location filename="../Common/HyprlandActionNames.js" line="111"/>
         <source>Move window to monitor</source>
         <translation>Move window to monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="111"/>
+        <location filename="../Common/HyprlandActionNames.js" line="112"/>
         <source>Move column to monitor left</source>
         <translation>Move column to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="112"/>
+        <location filename="../Common/HyprlandActionNames.js" line="113"/>
         <source>Move column to monitor right</source>
         <translation>Move column to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="113"/>
+        <location filename="../Common/HyprlandActionNames.js" line="114"/>
         <source>Move column to monitor down</source>
         <translation>Move column to monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="114"/>
+        <location filename="../Common/HyprlandActionNames.js" line="115"/>
         <source>Move column to monitor up</source>
         <translation>Move column to monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="115"/>
+        <location filename="../Common/HyprlandActionNames.js" line="116"/>
         <source>Move column to monitor previous</source>
         <translation>Move column to monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="116"/>
+        <location filename="../Common/HyprlandActionNames.js" line="117"/>
         <source>Move column to monitor next</source>
         <translation>Move column to monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="117"/>
+        <location filename="../Common/HyprlandActionNames.js" line="118"/>
         <source>Move column to monitor</source>
         <translation>Move column to monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="118"/>
+        <location filename="../Common/HyprlandActionNames.js" line="119"/>
         <source>Set window width</source>
         <translation>Set window width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="119"/>
+        <location filename="../Common/HyprlandActionNames.js" line="120"/>
         <source>Set window height</source>
         <translation>Set window height</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="120"/>
+        <location filename="../Common/HyprlandActionNames.js" line="121"/>
         <source>Reset window height</source>
         <translation>Reset window height</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="121"/>
+        <location filename="../Common/HyprlandActionNames.js" line="122"/>
         <source>Switch preset column width</source>
         <translation>Switch preset column width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="122"/>
+        <location filename="../Common/HyprlandActionNames.js" line="123"/>
         <source>Switch preset column width back</source>
         <translation>Switch preset column width back</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="123"/>
+        <location filename="../Common/HyprlandActionNames.js" line="124"/>
         <source>Switch preset window width</source>
         <translation>Switch preset window width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="124"/>
+        <location filename="../Common/HyprlandActionNames.js" line="125"/>
         <source>Switch preset window width back</source>
         <translation>Switch preset window width back</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="125"/>
+        <location filename="../Common/HyprlandActionNames.js" line="126"/>
         <source>Switch preset window height</source>
         <translation>Switch preset window height</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="126"/>
+        <location filename="../Common/HyprlandActionNames.js" line="127"/>
         <source>Switch preset window height back</source>
         <translation>Switch preset window height back</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="127"/>
+        <location filename="../Common/HyprlandActionNames.js" line="128"/>
         <source>Maximize column</source>
         <translation>Maximize column</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="128"/>
+        <location filename="../Common/HyprlandActionNames.js" line="129"/>
         <source>Maximize window to edges</source>
         <translation>Maximize window to edges</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="129"/>
+        <location filename="../Common/HyprlandActionNames.js" line="130"/>
         <source>Set column width</source>
         <translation>Set column width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="130"/>
+        <location filename="../Common/HyprlandActionNames.js" line="131"/>
         <source>Expand column to available width</source>
         <translation>Expand column to available width</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="131"/>
+        <location filename="../Common/HyprlandActionNames.js" line="132"/>
         <source>Switch layout</source>
         <translation>Switch layout</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="132"/>
+        <location filename="../Common/HyprlandActionNames.js" line="133"/>
         <source>Show hotkey overlay</source>
         <translation>Show hotkey overlay</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="133"/>
+        <location filename="../Common/HyprlandActionNames.js" line="134"/>
         <source>Move workspace to monitor left</source>
         <translation>Move workspace to monitor left</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="134"/>
+        <location filename="../Common/HyprlandActionNames.js" line="135"/>
         <source>Move workspace to monitor right</source>
         <translation>Move workspace to monitor right</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="135"/>
+        <location filename="../Common/HyprlandActionNames.js" line="136"/>
         <source>Move workspace to monitor down</source>
         <translation>Move workspace to monitor down</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="136"/>
+        <location filename="../Common/HyprlandActionNames.js" line="137"/>
         <source>Move workspace to monitor up</source>
         <translation>Move workspace to monitor up</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="137"/>
+        <location filename="../Common/HyprlandActionNames.js" line="138"/>
         <source>Move workspace to monitor previous</source>
         <translation>Move workspace to monitor previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="138"/>
+        <location filename="../Common/HyprlandActionNames.js" line="139"/>
         <source>Move workspace to monitor next</source>
         <translation>Move workspace to monitor next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="139"/>
+        <location filename="../Common/HyprlandActionNames.js" line="140"/>
         <source>Toggle window floating</source>
         <translation>Toggle window floating</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="140"/>
+        <location filename="../Common/HyprlandActionNames.js" line="141"/>
         <source>Move window to floating</source>
         <translation>Move window to floating</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="141"/>
+        <location filename="../Common/HyprlandActionNames.js" line="142"/>
         <source>Move window to tiling</source>
         <translation>Move window to tiling</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="142"/>
+        <location filename="../Common/HyprlandActionNames.js" line="143"/>
         <source>Focus floating</source>
         <translation>Focus floating</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="143"/>
+        <location filename="../Common/HyprlandActionNames.js" line="144"/>
         <source>Focus tiling</source>
         <translation>Focus tiling</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="144"/>
+        <location filename="../Common/HyprlandActionNames.js" line="145"/>
         <source>Switch focus between floating and tiling</source>
         <translation>Switch focus between floating and tiling</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="145"/>
+        <location filename="../Common/HyprlandActionNames.js" line="146"/>
         <source>Toggle window rule opacity</source>
         <translation>Toggle window rule opacity</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="146"/>
+        <location filename="../Common/HyprlandActionNames.js" line="147"/>
         <source>Set dynamic cast window</source>
         <translation>Set dynamic cast window</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="147"/>
+        <location filename="../Common/HyprlandActionNames.js" line="148"/>
         <source>Set dynamic cast monitor</source>
         <translation>Set dynamic cast monitor</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="148"/>
+        <location filename="../Common/HyprlandActionNames.js" line="149"/>
         <source>Clear dynamic cast target</source>
         <translation>Clear dynamic cast target</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="149"/>
+        <location filename="../Common/HyprlandActionNames.js" line="150"/>
         <source>Toggle overview</source>
         <translation>Toggle overview</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="150"/>
+        <location filename="../Common/HyprlandActionNames.js" line="151"/>
         <source>Open overview</source>
         <translation>Open overview</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="151"/>
+        <location filename="../Common/HyprlandActionNames.js" line="152"/>
         <source>Close overview</source>
         <translation>Close overview</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="152"/>
+        <location filename="../Common/HyprlandActionNames.js" line="153"/>
         <source>Lock: open</source>
         <translation>Lock: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="153"/>
+        <location filename="../Common/HyprlandActionNames.js" line="154"/>
         <source>Lock: is locked</source>
         <translation>Lock: is locked</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="154"/>
+        <location filename="../Common/HyprlandActionNames.js" line="155"/>
         <source>Spotlight: toggle</source>
         <translation>Spotlight: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="155"/>
+        <location filename="../Common/HyprlandActionNames.js" line="156"/>
         <source>Spotlight: open</source>
         <translation>Spotlight: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="156"/>
+        <location filename="../Common/HyprlandActionNames.js" line="157"/>
         <source>Spotlight: close</source>
         <translation>Spotlight: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="157"/>
+        <location filename="../Common/HyprlandActionNames.js" line="158"/>
         <source>Spotlight: web</source>
         <translation>Spotlight: web</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="158"/>
+        <location filename="../Common/HyprlandActionNames.js" line="159"/>
         <source>Spotlight: open mode</source>
         <translation>Spotlight: open mode</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="159"/>
+        <location filename="../Common/HyprlandActionNames.js" line="160"/>
         <source>Wallpaper: set</source>
         <translation>Wallpaper: set</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="160"/>
+        <location filename="../Common/HyprlandActionNames.js" line="161"/>
         <source>Wallpaper: set for screen</source>
         <translation>Wallpaper: set for screen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="161"/>
+        <location filename="../Common/HyprlandActionNames.js" line="162"/>
         <source>Wallpaper: clear</source>
         <translation>Wallpaper: clear</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="162"/>
+        <location filename="../Common/HyprlandActionNames.js" line="163"/>
         <source>Wallpaper: clear for screen</source>
         <translation>Wallpaper: clear for screen</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="163"/>
+        <location filename="../Common/HyprlandActionNames.js" line="164"/>
         <source>Wallpaper: previous</source>
         <translation>Wallpaper: previous</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="164"/>
+        <location filename="../Common/HyprlandActionNames.js" line="165"/>
         <source>Wallpaper: next</source>
         <translation>Wallpaper: next</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="165"/>
+        <location filename="../Common/HyprlandActionNames.js" line="166"/>
         <source>Wallpaper: random</source>
         <translation>Wallpaper: random</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="166"/>
+        <location filename="../Common/HyprlandActionNames.js" line="167"/>
         <source>Wallpaper: set folder</source>
         <translation>Wallpaper: set folder</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="167"/>
+        <location filename="../Common/HyprlandActionNames.js" line="168"/>
         <source>Control center: open</source>
         <translation>Control center: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="168"/>
+        <location filename="../Common/HyprlandActionNames.js" line="169"/>
         <source>Control center: close</source>
         <translation>Control center: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="169"/>
+        <location filename="../Common/HyprlandActionNames.js" line="170"/>
         <source>Control center: toggle</source>
         <translation>Control center: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="170"/>
+        <location filename="../Common/HyprlandActionNames.js" line="171"/>
         <source>Dynamic Island: cancel record</source>
         <translation>Dynamic Island: cancel record</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="171"/>
+        <location filename="../Common/HyprlandActionNames.js" line="172"/>
         <source>Dynamic Island: close all others</source>
         <translation>Dynamic Island: close all others</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="172"/>
+        <location filename="../Common/HyprlandActionNames.js" line="173"/>
         <source>Dynamic Island: current style</source>
         <translation>Dynamic Island: current style</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="173"/>
+        <location filename="../Common/HyprlandActionNames.js" line="174"/>
         <source>Dynamic Island: hub</source>
         <translation>Dynamic Island: hub</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="174"/>
+        <location filename="../Common/HyprlandActionNames.js" line="175"/>
         <source>Dynamic Island: lyrics</source>
         <translation>Dynamic Island: lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="175"/>
+        <location filename="../Common/HyprlandActionNames.js" line="176"/>
         <source>Dynamic Island: tools</source>
         <translation>Dynamic Island: tools</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="176"/>
+        <location filename="../Common/HyprlandActionNames.js" line="177"/>
         <source>Sidebar: open</source>
         <translation>Sidebar: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="177"/>
+        <location filename="../Common/HyprlandActionNames.js" line="178"/>
         <source>Sidebar: close</source>
         <translation>Sidebar: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="178"/>
+        <location filename="../Common/HyprlandActionNames.js" line="179"/>
         <source>Sidebar: toggle</source>
         <translation>Sidebar: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="179"/>
+        <location filename="../Common/HyprlandActionNames.js" line="180"/>
         <source>Run program</source>
         <translation>Run program</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="180"/>
+        <location filename="../Common/HyprlandActionNames.js" line="181"/>
         <source>Run shell command</source>
         <translation>Run shell command</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="181"/>
+        <location filename="../Common/HyprlandActionNames.js" line="182"/>
         <source>Spotlight: open applications</source>
         <translation>Spotlight: open applications</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="182"/>
+        <location filename="../Common/HyprlandActionNames.js" line="183"/>
         <source>Spotlight: open clipboard</source>
         <translation>Spotlight: open clipboard</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="183"/>
+        <location filename="../Common/HyprlandActionNames.js" line="184"/>
         <source>Spotlight: open wallpaper picker</source>
         <translation>Spotlight: open wallpaper picker</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="184"/>
+        <location filename="../Common/HyprlandActionNames.js" line="185"/>
         <source>Control center: open Account</source>
         <translation>Control center: open Account</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="185"/>
+        <location filename="../Common/HyprlandActionNames.js" line="186"/>
         <source>Control center: open General</source>
         <translation>Control center: open General</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="186"/>
+        <location filename="../Common/HyprlandActionNames.js" line="187"/>
         <source>Control center: open Wallpaper</source>
         <translation>Control center: open Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="187"/>
+        <location filename="../Common/HyprlandActionNames.js" line="188"/>
         <source>Control center: open Theme</source>
         <translation>Control center: open Theme</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="188"/>
+        <location filename="../Common/HyprlandActionNames.js" line="189"/>
         <source>Control center: open Dynamic Island</source>
         <translation>Control center: open Dynamic Island</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="189"/>
+        <location filename="../Common/HyprlandActionNames.js" line="190"/>
         <source>Control center: open Advanced</source>
         <translation>Control center: open Advanced</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="190"/>
+        <location filename="../Common/HyprlandActionNames.js" line="191"/>
         <source>Control center: open Language &amp; region</source>
         <translation>Control center: open Language &amp; region</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="191"/>
+        <location filename="../Common/HyprlandActionNames.js" line="192"/>
         <source>Control center: open current page</source>
         <translation>Control center: open current page</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="192"/>
+        <location filename="../Common/HyprlandActionNames.js" line="193"/>
         <source>Control center: toggle Account</source>
         <translation>Control center: toggle Account</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="193"/>
+        <location filename="../Common/HyprlandActionNames.js" line="194"/>
         <source>Control center: toggle General</source>
         <translation>Control center: toggle General</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="194"/>
+        <location filename="../Common/HyprlandActionNames.js" line="195"/>
         <source>Control center: toggle Wallpaper</source>
         <translation>Control center: toggle Wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="195"/>
+        <location filename="../Common/HyprlandActionNames.js" line="196"/>
         <source>Control center: toggle Theme</source>
         <translation>Control center: toggle Theme</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="196"/>
+        <location filename="../Common/HyprlandActionNames.js" line="197"/>
         <source>Control center: toggle Dynamic Island</source>
         <translation>Control center: toggle Dynamic Island</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="197"/>
+        <location filename="../Common/HyprlandActionNames.js" line="198"/>
         <source>Control center: toggle Advanced</source>
         <translation>Control center: toggle Advanced</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="198"/>
+        <location filename="../Common/HyprlandActionNames.js" line="199"/>
         <source>Control center: toggle Language &amp; region</source>
         <translation>Control center: toggle Language &amp; region</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="199"/>
+        <location filename="../Common/HyprlandActionNames.js" line="200"/>
         <source>Control center: toggle current page</source>
         <translation>Control center: toggle current page</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="200"/>
+        <location filename="../Common/HyprlandActionNames.js" line="201"/>
         <source>Notifications: open</source>
         <translation>Notifications: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="202"/>
+        <location filename="../Common/HyprlandActionNames.js" line="203"/>
         <source>Notifications: close</source>
         <translation>Notifications: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="204"/>
+        <location filename="../Common/HyprlandActionNames.js" line="205"/>
         <source>Notifications: toggle</source>
         <translation>Notifications: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="209"/>
+        <location filename="../Common/HyprlandActionNames.js" line="210"/>
         <source>Shortcut map: open</source>
         <translation>Shortcut map: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="210"/>
+        <location filename="../Common/HyprlandActionNames.js" line="211"/>
         <source>Shortcut map: close</source>
         <translation>Shortcut map: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="211"/>
+        <location filename="../Common/HyprlandActionNames.js" line="212"/>
         <source>Shortcut map: toggle</source>
         <translation>Shortcut map: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="206"/>
+        <location filename="../Common/HyprlandActionNames.js" line="207"/>
         <source>Power menu: open</source>
         <translation>Power menu: open</translation>
     </message>
@@ -6195,27 +6200,32 @@ Scroll to adjust</translation>
         <translation>Spotlight: Find files</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="201"/>
+        <location filename="../Common/HyprlandActionNames.js" line="17"/>
+        <source>Start menu</source>
+        <translation>Start menu</translation>
+    </message>
+    <message>
+        <location filename="../Common/HyprlandActionNames.js" line="202"/>
         <source>Settings: open</source>
         <translation>Settings: open</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="203"/>
+        <location filename="../Common/HyprlandActionNames.js" line="204"/>
         <source>Settings: close</source>
         <translation>Settings: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="205"/>
+        <location filename="../Common/HyprlandActionNames.js" line="206"/>
         <source>Settings: toggle</source>
         <translation>Settings: toggle</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="207"/>
+        <location filename="../Common/HyprlandActionNames.js" line="208"/>
         <source>Power menu: close</source>
         <translation>Power menu: close</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="208"/>
+        <location filename="../Common/HyprlandActionNames.js" line="209"/>
         <source>Power menu: toggle</source>
         <translation>Power menu: toggle</translation>
     </message>
@@ -6273,57 +6283,57 @@ Scroll to adjust</translation>
 <context>
     <name>HyprlandCommands</name>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="229"/>
+        <location filename="../Common/HyprlandActionNames.js" line="230"/>
         <source>Toggle screen reader</source>
         <translation>Toggle screen reader</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="230"/>
+        <location filename="../Common/HyprlandActionNames.js" line="231"/>
         <source>Increase volume</source>
         <translation>Increase volume</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="231"/>
+        <location filename="../Common/HyprlandActionNames.js" line="232"/>
         <source>Decrease volume</source>
         <translation>Decrease volume</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="232"/>
+        <location filename="../Common/HyprlandActionNames.js" line="233"/>
         <source>Toggle audio mute</source>
         <translation>Toggle audio mute</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="233"/>
+        <location filename="../Common/HyprlandActionNames.js" line="234"/>
         <source>Toggle microphone mute</source>
         <translation>Toggle microphone mute</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="234"/>
+        <location filename="../Common/HyprlandActionNames.js" line="235"/>
         <source>Play/pause media</source>
         <translation>Play/pause media</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="235"/>
+        <location filename="../Common/HyprlandActionNames.js" line="236"/>
         <source>Stop media</source>
         <translation>Stop media</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="236"/>
+        <location filename="../Common/HyprlandActionNames.js" line="237"/>
         <source>Previous track</source>
         <translation>Previous track</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="237"/>
+        <location filename="../Common/HyprlandActionNames.js" line="238"/>
         <source>Next track</source>
         <translation>Next track</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="238"/>
+        <location filename="../Common/HyprlandActionNames.js" line="239"/>
         <source>Increase screen brightness</source>
         <translation>Increase screen brightness</translation>
     </message>
     <message>
-        <location filename="../Common/HyprlandActionNames.js" line="239"/>
+        <location filename="../Common/HyprlandActionNames.js" line="240"/>
         <source>Decrease screen brightness</source>
         <translation>Decrease screen brightness</translation>
     </message>
@@ -6555,7 +6565,7 @@ Scroll to adjust</translation>
 <context>
     <name>KeystonePage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1877"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2002"/>
         <location filename="../Modules/ControlCenter/KeystonePage.qml" line="478"/>
         <source>Clock style</source>
         <translation>Clock style</translation>
@@ -6566,7 +6576,7 @@ Scroll to adjust</translation>
         <translation>Back to Dynamic Island settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1914"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2039"/>
         <source>Dynamic Island style</source>
         <translation>Dynamic Island style</translation>
     </message>
@@ -6581,7 +6591,7 @@ Scroll to adjust</translation>
         <translation>Choose Dynamic Island style</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1919"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2044"/>
         <source>Keyboard indicators</source>
         <translation>Keyboard indicators</translation>
     </message>
@@ -6598,22 +6608,22 @@ Scroll to adjust</translation>
         <translation>Num Lock changes</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1915"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2040"/>
         <source>Size and spacing</source>
         <translation>Size and spacing</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1917"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2042"/>
         <source>Media controls</source>
         <translation>Media controls</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1918"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2043"/>
         <source>Lyrics</source>
         <translation>Lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1920"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2045"/>
         <source>Clock</source>
         <translation>Clock</translation>
     </message>
@@ -6629,7 +6639,7 @@ Scroll to adjust</translation>
         <translation>Font and colors</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1921"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2046"/>
         <source>Recording</source>
         <translation>Recording</translation>
     </message>
@@ -6702,7 +6712,7 @@ Scroll to adjust</translation>
         <translation>Choose the current folder or a selected subfolder</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1916"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2041"/>
         <source>Mouse actions</source>
         <translation>Mouse actions</translation>
     </message>
@@ -6827,7 +6837,7 @@ Scroll to adjust</translation>
 <context>
     <name>LanguageAndRegionPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1922"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2047"/>
         <source>Language</source>
         <translation>Language</translation>
     </message>
@@ -6842,12 +6852,12 @@ Scroll to adjust</translation>
         <translation>Select language</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1923"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2048"/>
         <source>Region &amp; weather location</source>
         <translation>Region &amp; weather location</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1924"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2049"/>
         <source>Weather map</source>
         <translation>Weather map</translation>
     </message>
@@ -6872,7 +6882,7 @@ Scroll to adjust</translation>
         <translation>OpenWeather is not configured; using RainViewer</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1925"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2050"/>
         <source>Units</source>
         <translation>Units</translation>
     </message>
@@ -6882,7 +6892,7 @@ Scroll to adjust</translation>
         <translation>Weather temperature</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1926"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2051"/>
         <source>Time &amp; date</source>
         <translation>Time &amp; date</translation>
     </message>
@@ -7926,7 +7936,7 @@ Click to open network settings</translation>
         <translation>Network service unavailable</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1927"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2052"/>
         <source>Wired connections</source>
         <translation>Wired connections</translation>
     </message>
@@ -7954,7 +7964,7 @@ Click to open network settings</translation>
         <translation>No editable connection</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1928"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2053"/>
         <location filename="../Modules/ControlCenter/NetworkPage.qml" line="302"/>
         <source>Wi-Fi</source>
         <translation>Wi-Fi</translation>
@@ -8011,7 +8021,7 @@ Click to open network settings</translation>
         <translation>Connect</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1929"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2054"/>
         <source>Other settings</source>
         <translation>Other settings</translation>
     </message>
@@ -8026,7 +8036,7 @@ Click to open network settings</translation>
         <translation>Add network</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1930"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2055"/>
         <source>Connection information</source>
         <translation>Connection information</translation>
     </message>
@@ -9847,202 +9857,202 @@ Right click: Control Center</translation>
 <context>
     <name>SpotlightActions</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1944"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2074"/>
         <source>Lock screen</source>
         <translation>Lock screen</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1945"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2075"/>
         <source>Search</source>
         <translation>Search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1946"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2076"/>
         <source>Web search</source>
         <translation>Web search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1947"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2077"/>
         <source>Find files</source>
         <translation>Find files</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1948"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2078"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1949"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2079"/>
         <source>Clipboard history</source>
         <translation>Clipboard history</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1950"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2080"/>
         <source>Wallpaper picker</source>
         <translation>Wallpaper picker</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1951"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2081"/>
         <source>Reset wallpaper</source>
         <translation>Reset wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1952"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2082"/>
         <source>Previous wallpaper</source>
         <translation>Previous wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1953"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2083"/>
         <source>Next wallpaper</source>
         <translation>Next wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1954"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2084"/>
         <source>Random wallpaper</source>
         <translation>Random wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1955"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2085"/>
         <source>Close Dynamic Island panels</source>
         <translation>Close Dynamic Island panels</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1956"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2086"/>
         <source>Dynamic Island hub</source>
         <translation>Dynamic Island hub</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1957"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2087"/>
         <source>Lyrics</source>
         <translation>Lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1958"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2088"/>
         <source>Dynamic Island tools</source>
         <translation>Dynamic Island tools</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1959"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2089"/>
         <source>Notifications</source>
         <translation>Notifications</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1960"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2090"/>
         <source>Settings</source>
         <translation>Settings</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1962"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2092"/>
         <source>Shortcut map</source>
         <translation>Shortcut map</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1963"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2093"/>
         <source>Power menu</source>
         <translation>Power menu</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1970"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2100"/>
         <source>Lock the current session</source>
         <translation>Lock the current session</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1971"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2101"/>
         <source>Open Spotlight Search</source>
         <translation>Open Spotlight Search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1972"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2102"/>
         <source>Enter Spotlight Web search</source>
         <translation>Enter Spotlight Web search</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1973"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2103"/>
         <source>Open Spotlight Files</source>
         <translation>Open Spotlight Files</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1974"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2104"/>
         <source>Open the application launcher</source>
         <translation>Open the application launcher</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1975"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2105"/>
         <source>Open clipboard history</source>
         <translation>Open clipboard history</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1976"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2106"/>
         <source>Browse and apply wallpapers</source>
         <translation>Browse and apply wallpapers</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1977"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2107"/>
         <source>Clear the global wallpaper selection</source>
         <translation>Clear the global wallpaper selection</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1978"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2108"/>
         <source>Apply the previous wallpaper</source>
         <translation>Apply the previous wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1979"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2109"/>
         <source>Apply the next wallpaper</source>
         <translation>Apply the next wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1980"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2110"/>
         <source>Apply a random wallpaper</source>
         <translation>Apply a random wallpaper</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1981"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2111"/>
         <source>Dismiss open Dynamic Island panels</source>
         <translation>Dismiss open Dynamic Island panels</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1982"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2112"/>
         <source>Toggle the Dynamic Island hub</source>
         <translation>Toggle the Dynamic Island hub</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1983"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2113"/>
         <source>Toggle Dynamic Island lyrics</source>
         <translation>Toggle Dynamic Island lyrics</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1984"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2114"/>
         <source>Toggle the Dynamic Island tools panel</source>
         <translation>Toggle the Dynamic Island tools panel</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1985"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2115"/>
         <source>Open the notifications sidebar</source>
         <translation>Open the notifications sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1986"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2116"/>
         <source>Open the Settings tab</source>
         <translation>Open the Settings tab</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1988"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2118"/>
         <source>Show keyboard shortcuts</source>
         <translation>Show keyboard shortcuts</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1989"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2119"/>
         <source>Choose a session or power action</source>
         <translation>Choose a session or power action</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1961"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2091"/>
         <source>Weather sidebar</source>
         <translation>Weather sidebar</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1987"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2117"/>
         <source>Toggle the weather sidebar</source>
         <translation>Toggle the weather sidebar</translation>
     </message>
@@ -10466,7 +10476,7 @@ Right click: Control Center</translation>
 <context>
     <name>SpotlightPage</name>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1931"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2056"/>
         <source>Applications</source>
         <translation>Applications</translation>
     </message>
@@ -10518,7 +10528,7 @@ Right click: Control Center</translation>
         <translation>Name</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1932"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2057"/>
         <source>Web search</source>
         <translation>Web search</translation>
     </message>
@@ -10529,7 +10539,7 @@ Right click: Control Center</translation>
         <translation>Search engine</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1933"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2058"/>
         <source>Clipboard</source>
         <translation>Clipboard</translation>
     </message>
@@ -11041,14 +11051,161 @@ Right click: Control Center</translation>
     </message>
 </context>
 <context>
+    <name>StartMenuPage</name>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2059"/>
+        <source>Entry points</source>
+        <translation>Entry points</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2060"/>
+        <source>Application list</source>
+        <translation>Application list</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2061"/>
+        <source>Tiles</source>
+        <translation>Tiles</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2062"/>
+        <source>Animation</source>
+        <translation>Animation</translation>
+    </message>
+    <message>
+        <location filename="../Common/generated/SearchCatalog.js" line="2063"/>
+        <source>Layout</source>
+        <translation>Layout</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="42"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="44"/>
+        <source>Show Start button in Dock</source>
+        <translation>Show Start button in Dock</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="51"/>
+        <source>Keyboard shortcuts</source>
+        <translation>Keyboard shortcuts</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="52"/>
+        <source>Connect the Hyprland shortcuts file to manage the Super key.</source>
+        <translation>Connect the Hyprland shortcuts file to manage the Super key.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="60"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="63"/>
+        <source>Open with Super</source>
+        <translation>Open with Super</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="61"/>
+        <source>Press and release either Super key on its own.</source>
+        <translation>Press and release either Super key on its own.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="80"/>
+        <source>Super is already assigned. The existing shortcut was kept.</source>
+        <translation>Super is already assigned. The existing shortcut was kept.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="101"/>
+        <source>When opened</source>
+        <translation>When opened</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="108"/>
+        <source>Expand</source>
+        <translation>Expand</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="112"/>
+        <source>Collapse</source>
+        <translation>Collapse</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="116"/>
+        <source>Remember</source>
+        <translation>Remember</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="137"/>
+        <source>Tile scale</source>
+        <translation>Tile scale</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="146"/>
+        <source>Tile spacing</source>
+        <translation>Tile spacing</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="155"/>
+        <source>Tile colors</source>
+        <translation>Tile colors</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="161"/>
+        <source>Multicolor</source>
+        <translation>Multicolor</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="165"/>
+        <source>Clavis theme</source>
+        <translation>Clavis theme</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="187"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="189"/>
+        <source>Flip tiles when launching apps</source>
+        <translation>Flip tiles when launching apps</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="195"/>
+        <source>Animation speed</source>
+        <translation>Animation speed</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="226"/>
+        <source>Restore initial layout</source>
+        <translation>Restore initial layout</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="227"/>
+        <source>Use up to six pinned Dock apps and the three live tiles.</source>
+        <translation>Use up to six pinned Dock apps and the three live tiles.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="229"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="251"/>
+        <source>Restore</source>
+        <translation>Restore</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="239"/>
+        <source>Restore initial layout?</source>
+        <translation>Restore initial layout?</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="240"/>
+        <source>This replaces all tile groups and positions. Your Dock stays unchanged.</source>
+        <translation>This replaces all tile groups and positions. Your Dock stays unchanged.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="247"/>
+        <source>Cancel</source>
+        <translation>Cancel</translation>
+    </message>
+</context>
+<context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="77"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="84"/>
         <source>The media panel is unavailable while Keystone is disabled.</source>
         <translation>The media panel is unavailable while Keystone is disabled.</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="133"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="141"/>
         <source>Could not launch the application.</source>
         <translation>Could not launch the application.</translation>
     </message>
@@ -11166,12 +11323,12 @@ Right click: Control Center</translation>
         <translation>Dark</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1934"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2064"/>
         <source>matugen color scheme</source>
         <translation>matugen color scheme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1936"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2066"/>
         <source>Lock screen</source>
         <translation>Lock screen</translation>
     </message>
@@ -11186,12 +11343,12 @@ Right click: Control Center</translation>
         <translation>Create or connect the Clavis cursor configuration.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1935"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2065"/>
         <source>Super key appearance</source>
         <translation>Super key appearance</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1937"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2067"/>
         <source>Cursor theme</source>
         <translation>Cursor theme</translation>
     </message>
@@ -11226,7 +11383,7 @@ Right click: Control Center</translation>
         <translation>milliseconds</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1938"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2068"/>
         <location filename="../Modules/ControlCenter/ThemePage.qml" line="624"/>
         <source>Icon theme</source>
         <translation>Icon theme</translation>
@@ -11237,7 +11394,7 @@ Right click: Control Center</translation>
         <translation>Choose icon theme</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1939"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2069"/>
         <source>Fonts</source>
         <translation>Fonts</translation>
     </message>
@@ -11326,79 +11483,79 @@ Right click: Control Center</translation>
 <context>
     <name>TileBoard</name>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="263"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
         <source>Favorites</source>
         <translation>Favorites</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="263"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
         <source>Live</source>
         <translation>Live</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="189"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="256"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="264"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="192"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="259"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="267"/>
         <source>New group</source>
         <translation>New group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Small</source>
         <translation>Small</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Medium</source>
         <translation>Medium</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Wide</source>
         <translation>Wide</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="140"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
         <source>Large</source>
         <translation>Large</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="157"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="165"/>
         <source>Live content</source>
         <translation>Live content</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="170"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="172"/>
         <source>Unpin</source>
         <translation>Unpin</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="177"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="179"/>
         <source>Rename group</source>
         <translation>Rename group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="183"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="185"/>
         <source>Remove empty group</source>
         <translation>Remove empty group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="200"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="203"/>
         <source>Pin %1</source>
         <translation>Pin %1</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
         <source>Calendar</source>
         <translation>Calendar</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="268"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
         <source>Now playing</source>
         <translation>Now playing</translation>
     </message>
@@ -11560,7 +11717,7 @@ Right click: Control Center</translation>
 <context>
     <name>UiPreferences</name>
     <message>
-        <location filename="../Services/UiPreferences.qml" line="465"/>
+        <location filename="../Services/UiPreferences.qml" line="493"/>
         <source>Unable to sync the system color scheme</source>
         <translation>Unable to sync the system color scheme</translation>
     </message>
@@ -11778,7 +11935,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Flip</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1940"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2070"/>
         <location filename="../Modules/ControlCenter/WallpaperPage.qml" line="293"/>
         <source>Desktop wallpaper manager</source>
         <translation>Desktop wallpaper manager</translation>
@@ -11799,7 +11956,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Detecting awww…</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1941"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2071"/>
         <source>Current wallpaper</source>
         <translation>Current wallpaper</translation>
     </message>
@@ -11840,7 +11997,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>Desktop wallpaper output</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1942"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2072"/>
         <source>Transition</source>
         <translation>Transition</translation>
     </message>
@@ -11911,7 +12068,7 @@ Scroll to adjust; click to open sound</translation>
         <translation>The current transition does not use an easing curve.</translation>
     </message>
     <message>
-        <location filename="../Common/generated/SearchCatalog.js" line="1943"/>
+        <location filename="../Common/generated/SearchCatalog.js" line="2073"/>
         <source>Parallax effects</source>
         <translation>Parallax effects</translation>
     </message>

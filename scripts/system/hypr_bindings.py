@@ -53,6 +53,10 @@ def key_identity(key, mod="Super"):
         if part.lower() not in aliases:
             raise ValueError("Invalid key modifier: " + part)
         modifiers.add(aliases[part.lower()])
+    # Hyprland includes the modifier key's own mask in the runtime binding.
+    # Super_L and Super+Super_L identify the same standalone key.
+    if parts[-1].lower() in ("super_l", "super_r"):
+        modifiers.discard("Super")
     mouse = {
         name.lower(): name
         for name in (
@@ -187,6 +191,8 @@ def runtime(rows):
             for bit, m in ((64, "Super"), (4, "Ctrl"), (1, "Shift"), (8, "Alt"))
             if item["modmask"] & bit
         ]
+        if item["key"] in SUPER_KEYS and "Super" in mods:
+            mods.remove("Super")
         key = "+".join(mods + [item["key"]])
         try:
             ident = key_identity(key)

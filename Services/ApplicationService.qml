@@ -9,6 +9,7 @@ Singleton {
     id: root
 
     property var applications: []
+    property bool ready: false
     readonly property string settingsIconName: {
         // Re-evaluate availability after Qt has applied the selected theme.
         const revision = ThemeService.iconThemeRevision;
@@ -153,6 +154,7 @@ Singleton {
             return byName !== 0 ? byName : String(left.id).localeCompare(String(right.id));
         });
         root.applications = next;
+        root.ready = true;
     }
 
     function getVisibleApplications() {

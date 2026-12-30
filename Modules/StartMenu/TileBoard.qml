@@ -11,8 +11,11 @@ Flickable {
     signal mediaUnavailable
     signal launch(var app, Item source, color tint)
     readonly property var groups: StartMenuLayoutService.groups
-    readonly property int step: Math.max(24, Math.floor(Math.min(96, (height - header - 20) / Grid.rows)))
-    readonly property int gap: 5
+    // Reserve room for the full scale range on short displays. Scaling never
+    // changes saved grid coordinates or clips the bottom row.
+    readonly property real baseStep: Math.min(96, (height - header - 20) / (Grid.rows * 1.35))
+    readonly property int step: Math.max(24, Math.floor(baseStep * UiPreferences.startMenu.scale / 100))
+    readonly property int gap: Math.min(step / 4, UiPreferences.startMenu.gap)
     readonly property int header: 60
     readonly property int gutter: 54
 
@@ -79,23 +82,22 @@ Flickable {
         const base = groups.slice();
         if (creating)
             base.splice(index, 0, target);
-        const col = creating ? 0 : Math.max(0, Math.floor((x - section.x) / step - (Grid.columns(tile) - 1)
-                                                          / 2));
-        const row = creating ? 0 : Math.max(0, Math.min(Grid.rows - Grid.height(tile), Math.floor((pos.y
-                                                                                                   - header)
-                                                                                                  / step - (
-                                                                                                      Grid.height(
-                                                                                                          tile) - 1)
-                                                                                                  / 2)));
+        const centerCol = creating ? 0 : (x - section.x) / step;
+        const centerRow = (pos.y - header) / step;
+        const col = creating ? 0 : Math.max(0, Math.round(centerCol - Grid.columns(tile) / 2));
+        const desiredRow = Math.round(centerRow - Grid.height(tile) / 2);
+        const row = creating ? 0 : Math.max(0, Math.min(Grid.rows - Grid.height(tile), desiredRow));
         const next = Grid.place(base, target.id, tile, col, row);
-        const left = !creating ? section.x : section ? section.x - gutter : strip.width + (groups.length
-                                                                                           ? gutter : 0);
+        const left = !creating ? section.x : section ? section.x : strip.width + (groups.length ? gutter : 0);
         preview = {
             groups: next,
             newId: creating ? target.id : "",
             x: left + col * step,
             y: header + row * step,
             group: next[index],
+            index: index,
+            offset: creating ? Grid.width(target) * step + gutter : (Grid.width(next[index]) - Grid.width(
+                                                                         target)) * step,
             tile: tile
         };
     }
@@ -134,37 +136,37 @@ Flickable {
                                                                                         name: name.trim()
                                                                                     }) : g));
     }
+    function updateTile(group, tile, patch) {
+        const changed = Object.assign({}, tile, patch);
+        StartMenuLayoutService.save(Grid.place(groups, group.id, changed, tile.x, tile.y));
+    }
+
     function context(pos, group, tile) {
         const actions = [];
         if (tile) {
             const labels = [qsTr("Small"), qsTr("Medium"), qsTr("Wide"), qsTr("Large")];
-            Grid.sizes.forEach((size, i) => actions.push({
-                                                             size: size,
-                                                             label: labels[i],
-                                                             checked: tile.size === size,
-                                                             run: () => {
-                                                                 StartMenuLayoutService.save(Grid.place(groups,
-                                                                                                        group.id, Object.assign(
-                                                                                                            {}, tile, {
-                                                                                                                size: size
-                                                                                                            }), tile.x,
-                                                                                                        tile.y));
-                                                             }
-                                                         }));
-            if (tile.kind !== "app")
+            Grid.sizes.forEach((size, i) => {
+                const resize = () => updateTile(group, tile, {
+                                                    size: size
+                                                });
+                actions.push({
+                                 size: size,
+                                 label: labels[i],
+                                 checked: tile.size === size,
+                                 run: resize
+                             });
+            });
+            if (tile.kind !== "app") {
+                const flipLive = () => updateTile(group, tile, {
+                                                      live: tile.live === false
+                                                  });
                 actions.push({
                                  symbol: "animation",
                                  label: qsTr("Live content"),
                                  checked: tile.live !== false,
-                                 run: () => {
-                                     StartMenuLayoutService.save(Grid.place(groups, group.id, Object.assign({},
-                                                                                                            tile, {
-                                                                                                                live: tile.live
-                                                                                                                      === false
-                                                                                                            }), tile.x,
-                                                                            tile.y));
-                                 }
+                                 run: flipLive
                              });
+            }
             actions.push({
                              symbol: "keep_off",
                              label: qsTr("Unpin"),
@@ -181,7 +183,8 @@ Flickable {
                     actions.push({
                                      symbol: "delete",
                                      label: qsTr("Remove empty group"),
-                                     run: () => StartMenuLayoutService.save(groups.filter(g => g !== group))
+                                     run: () => StartMenuLayoutService.save(groups.filter(g => g.id
+                                                                                               !== group.id))
                                  });
             }
             actions.push({
@@ -301,6 +304,16 @@ Flickable {
                 id: group
                 required property var modelData
                 required property int index
+                // Keep hit testing in the original grid while making space for
+                // the insertion preview. Changing the model would lose the grab.
+                transform: Translate {
+                    x: {
+                        const plan = board.preview;
+                        if (!plan?.tile || group.index < plan.index)
+                            return 0;
+                        return plan.newId || group.index > plan.index ? plan.offset : 0;
+                    }
+                }
                 readonly property var boardItem: board
                 width: Grid.width(modelData) * board.step
                 height: board.height

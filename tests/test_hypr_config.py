@@ -136,6 +136,30 @@ class ConfigurationContracts(unittest.TestCase):
             self.run_op("update", startMenu=True)
         self.assertEqual(self.run_op("status")["bindings"], custom["bindings"])
 
+    def test_super_release_runtime_identity(self):
+        import json
+
+        self.run_op("setup")
+        runtime = [
+            dict(key=k, modmask=64, release=True, dispatcher="HL.Dispatcher(exec_cmd)")
+            for k in ("Super_L", "Super_R")
+        ]
+        with (
+            mock.patch.dict(os.environ, HYPRLAND_INSTANCE_SIGNATURE="test"),
+            mock.patch.object(config.binds, "ctl", return_value=json.dumps(runtime)),
+        ):
+            bindings = self.run_op("status")["bindings"]
+            self.assertFalse(any(b["collision"] or not b["managed"] for b in bindings))
+            with self.assertRaises(ValueError):
+                self.run_op("save", key="Super+Super_L", action='spawn "other"')
+        self.run_op("update", startMenu=False)
+        with (
+            mock.patch.dict(os.environ, HYPRLAND_INSTANCE_SIGNATURE="test"),
+            mock.patch.object(config.binds, "ctl", return_value=json.dumps(runtime)),
+        ):
+            with self.assertRaises(ValueError):
+                self.run_op("update", startMenu=True)
+
     def test_key_conflict_or_invalid_action_preserves_existing_bindings(self):
         initial = self.run_op("setup")
         for key, action in [("Super+Space", 'spawn "echo"'), ("Alt+F11", "unknown")]:

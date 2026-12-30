@@ -451,6 +451,22 @@ var catalog = {
       "title": "Dock"
     },
     {
+      "aliases": [
+        "tiles",
+        "super",
+        "launcher"
+      ],
+      "context": "GeneralPage",
+      "icon": "apps",
+      "id": "general.start-menu",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "source": "StartMenuPage.qml",
+      "title": "Start menu"
+    },
+    {
       "aliases": [],
       "context": "GeneralPage",
       "icon": "side_navigation",
@@ -736,6 +752,24 @@ var catalog = {
       "route": "general.dock",
       "source": "DockPage.qml",
       "title": "Dock"
+    },
+    {
+      "aliases": [
+        "tiles",
+        "super",
+        "launcher"
+      ],
+      "anchor": false,
+      "context": "GeneralPage",
+      "icon": "apps",
+      "id": "general.start-menu",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "route": "general.start-menu",
+      "source": "StartMenuPage.qml",
+      "title": "Start menu"
     },
     {
       "aliases": [],
@@ -1719,6 +1753,96 @@ var catalog = {
       "title": "Clipboard"
     },
     {
+      "aliases": [
+        "Super",
+        "keyboard",
+        "Dock"
+      ],
+      "anchor": true,
+      "context": "StartMenuPage",
+      "icon": "apps",
+      "id": "general.start-menu.section.entry",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "route": "general.start-menu",
+      "source": "StartMenuPage.qml",
+      "title": "Entry points"
+    },
+    {
+      "aliases": [
+        "collapse",
+        "expand",
+        "search"
+      ],
+      "anchor": true,
+      "context": "StartMenuPage",
+      "icon": "list",
+      "id": "general.start-menu.section.apps",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "route": "general.start-menu",
+      "source": "StartMenuPage.qml",
+      "title": "Application list"
+    },
+    {
+      "aliases": [
+        "scale",
+        "gap",
+        "colors"
+      ],
+      "anchor": true,
+      "context": "StartMenuPage",
+      "icon": "dashboard",
+      "id": "general.start-menu.section.tiles",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "route": "general.start-menu",
+      "source": "StartMenuPage.qml",
+      "title": "Tiles"
+    },
+    {
+      "aliases": [
+        "launch",
+        "flip",
+        "speed"
+      ],
+      "anchor": true,
+      "context": "StartMenuPage",
+      "icon": "animation",
+      "id": "general.start-menu.section.animation",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "route": "general.start-menu",
+      "source": "StartMenuPage.qml",
+      "title": "Animation"
+    },
+    {
+      "aliases": [
+        "reset",
+        "restore",
+        "groups"
+      ],
+      "anchor": true,
+      "context": "StartMenuPage",
+      "icon": "view_quilt",
+      "id": "general.start-menu.section.layout",
+      "path": [
+        "general",
+        "start-menu"
+      ],
+      "route": "general.start-menu",
+      "source": "StartMenuPage.qml",
+      "title": "Layout"
+    },
+    {
       "aliases": [],
       "anchor": true,
       "context": "ThemePage",
@@ -1862,6 +1986,7 @@ function title(id) {
     case "general.displays": return qsTranslate("GeneralPage", "Displays");
     case "general.bar": return qsTranslate("GeneralPage", "Bar");
     case "general.dock": return qsTranslate("GeneralPage", "Dock");
+    case "general.start-menu": return qsTranslate("GeneralPage", "Start menu");
     case "general.sidebar": return qsTranslate("GeneralPage", "Sidebar");
     case "general.spotlight": return qsTranslate("GeneralPage", "Spotlight");
     case "general.effects": return qsTranslate("GeneralPage", "Transparency and blur");
@@ -1931,6 +2056,11 @@ function title(id) {
     case "general.spotlight.section.applications": return qsTranslate("SpotlightPage", "Applications");
     case "general.spotlight.section.web-search": return qsTranslate("SpotlightPage", "Web search");
     case "general.spotlight.section.clipboard": return qsTranslate("SpotlightPage", "Clipboard");
+    case "general.start-menu.section.entry": return qsTranslate("StartMenuPage", "Entry points");
+    case "general.start-menu.section.apps": return qsTranslate("StartMenuPage", "Application list");
+    case "general.start-menu.section.tiles": return qsTranslate("StartMenuPage", "Tiles");
+    case "general.start-menu.section.animation": return qsTranslate("StartMenuPage", "Animation");
+    case "general.start-menu.section.layout": return qsTranslate("StartMenuPage", "Layout");
     case "theme.section.matugen-color-scheme": return qsTranslate("ThemePage", "matugen color scheme");
     case "theme.section.super-key-appearance": return qsTranslate("ThemePage", "Super key appearance");
     case "theme.section.lock-screen": return qsTranslate("ThemePage", "Lock screen");

@@ -54,6 +54,14 @@ StyledFlickable {
 
             SettingsActionRow {
                 Layout.fillWidth: true
+                iconName: "apps"
+                text: SpotlightCatalog.title("general.start-menu")
+                trailingIconName: "chevron_right"
+                onClicked: root.sectionRequested("start-menu")
+            }
+
+            SettingsActionRow {
+                Layout.fillWidth: true
                 iconName: "side_navigation"
                 text: SpotlightCatalog.title("general.sidebar")
                 trailingIconName: "chevron_right"

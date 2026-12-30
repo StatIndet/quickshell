@@ -24,6 +24,12 @@ PanelWindow {
     }
 
     function tileColor(key) {
+        if (UiPreferences.startMenu.themed)
+            return Appearance.mix(Appearance.colors.colPrimary, "#000000", 0.55);
+        if (key === "weather")
+            return "#1267a4";
+        if (key === "media")
+            return "#704295";
         const palette = ["#1967a6", "#007d71", "#864494", "#b94724", "#406f31", "#3d5197", "#a92e60",
                          "#006d90"];
         let hash = 0;
@@ -35,7 +41,8 @@ PanelWindow {
     Rectangle {
         id: backdrop
         anchors.fill: parent
-        color: BlurService.backgroundColor(Appearance.colors.colSurfaceContainer)
+        readonly property color surface: BlurService.backgroundColor(Appearance.colors.colSurfaceContainer)
+        color: Appearance.applyAlpha(surface, surface.a * transition.opacity)
         focus: true
         Keys.onEscapePressed: {
             if (contextMenu.visible)
@@ -54,7 +61,7 @@ PanelWindow {
             anchors.margins: Math.min(52, root.height * 0.05)
             opacity: 1 - transition.progress
             scale: 1 - transition.progress * 0.08
-            enabled: !transition.busy
+            enabled: !transition.busy && !contextMenu.visible
 
             ApplicationList {
                 id: apps
@@ -123,6 +130,7 @@ PanelWindow {
 
         BoardMenu {
             id: contextMenu
+            onDismissed: apps.focusSearch()
             anchors.fill: parent
         }
 

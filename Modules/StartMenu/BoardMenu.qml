@@ -8,14 +8,17 @@ Item {
     property var actions: []
     property point position
     visible: actions.length > 0
+    signal dismissed
 
     function open(pos, items) {
         position = pos;
         actions = items;
+        root.forceActiveFocus();
     }
 
     function close() {
         actions = [];
+        dismissed();
     }
 
     MouseArea {

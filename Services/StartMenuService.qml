@@ -14,8 +14,12 @@ Singleton {
     readonly property bool active: !!targetScreen
 
     onTargetScreenChanged: {
-        if (!targetScreen)
-            close();
+        // The screen list is still being updated during a hot-unplug.
+        if (!targetScreen && output)
+            Qt.callLater(function () {
+                if (!root.targetScreen)
+                    root.close();
+            });
     }
     onLockedChanged: {
         if (locked)

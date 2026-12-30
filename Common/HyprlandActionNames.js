@@ -14,6 +14,7 @@ function translated(name) {
 
     case "Spotlight: Search": return qsTranslate("HyprlandActions", "Spotlight: Search");
     case "Spotlight: Find files": return qsTranslate("HyprlandActions", "Spotlight: Find files");
+    case "Start menu": return qsTranslate("HyprlandActions", "Start menu");
     case "Quit": return qsTranslate("HyprlandActions", "Quit");
     case "Suspend": return qsTranslate("HyprlandActions", "Suspend");
     case "Power off monitors": return qsTranslate("HyprlandActions", "Power off monitors");

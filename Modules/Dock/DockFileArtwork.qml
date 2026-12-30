@@ -47,7 +47,7 @@ Item {
         model: root.folderModel ? Math.min(3, root.folderModel.count) : 0
         DockFileIcon {
             required property int index
-            info: root.folderModel.get(index)
+            info: root.folderModel?.get(index) ?? ({})
             transformed: true
             width: parent.width * 0.85
             height: width

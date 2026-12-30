@@ -21,6 +21,13 @@ Item {
     function launch(entry, source, color) {
         if (busy || !entry || !source)
             return;
+        if (!UiPreferences.startMenu.flip) {
+            if (SpotlightAppUsage.launch(entry.id))
+                StartMenuService.close();
+            else
+                failed();
+            return;
+        }
         origin = source.mapToItem(root, 0, 0, source.width, source.height);
         tint = color;
         app = entry;
@@ -74,7 +81,7 @@ Item {
         running: false
         from: 0
         to: 1
-        duration: 520
+        duration: 52000 / UiPreferences.startMenu.speed
         easing.type: Easing.InOutCubic
         onFinished: {
             if (root.ready)
@@ -92,7 +99,7 @@ Item {
         id: fade
         running: false
         to: 0
-        duration: 155
+        duration: 15500 / UiPreferences.startMenu.speed
         onStarted: deadline.stop()
         onFinished: {
             const internalId = root.internal ? root.app.id : "";

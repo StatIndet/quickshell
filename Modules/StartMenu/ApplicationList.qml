@@ -9,7 +9,9 @@ import "../../Common/functions/SpotlightLocalSearch.js" as LocalSearch
 Item {
     id: root
     required property var tileBoard
-    property bool expanded: true
+    property bool expanded: UiPreferences.startMenu.list === "remember" ? UiPreferences.startMenu.expanded :
+                                                                          UiPreferences.startMenu.list
+                                                                          === "expanded"
     readonly property bool searching: search.text !== "" || search.preeditText !== ""
     readonly property bool shown: expanded || searching
     readonly property var entries: LocalSearch.appResults(ApplicationService.launcherApplications.filter(a =>
@@ -31,6 +33,8 @@ Item {
         controlSize: 46
         onClicked: {
             root.expanded = !root.shown;
+            if (UiPreferences.startMenu.list === "remember")
+                UiPreferences.setStartOption("expanded", root.expanded);
             search.clear();
             root.focusSearch();
         }
@@ -61,7 +65,7 @@ Item {
             Keys.onDownPressed: apps.incrementCurrentIndex()
             Keys.onUpPressed: apps.decrementCurrentIndex()
             onAccepted: {
-                if (apps.currentItem)
+                if (root.shown && apps.currentItem)
                     root.launch(root.entries[apps.currentIndex], apps.currentItem);
             }
             Text {

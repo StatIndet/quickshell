@@ -13,6 +13,32 @@ Singleton {
 
     readonly property string configDir: Paths.configHome
     readonly property string filePath: configDir + "/ui-preferences.json"
+    property var startMenu: normalizedStartMenu({})
+
+    function normalizedStartMenu(value) {
+        const data = value || {};
+        function limit(v, low, high, fallback) {
+            return Number.isFinite(v) ? Math.max(low, Math.min(high, Math.round(v))) : fallback;
+        }
+        return {
+            showButton: data.showButton !== false,
+            list: root.allowedValue(data.list, ["expanded", "collapsed", "remember"], "remember"),
+            expanded: data.expanded !== false,
+            scale: limit(data.scale, 65, 135, 100),
+            gap: limit(data.gap, 2, 14, 5),
+            themed: data.themed === true,
+            flip: data.flip !== false,
+            speed: limit(data.speed, 50, 200, 100)
+        };
+    }
+
+    function setStartOption(key, value) {
+        root.startMenu = normalizedStartMenu(Object.assign({}, root.startMenu, {
+                                                               [key]: value
+                                                           }));
+        root.save();
+    }
+
     property string spotlightSearchEngine: "google"
     property string spotlightAppOrder: "name"
     property string spotlightAppStyle: "list"
@@ -338,6 +364,7 @@ Singleton {
         root.savePending = false;
         prefsFile.setText(JSON.stringify({
                                              "dndEnabled": root.dndEnabled,
+                                             "startMenu": root.startMenu,
                                              "language": root.language,
                                              "weatherTemperatureUnit": root.weatherTemperatureUnit,
                                              "spotlightSearchEngine": root.spotlightSearchEngine,
@@ -395,6 +422,7 @@ Singleton {
                 root.spotlightClipboardStyle = root.allowedValue(parsed.spotlightClipboardStyle, ["default",
                                                                                                   "details"],
                                                                  "default");
+                root.startMenu = root.normalizedStartMenu(parsed.startMenu);
                 root.spotlightSearchEngine = SpotlightSearch.normalizedEngine(parsed.spotlightSearchEngine);
                 root.spotlightAppOrder = AppOrder.normalizedOrder(parsed.spotlightAppOrder);
                 root.spotlightAppStyle = root.allowedValue(parsed.spotlightAppStyle, ["list", "grid"],
