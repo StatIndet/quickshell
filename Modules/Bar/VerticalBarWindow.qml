@@ -2,7 +2,6 @@ import QtQuick
 import Quickshell
 import Quickshell.Wayland
 import qs.Services
-import qs.Common
 import qs.Widgets.common
 
 PanelWindow {
@@ -28,7 +27,7 @@ PanelWindow {
                                                                     ExclusionMode.Normal
 
     BarAxis {
-        id: axis
+        id: barAxis
 
         edge: root.edge
     }
@@ -36,14 +35,18 @@ PanelWindow {
     anchors {
         top: true
         bottom: true
-        left: axis.isLeft
-        right: axis.isRight
+        left: barAxis.isLeft
+        right: barAxis.isRight
+    }
+
+    BarBlurBackground {
+        axis: barAxis
     }
 
     Item {
         id: visualBand
 
-        x: axis.isLeft ? root.outerEdgeMargin : 0
+        x: barAxis.isLeft ? root.outerEdgeMargin : 0
         y: root.lengthPadding
         width: root.visualThickness
         height: Math.max(0, parent.height - 2 * root.lengthPadding)
@@ -53,7 +56,7 @@ PanelWindow {
 
             anchors.fill: parent
             screen: root.screen
-            axis: axis
+            axis: barAxis
         }
     }
 
@@ -69,8 +72,8 @@ PanelWindow {
         HotCornerExclusionRegion {
             surfaceWidth: root.width
             surfaceHeight: root.height
-            leftEdge: axis.isLeft
-            rightEdge: axis.isRight
+            leftEdge: barAxis.isLeft
+            rightEdge: barAxis.isRight
         }
     }
 }

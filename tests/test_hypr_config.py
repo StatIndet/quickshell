@@ -63,6 +63,19 @@ class ConfigurationContracts(unittest.TestCase):
         self.assertEqual(self.main.read_bytes(), before)
         self.assertEqual(self.run_op("status")["fragments"]["cursor"]["state"], "ready")
 
+    def test_bar_blur_and_shell_effects_update_independently(self):
+        initial = self.run_op("setup", "effects", enabled=False, xray=True)
+        self.assertFalse(initial["fragments"]["effects"]["barBlur"])
+        self.run_op("update", "effects", barBlur=True)
+        self.assertTrue(self.run_op("status")["fragments"]["effects"]["barBlur"])
+        state = self.run_op("update", "effects", enabled=True, xray=False)
+        self.assertTrue(state["fragments"]["effects"]["barBlur"])
+        restored = self.run_op("update", "effects", barBlur=False)
+        self.assertFalse(restored["fragments"]["effects"]["barBlur"])
+        self.assertNotEqual(restored["revision"], initial["revision"])
+        original = self.run_op("update", "effects", enabled=False, xray=True)
+        self.assertEqual(original["revision"], initial["revision"])
+
     def test_symlink_write_is_rejected(self):
         target = self.root / "original.lua"
         self.main.rename(target)

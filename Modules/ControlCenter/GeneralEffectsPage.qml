@@ -81,6 +81,23 @@ StyledFlickable {
                 }
             }
 
+            SettingsRow {
+                Layout.fillWidth: true
+                title: qsTr("Gradient bar blur")
+                supportingText: qsTr(
+                                    "Blurs windows behind the bar. Blur strength follows opacity across the desktop.")
+
+                trailing: StyledSwitch {
+                    enabled: BlurService.hyprlandIntegrationReady && !HyprlandConfigService.busy
+                    checked: HyprlandConfigService.barBlur
+                    Accessible.name: qsTr("Gradient bar blur")
+                    onToggled: {
+                        HyprlandConfigService.setBarBlur(checked);
+                        checked = Qt.binding(() => HyprlandConfigService.barBlur);
+                    }
+                }
+            }
+
             InlineStatusBanner {
                 Layout.fillWidth: true
                 visible: BlurService.lastError !== ""

@@ -4758,6 +4758,17 @@ Scroll to adjust</source>
         <source>Configure Hyprland blur integration first</source>
         <translation>需要先配置 Hyprland 模糊整合</translation>
     </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="86"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="93"/>
+        <source>Gradient bar blur</source>
+        <translation>條欄漸隱模糊</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="87"/>
+        <source>Blurs windows behind the bar. Blur strength follows opacity across the desktop.</source>
+        <translation>模糊條欄後方的視窗。整個桌面的模糊強度也會隨不透明度變化。</translation>
+    </message>
 </context>
 <context>
     <name>GeneralOverviewPage</name>
@@ -6355,7 +6366,7 @@ Scroll to adjust</source>
     </message>
     <message>
         <location filename="../Services/HyprlandConfigService.qml" line="25"/>
-        <location filename="../Services/HyprlandConfigService.qml" line="146"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="156"/>
         <source>Unable to save changes</source>
         <translation>無法儲存變更</translation>
     </message>

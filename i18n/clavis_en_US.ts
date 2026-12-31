@@ -4760,6 +4760,17 @@ Scroll to adjust</translation>
         <source>Configure Hyprland blur integration first</source>
         <translation>Configure Hyprland blur integration first</translation>
     </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="86"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="93"/>
+        <source>Gradient bar blur</source>
+        <translation>Gradient bar blur</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="87"/>
+        <source>Blurs windows behind the bar. Blur strength follows opacity across the desktop.</source>
+        <translation>Blurs windows behind the bar. Blur strength follows opacity across the desktop.</translation>
+    </message>
 </context>
 <context>
     <name>GeneralOverviewPage</name>
@@ -6357,7 +6368,7 @@ Scroll to adjust</translation>
     </message>
     <message>
         <location filename="../Services/HyprlandConfigService.qml" line="25"/>
-        <location filename="../Services/HyprlandConfigService.qml" line="146"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="156"/>
         <source>Unable to save changes</source>
         <translation>Unable to save changes</translation>
     </message>

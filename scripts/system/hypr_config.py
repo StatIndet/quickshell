@@ -164,6 +164,19 @@ def render(feature, data):
             + json.dumps(not data["enabled"])
             + "})",
         ]
+        # Keep previous fragments byte-identical until the user opts in.
+        # Proportional blending is compositor-wide, but only the bar needs
+        # live window blur regardless of the other shell surfaces' X-Ray rule.
+        if data.get("barBlur"):
+            lines.extend(
+                [
+                    "hl.config({render={use_shader_blur_blend=true},"
+                    "decoration={blur={enabled=true,proportional=true}}})",
+                    'hl.layer_rule({name="clavis-bar-blur",'
+                    'match={namespace="^clavis-shell-bar-(horizontal|vertical)$"},'
+                    "blur=true,xray=false,ignore_alpha=0})",
+                ]
+            )
     else:
         raise ValueError("Unknown fragment")
     return (
@@ -247,6 +260,9 @@ def status(request):
             state = "conflict"
             errors.append(str(err))
         fragments[feature] = dict(state=state, path=str(p))
+    fragments["effects"]["barBlur"] = fragments["effects"]["state"] == "ready" and bool(
+        data["effects"].get("barBlur")
+    )
     rows = binds.describe(data.get("binds", []), snap.paths["binds"])
     return dict(
         schemaVersion=1,
@@ -329,12 +345,13 @@ def mutate(request):
                 ),
             )
         elif feature == "effects":
-            candidate = render(
-                feature,
-                dict(
-                    enabled=request.get("enabled", True), xray=request.get("xray", True)
-                ),
-            )
+            effects = {
+                "enabled": request.get("enabled", current.get("enabled", True)),
+                "xray": request.get("xray", current.get("xray", True)),
+            }
+            if request.get("barBlur", current.get("barBlur", False)):
+                effects["barBlur"] = True
+            candidate = render(feature, effects)
         validate(candidate)
         snap.unchanged()
         path.parent.mkdir(parents=True, exist_ok=True)

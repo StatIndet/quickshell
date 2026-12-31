@@ -42,6 +42,7 @@ Singleton {
     property string activeFeature: ""
     property bool refreshPending: false
     readonly property bool busy: operation.running
+    readonly property bool barBlur: ready("effects") && !!snapshot.fragments.effects.barBlur
     readonly property string revision: snapshot.revision || ""
     readonly property var bindings: snapshot.bindings || []
     readonly property var outputs: snapshot.outputs || []
@@ -104,6 +105,15 @@ Singleton {
                                  operation: "update",
                                  feature: feature
                              }));
+    }
+
+    function setBarBlur(enabled: bool) {
+        if (ready("effects"))
+            invoke({
+                       operation: "update",
+                       feature: "effects",
+                       barBlur: enabled
+                   });
     }
 
     function save(request) {
