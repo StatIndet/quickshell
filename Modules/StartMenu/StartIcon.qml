@@ -1,4 +1,5 @@
 import QtQuick
+import qs.Common
 import qs.Components
 import qs.Services
 
@@ -22,7 +23,7 @@ Item {
         anchors.centerIn: parent
         visible: !!root.symbol || image.status === Image.Error
         text: root.symbol || "apps"
-        color: "white"
+        color: StartMenuColors.text
         iconSize: Math.max(1, Math.min(root.width, root.height))
     }
 }

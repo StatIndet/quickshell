@@ -23,26 +23,16 @@ PanelWindow {
         bottom: true
     }
 
-    function tileColor(key) {
-        if (UiPreferences.startMenu.themed)
-            return Appearance.mix(Appearance.colors.colPrimary, "#000000", 0.55);
-        if (key === "weather")
-            return "#1267a4";
-        if (key === "media")
-            return "#704295";
-        const palette = ["#1967a6", "#007d71", "#864494", "#b94724", "#406f31", "#3d5197", "#a92e60",
-                         "#006d90"];
-        let hash = 0;
-        for (const c of key)
-            hash = (hash * 31 + c.charCodeAt(0)) >>> 0;
-        return palette[hash % palette.length];
-    }
-
     Rectangle {
         id: backdrop
         anchors.fill: parent
-        readonly property color surface: BlurService.backgroundColor(Appearance.colors.colSurfaceContainer)
-        color: Appearance.applyAlpha(surface, surface.a * transition.opacity)
+        color: Appearance.applyAlpha(StartMenuColors.tint, StartMenuColors.coverage * transition.opacity)
+        Image {
+            anchors.fill: parent
+            source: Qt.resolvedUrl("../../assets/images/acrylic-grain.png")
+            fillMode: Image.Tile
+            opacity: 0.032 * transition.opacity
+        }
         focus: true
         Keys.onEscapePressed: {
             if (contextMenu.visible)
@@ -68,7 +58,7 @@ PanelWindow {
                 tileBoard: board
                 width: shown ? Math.min(340, parent.width * 0.32) : 48
                 height: parent.height
-                onLaunch: (app, source) => transition.launch(app, source, root.tileColor(app.id))
+                onLaunch: (app, source) => transition.launch(app, source)
             }
             TileBoard {
                 id: board
@@ -85,15 +75,14 @@ PanelWindow {
                     notice.restart();
                 }
                 onFinishedEditing: apps.focusSearch()
-                tileColor: root.tileColor
-                onLaunch: (app, source, tint) => transition.launch(app, source, tint)
+                onLaunch: (app, source) => transition.launch(app, source)
             }
             Rectangle {
                 anchors.left: apps.right
                 anchors.leftMargin: 12
                 width: 1
                 height: parent.height
-                color: Appearance.colors.colOutlineVariant
+                color: StartMenuColors.stroke
             }
         }
 
@@ -105,7 +94,7 @@ PanelWindow {
             visible: notice.running || !!StartMenuLayoutService.error
             property string message: ""
             text: notice.running ? message : StartMenuLayoutService.error
-            color: Appearance.colors.colError
+            color: StartMenuColors.error
             Timer {
                 id: notice
                 interval: 3000
@@ -118,13 +107,13 @@ PanelWindow {
             width: ghostText.implicitWidth + 26
             height: 40
             radius: 8
-            color: Appearance.colors.colPrimaryContainer
+            color: StartMenuColors.popup
             Text {
                 id: ghostText
                 anchors.centerIn: parent
                 text: board.drag?.label ?? ""
                 font.family: Fonts.ui
-                color: Appearance.colors.colOnPrimaryContainer
+                color: StartMenuColors.text
             }
         }
 

@@ -29,6 +29,7 @@ Item {
     IconButton {
         id: toggle
         iconName: "menu"
+        iconColor: StartMenuColors.text
         accessibleName: root.shown ? qsTr("Hide application list") : qsTr("Show application list")
         controlSize: 46
         onClicked: {
@@ -48,7 +49,7 @@ Item {
         }
         height: toggle.height
         radius: 12
-        color: Appearance.applyAlpha(Appearance.colors.colOnSurface, 0.08)
+        color: StartMenuColors.tile
         opacity: root.shown ? 1 : 0
         TextInput {
             id: search
@@ -59,7 +60,7 @@ Item {
             clip: true
             font.family: Fonts.ui
             font.pixelSize: 16
-            color: Appearance.colors.colOnSurface
+            color: StartMenuColors.text
             selectByMouse: true
             focus: true
             Keys.onDownPressed: apps.incrementCurrentIndex()
@@ -72,7 +73,7 @@ Item {
                 anchors.verticalCenter: parent.verticalCenter
                 visible: !root.searching
                 text: qsTr("Search applications")
-                color: Appearance.colors.colOnSurfaceVariant
+                color: StartMenuColors.muted
                 font.family: Fonts.ui
                 font.pixelSize: 16
             }
@@ -82,6 +83,7 @@ Item {
             anchors.verticalCenter: parent.verticalCenter
             visible: root.searching
             iconName: "close"
+            iconColor: StartMenuColors.text
             accessibleName: qsTr("Clear search")
             onClicked: {
                 search.clear();
@@ -119,14 +121,14 @@ Item {
             font.family: Fonts.ui
             font.pixelSize: 15
             font.bold: true
-            color: Appearance.colors.colPrimary
+            color: StartMenuColors.accent
         }
         Text {
             anchors.centerIn: parent
             visible: !apps.count
             text: qsTr("No matching applications")
             font.family: Fonts.ui
-            color: Appearance.colors.colOnSurfaceVariant
+            color: StartMenuColors.muted
         }
         delegate: Rectangle {
             id: row
@@ -134,9 +136,9 @@ Item {
             width: apps.width - 10
             height: 48
             radius: 8
-            color: hover.hovered || ListView.isCurrentItem ? Appearance.applyAlpha(
-                                                                 Appearance.colors.colOnSurface, 0.1) :
+            color: hover.hovered || ListView.isCurrentItem ? Appearance.applyAlpha(StartMenuColors.text, 0.1) :
                                                              "transparent"
+
             StartIcon {
                 id: icon
                 app: row.modelData
@@ -155,7 +157,7 @@ Item {
                 }
                 text: row.modelData.name || row.modelData.id
                 elide: Text.ElideRight
-                color: Appearance.colors.colOnSurface
+                color: StartMenuColors.text
                 font.family: Fonts.ui
                 font.pixelSize: 15
             }

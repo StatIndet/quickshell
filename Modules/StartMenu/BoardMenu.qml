@@ -33,8 +33,8 @@ Item {
         width: 244
         height: items.height + 12
         radius: 14
-        color: Appearance.applyAlpha(Appearance.colors.colSurfaceContainer, 1)
-        border.color: Appearance.colors.colOutlineVariant
+        color: StartMenuColors.popup
+        border.color: StartMenuColors.stroke
         Column {
             id: items
             x: 6
@@ -47,14 +47,13 @@ Item {
                     width: 232
                     height: 42
                     radius: 9
-                    color: hover.hovered ? Appearance.applyAlpha(Appearance.colors.colOnSurface, 0.1) :
-                                           "transparent"
+                    color: hover.hovered ? Appearance.applyAlpha(StartMenuColors.text, 0.1) : "transparent"
                     MaterialSymbol {
                         x: 12
                         anchors.verticalCenter: parent.verticalCenter
                         visible: !!option.modelData.symbol
                         text: option.modelData.symbol || ""
-                        color: Appearance.colors.colOnSurface
+                        color: StartMenuColors.text
                     }
                     Rectangle {
                         visible: !!option.modelData.size
@@ -63,7 +62,7 @@ Item {
                         width: 22
                         height: 22
                         color: "transparent"
-                        border.color: Appearance.colors.colOnSurface
+                        border.color: StartMenuColors.text
                         Rectangle {
                             anchors {
                                 left: parent.left
@@ -73,7 +72,7 @@ Item {
                                                                        ? 12 : 22
                             height: option.modelData.size === "large" ? 22 : option.modelData.size === "small" ? 6 :
                                                                                                                  12
-                            color: Appearance.colors.colOnSurface
+                            color: StartMenuColors.text
                         }
                     }
                     Text {
@@ -82,7 +81,7 @@ Item {
                         text: option.modelData.label
                         font.family: Fonts.ui
                         font.pixelSize: 15
-                        color: Appearance.colors.colOnSurface
+                        color: StartMenuColors.text
                     }
                     MaterialSymbol {
                         anchors {
@@ -92,7 +91,7 @@ Item {
                         }
                         visible: !!option.modelData.checked
                         text: "check"
-                        color: Appearance.colors.colPrimary
+                        color: StartMenuColors.accent
                     }
                     HoverHandler {
                         id: hover

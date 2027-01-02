@@ -152,20 +152,25 @@ StyledFlickable {
             }
             SettingsRow {
                 Layout.fillWidth: true
-                title: qsTr("Tile colors")
+                title: qsTr("Acrylic appearance")
                 trailing: StyledButtonGroup {
-                    currentValue: root.prefs.themed
+                    horizontalPadding: Metrics.spacingM
+                    currentValue: root.prefs.appearance
                     model: [
                         {
-                            value: false,
-                            label: qsTr("Multicolor")
+                            value: "auto",
+                            label: qsTr("Automatic")
                         },
                         {
-                            value: true,
-                            label: qsTr("Clavis theme")
+                            value: "light",
+                            label: qsTr("Light")
+                        },
+                        {
+                            value: "dark",
+                            label: qsTr("Dark")
                         }
                     ]
-                    onValueSelected: value => UiPreferences.setStartOption("themed", value)
+                    onValueSelected: value => UiPreferences.setStartOption("appearance", value)
                 }
             }
         }

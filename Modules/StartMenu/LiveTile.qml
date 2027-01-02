@@ -26,7 +26,7 @@ Item {
         font.family: Fonts.ui
         font.pixelSize: Math.max(1, root.unit * 0.19)
         textFormat: Text.PlainText
-        color: "white"
+        color: StartMenuColors.text
         elide: Text.ElideRight
     }
 
@@ -80,12 +80,12 @@ Item {
                         width: month.cell
                         height: width
                         radius: width / 2
-                        color: value?.today === 1 ? "white" : "transparent"
+                        color: value?.today === 1 ? StartMenuColors.accent : "transparent"
                         Line {
                             anchors.centerIn: parent
                             font.pixelSize: Math.max(1, month.cell * 0.59)
                             text: day.value ? day.value.day : dateTile.headings[day.index]
-                            color: day.value?.today === 1 ? "#191919" : "white"
+                            color: day.value?.today === 1 ? StartMenuColors.tint : StartMenuColors.text
                             opacity: day.value?.today === -1 ? 0.4 : 1
                         }
                     }
@@ -107,7 +107,7 @@ Item {
                     anchors.horizontalCenter: parent.horizontalCenter
                     text: WeatherPlugin.currentIconName || "cloud"
                     iconSize: root.unit * 0.67
-                    color: "white"
+                    color: StartMenuColors.text
                 }
                 Line {
                     anchors.horizontalCenter: parent.horizontalCenter
@@ -164,11 +164,11 @@ Item {
                 visible: cover.status !== Image.Ready
                 anchors.centerIn: parent
                 iconSize: root.unit * 0.65
-                color: "white"
+                color: StartMenuColors.text
                 text: "music_note"
             }
             Rectangle {
-                visible: root.detailed
+                visible: root.detailed && cover.status === Image.Ready
                 anchors.fill: parent
                 gradient: Gradient {
                     GradientStop {
@@ -191,12 +191,14 @@ Item {
                 }
                 Line {
                     width: parent.width
+                    color: cover.status === Image.Ready ? "#ffffff" : StartMenuColors.text
                     text: root.player?.trackTitle || ""
                     font.pixelSize: Math.max(1, root.unit * 0.26)
                     font.bold: true
                 }
                 Line {
                     width: parent.width
+                    color: cover.status === Image.Ready ? "#ffffff" : StartMenuColors.text
                     text: root.player?.trackArtist || ""
                 }
             }

@@ -26,7 +26,7 @@ Singleton {
             expanded: data.expanded !== false,
             scale: limit(data.scale, 65, 135, 100),
             gap: limit(data.gap, 2, 14, 5),
-            themed: data.themed === true,
+            appearance: root.allowedValue(data.appearance, ["auto", "light", "dark"], "auto"),
             flip: data.flip !== false,
             speed: limit(data.speed, 50, 200, 100)
         };

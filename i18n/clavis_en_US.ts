@@ -558,27 +558,27 @@
 <context>
     <name>ApplicationList</name>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="33"/>
         <source>Hide application list</source>
         <translation>Hide application list</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="33"/>
         <source>Show application list</source>
         <translation>Show application list</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="74"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="75"/>
         <source>Search applications</source>
         <translation>Search applications</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="85"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="87"/>
         <source>Clear search</source>
         <translation>Clear search</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="127"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="129"/>
         <source>No matching applications</source>
         <translation>No matching applications</translation>
     </message>
@@ -11152,58 +11152,63 @@ Right click: Control Center</translation>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="155"/>
-        <source>Tile colors</source>
-        <translation>Tile colors</translation>
+        <source>Acrylic appearance</source>
+        <translation>Acrylic appearance</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="161"/>
-        <source>Multicolor</source>
-        <translation>Multicolor</translation>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="162"/>
+        <source>Automatic</source>
+        <translation>Automatic</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="165"/>
-        <source>Clavis theme</source>
-        <translation>Clavis theme</translation>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="166"/>
+        <source>Light</source>
+        <translation>Light</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="187"/>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="189"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="170"/>
+        <source>Dark</source>
+        <translation>Dark</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="192"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="194"/>
         <source>Flip tiles when launching apps</source>
         <translation>Flip tiles when launching apps</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="195"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="200"/>
         <source>Animation speed</source>
         <translation>Animation speed</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="226"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="231"/>
         <source>Restore initial layout</source>
         <translation>Restore initial layout</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="227"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="232"/>
         <source>Use up to six pinned Dock apps and the three live tiles.</source>
         <translation>Use up to six pinned Dock apps and the three live tiles.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="229"/>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="251"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="234"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="256"/>
         <source>Restore</source>
         <translation>Restore</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="239"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="244"/>
         <source>Restore initial layout?</source>
         <translation>Restore initial layout?</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="240"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="245"/>
         <source>This replaces all tile groups and positions. Your Dock stays unchanged.</source>
         <translation>This replaces all tile groups and positions. Your Dock stays unchanged.</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="247"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="252"/>
         <source>Cancel</source>
         <translation>Cancel</translation>
     </message>
@@ -11211,12 +11216,12 @@ Right click: Control Center</translation>
 <context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="84"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="74"/>
         <source>The media panel is unavailable while Keystone is disabled.</source>
         <translation>The media panel is unavailable while Keystone is disabled.</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="141"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="130"/>
         <source>Could not launch the application.</source>
         <translation>Could not launch the application.</translation>
     </message>
@@ -11494,79 +11499,79 @@ Right click: Control Center</translation>
 <context>
     <name>TileBoard</name>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="265"/>
         <source>Favorites</source>
         <translation>Favorites</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="265"/>
         <source>Live</source>
         <translation>Live</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="192"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="259"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="267"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="191"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="258"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
         <source>New group</source>
         <translation>New group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Small</source>
         <translation>Small</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Medium</source>
         <translation>Medium</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Wide</source>
         <translation>Wide</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Large</source>
         <translation>Large</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="165"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="164"/>
         <source>Live content</source>
         <translation>Live content</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="172"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="171"/>
         <source>Unpin</source>
         <translation>Unpin</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="179"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="178"/>
         <source>Rename group</source>
         <translation>Rename group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="185"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="184"/>
         <source>Remove empty group</source>
         <translation>Remove empty group</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="203"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="202"/>
         <source>Pin %1</source>
         <translation>Pin %1</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="270"/>
         <source>Weather</source>
         <translation>Weather</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="270"/>
         <source>Calendar</source>
         <translation>Calendar</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="270"/>
         <source>Now playing</source>
         <translation>Now playing</translation>
     </message>

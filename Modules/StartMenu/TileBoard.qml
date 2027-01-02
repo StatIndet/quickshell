@@ -7,9 +7,8 @@ import "../../Common/functions/StartMenuLayout.js" as Grid
 
 Flickable {
     id: board
-    required property var tileColor
     signal mediaUnavailable
-    signal launch(var app, Item source, color tint)
+    signal launch(var app, Item source)
     readonly property var groups: StartMenuLayoutService.groups
     // Reserve room for the full scale range on short displays. Scaling never
     // changes saved grid coordinates or clips the bottom row.
@@ -250,15 +249,15 @@ Flickable {
         y: board.preview?.y ?? 0
         width: board.preview?.tile ? Grid.columns(board.preview.tile) * board.step - board.gap : 4
         height: board.preview?.tile ? Grid.height(board.preview.tile) * board.step - board.gap : board.height
-        border.color: Appearance.colors.colPrimary
+        border.color: StartMenuColors.accent
         border.width: 3
-        color: Appearance.applyAlpha(Appearance.colors.colPrimaryContainer, 0.82)
+        color: StartMenuColors.popup
         Text {
             anchors.centerIn: parent
             visible: !!board.preview?.newId
             text: qsTr("New group")
             font.family: Fonts.ui
-            color: Appearance.colors.colOnPrimaryContainer
+            color: StartMenuColors.text
         }
     }
 
@@ -330,7 +329,7 @@ Flickable {
                     height: board.step * 2
                     color: "transparent"
                     radius: 4
-                    border.color: Appearance.colors.colOutlineVariant
+                    border.color: StartMenuColors.stroke
                 }
                 TextInput {
                     id: editor
@@ -340,7 +339,7 @@ Flickable {
                     verticalAlignment: TextInput.AlignVCenter
                     font.family: Fonts.ui
                     font.pixelSize: 22
-                    color: Appearance.colors.colOnSurface
+                    color: StartMenuColors.text
                     maximumLength: 60
                     clip: true
                     onEditingFinished: board.rename(group.modelData.id, text)
@@ -357,7 +356,7 @@ Flickable {
                     text: board.title(group.modelData)
                     font.family: Fonts.ui
                     font.pixelSize: 22
-                    color: Appearance.colors.colOnSurface
+                    color: StartMenuColors.text
                     elide: Text.ElideRight
                     DragSource {
                         board: group.boardItem
@@ -395,9 +394,9 @@ Flickable {
                         y: board.header + placement.y * board.step
                         width: Grid.columns(modelData) * board.step - board.gap
                         height: Grid.height(modelData) * board.step - board.gap
-                        color: board.tileColor(Grid.key(modelData))
-                        border.width: hover.hovered ? 3 : 0
-                        border.color: "#b0ffffff"
+                        color: hover.hovered ? StartMenuColors.hover : StartMenuColors.tile
+                        border.width: 1
+                        border.color: hover.hovered ? StartMenuColors.accent : StartMenuColors.stroke
                         scale: click.pressed ? 0.97 : 1
                         Accessible.role: Accessible.Button
                         Accessible.name: label
@@ -426,7 +425,7 @@ Flickable {
                                 margins: 9
                             }
                             visible: !live.item?.available && tile.modelData.size !== "small"
-                            color: "white"
+                            color: StartMenuColors.text
                             text: tile.label
                             elide: Text.ElideRight
                             font.family: Fonts.ui
@@ -445,7 +444,7 @@ Flickable {
                             onContext: pos => group.boardItem.context(pos, group.modelData, tile.modelData)
                             onActivate: {
                                 if (!tile.dynamicTile)
-                                    group.boardItem.launch(tile.entry, tile, tile.color);
+                                    group.boardItem.launch(tile.entry, tile);
                                 else if (tile.modelData.kind === "media" &&
                                          !PersonalizationConfig.keystoneEnabled)
                                     group.boardItem.mediaUnavailable();

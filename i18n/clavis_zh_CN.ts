@@ -558,27 +558,27 @@
 <context>
     <name>ApplicationList</name>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="33"/>
         <source>Hide application list</source>
         <translation>收起应用列表</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="32"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="33"/>
         <source>Show application list</source>
         <translation>展开应用列表</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="74"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="75"/>
         <source>Search applications</source>
         <translation>搜索应用</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="85"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="87"/>
         <source>Clear search</source>
         <translation>清空搜索</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/ApplicationList.qml" line="127"/>
+        <location filename="../Modules/StartMenu/ApplicationList.qml" line="129"/>
         <source>No matching applications</source>
         <translation>没有匹配的应用</translation>
     </message>
@@ -11145,58 +11145,63 @@ Right click: Control Center</source>
     </message>
     <message>
         <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="155"/>
-        <source>Tile colors</source>
-        <translation>磁贴配色</translation>
+        <source>Acrylic appearance</source>
+        <translation>亚克力外观</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="161"/>
-        <source>Multicolor</source>
-        <translation>经典多彩</translation>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="162"/>
+        <source>Automatic</source>
+        <translation>自动</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="165"/>
-        <source>Clavis theme</source>
-        <translation>跟随 Clavis 主题</translation>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="166"/>
+        <source>Light</source>
+        <translation>浅色</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="187"/>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="189"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="170"/>
+        <source>Dark</source>
+        <translation>深色</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="192"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="194"/>
         <source>Flip tiles when launching apps</source>
         <translation>启动应用时翻转磁贴</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="195"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="200"/>
         <source>Animation speed</source>
         <translation>动画速度</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="226"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="231"/>
         <source>Restore initial layout</source>
         <translation>恢复初始布局</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="227"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="232"/>
         <source>Use up to six pinned Dock apps and the three live tiles.</source>
         <translation>使用程序坞中最多六个固定应用和三个动态磁贴。</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="229"/>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="251"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="234"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="256"/>
         <source>Restore</source>
         <translation>恢复</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="239"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="244"/>
         <source>Restore initial layout?</source>
         <translation>恢复初始布局？</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="240"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="245"/>
         <source>This replaces all tile groups and positions. Your Dock stays unchanged.</source>
         <translation>将替换所有磁贴分组和位置，程序坞保持不变。</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="247"/>
+        <location filename="../Modules/ControlCenter/StartMenuPage.qml" line="252"/>
         <source>Cancel</source>
         <translation>取消</translation>
     </message>
@@ -11204,12 +11209,12 @@ Right click: Control Center</source>
 <context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="84"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="74"/>
         <source>The media panel is unavailable while Keystone is disabled.</source>
         <translation>灵动岛已停用，无法打开媒体面板。</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="141"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="130"/>
         <source>Could not launch the application.</source>
         <translation>无法启动应用。</translation>
     </message>
@@ -11485,79 +11490,79 @@ Right click: Control Center</source>
 <context>
     <name>TileBoard</name>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="265"/>
         <source>Favorites</source>
         <translation>常用</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="265"/>
         <source>Live</source>
         <translation>动态</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="192"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="259"/>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="267"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="191"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="258"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="266"/>
         <source>New group</source>
         <translation>新建分组</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Small</source>
         <translation>小</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Medium</source>
         <translation>中</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Wide</source>
         <translation>宽</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="147"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="146"/>
         <source>Large</source>
         <translation>大</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="165"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="164"/>
         <source>Live content</source>
         <translation>动态内容</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="172"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="171"/>
         <source>Unpin</source>
         <translation>取消固定</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="179"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="178"/>
         <source>Rename group</source>
         <translation>重命名分组</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="185"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="184"/>
         <source>Remove empty group</source>
         <translation>删除空组</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="203"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="202"/>
         <source>Pin %1</source>
         <translation>固定%1</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="270"/>
         <source>Weather</source>
         <translation>天气</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="270"/>
         <source>Calendar</source>
         <translation>日历</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/TileBoard.qml" line="271"/>
+        <location filename="../Modules/StartMenu/TileBoard.qml" line="270"/>
         <source>Now playing</source>
         <translation>正在播放</translation>
     </message>
