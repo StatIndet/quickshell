@@ -6,15 +6,12 @@ QtObject {
     readonly property string mode: UiPreferences.startMenu.appearance
     readonly property bool dark: mode === "auto" ? UiPreferences.darkMode : mode === "dark"
 
-    // A neutral tint lets the compositor supply the blurred backdrop. Increase
-    // coverage when blur is off so windows underneath cannot obscure labels.
-    readonly property real coverage: BlurService.enabled ? 0.68 + 0.14
-                                                           * PersonalizationConfig.shellBackgroundOpacity :
-                                                           0.96
     readonly property color tint: dark ? "#202020" : "#e8e8e8"
-    readonly property color tile: dark ? "#18ffffff" : "#a6ffffff"
-    readonly property color hover: dark ? "#26ffffff" : "#d9ffffff"
-    readonly property color popup: dark ? "#f92c2c2c" : "#f9fafafa"
+    readonly property color background: BlurService.backgroundColor(tint)
+    // Keep the tile contrast in each mode while fading the material with the shell.
+    readonly property color tile: Qt.rgba(1, 1, 1, background.a * (dark ? 0.094 : 0.65))
+    readonly property color hover: Qt.rgba(1, 1, 1, background.a * (dark ? 0.15 : 0.85))
+    readonly property color popup: BlurService.backgroundColor(dark ? "#2c2c2c" : "#fafafa")
     readonly property color stroke: dark ? "#1cffffff" : "#14000000"
     readonly property color text: dark ? "#fafafa" : "#191919"
     readonly property color muted: dark ? "#dedede" : "#393939"

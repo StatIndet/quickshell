@@ -26,13 +26,8 @@ PanelWindow {
     Rectangle {
         id: backdrop
         anchors.fill: parent
-        color: Appearance.applyAlpha(StartMenuColors.tint, StartMenuColors.coverage * transition.opacity)
-        Image {
-            anchors.fill: parent
-            source: Qt.resolvedUrl("../../assets/images/acrylic-grain.png")
-            fillMode: Image.Tile
-            opacity: 0.032 * transition.opacity
-        }
+        color: Appearance.applyAlpha(StartMenuColors.background, StartMenuColors.background.a
+                                     * transition.opacity)
         focus: true
         Keys.onEscapePressed: {
             if (contextMenu.visible)

@@ -55,7 +55,7 @@ Item {
         x: root.origin.x * (1 - t)
         y: root.origin.y * (1 - t)
         scale: 1 + 0.08 * Math.sin(t * Math.PI)
-        color: Appearance.applyAlpha(StartMenuColors.tint, 0.96)
+        color: StartMenuColors.background
         transform: Rotation {
             origin.x: face.width / 2
             origin.y: face.height / 2
