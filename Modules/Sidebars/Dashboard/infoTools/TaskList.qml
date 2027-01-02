@@ -47,7 +47,7 @@ Item {
                 anchors.right: parent.right
                 anchors.bottom: parent.bottom
                 implicitHeight: taskColumn.implicitHeight
-                color: BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainer)
+                color: BlurService.solidBackgroundColor(Appearance.m3colors.m3surfaceContainer)
                 radius: Appearance.rounding.small
 
                 ColumnLayout {

@@ -72,8 +72,7 @@ Singleton {
     function options(feature) {
         if (feature === "effects")
             return {
-                enabled: PersonalizationConfig.shellBlurEnabled,
-                xray: PersonalizationConfig.shellBlurXray
+                manageBlur: true
             };
         if (feature === "cursor")
             return {

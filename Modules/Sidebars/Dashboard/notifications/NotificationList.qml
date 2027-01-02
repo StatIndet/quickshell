@@ -9,7 +9,7 @@ Rectangle {
     id: root
 
     radius: Appearance.rounding.normal
-    color: BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainerLow)
+    color: BlurService.solidBackgroundColor(Appearance.m3colors.m3surfaceContainerLow)
     clip: true
 
     NotificationListView {

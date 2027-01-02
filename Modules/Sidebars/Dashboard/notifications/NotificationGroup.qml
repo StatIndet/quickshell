@@ -122,8 +122,8 @@ MouseArea {
         anchors.left: parent.left
         anchors.leftMargin: root.xOffset
         width: parent.width
-        color: root.popup ? Appearance.colors.colBackgroundSurfaceContainer :
-                            BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainer)
+        color: root.popup ? Appearance.colors.colBackgroundSurfaceContainer : BlurService.solidBackgroundColor(
+                                Appearance.m3colors.m3surfaceContainer)
         radius: Appearance.rounding.normal
         clip: true
         implicitHeight: root.expanded ? row.implicitHeight + root.padding * 2 : Math.min(80,

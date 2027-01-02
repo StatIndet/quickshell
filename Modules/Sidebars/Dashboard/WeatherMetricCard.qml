@@ -13,7 +13,7 @@ Rectangle {
     property color accent: Appearance.colors.colSecondary
 
     radius: 24
-    color: BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainerLow)
+    color: BlurService.solidBackgroundColor(Appearance.m3colors.m3surfaceContainerLow)
 
     RowLayout {
         anchors.fill: parent

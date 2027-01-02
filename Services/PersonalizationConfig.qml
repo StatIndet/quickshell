@@ -781,8 +781,7 @@ Singleton {
     readonly property string numericFontFamily: Fonts.configuredNumeric || Fonts.defaultNumeric
     readonly property string expressiveFontFamily: Fonts.configuredExpressive || Fonts.bundledFamilyName
     property real shellBackgroundOpacity: 1
-    property bool shellBlurEnabled: false
-    property bool shellBlurXray: true
+    property var componentOpacities: ({})
     property bool keepSidebarsLoaded: true
     property string dashboardSidebarSide: "left"
     readonly property var hotCornerIds: ["top-left", "top-right", "bottom-left", "bottom-right"]
@@ -1443,12 +1442,17 @@ Singleton {
         setValue("shellBackgroundOpacity", normalizedBoundedReal(value, 1, 0, 1));
     }
 
-    function setShellBlurEnabled(value) {
-        setValue("shellBlurEnabled", !!value);
+    function backgroundOpacity(component) {
+        return componentOpacities[component] ?? shellBackgroundOpacity;
     }
 
-    function setShellBlurXray(value) {
-        setValue("shellBlurXray", !!value);
+    function setComponentOpacity(component, value) {
+        const overrides = Object.assign({}, componentOpacities);
+        if (value === null)
+            delete overrides[component];
+        else
+            overrides[component] = normalizedBoundedReal(value, shellBackgroundOpacity, 0, 1);
+        setValue("componentOpacities", overrides);
     }
 
     function setDashboardSidebarSide(value) {
@@ -1718,8 +1722,7 @@ Singleton {
             },
             "effects": {
                 "shellBackgroundOpacity": root.shellBackgroundOpacity,
-                "shellBlurEnabled": root.shellBlurEnabled,
-                "shellBlurXray": root.shellBlurXray
+                "componentOpacities": root.componentOpacities
             },
             "keystone": {
                 "enabled": root.keystoneEnabled,
@@ -1853,9 +1856,13 @@ Singleton {
         root.iconTheme = theme.iconTheme || "";
         Fonts.setConfiguredFamilies(fonts.ui, fonts.mono, fonts.numeric, fonts.expressive);
         root.shellBackgroundOpacity = normalizedBoundedReal(effects.shellBackgroundOpacity, 1, 0, 1);
-        root.shellBlurEnabled = typeof effects.shellBlurEnabled === "boolean" ? effects.shellBlurEnabled :
-                                                                                false;
-        root.shellBlurXray = typeof effects.shellBlurXray === "boolean" ? effects.shellBlurXray : true;
+        const overrides = {};
+        for (const key of ["dock", "keystone", "startMenu", "spotlight"]) {
+            const value = effects.componentOpacities?.[key];
+            if (typeof value === "number" && value >= 0 && value <= 1)
+                overrides[key] = value;
+        }
+        root.componentOpacities = overrides;
         root.lyricsOptions = media.lyrics && typeof media.lyrics === "object" ? root.cloneMap(media.lyrics) :
                                                                                 {};
         root.keystoneMediaProgressStyle = normalizedOption(root.keystoneMediaProgressOptions,
@@ -1944,8 +1951,7 @@ Singleton {
         if (!effects || typeof effects !== "object" || Array.isArray(effects))
             return true;
 
-        return effects.shellBackgroundOpacity === undefined || effects.shellBlurEnabled === undefined
-                || effects.shellBlurXray === undefined;
+        return effects.shellBackgroundOpacity === undefined || effects.componentOpacities === undefined;
     }
 
     function needsThemeMigration(parsed) {

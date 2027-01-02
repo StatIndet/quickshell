@@ -590,10 +590,10 @@ Variants {
                 property int notifH: 20 + NotificationManager.popupList.reduce((height, notif) => {
                     return height + (NotificationManager.normalActions(notif).length > 0 ? 104 : 64);
                 }, 0) + Math.max(0, NotificationManager.popupList.length - 1) * 10
-                property color color: BlurService.backgroundColor(mediaWidget.visible
-                                                                  && mediaWidget.coverColors
-                                                                  ? mediaWidget.surfaceColor :
-                                                                    Appearance.colors.colLayer0)
+                property color color: BlurService.componentColor("keystone", mediaWidget.visible
+                                                                 && mediaWidget.coverColors
+                                                                 ? mediaWidget.surfaceColor :
+                                                                   Appearance.colors.colLayer0)
                 readonly property real recordingVisualWidth: styleSurface.splitRecording
                                                              && pillRecordingPresenter.item
                                                              ? pillRecordingPresenter.item.implicitWidth :

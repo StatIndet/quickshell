@@ -11,7 +11,6 @@ Item {
     property var panelScreen: null
     readonly property bool onLeft: PersonalizationConfig.dashboardSidebarSide === "left"
     property real sidebarWidth: Math.min(Metrics.sidebarWidthComfortable, Math.max(0, width))
-    readonly property alias blurBackgroundItem: revealSurface.blurBackgroundItem
     readonly property bool requestedOpen: WidgetState.dashboardSidebarOpen
     property bool panelPresented: false
     property bool contentRetained: false
@@ -102,7 +101,7 @@ Item {
         height: root.height
         open: root.presentationOpen
         onLeft: root.onLeft
-        backgroundColor: BlurService.backgroundColor(Appearance.colors.colLayer0)
+        backgroundColor: BlurService.solidBackgroundColor(Appearance.colors.colLayer0)
         onClosed: root.finishClosing()
 
         Loader {

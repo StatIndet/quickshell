@@ -15,6 +15,7 @@ from pathlib import Path
 
 import hypr_bindings as binds
 import hypr_outputs as outputs
+import hypr_blur as blur
 
 FRAGMENTS = ("effects", "cursor", "binds", "outputs")
 HEADER = "-- Clavis v1 "
@@ -151,6 +152,15 @@ def render(feature, data):
             + "}})",
             'hl.on("hyprland.start", function() hl.exec_cmd(' + command + ") end)",
         ]
+    elif feature == "effects" and "native" in data:
+        # Keep eligible surfaces registered even while global blur is off.
+        lines = [
+            blur.config(data["native"]),
+            'hl.layer_rule({name="clavis-shell-blur",match={namespace="^clavis-shell-.*$"},blur=true,xray='
+            + json.dumps(data["native"]["xray"]) + "})",
+            'hl.layer_rule({name="clavis-sidebar-solid",match={namespace="^clavis-sidebars$"},blur=false})',
+            'hl.window_rule({name="clavis-settings",match={title="^(clavis-control-center(-[a-z-]+)?|clavis-file-picker)$"},no_blur=false})',
+        ]
     elif feature == "effects":
         flag = json.dumps(bool(data["enabled"]))
         xray = json.dumps(bool(data["xray"]))
@@ -263,6 +273,7 @@ def status(request):
     fragments["effects"]["barBlur"] = fragments["effects"]["state"] == "ready" and bool(
         data["effects"].get("barBlur")
     )
+    fragments["effects"]["native"] = data.get("effects", {}).get("native")
     rows = binds.describe(data.get("binds", []), snap.paths["binds"])
     return dict(
         schemaVersion=1,
@@ -326,7 +337,26 @@ def mutate(request):
             raise ValueError("Connect the fragment first")
         old = snap.files[path]
         current = snap.data(feature)
-        if setup and old is not None:
+        native = feature == "effects" and request.get("manageBlur")
+        if native:
+            options = blur.describe()
+            if set(current.get("native", {})) - options.keys():
+                raise ValueError("Incomplete blur descriptions")
+            if setup:
+                values = {key: spec["current"] for key, spec in options.items()}
+                if "values" in request and request["values"].keys() != options.keys():
+                    raise ValueError("Blur options changed during setup")
+            else:
+                if "native" not in current:
+                    raise ValueError("Set up global blur first")
+                if request.get("base", current["native"]) != current["native"]:
+                    raise ValueError("Blur configuration changed externally")
+                values = request["values"]
+            blur.check(options, values)
+            candidate = render(feature, {"native": values})
+        elif feature == "effects" and "native" in current:
+            raise ValueError("Global blur is already managed")
+        elif setup and old is not None:
             candidate = old
         elif feature == "outputs":
             candidate = (
@@ -378,6 +408,8 @@ def mutate(request):
                     raise ValueError("Main configuration changed during setup")
                 replace_file(main, published)
             reload_config()
+            if native:
+                blur.verify(values)
             if (
                 feature == "cursor"
                 and candidate
@@ -404,6 +436,8 @@ def mutate(request):
 
 def run(request):
     operation = request["operation"]
+    if operation == "blur-options":
+        return dict(schemaVersion=1, options=blur.describe())
     if operation == "status":
         return status(request)
     if operation == "catalog":

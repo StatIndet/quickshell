@@ -845,7 +845,7 @@ PanelWindow {
                 width: root.horizontal ? parent.width + root.startSpan : root.restingThickness
                 height: root.horizontal ? root.restingThickness : parent.height + root.startSpan
                 radius: 20
-                color: BlurService.backgroundColor(Appearance.colors.colSurfaceContainer)
+                color: BlurService.componentColor("dock", Appearance.colors.colSurfaceContainer)
                 border.color: Appearance.applyAlpha(Appearance.colors.colOutlineVariant, 0.65)
                 border.width: 1
                 MouseArea {

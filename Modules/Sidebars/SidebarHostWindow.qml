@@ -69,7 +69,7 @@ PanelWindow {
     }
 
     WlrLayershell.layer: WlrLayer.Overlay
-    WlrLayershell.namespace: "clavis-shell-sidebars"
+    WlrLayershell.namespace: "clavis-sidebars"
     // Reveal from physical screen edges, including the bar/dock reserved area.
     WlrLayershell.exclusionMode: ExclusionMode.Ignore
     WlrLayershell.keyboardFocus: root.anySidebarOpen ? WlrKeyboardFocus.Exclusive : WlrKeyboardFocus.None
@@ -152,11 +152,6 @@ PanelWindow {
 
         anchors.fill: parent
         panelScreen: root.screen
-    }
-
-    CompositorBlurRegion {
-        targetWindow: root
-        backgroundItem: dashboardSidebar.blurBackgroundItem
     }
 
     Shortcut {

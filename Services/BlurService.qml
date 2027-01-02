@@ -10,16 +10,12 @@ Singleton {
 
     readonly property bool runningOnHyprland: ThemeService.isHyprlandSession
     readonly property bool available: root.runningOnHyprland
-    readonly property bool enabled: root.available && PersonalizationConfig.shellBlurEnabled
-    readonly property bool xray: PersonalizationConfig.shellBlurXray
-    readonly property bool integrationBusy: HyprlandConfigService.busy && HyprlandConfigService.activeFeature
-                                            === "effects"
-
+    readonly property bool enabled: available && NativeBlur.enabled
     readonly property bool hyprlandIntegrationReady: HyprlandConfigService.ready("effects")
-    readonly property string lastError: HyprlandConfigService.error
 
-    signal integrationConfigured
-    signal integrationFailed(string message)
+    function componentColor(component, baseColor) {
+        return Appearance.applyAlpha(baseColor, PersonalizationConfig.backgroundOpacity(component));
+    }
 
     function backgroundColor(baseColor) {
         return Appearance.applyAlpha(baseColor, PersonalizationConfig.shellBackgroundOpacity);
@@ -35,28 +31,5 @@ Singleton {
     // shell's configurable glass opacity.
     function solidBackgroundColor(baseColor) {
         return Appearance.applyAlpha(baseColor, 1);
-    }
-
-    function refreshIntegrationState() {
-        HyprlandConfigService.refresh();
-    }
-    function writeEffectsConfig() {
-        if (root.available)
-            HyprlandConfigService.update("effects");
-    }
-    function configureHyprlandIntegration() {
-        HyprlandConfigService.setup("effects");
-    }
-
-    Connections {
-        target: PersonalizationConfig
-
-        function onShellBlurXrayChanged() {
-            root.writeEffectsConfig();
-        }
-
-        function onShellBlurEnabledChanged() {
-            root.writeEffectsConfig();
-        }
     }
 }

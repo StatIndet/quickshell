@@ -114,7 +114,7 @@ Item {
                 width: ListView.view.width
                 implicitHeight: lapRow.implicitHeight + verticalPadding * 2
                 radius: Appearance.rounding.small
-                color: BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainer)
+                color: BlurService.solidBackgroundColor(Appearance.m3colors.m3surfaceContainer)
 
                 RowLayout {
                     id: lapRow

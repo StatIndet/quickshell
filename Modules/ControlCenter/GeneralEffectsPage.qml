@@ -11,7 +11,11 @@ StyledFlickable {
     contentWidth: width
     contentHeight: contentColumn.implicitHeight + Metrics.pageMargin * 2
 
-    Component.onCompleted: HyprlandConfigService.refresh()
+    Component.onCompleted: {
+        HyprlandConfigService.refresh();
+        NativeBlur.read();
+    }
+    Component.onDestruction: NativeBlur.commit()
 
     ColumnLayout {
         id: contentColumn
@@ -19,17 +23,6 @@ StyledFlickable {
         width: Math.min(640, Math.max(0, root.width - Metrics.pageMargin * 2))
         x: Math.max(Metrics.pageMargin, (root.width - width) / 2)
         y: Metrics.pageMargin
-
-        HyprlandSetupPrompt {
-            Layout.fillWidth: true
-            title: qsTr("Background effects")
-            description: qsTr("Create or connect the Clavis X-Ray rules.")
-            integrationState: HyprlandConfigService.state("effects")
-            busy: HyprlandConfigService.busy && HyprlandConfigService.activeFeature === "effects"
-            blocked: HyprlandConfigService.busy
-            error: HyprlandConfigService.error
-            onSetupRequested: HyprlandConfigService.setup("effects")
-        }
 
         SettingsSection {
             id: searchSection0
@@ -54,35 +47,53 @@ StyledFlickable {
                 onMoved: value => PersonalizationConfig.setShellBackgroundOpacity(value / 100)
             }
 
-            SettingsRow {
-                Layout.fillWidth: true
-                title: qsTr("Background blur")
-
-                trailing: StyledSwitch {
-                    enabled: BlurService.available
-                    checked: PersonalizationConfig.shellBlurEnabled
-                    Accessible.name: qsTr("Background blur")
-                    onToggled: PersonalizationConfig.setShellBlurEnabled(checked)
+            Repeater {
+                model: ["keystone", "dock", "startMenu", "spotlight"]
+                delegate: ColumnLayout {
+                    id: componentRow
+                    required property string modelData
+                    required property int index
+                    readonly property bool inheritGlobal: PersonalizationConfig.componentOpacities[modelData]
+                                                          === undefined
+                    readonly property string label: [qsTr("Dynamic Island"), qsTr("Dock"), qsTr("Start menu"),
+                        qsTr("Spotlight")][index]
+                    Layout.fillWidth: true
+                    SettingsRow {
+                        Layout.fillWidth: true
+                        title: componentRow.label
+                        trailing: RowLayout {
+                            Text {
+                                text: qsTr("Follow global")
+                                color: Appearance.colors.colOnSurfaceVariant
+                                font.family: Fonts.ui
+                                font.pixelSize: Typography.bodyMedium.pixelSize
+                            }
+                            StyledSwitch {
+                                checked: componentRow.inheritGlobal
+                                Accessible.name: qsTr("%1 · Follow global").arg(componentRow.label)
+                                onToggled: PersonalizationConfig.setComponentOpacity(componentRow.modelData,
+                                                                                     checked ? null :
+                                                                                               PersonalizationConfig.shellBackgroundOpacity)
+                            }
+                        }
+                    }
+                    GeneralSliderSetting {
+                        visible: !componentRow.inheritGlobal
+                        title: qsTr("%1 opacity").arg(componentRow.label)
+                        from: 0
+                        to: 100
+                        stepSize: 1
+                        suffix: "%"
+                        value: PersonalizationConfig.backgroundOpacity(componentRow.modelData) * 100
+                        onMoved: value => PersonalizationConfig.setComponentOpacity(componentRow.modelData,
+                                                                                    value / 100)
+                    }
                 }
             }
 
             SettingsRow {
                 Layout.fillWidth: true
-                title: qsTr("Blur wallpaper only")
-                supportingText: BlurService.hyprlandIntegrationReady ? qsTr(
-                                                                           "Turning this off also blurs windows and uses more resources") :
-                                                                       qsTr("Configure Hyprland blur integration first")
-
-                trailing: StyledSwitch {
-                    enabled: BlurService.available && BlurService.hyprlandIntegrationReady
-                    checked: PersonalizationConfig.shellBlurXray
-                    Accessible.name: qsTr("Blur wallpaper only")
-                    onToggled: PersonalizationConfig.setShellBlurXray(checked)
-                }
-            }
-
-            SettingsRow {
-                Layout.fillWidth: true
+                visible: !NativeBlur.managed
                 title: qsTr("Gradient bar blur")
                 supportingText: qsTr(
                                     "Blurs windows behind the bar. Blur strength follows opacity across the desktop.")
@@ -97,13 +108,10 @@ StyledFlickable {
                     }
                 }
             }
+        }
 
-            InlineStatusBanner {
-                Layout.fillWidth: true
-                visible: BlurService.lastError !== ""
-                tone: "error"
-                message: BlurService.lastError
-            }
+        NativeBlurSection {
+            Layout.fillWidth: true
         }
     }
 }

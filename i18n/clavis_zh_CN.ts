@@ -3981,42 +3981,42 @@ Scroll to adjust</source>
 <context>
     <name>DockPreviewPopup</name>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="403"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="404"/>
         <source>Unable to force quit this application.</source>
         <translation>无法强制退出此应用。</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="390"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="391"/>
         <source>Force quit</source>
         <translation>强制退出</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="375"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="376"/>
         <source>Close all windows</source>
         <translation>关闭所有窗口</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="346"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="347"/>
         <source>Application is unavailable</source>
         <translation>应用不可用</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="361"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="362"/>
         <source>Open application</source>
         <translation>打开应用</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="424"/>
         <source>Remove from Dock</source>
         <translation>从程序坞移除</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="424"/>
         <source>Pin to Dock</source>
         <translation>固定到程序坞</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="440"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="441"/>
         <source>Dock settings</source>
         <translation>程序坞设置</translation>
     </message>
@@ -4717,55 +4717,58 @@ Scroll to adjust</source>
 <context>
     <name>GeneralEffectsPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="25"/>
-        <source>Background effects</source>
-        <translation>背景效果</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="26"/>
-        <source>Create or connect the Clavis X-Ray rules.</source>
-        <translation>创建或接入 Clavis X-Ray 规则。</translation>
-    </message>
-    <message>
         <location filename="../Common/generated/SearchCatalog.js" line="2033"/>
         <source>Background</source>
         <translation>背景</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="48"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="41"/>
         <source>Background opacity</source>
         <translation>背景不透明度</translation>
     </message>
     <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="58"/>
+        <source>Dynamic Island</source>
+        <translation>灵动岛</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="58"/>
+        <source>Dock</source>
+        <translation>程序坞</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="58"/>
+        <source>Start menu</source>
+        <translation>开始菜单</translation>
+    </message>
+    <message>
         <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="59"/>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="64"/>
-        <source>Background blur</source>
-        <translation>背景模糊</translation>
+        <source>Spotlight</source>
+        <translation>Spotlight</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="71"/>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="79"/>
-        <source>Blur wallpaper only</source>
-        <translation>仅模糊壁纸</translation>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="66"/>
+        <source>Follow global</source>
+        <translation>跟随全局</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="72"/>
-        <source>Turning this off also blurs windows and uses more resources</source>
-        <translation>关闭后会模糊窗口，开销更高</translation>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="73"/>
+        <source>%1 · Follow global</source>
+        <translation>%1 · 跟随全局</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="74"/>
-        <source>Configure Hyprland blur integration first</source>
-        <translation>需要先配置 Hyprland 模糊集成</translation>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="82"/>
+        <source>%1 opacity</source>
+        <translation>%1 不透明度</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="86"/>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="93"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="97"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="104"/>
         <source>Gradient bar blur</source>
         <translation>条栏渐隐模糊</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="87"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="98"/>
         <source>Blurs windows behind the bar. Blur strength follows opacity across the desktop.</source>
         <translation>模糊条栏后方的窗口。整个桌面的模糊强度也会随不透明度变化。</translation>
     </message>
@@ -6366,7 +6369,7 @@ Scroll to adjust</source>
     </message>
     <message>
         <location filename="../Services/HyprlandConfigService.qml" line="25"/>
-        <location filename="../Services/HyprlandConfigService.qml" line="156"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="155"/>
         <source>Unable to save changes</source>
         <translation>无法保存修改</translation>
     </message>
@@ -7588,6 +7591,323 @@ Scroll to adjust; click to open microphone controls</source>
 we’ll be right back.</source>
         <translation>休息一下，
 马上回来。</translation>
+    </message>
+</context>
+<context>
+    <name>NativeBlur</name>
+    <message>
+        <location filename="../Services/NativeBlur.qml" line="59"/>
+        <location filename="../Services/NativeBlur.qml" line="190"/>
+        <source>Unable to apply blur settings</source>
+        <translation>无法应用模糊设置</translation>
+    </message>
+    <message>
+        <location filename="../Services/NativeBlur.qml" line="167"/>
+        <source>Cannot read blur settings</source>
+        <translation>无法读取模糊设置</translation>
+    </message>
+</context>
+<context>
+    <name>NativeBlurSection</name>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="12"/>
+        <source>Hyprland blur</source>
+        <translation>Hyprland 模糊</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="13"/>
+        <source>Changes affect the entire desktop, including other apps.</source>
+        <translation>更改会影响整个桌面，包括其他应用。</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="17"/>
+        <source>Background blur</source>
+        <translation>背景模糊</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="18"/>
+        <source>Material</source>
+        <translation>材质</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="19"/>
+        <source>Blur radius</source>
+        <translation>模糊半径</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="20"/>
+        <source>Passes</source>
+        <translation>迭代次数</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="21"/>
+        <source>Ignore window opacity</source>
+        <translation>忽略窗口不透明度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="22"/>
+        <source>Blur optimizations</source>
+        <translation>模糊优化</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="23"/>
+        <source>X-ray</source>
+        <translation>透视模糊</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="24"/>
+        <source>Scale blur with opacity</source>
+        <translation>模糊强度跟随不透明度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="25"/>
+        <source>Noise</source>
+        <translation>噪点</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="26"/>
+        <source>Contrast</source>
+        <translation>对比度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="27"/>
+        <source>Brightness</source>
+        <translation>亮度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="28"/>
+        <source>Vibrancy</source>
+        <translation>鲜艳度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="29"/>
+        <source>Vibrancy in shadows</source>
+        <translation>暗部鲜艳度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="30"/>
+        <source>Special workspace</source>
+        <translation>特殊工作区</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="31"/>
+        <source>Pop-ups</source>
+        <translation>弹出窗口</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="32"/>
+        <source>Pop-up opacity threshold</source>
+        <translation>弹窗不透明度阈值</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="33"/>
+        <source>Input methods</source>
+        <translation>输入法</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="34"/>
+        <source>Input method opacity threshold</source>
+        <translation>输入法不透明度阈值</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="35"/>
+        <source>Glass pattern size</source>
+        <translation>玻璃纹理尺寸</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="36"/>
+        <source>Glass refraction</source>
+        <translation>玻璃折射</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="37"/>
+        <source>Glass roughness</source>
+        <translation>玻璃粗糙度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="38"/>
+        <source>Refraction</source>
+        <translation>折射</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="39"/>
+        <source>Edge width</source>
+        <translation>边缘宽度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="40"/>
+        <source>Clarity</source>
+        <translation>清晰度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="41"/>
+        <source>Chromatic aberration</source>
+        <translation>色差</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="42"/>
+        <source>Tint</source>
+        <translation>染色</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="43"/>
+        <source>Speed</source>
+        <translation>速度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="44"/>
+        <source>Intensity</source>
+        <translation>强度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="45"/>
+        <source>First color</source>
+        <translation>第一种颜色</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="46"/>
+        <source>Second color</source>
+        <translation>第二种颜色</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="47"/>
+        <source>Iridescence</source>
+        <translation>虹彩</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="48"/>
+        <source>Strength</source>
+        <translation>强度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="49"/>
+        <source>Radius</source>
+        <translation>半径</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="50"/>
+        <source>Width</source>
+        <translation>宽度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="51"/>
+        <source>Duration (s)</source>
+        <translation>持续时间（秒）</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="52"/>
+        <source>Color</source>
+        <translation>颜色</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="53"/>
+        <source>Damping</source>
+        <translation>阻尼</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="54"/>
+        <source>Fill level</source>
+        <translation>填充量</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="55"/>
+        <source>Mass</source>
+        <translation>质量</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="56"/>
+        <source>Precision</source>
+        <translation>精度</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="57"/>
+        <source>Turbulence</source>
+        <translation>湍流</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="58"/>
+        <source>Distortion</source>
+        <translation>扭曲</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="62"/>
+        <source>Acrylic</source>
+        <translation>亚克力</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="63"/>
+        <source>Frost</source>
+        <translation>磨砂</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="64"/>
+        <source>Drops</source>
+        <translation>水滴</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="65"/>
+        <source>Ripple</source>
+        <translation>涟漪</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="66"/>
+        <source>Water</source>
+        <translation>水面</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="67"/>
+        <source>Prism</source>
+        <translation>棱镜</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="68"/>
+        <source>Haze</source>
+        <translation>薄雾</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="69"/>
+        <source>Heat shimmer</source>
+        <translation>热浪</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="70"/>
+        <source>Aurora</source>
+        <translation>极光</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="71"/>
+        <source>Fluid jar</source>
+        <translation>流体罐</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="87"/>
+        <source>Manage all desktop blur settings with Clavis, keeping the current values.</source>
+        <translation>由 Clavis 管理整个桌面的模糊设置，保留当前参数。</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="105"/>
+        <source>Reload</source>
+        <translation>重新加载</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="177"/>
+        <source>%1 · AARRGGBB</source>
+        <translation>%1 · AARRGGBB</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="230"/>
+        <source>Advanced</source>
+        <translation>高级设置</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="237"/>
+        <source>Undo</source>
+        <translation>撤销</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="242"/>
+        <source>Restore defaults</source>
+        <translation>恢复默认值</translation>
     </message>
 </context>
 <context>
@@ -11209,12 +11529,12 @@ Right click: Control Center</source>
 <context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="74"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="69"/>
         <source>The media panel is unavailable while Keystone is disabled.</source>
         <translation>灵动岛已停用，无法打开媒体面板。</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="130"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="125"/>
         <source>Could not launch the application.</source>
         <translation>无法启动应用。</translation>
     </message>

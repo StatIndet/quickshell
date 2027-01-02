@@ -36,7 +36,7 @@ Rectangle {
 
     implicitHeight: collapsed ? collapsedRow.implicitHeight : 350
     radius: Appearance.rounding.normal
-    color: BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainerLow)
+    color: BlurService.solidBackgroundColor(Appearance.m3colors.m3surfaceContainerLow)
     clip: true
     focus: active
 

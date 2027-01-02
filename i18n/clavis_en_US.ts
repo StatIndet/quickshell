@@ -3982,42 +3982,42 @@ Scroll to adjust</translation>
 <context>
     <name>DockPreviewPopup</name>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="403"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="404"/>
         <source>Unable to force quit this application.</source>
         <translation>Unable to force quit this application.</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="390"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="391"/>
         <source>Force quit</source>
         <translation>Force quit</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="375"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="376"/>
         <source>Close all windows</source>
         <translation>Close all windows</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="346"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="347"/>
         <source>Application is unavailable</source>
         <translation>Application is unavailable</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="361"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="362"/>
         <source>Open application</source>
         <translation>Open application</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="424"/>
         <source>Remove from Dock</source>
         <translation>Remove from Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="423"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="424"/>
         <source>Pin to Dock</source>
         <translation>Pin to Dock</translation>
     </message>
     <message>
-        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="440"/>
+        <location filename="../Modules/Dock/DockPreviewPopup.qml" line="441"/>
         <source>Dock settings</source>
         <translation>Dock settings</translation>
     </message>
@@ -4719,55 +4719,58 @@ Scroll to adjust</translation>
 <context>
     <name>GeneralEffectsPage</name>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="25"/>
-        <source>Background effects</source>
-        <translation>Background effects</translation>
-    </message>
-    <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="26"/>
-        <source>Create or connect the Clavis X-Ray rules.</source>
-        <translation>Create or connect the Clavis X-Ray rules.</translation>
-    </message>
-    <message>
         <location filename="../Common/generated/SearchCatalog.js" line="2033"/>
         <source>Background</source>
         <translation>Background</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="48"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="41"/>
         <source>Background opacity</source>
         <translation>Background opacity</translation>
     </message>
     <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="58"/>
+        <source>Dynamic Island</source>
+        <translation>Dynamic Island</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="58"/>
+        <source>Dock</source>
+        <translation>Dock</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="58"/>
+        <source>Start menu</source>
+        <translation>Start menu</translation>
+    </message>
+    <message>
         <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="59"/>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="64"/>
-        <source>Background blur</source>
-        <translation>Background blur</translation>
+        <source>Spotlight</source>
+        <translation>Spotlight</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="71"/>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="79"/>
-        <source>Blur wallpaper only</source>
-        <translation>Blur wallpaper only</translation>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="66"/>
+        <source>Follow global</source>
+        <translation>Follow global</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="72"/>
-        <source>Turning this off also blurs windows and uses more resources</source>
-        <translation>Turning this off also blurs windows and uses more resources</translation>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="73"/>
+        <source>%1 · Follow global</source>
+        <translation>%1 · Follow global</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="74"/>
-        <source>Configure Hyprland blur integration first</source>
-        <translation>Configure Hyprland blur integration first</translation>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="82"/>
+        <source>%1 opacity</source>
+        <translation>%1 opacity</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="86"/>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="93"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="97"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="104"/>
         <source>Gradient bar blur</source>
         <translation>Gradient bar blur</translation>
     </message>
     <message>
-        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="87"/>
+        <location filename="../Modules/ControlCenter/GeneralEffectsPage.qml" line="98"/>
         <source>Blurs windows behind the bar. Blur strength follows opacity across the desktop.</source>
         <translation>Blurs windows behind the bar. Blur strength follows opacity across the desktop.</translation>
     </message>
@@ -6368,7 +6371,7 @@ Scroll to adjust</translation>
     </message>
     <message>
         <location filename="../Services/HyprlandConfigService.qml" line="25"/>
-        <location filename="../Services/HyprlandConfigService.qml" line="156"/>
+        <location filename="../Services/HyprlandConfigService.qml" line="155"/>
         <source>Unable to save changes</source>
         <translation>Unable to save changes</translation>
     </message>
@@ -7592,6 +7595,323 @@ Scroll to adjust; click to open microphone controls</translation>
 we’ll be right back.</source>
         <translation>Take a break,
 we’ll be right back.</translation>
+    </message>
+</context>
+<context>
+    <name>NativeBlur</name>
+    <message>
+        <location filename="../Services/NativeBlur.qml" line="59"/>
+        <location filename="../Services/NativeBlur.qml" line="190"/>
+        <source>Unable to apply blur settings</source>
+        <translation>Unable to apply blur settings</translation>
+    </message>
+    <message>
+        <location filename="../Services/NativeBlur.qml" line="167"/>
+        <source>Cannot read blur settings</source>
+        <translation>Cannot read blur settings</translation>
+    </message>
+</context>
+<context>
+    <name>NativeBlurSection</name>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="12"/>
+        <source>Hyprland blur</source>
+        <translation>Hyprland blur</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="13"/>
+        <source>Changes affect the entire desktop, including other apps.</source>
+        <translation>Changes affect the entire desktop, including other apps.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="17"/>
+        <source>Background blur</source>
+        <translation>Background blur</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="18"/>
+        <source>Material</source>
+        <translation>Material</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="19"/>
+        <source>Blur radius</source>
+        <translation>Blur radius</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="20"/>
+        <source>Passes</source>
+        <translation>Passes</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="21"/>
+        <source>Ignore window opacity</source>
+        <translation>Ignore window opacity</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="22"/>
+        <source>Blur optimizations</source>
+        <translation>Blur optimizations</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="23"/>
+        <source>X-ray</source>
+        <translation>X-ray</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="24"/>
+        <source>Scale blur with opacity</source>
+        <translation>Scale blur with opacity</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="25"/>
+        <source>Noise</source>
+        <translation>Noise</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="26"/>
+        <source>Contrast</source>
+        <translation>Contrast</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="27"/>
+        <source>Brightness</source>
+        <translation>Brightness</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="28"/>
+        <source>Vibrancy</source>
+        <translation>Vibrancy</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="29"/>
+        <source>Vibrancy in shadows</source>
+        <translation>Vibrancy in shadows</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="30"/>
+        <source>Special workspace</source>
+        <translation>Special workspace</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="31"/>
+        <source>Pop-ups</source>
+        <translation>Pop-ups</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="32"/>
+        <source>Pop-up opacity threshold</source>
+        <translation>Pop-up opacity threshold</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="33"/>
+        <source>Input methods</source>
+        <translation>Input methods</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="34"/>
+        <source>Input method opacity threshold</source>
+        <translation>Input method opacity threshold</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="35"/>
+        <source>Glass pattern size</source>
+        <translation>Glass pattern size</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="36"/>
+        <source>Glass refraction</source>
+        <translation>Glass refraction</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="37"/>
+        <source>Glass roughness</source>
+        <translation>Glass roughness</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="38"/>
+        <source>Refraction</source>
+        <translation>Refraction</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="39"/>
+        <source>Edge width</source>
+        <translation>Edge width</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="40"/>
+        <source>Clarity</source>
+        <translation>Clarity</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="41"/>
+        <source>Chromatic aberration</source>
+        <translation>Chromatic aberration</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="42"/>
+        <source>Tint</source>
+        <translation>Tint</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="43"/>
+        <source>Speed</source>
+        <translation>Speed</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="44"/>
+        <source>Intensity</source>
+        <translation>Intensity</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="45"/>
+        <source>First color</source>
+        <translation>First color</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="46"/>
+        <source>Second color</source>
+        <translation>Second color</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="47"/>
+        <source>Iridescence</source>
+        <translation>Iridescence</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="48"/>
+        <source>Strength</source>
+        <translation>Strength</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="49"/>
+        <source>Radius</source>
+        <translation>Radius</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="50"/>
+        <source>Width</source>
+        <translation>Width</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="51"/>
+        <source>Duration (s)</source>
+        <translation>Duration (s)</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="52"/>
+        <source>Color</source>
+        <translation>Color</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="53"/>
+        <source>Damping</source>
+        <translation>Damping</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="54"/>
+        <source>Fill level</source>
+        <translation>Fill level</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="55"/>
+        <source>Mass</source>
+        <translation>Mass</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="56"/>
+        <source>Precision</source>
+        <translation>Precision</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="57"/>
+        <source>Turbulence</source>
+        <translation>Turbulence</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="58"/>
+        <source>Distortion</source>
+        <translation>Distortion</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="62"/>
+        <source>Acrylic</source>
+        <translation>Acrylic</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="63"/>
+        <source>Frost</source>
+        <translation>Frost</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="64"/>
+        <source>Drops</source>
+        <translation>Drops</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="65"/>
+        <source>Ripple</source>
+        <translation>Ripple</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="66"/>
+        <source>Water</source>
+        <translation>Water</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="67"/>
+        <source>Prism</source>
+        <translation>Prism</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="68"/>
+        <source>Haze</source>
+        <translation>Haze</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="69"/>
+        <source>Heat shimmer</source>
+        <translation>Heat shimmer</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="70"/>
+        <source>Aurora</source>
+        <translation>Aurora</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="71"/>
+        <source>Fluid jar</source>
+        <translation>Fluid jar</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="87"/>
+        <source>Manage all desktop blur settings with Clavis, keeping the current values.</source>
+        <translation>Manage all desktop blur settings with Clavis, keeping the current values.</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="105"/>
+        <source>Reload</source>
+        <translation>Reload</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="177"/>
+        <source>%1 · AARRGGBB</source>
+        <translation>%1 · AARRGGBB</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="230"/>
+        <source>Advanced</source>
+        <translation>Advanced</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="237"/>
+        <source>Undo</source>
+        <translation>Undo</translation>
+    </message>
+    <message>
+        <location filename="../Modules/ControlCenter/NativeBlurSection.qml" line="242"/>
+        <source>Restore defaults</source>
+        <translation>Restore defaults</translation>
     </message>
 </context>
 <context>
@@ -11216,12 +11536,12 @@ Right click: Control Center</translation>
 <context>
     <name>StartMenuWindow</name>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="74"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="69"/>
         <source>The media panel is unavailable while Keystone is disabled.</source>
         <translation>The media panel is unavailable while Keystone is disabled.</translation>
     </message>
     <message>
-        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="130"/>
+        <location filename="../Modules/StartMenu/StartMenuWindow.qml" line="125"/>
         <source>Could not launch the application.</source>
         <translation>Could not launch the application.</translation>
     </message>

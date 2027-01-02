@@ -1,6 +1,7 @@
 """Configuration contracts, all writes confined to disposable user profiles."""
 
 import concurrent.futures
+import json
 import os
 import sys
 import tempfile
@@ -30,6 +31,39 @@ class ConfigurationContracts(unittest.TestCase):
 
     def run_op(self, operation, feature="binds", **kwargs):
         return config.run(dict(operation=operation, feature=feature, **kwargs))
+
+    def test_global_blur_preserves_live_values_and_rolls_back_on_mismatch(self):
+        live = dict(enabled=True, size=7, passes=2, xray=False, noise=0.031)
+        live["acrylic:tint"] = "14eef5ff"
+        options = [
+            dict(
+                name="decoration:blur:" + key,
+                current=value,
+                default=value,
+                min=0,
+                max=100,
+            )
+            for key, value in live.items()
+        ]
+        with mock.patch.object(
+            config.blur, "ctl", side_effect=lambda *_: json.dumps(options)
+        ):
+            first = self.run_op("setup", "effects", manageBlur=True)
+            self.assertEqual(first["fragments"]["effects"]["native"], live)
+            with self.assertRaises(ValueError):
+                self.run_op("update", "effects", manageBlur=True, values={"size": 9})
+            with self.assertRaises(ValueError):
+                self.run_op(
+                    "update", "effects", manageBlur=True, values=dict(live, size=9)
+                )
+            self.assertEqual(self.run_op("status")["revision"], first["revision"])
+            options[1]["current"] = 9
+            result = self.run_op(
+                "update", "effects", manageBlur=True, values=dict(live, size=9)
+            )
+            self.assertEqual(
+                result["fragments"]["effects"]["native"], dict(live, size=9)
+            )
 
     def test_read_does_not_initialize(self):
         self.assertEqual(

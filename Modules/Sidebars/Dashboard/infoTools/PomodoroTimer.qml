@@ -53,7 +53,7 @@ Item {
                 implicitWidth: 36
                 implicitHeight: 36
                 radius: Appearance.rounding.full
-                color: BlurService.opaqueBackgroundColor(Appearance.m3colors.m3surfaceContainer)
+                color: BlurService.solidBackgroundColor(Appearance.m3colors.m3surfaceContainer)
 
                 Text {
                     anchors.centerIn: parent
