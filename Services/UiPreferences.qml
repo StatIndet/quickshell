@@ -25,7 +25,7 @@ Singleton {
             list: root.allowedValue(data.list, ["expanded", "collapsed", "remember"], "remember"),
             expanded: data.expanded !== false,
             scale: limit(data.scale, 65, 135, 100),
-            gap: limit(data.gap, 2, 14, 5),
+            gap: limit(data.gap, 2, 14, 4),
             appearance: root.allowedValue(data.appearance, ["auto", "light", "dark"], "auto"),
             flip: data.flip !== false,
             speed: limit(data.speed, 50, 200, 100)

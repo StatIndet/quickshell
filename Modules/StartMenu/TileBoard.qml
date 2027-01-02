@@ -395,15 +395,12 @@ Flickable {
                         width: Grid.columns(modelData) * board.step - board.gap
                         height: Grid.height(modelData) * board.step - board.gap
                         color: hover.hovered ? StartMenuColors.hover : StartMenuColors.tile
-                        border.width: 1
-                        border.color: hover.hovered ? StartMenuColors.accent : StartMenuColors.stroke
                         scale: click.pressed ? 0.97 : 1
                         Accessible.role: Accessible.Button
                         Accessible.name: label
                         Loader {
                             id: live
                             anchors.fill: parent
-                            anchors.margins: tile.border.width
                             active: tile.dynamicTile
                             sourceComponent: LiveTile {
                                 tile: live.dataTile
