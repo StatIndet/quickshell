@@ -8,9 +8,9 @@ QtObject {
 
     readonly property color tint: dark ? "#202020" : "#e8e8e8"
     readonly property color background: BlurService.backgroundColor(tint)
-    // Keep the tile contrast in each mode while fading the material with the shell.
-    readonly property color tile: Qt.rgba(1, 1, 1, background.a * (dark ? 0.094 : 0.65))
-    readonly property color hover: Qt.rgba(1, 1, 1, background.a * (dark ? 0.15 : 0.85))
+    readonly property color tile: dark ? "#353535" : "#f7f7f7"
+    readonly property color hover: dark ? "#414141" : "#fcfcfc"
+    readonly property color searchField: Qt.rgba(1, 1, 1, background.a * (dark ? 0.094 : 0.65))
     readonly property color popup: BlurService.backgroundColor(dark ? "#2c2c2c" : "#fafafa")
     readonly property color stroke: dark ? "#1cffffff" : "#14000000"
     readonly property color text: dark ? "#fafafa" : "#191919"

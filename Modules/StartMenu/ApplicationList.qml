@@ -49,7 +49,7 @@ Item {
         }
         height: toggle.height
         radius: 12
-        color: StartMenuColors.tile
+        color: StartMenuColors.searchField
         opacity: root.shown ? 1 : 0
         TextInput {
             id: search
